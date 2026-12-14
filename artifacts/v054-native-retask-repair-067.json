@@ -1,0 +1,4137 @@
+{
+  "kind": "reviewed-native-retask-repair-transition",
+  "repairId": "v054-native-human-retask",
+  "historicalStateRewritten": false,
+  "appliedBy": "next successful paid human order",
+  "stateChangesAtBoundary": [],
+  "fromFingerprint": "50303408c76fa499612f5a056a4a28a15e59d721f074279f42477d62c90e1ada",
+  "toFingerprint": "d70620b9d771621d6b6c86bc8ccd28023d5f752e1bed742fa1ade76acd843642",
+  "stateSha256": "c760adfc7c4070346890696849cfe4d4bf9682d4ad676158e1d1347ee9782a4f",
+  "beforeManifest": [
+    {
+      "path": "src/activity.js",
+      "sha256": "77da371956d66c7ee9fc2c26afa3b35503027c23e4193669bab1659b7e0d544c"
+    },
+    {
+      "path": "src/adaptations.js",
+      "sha256": "fa1f69758b4e18015aa48580a67b6beb82e6e770c507f2be2bb45543941477a7"
+    },
+    {
+      "path": "src/anatomy-ui.js",
+      "sha256": "1aded343955c34624b3c2103fe2f51166b3327cc0c9e12e8e2381e5fd6cdc625"
+    },
+    {
+      "path": "src/anatomy.js",
+      "sha256": "7fc977a6a10e3286f86dd1d5a9ffacf31593bce8b488aa288bb07a11d3b712fc"
+    },
+    {
+      "path": "src/app.js",
+      "sha256": "1b9ace7e90ed377fb181b1278f228c6cb64d54cb44fcec8369abdd30765b25db"
+    },
+    {
+      "path": "src/approach-account-ui.js",
+      "sha256": "44feb3173118eb1479613bfd72335c66b557f68dfaffc2a37374ce20e56f4a67"
+    },
+    {
+      "path": "src/approach-account.js",
+      "sha256": "467290bdc20bcee1347779162d61d2a7425ff18ef75a8c07b4d28ce6a70e8042"
+    },
+    {
+      "path": "src/biological-art-ui.js",
+      "sha256": "daec8a3e9cb109d16615cdf92a9411e0c6102423e2f63dad0d2975069328d772"
+    },
+    {
+      "path": "src/biological-art.js",
+      "sha256": "1966015d94763af9dda8d3df2e05c397c61269f21e8c4d5a78683dc54edfe25e"
+    },
+    {
+      "path": "src/biological-process-ui.js",
+      "sha256": "22ea0d93340907894d4ef67e77012eb72ec06e66cc134d92c9ce58d571ce60be"
+    },
+    {
+      "path": "src/body-cutaway-ui.js",
+      "sha256": "c59df9febeff1d0f924a6101f9a8f78dc2d0693e94c9e4f5c35b8d64fddb0c7c"
+    },
+    {
+      "path": "src/body-cutaway.css",
+      "sha256": "bfea3cd8b5f9df99501f54457ae61985749ca1a4e3a2c8ffd150cc8bb4be6044"
+    },
+    {
+      "path": "src/body-cutaway.js",
+      "sha256": "8dbe330e82f3cdc65517b07e2c08ba6e6ba641b162fbcb5f76f0249db12242ad"
+    },
+    {
+      "path": "src/body-operation.js",
+      "sha256": "e48647fed762d9352108ba9ee264f512909f9ba3697cd0910c60a3c40f692323"
+    },
+    {
+      "path": "src/body-plans-ui.js",
+      "sha256": "66eb225eb0ec05c06b4f445ba181262fb1d507f82646d6adeb4a522554519bc2"
+    },
+    {
+      "path": "src/body-plans.js",
+      "sha256": "7671b4d54e667171e43b6200b90c0241dafb25769d6e1d00a959f000c650f792"
+    },
+    {
+      "path": "src/body-workspace-ui.js",
+      "sha256": "1d83f8d8e56ed2f9d47bd526617cc5264738b627c7dde5c73006163451ed52a2"
+    },
+    {
+      "path": "src/campaign-body-history-ui.js",
+      "sha256": "aae448bb5d7137eb8bf9034a460c4b8f8a34d84926944c0a699b9a858841f77f"
+    },
+    {
+      "path": "src/campaign-body-history.css",
+      "sha256": "b545ee681bdc7b7fa56238764e145b39f56d536c8553425112105c803146988b"
+    },
+    {
+      "path": "src/campaign-body-history.js",
+      "sha256": "0b6065e54145a57ed94f702b8c7b1111a5ff9637777b3800cbeea9b011795b94"
+    },
+    {
+      "path": "src/campaign-command-ui.js",
+      "sha256": "0015868b7683404a38ee4d61683c72bc974388c49f4f21de7a8f6f040af979a1"
+    },
+    {
+      "path": "src/campaign-command.css",
+      "sha256": "2bdac50d3b2393ec8d1ba57ef43275c222b6a12a9dc045011ff2c69c67ff3675"
+    },
+    {
+      "path": "src/campaign-crises-content.js",
+      "sha256": "526b8464a447d662b119f9a00a94c7f27934598255b73423525c3cc95d46d18c"
+    },
+    {
+      "path": "src/campaign-crises-ui.js",
+      "sha256": "273d7dd414df9e147fdf018e69b369bc5807a5848c4c7d41e8148c63014a8805"
+    },
+    {
+      "path": "src/campaign-crises.css",
+      "sha256": "aa882704cb69ee0395fc910a163982d515552f2a45a339f66c913e516cc3f421"
+    },
+    {
+      "path": "src/campaign-crises.js",
+      "sha256": "8599de5346d18cb88b6e7a111b8af84e48ba5003445cd7475393e196f17e872f"
+    },
+    {
+      "path": "src/campaign-frontiers-content.js",
+      "sha256": "a6877e11c0d5b9fa3427a087af86001505f6bbfd008019a6c019fdc0391f064b"
+    },
+    {
+      "path": "src/campaign-frontiers-ui.js",
+      "sha256": "51940130d82530898354c4bfe006de6c9af815f2ed82b4f5f8f5d4011ef2127f"
+    },
+    {
+      "path": "src/campaign-frontiers.css",
+      "sha256": "26b28d1e5d6e693879a17f7a7b9ff4630d8ac2c19ae9f70681c7a50be2f2d48e"
+    },
+    {
+      "path": "src/campaign-frontiers.js",
+      "sha256": "cdb7eab4cdd3c4381412408ee0058fb9c724182cdb1dfe14955dd1bc8d1df661"
+    },
+    {
+      "path": "src/campaign-legacy-content.js",
+      "sha256": "58e0c76ccc01da50d411e99ac09456b3e5f8126b23b23f3177186f269505751e"
+    },
+    {
+      "path": "src/campaign-legacy-ui.js",
+      "sha256": "305bc3d4107fabf18b7961eb8c0748d413b6a5b14b8efde3eab13fb9e2523966"
+    },
+    {
+      "path": "src/campaign-legacy.css",
+      "sha256": "41f615fd2190e59671de6138e3d5eddec5fe4d415c594bf0b3199cec3f70ad84"
+    },
+    {
+      "path": "src/campaign-legacy.js",
+      "sha256": "6798a8251a2460f5a9366d203481a06b5fe77143258b8a6581ef3f7a76204c57"
+    },
+    {
+      "path": "src/campaign-patterns.js",
+      "sha256": "58fc4687ba9d9bf89dc06dcb320436f979124919f7414d55db0291ca824fb3bc"
+    },
+    {
+      "path": "src/campaign-priorities.js",
+      "sha256": "31495ed6ac3244efb62d2d04b9083b7fcb71ffb4ca7916eeae49c81ce88caa05"
+    },
+    {
+      "path": "src/campaign-residents-content.js",
+      "sha256": "40306a94ad6d741e4c591a156c4b9fe76888bdeee7ee58844a3446309968c6a3"
+    },
+    {
+      "path": "src/campaign-residents-ui.js",
+      "sha256": "528779471f3c15c9b4362f57011909db5d877dbd124f9390077c3144092188a8"
+    },
+    {
+      "path": "src/campaign-residents.css",
+      "sha256": "f3cfc71866df3cae108373ca0eff85ed7e8f06c2e82a2864f7a1ae4c129da93f"
+    },
+    {
+      "path": "src/campaign-residents.js",
+      "sha256": "e2584600264991272abc5876f4ee1bf1aa5c41de082ce93a3695729214957e4a"
+    },
+    {
+      "path": "src/campaign-rivals-content.js",
+      "sha256": "df8a05e4cee97ac1140032d88ae4a7b27b461d4004e3db0e887bc3676d9a666d"
+    },
+    {
+      "path": "src/campaign-rivals-ui.js",
+      "sha256": "b4d20767cf1a56a6cdd0052cabfa10c141ea4d552ed9356e031ff0ff777c52f0"
+    },
+    {
+      "path": "src/campaign-rivals.css",
+      "sha256": "0fb159e9a2fba13eb3fafe6783b4865028dbca895ef42bacc6484bc00c492017"
+    },
+    {
+      "path": "src/campaign-rivals.js",
+      "sha256": "364b75fc7c42be05579fce9b355a294a398a0294b18783b2a3729a67f16250ec"
+    },
+    {
+      "path": "src/campaign-save.js",
+      "sha256": "cc455be1bad2e48e7349f4f3fb0e4a31df706d84c151a4cc2f8449336569727c"
+    },
+    {
+      "path": "src/campaign-stories-ui.js",
+      "sha256": "6959b96feb38cdc8e04db174be37fbac7b343e3aa416735831b0341849fd07dd"
+    },
+    {
+      "path": "src/campaign-stories.css",
+      "sha256": "05612080b9f010bed272d4a2f0c0293172fc771f87688509a2a438d25d09a8c3"
+    },
+    {
+      "path": "src/campaign-stories.js",
+      "sha256": "2ff6feadcd37580e82117ed26dfc4d0935bea95bfa0cdb3c1dc4eaca3c4df492"
+    },
+    {
+      "path": "src/campaign-strategy.js",
+      "sha256": "b3ca6020113f5c6579a4bbb3bf0da7b8dabcf27646c7a95e31078e2e07b5633d"
+    },
+    {
+      "path": "src/campaign-theaters.js",
+      "sha256": "9e428e8180b02886204c0c356fcb036f2603130f6ac50e83b2d5bbe72a7e2d75"
+    },
+    {
+      "path": "src/campaign-ui.js",
+      "sha256": "b77660ae9febe5dd6d9d596ef2481157aeac962b20ffde9532b00fcda9a94047"
+    },
+    {
+      "path": "src/campaign.js",
+      "sha256": "52eac33bf0494b16bfe82066bc96426309f87e8a5924a1b3658c8441fd7a3794"
+    },
+    {
+      "path": "src/cellular-allocation-input.js",
+      "sha256": "ae14633613ae9604369fc7e52f2764ce25d71e4e353326e044b5b17cfa92b77a"
+    },
+    {
+      "path": "src/cellular-ecology.js",
+      "sha256": "bdf984c9b2c60abfb605c4233705960ae2bee92c373d45ae56294e0f8967830f"
+    },
+    {
+      "path": "src/cellular-habitat.js",
+      "sha256": "9f903cc8ab7fbb9c8edf5369a1ca97fc9cba948720476f8aaf162a2a01a49545"
+    },
+    {
+      "path": "src/cellular-physiology.js",
+      "sha256": "3dbbd4cedd690fce864fa244fd26e94b073826fb6504641fd29262c8f5451b64"
+    },
+    {
+      "path": "src/cellular-predation.js",
+      "sha256": "cad9a90da9dd9ad5c5c66fbb01a619da00a5b86c4807f87f2d20ad7f3fa59dd1"
+    },
+    {
+      "path": "src/civic-commitments.js",
+      "sha256": "9200406d04ba6735ff519d25b6005ac9399c841c7ed113bd7334ab5df96e164e"
+    },
+    {
+      "path": "src/civic-finance.js",
+      "sha256": "9e591f7be397921c5e0f2f42394c2fae214b326f2c7f51bef90f8d53742bcb3f"
+    },
+    {
+      "path": "src/civic-powers-access.js",
+      "sha256": "1f2d445f511fe46dbf0ac1e8a45fbd60bc14c5365b8e7d27bb01985ab86a953f"
+    },
+    {
+      "path": "src/civic-powers-content.js",
+      "sha256": "125350a46df2923508fb1c945bd8525bfaadad41ec50cc4a3c9420d72ad098c1"
+    },
+    {
+      "path": "src/civic-powers-ui.js",
+      "sha256": "46c82bdf7c641c22678afad30a261ae021fa2a13f3d6b39c833ad25f9abe94e6"
+    },
+    {
+      "path": "src/civic-powers.js",
+      "sha256": "663097cf40d72652b36ca88b0b0603864f79f29a624a4495e18df9f84a82cfbd"
+    },
+    {
+      "path": "src/civilization-scale-content.js",
+      "sha256": "98241262d7a5f940d6a37ddd2e047aca358e3387bbcdf01eca55ddf6cb6b63f2"
+    },
+    {
+      "path": "src/civilization-scale.js",
+      "sha256": "54b14756eac3f4d5d963cb1d558ba3836ad1668417fbb0d9767a7949c296f240"
+    },
+    {
+      "path": "src/coexistence-body-content.js",
+      "sha256": "913884e618894ace78f4335346045da496c1cc085d045f920b48fe82e3eb0238"
+    },
+    {
+      "path": "src/coexistence-body.js",
+      "sha256": "5e0d46a975be5b0aedc4bc6179fb20cc13f829a8ec0838e133c9775c87ab44be"
+    },
+    {
+      "path": "src/coexistence-cities-content.js",
+      "sha256": "5ad8a86f8d346b891598b410bd51ceb655c1adc496021765afdefada245acf67"
+    },
+    {
+      "path": "src/coexistence-cities.js",
+      "sha256": "20ade59d09e526229814777cb7c8ad068bf3b16697054237900e892ad839f428"
+    },
+    {
+      "path": "src/coexistence-lives-content.js",
+      "sha256": "27c209efc536e8cc6ec6c7efb112089ca4cee8861f9d8aa7760b837196212418"
+    },
+    {
+      "path": "src/coexistence-lives.js",
+      "sha256": "a63aa2a6b00046df96505e33806eaf7c2594c1eeaf444fa7270fef6998e46b2f"
+    },
+    {
+      "path": "src/coexistence-occupation-content.js",
+      "sha256": "fff9552675580addfc3089871c6af6fcd1365d05dce10ff417b5e0727bb314aa"
+    },
+    {
+      "path": "src/coexistence-occupation.js",
+      "sha256": "d12d550bfed7308945a8495ca169e19b1e874abc11ba1646a48b242890ac52fd"
+    },
+    {
+      "path": "src/coexistence-ui.js",
+      "sha256": "68c4af671aae85f4fc3976d6b089eeb517da16e5160b7295f9acc1cae50e4947"
+    },
+    {
+      "path": "src/coexistence.css",
+      "sha256": "af6efe34690c8feb1ddda178d0ce9e1743705261a9902abf787a9a0610a3499d"
+    },
+    {
+      "path": "src/cohort-portrait-reservations.js",
+      "sha256": "ac1a60e582d0667998c356a3f06aa3caa9a8dd407db5101b4be42cb3fb66fbf8"
+    },
+    {
+      "path": "src/community-hunt-archive.js",
+      "sha256": "eed283b1ed78fb84d73c868c6dd5f008fea76bc03f9a6239df9f32e35ad51e87"
+    },
+    {
+      "path": "src/community-hunt-ledger.js",
+      "sha256": "a8627974b0497135a8966e4c9eea37e0d14c5e7dffb6009fcb5d30c5916ac67d"
+    },
+    {
+      "path": "src/community-hunting-ui.js",
+      "sha256": "fe48d0bf28b526cae191962eea54abd28d6fb1ecb8d949a73f6e038093146ddc"
+    },
+    {
+      "path": "src/community-hunting.css",
+      "sha256": "597759f489dde22152b06afbc2dc476266d3241a9b73384c1d51a8c2f847c4d3"
+    },
+    {
+      "path": "src/community-hunting.js",
+      "sha256": "c25b5cc8647157b3c47583df04a3a9a48bd80068c7ac104d239ffdb08867a747"
+    },
+    {
+      "path": "src/compact-navigation-ui.js",
+      "sha256": "f2f3911a531bb2533de0638c03597aeb218e10bcac2aed2b9930f98813e7542e"
+    },
+    {
+      "path": "src/configurations-ui.js",
+      "sha256": "a121a57f9faa4ec426ed8be51542e5c7dc2b97dec903e0832647e8ff950b1fee"
+    },
+    {
+      "path": "src/configurations.js",
+      "sha256": "943d227bd174efa22c700f7affd481323649db69d7b2612b6bb02fae796502e9"
+    },
+    {
+      "path": "src/content.js",
+      "sha256": "2655c0123cece83b706cedfdefd976aac0667c194174f4086b4d7abeac1e349e"
+    },
+    {
+      "path": "src/contested-body-content.js",
+      "sha256": "3e5549a42ffa9470f382465da01cf04cf5b5a3ff89c6dc1eb8faa27a8d37bbf0"
+    },
+    {
+      "path": "src/contested-body.js",
+      "sha256": "26c31b16c9345609f94fa09fe0aa418c90939c7fce9671fd8613576812f8feb5"
+    },
+    {
+      "path": "src/contested-freight-content.js",
+      "sha256": "fcdfe86335d49036cabdd541d1c683e2e6a5de0f21eede9517da920d5b93ce1c"
+    },
+    {
+      "path": "src/contested-freight.js",
+      "sha256": "092ff7438653917a958f2cd7fdd463050361114e8ca5e3f3eeb014c830d07e3b"
+    },
+    {
+      "path": "src/contested-planet.js",
+      "sha256": "d56442cc41f7790bc4ce1678ecc645288b695bcc073f72eecc342e53d644e2cc"
+    },
+    {
+      "path": "src/contested-politics-content.js",
+      "sha256": "e8e2a6c653c9cfe12d920661ff0577438fb87d6636b5926dc7c0dcc8ce50d8c7"
+    },
+    {
+      "path": "src/contested-politics.js",
+      "sha256": "02e757ef51a136e0522cd9ae223dcf498907392f308a9ec5fe8dc945e3881748"
+    },
+    {
+      "path": "src/contested-strategy-content.js",
+      "sha256": "1881b05c46960b9e93b8e4e6978d5c1b9af6bf3cdb3fbccc745612fad101ef21"
+    },
+    {
+      "path": "src/contested-strategy.js",
+      "sha256": "c40a2a9f8efe0bc8f94c0fe1d4095f310f012ea35e0fdbec0f4b7e57a79b9a53"
+    },
+    {
+      "path": "src/contested-ui.js",
+      "sha256": "f9a51e3ca5ff94a0e421c35f2ccaf7166a5507c724a4796a459cd54a8ae07b6a"
+    },
+    {
+      "path": "src/contested.css",
+      "sha256": "2e35091fd9eee586c663f66fdec2e042aab1961e67854820ebc202c6d14ed16b"
+    },
+    {
+      "path": "src/contextual-movement-ui.js",
+      "sha256": "ef054013e046ec4ddb481ef396e127eea7b82f9ddd94814a07d6086f361bae6d"
+    },
+    {
+      "path": "src/continuation.js",
+      "sha256": "eefdd6c309f92be97645d8498e35bbbd46350eca1612ce047ec9aaa3e35b0d6d"
+    },
+    {
+      "path": "src/cooperation-programmes-ui.js",
+      "sha256": "21a6526d7f655a27d4e56ee092c1533dcc4cd4a04afeb816f961b1aa7534e2bb"
+    },
+    {
+      "path": "src/cooperation-programmes.js",
+      "sha256": "5e6962ae71fa1a6edab47d08e54cf75d0ad0c1899207e345f5b70fa8ea6d0868"
+    },
+    {
+      "path": "src/coordination-ui.js",
+      "sha256": "59967578a7ab06dc98ab526513e7a15bf742e591bec82c29ec0cc9e9ddeee52f"
+    },
+    {
+      "path": "src/coordination.js",
+      "sha256": "0512076c19c9aba8b9162ce973660f3e4b27f9b2d05c4bb69011a21df6a5ba1e"
+    },
+    {
+      "path": "src/current-local-controls-ui.js",
+      "sha256": "e0983859e3508d6cd6c1be7b3adfdc7b7dc8a2ae8f2bf1ca24a680117c29be8b"
+    },
+    {
+      "path": "src/daughter-plans-ui.js",
+      "sha256": "74f861587d08ac863fe18d9b358efcf2b14b46c8440d2d4a8783eccd97b28c54"
+    },
+    {
+      "path": "src/daughter-plans.js",
+      "sha256": "4b1ce7bbe06502377e2871ffee49d084dcb4579aafdb2f6f791c511319f51b74"
+    },
+    {
+      "path": "src/deprecated-paths.js",
+      "sha256": "3647a8654dc57dc2a5474f044acc423258a8245b58828b85c38e7caf66031f27"
+    },
+    {
+      "path": "src/descendants.js",
+      "sha256": "81509d2d92892f472e99a3c5e90ea083c1aa599675f3dd59dce64668417013c7"
+    },
+    {
+      "path": "src/devouring-campaign.js",
+      "sha256": "5064b3bc5cf34976e181dcb1857603ee674714eeea0c47c8116fa11a34fa7c2b"
+    },
+    {
+      "path": "src/distributed-body-content.js",
+      "sha256": "f37fc0cd03662e2ba80601cd2583a4e97a40a5c4c64ced111c9ff19103d47aae"
+    },
+    {
+      "path": "src/distributed-body-ui.js",
+      "sha256": "923b808feec0fa71d763820d3898fdf8e3370940e4234d2c8e3038d0378342b6"
+    },
+    {
+      "path": "src/distributed-body.js",
+      "sha256": "3e9a77d515943ecfdb13ad000c7dc1cef623179e7b03a3183c1b8ba4074b2742"
+    },
+    {
+      "path": "src/dom-patch.js",
+      "sha256": "4243e0af6bfbc0c5a62ff9ad9baf240b0cb8d9e4d803264e22d612832d153422"
+    },
+    {
+      "path": "src/domain-unification-ui.js",
+      "sha256": "dac3154be3708dcc087d391926f5d51de6f81453237c097e2ffbeb57a3c187d2"
+    },
+    {
+      "path": "src/domain-unification.js",
+      "sha256": "ec1245d9df96fcc1d711d3e341c4f9565bb78be707e32b35aa0c5262ddb01dc3"
+    },
+    {
+      "path": "src/dominion-campaigns-content.js",
+      "sha256": "eef6bc2781db07afb0185fc8e0ac43acc2bb0f5740b2e4007429ba923c0c66d2"
+    },
+    {
+      "path": "src/dominion-campaigns-ui.js",
+      "sha256": "4d86077c8a236ea3c36cd2a1fedb916b071c723e3a9806f68ce4257f6c1d53b9"
+    },
+    {
+      "path": "src/dominion-campaigns.js",
+      "sha256": "0c1d483c21256d6a338f88438de82bd70774966114001026a299896cea67a8d2"
+    },
+    {
+      "path": "src/dominion-ui.js",
+      "sha256": "3160b3665cfbc1724244a943155b4dced43dc54171f1421abeb471a9e4454456"
+    },
+    {
+      "path": "src/dominion.js",
+      "sha256": "1767edd04925202132b3572104aacdff23e921a6c3751c1779d242d993824464"
+    },
+    {
+      "path": "src/earth-demographics.js",
+      "sha256": "01ccee12dba7c86b865b9b4d5fefe6edf7d59ebcdc758a9780fb27cfe9f3ca0e"
+    },
+    {
+      "path": "src/earth-observers-ui.js",
+      "sha256": "eb390855819f96c161f601ad179bbb669c4ab87fa1ef5e9d73e9bf67da65e4d2"
+    },
+    {
+      "path": "src/earth-observers.js",
+      "sha256": "06b05a584852c9b8aa7ce540b98ee79cdc3c84c581be423e3144c2180e146897"
+    },
+    {
+      "path": "src/earth-operational-baselines.js",
+      "sha256": "66a5899f859d22b8a4507edfe729725585868b0d96aa06988b84c79925712db9"
+    },
+    {
+      "path": "src/earth-politics-content.js",
+      "sha256": "54f8320d5d5982e7919b052b33f611981d38262009d4e1bd82ada2973d50aab2"
+    },
+    {
+      "path": "src/earth-politics-ui.js",
+      "sha256": "fbb5c0f016e3ff470b2429de9b6884a69c065a793f4e4bf34aea94c2d318744c"
+    },
+    {
+      "path": "src/earth-politics.js",
+      "sha256": "2ceaef4db5c44807af318d0b2300a188060292246ebde65d2bbf00398de11fea"
+    },
+    {
+      "path": "src/earth-pressure-native.js",
+      "sha256": "69ae65c686e1f1ac7bb325d9f0cf4695b66dfc138700bc03f1319963c1913f9f"
+    },
+    {
+      "path": "src/earth-pressure-retention.js",
+      "sha256": "bc761617138440f2e6ebf21f579868593a6d4650e993c68c99f1ad308763e533"
+    },
+    {
+      "path": "src/earth-pressure-story-content.js",
+      "sha256": "cea773f3139bf4b937168d86b244efa0290c90df856321d882c3873395aaa066"
+    },
+    {
+      "path": "src/earth-pressure-story-ui.js",
+      "sha256": "ccf5904170bd7d01b0f808b582d4ae84e9dd67f0d8d3ef1166dabe6816e5ee57"
+    },
+    {
+      "path": "src/earth-pressure-story.js",
+      "sha256": "b9afbb2d14553d09b8918596235d8ca664a4dc7441b96bb7abf3f0b095191fc7"
+    },
+    {
+      "path": "src/earth-pressure-ui.js",
+      "sha256": "c706a5dc8961841c236a370d32cd310df497ccfe39b2072b979ea1f060e73756"
+    },
+    {
+      "path": "src/earth-setting.js",
+      "sha256": "4c9f6474cea8dace243ddad426ec6755c46853dcc14d0629a83c5d2c72138eb8"
+    },
+    {
+      "path": "src/earth-ui.js",
+      "sha256": "e2305109d39bc6f8741d8a348744cf711f6c3fe3e03db76580b77f9a73342c1f"
+    },
+    {
+      "path": "src/earth-view.js",
+      "sha256": "dca6244f7211e043dc65712e4e62124dcee154dd887ed827d17338ba954dfbad"
+    },
+    {
+      "path": "src/encounter-consumption.js",
+      "sha256": "653890b54877c886472505f352918ae181360b1fa06ed7f529fffc674938c04d"
+    },
+    {
+      "path": "src/engagement-ui.css",
+      "sha256": "af1bde0518e236fd535b0fbf2040d5f63bdda46394483a105a259da3a0e9fd1a"
+    },
+    {
+      "path": "src/engagement-ui.js",
+      "sha256": "9b759d9758dda4f3b65f9d5a38a7dbc7c2045d4c667431ea141aa0321caf6847"
+    },
+    {
+      "path": "src/engine.js",
+      "sha256": "1c689039cf658c35464d458152a7d6822865267d6f15c5d2f1f5b34666336a77"
+    },
+    {
+      "path": "src/epilogue.js",
+      "sha256": "aa00580d86495b7510b99468bff004690cd0238ec303c0310d6b4bb92edcc072"
+    },
+    {
+      "path": "src/evolution-aftermath-ui.js",
+      "sha256": "bb80f3bb04cc9040d9e080c200c72d7f1b8e7f3e6a0777fd6178eda2d4cec4b2"
+    },
+    {
+      "path": "src/evolution-aftermath.css",
+      "sha256": "7ca13e77adcc784b8f2f0dcc6cc4d2435b6d2cfec2b233c6382538bad841b461"
+    },
+    {
+      "path": "src/evolution-aftermath.js",
+      "sha256": "d94cec25217b122f6d8b371d53027ffca7d0b78d0da05456a1ce85a4025b3fdb"
+    },
+    {
+      "path": "src/evolution-body-ui.js",
+      "sha256": "a9e2fbfd6655b7dc98b7f70c25fd56c43b536742c31b3420c34cdaea575578d8"
+    },
+    {
+      "path": "src/evolution-body.js",
+      "sha256": "085fd7f61452865315f0aaccd46984f874a99003addf67a5352f5697356b8acd"
+    },
+    {
+      "path": "src/evolution-conflicts-content.js",
+      "sha256": "1057821ab9d6f4f8a53eedf59691abbc102c26ff45a4477b2dc863b1e3358975"
+    },
+    {
+      "path": "src/evolution-conflicts-ui.js",
+      "sha256": "53aaec13e46d3875cf654de8888984bd139f0b50663914c58e95075d2e14f509"
+    },
+    {
+      "path": "src/evolution-conflicts.js",
+      "sha256": "b8255f6cf32edf31f0b50791c1551eb9cee53a68d560b68e8097f983bb0d6cef"
+    },
+    {
+      "path": "src/evolution-expeditions-content.js",
+      "sha256": "34ed51ef489e298385a145c73bfc970fba7b3a2e06f83bdc36f28108ab65b5b7"
+    },
+    {
+      "path": "src/evolution-expeditions-ui.js",
+      "sha256": "cad25856d3cff56e0891d0f1331d68ae13221167f64f1bcfc5527e3c803821af"
+    },
+    {
+      "path": "src/evolution-expeditions.js",
+      "sha256": "d9edea7197e227eb3822d86ba535bcb8f79ff320b12b9ce8ba7c6a96a9eb5531"
+    },
+    {
+      "path": "src/evolution-mother-ui.js",
+      "sha256": "49f93a0ba929a57955d4a62d692481c44052b3cf8c56161cf861f338b2408956"
+    },
+    {
+      "path": "src/evolution-mother.css",
+      "sha256": "5e7278777b3c7022498f6d755e883466fdb835c9239c335b40da6c7eea4eebb2"
+    },
+    {
+      "path": "src/evolution-mother.js",
+      "sha256": "2e153a0f6b5d7c19f7cacc22095c0c4b03b689557b547a3aa6d5dc35982d2143"
+    },
+    {
+      "path": "src/evolution-panels.css",
+      "sha256": "cfc343880f99b2001a5a943ee4c72a54311b2c8e8cc148e67affe695a19775be"
+    },
+    {
+      "path": "src/evolution-regions-content.js",
+      "sha256": "9e79a98fe1905b4b8fdd98082810725fb8bc3237f095dc4a0b4043df6054873a"
+    },
+    {
+      "path": "src/evolution-regions-ui.js",
+      "sha256": "c4099f7d86621086c1a6bfd16838970582816dd1d7312dad71cf3da763c978fc"
+    },
+    {
+      "path": "src/evolution-regions.css",
+      "sha256": "408767cee4d7735333e2a507d6668ba639c78ea60eab367c089ba7ff36ef5ee7"
+    },
+    {
+      "path": "src/evolution-regions.js",
+      "sha256": "32898d7f38899352eae4797bff9ba5ba6d98779f35a40a92c204c38b4cb07e56"
+    },
+    {
+      "path": "src/evolution-reservations.js",
+      "sha256": "889795dc6012ddb28bffb91cec967b38d3b8ece6c8351860a5f0b3f2302dce5a"
+    },
+    {
+      "path": "src/evolution-society-content.js",
+      "sha256": "b066e52465740bb921026ab3fe5c9eda97bbd87f0cf06606fde14a11eacf277d"
+    },
+    {
+      "path": "src/evolution-society-ui.js",
+      "sha256": "b251d49b0153b17c30a17f9d102ec0a8a5283191706b504d80741995c16fb554"
+    },
+    {
+      "path": "src/evolution-society.css",
+      "sha256": "e8498605562379887610550a83b49a0007f07aee4b3ba81dcad264446e51d912"
+    },
+    {
+      "path": "src/evolution-society.js",
+      "sha256": "367a3246441ff4b2c8f3d7923350bcec82487333797f63ca621c352a37933a74"
+    },
+    {
+      "path": "src/evolution.js",
+      "sha256": "83d739e32e9b8ccee26dc4293608cd15e6c1202db3b948976339384292ecfa51"
+    },
+    {
+      "path": "src/experience-body-ui.js",
+      "sha256": "89e75aace602552fd3ae73a7b49f85c78c76ebf9a6a947fad591181d676f15b9"
+    },
+    {
+      "path": "src/experience-body.css",
+      "sha256": "1143f7ce7f51a4b6452ce330388073ac0750f2f87e42d781d89264d72fbe7a57"
+    },
+    {
+      "path": "src/experience-body.js",
+      "sha256": "f1fce6fd31531a00f584095b596af95aee33c81b69e1f9389eea0e12d1d122fb"
+    },
+    {
+      "path": "src/experience-bonds-content.js",
+      "sha256": "382490d0315738454957bda22c4c7dfcbd63e6faddd036c5ef3d128f11bab377"
+    },
+    {
+      "path": "src/experience-bonds-ui.js",
+      "sha256": "cda57307b93cc330e71b51fad91093e38d5261095eed262f30ae388a776d5b48"
+    },
+    {
+      "path": "src/experience-bonds.css",
+      "sha256": "7a158b2c119b54abdac3a57fc984fcc2deae66198ef4d252fde63ccecc8fda06"
+    },
+    {
+      "path": "src/experience-bonds.js",
+      "sha256": "e0252db7d85093458d9136aa91b927e69db3332f04b6060c8aca45f1e3011c77"
+    },
+    {
+      "path": "src/experience-expansion.js",
+      "sha256": "67cbce3c1ef6c602ac047664fb79ba53a59b44bedaefaaf7fcf4b99171ad2f30"
+    },
+    {
+      "path": "src/experience-finales-ui.js",
+      "sha256": "e308e59ad960bdf496aed5e200fffd95da70088f5cd005b488ba936e94e945f2"
+    },
+    {
+      "path": "src/experience-finales.css",
+      "sha256": "be3682ba892166c766fbd48133f9600c88a53b9cb0f45367631170b0a49c7bb3"
+    },
+    {
+      "path": "src/experience-finales.js",
+      "sha256": "496ce8689d3ab61a6f5d967d72099545dbe71d144e515ba10773807e69ef3861"
+    },
+    {
+      "path": "src/experience-plans-ui.js",
+      "sha256": "286a6a19ef267debc75e3b68feea5125c5b4d7a7991028158106d1c537d974b7"
+    },
+    {
+      "path": "src/experience-plans.css",
+      "sha256": "57adb9c1a6ebbbb8df6c70bd42c4f66b4680d720386156fbcd3bc108402befec"
+    },
+    {
+      "path": "src/experience-plans.js",
+      "sha256": "46b61cf09e0ac2dcaaa58a081c0fd4998ef055c0ae23fd1e0e83aa4c2e455d61"
+    },
+    {
+      "path": "src/experience-world-content.js",
+      "sha256": "decb0aa00f9b7bc4804cb644bf5577a7fdcde2a9edc9e5842281e60d6e86ccd1"
+    },
+    {
+      "path": "src/experience-world-ui.js",
+      "sha256": "4af95a2be007d1acf2b229b5339b45cb8ce3dc7564e06ef360ab8292666ea678"
+    },
+    {
+      "path": "src/experience-world.css",
+      "sha256": "ae7b85ce8f078630399d877fa901bdcf7441bbe8555b54e44929a72bb987a18a"
+    },
+    {
+      "path": "src/experience-world.js",
+      "sha256": "6aea1652b1517852fa9a4e308a3ae74370f9bb63f3427020a8e30d6173d8d446"
+    },
+    {
+      "path": "src/federation-peer-aid.js",
+      "sha256": "2f869469374e80b142286670d6d224cb51158d48edf084e02cc8ac7ec3496f9b"
+    },
+    {
+      "path": "src/federation-ui.js",
+      "sha256": "f867588935a946540bc2af6855e495872eb89369aa92d89d71368cc8da121c52"
+    },
+    {
+      "path": "src/federation-voyages.js",
+      "sha256": "d740e8d45cdf6166322e7738e4bc72f8a6ab2eed35f9742452b035e5f463f61d"
+    },
+    {
+      "path": "src/federation.js",
+      "sha256": "d23f5390f45237f0b28e40bac003adbda885514e24b448963ade9346d15b1506"
+    },
+    {
+      "path": "src/feeding-fronts.js",
+      "sha256": "d1e46f8ceb7a69f89a60ab150fd28ea1e98aeede44dda894cb5513e3e0c346d4"
+    },
+    {
+      "path": "src/feeding-operations.js",
+      "sha256": "571310ee7c1f8226fe370f6a7af3d7a9dc3516e6ac727d084600da5b02f6800f"
+    },
+    {
+      "path": "src/feeding-series.js",
+      "sha256": "d120ef39f02bfc7067b98c25ba57efb15be01a9f19b5bff024a556c3fa10a408"
+    },
+    {
+      "path": "src/first-contact.js",
+      "sha256": "441999b683b8956ec48449e61ac3bca378afdda70a87c733821323d780eaab7d"
+    },
+    {
+      "path": "src/first-hunt.js",
+      "sha256": "65393f48bdc3125a861cd4df0ca31eb4fe9ab69346e169683aa2c893519d86f5"
+    },
+    {
+      "path": "src/fleet-goals.js",
+      "sha256": "22701e6183c421a6c566cb7985bfe41a1d0d7cad38a294e03cdddca661f86503"
+    },
+    {
+      "path": "src/fleet-save.js",
+      "sha256": "e5e6915d89997d2e8dab731553174d8c2172db75d595d9f8ec8df0a0c14d2076"
+    },
+    {
+      "path": "src/fleet-state.js",
+      "sha256": "633c541231dc10c3b135c701543f453c6cf94329580e02560e1bf5b4ee75cc5e"
+    },
+    {
+      "path": "src/fleet-ui.js",
+      "sha256": "a0d228688e5622d453114c9ead3f836fe1264c4c08432851994b595980efcf53"
+    },
+    {
+      "path": "src/fleet.js",
+      "sha256": "0de8de64d7c33fce8613e367066c92ff3c0e9c90078a97571231f36d2d15e516"
+    },
+    {
+      "path": "src/fonts.css",
+      "sha256": "4227dc96c2384c07cc20f75a9d807204e8335ed096108396601df67e7a7fcc7c"
+    },
+    {
+      "path": "src/forces-ui.js",
+      "sha256": "2bd7992844540d3e1cd8a7918517da6ba735dc51bc4503e0fa4915506799a991"
+    },
+    {
+      "path": "src/forces.js",
+      "sha256": "7622f1a929b8ceccde38aadce7cb31fadeeaacd3526ee37bb48ca904cab7e19f"
+    },
+    {
+      "path": "src/governance.js",
+      "sha256": "43859102718cd933abb9127755e5bd349315d27bb2052d191d4c374a9cb4930c"
+    },
+    {
+      "path": "src/harvest-provenance.js",
+      "sha256": "df20111ec70d63e1bf96312e43c7b73d9d7a69166333840df456845ea967de31"
+    },
+    {
+      "path": "src/hidden-bodies-content.js",
+      "sha256": "e578708113c9251a43ee78dca0e3fa279cda3cc8c03fc58de0f0e9c1473f0aaa"
+    },
+    {
+      "path": "src/hidden-bodies-ui.js",
+      "sha256": "1ee9cfe95b4b24c66f9265a20acf4684c8678704267950e2c5aaa8195f12679e"
+    },
+    {
+      "path": "src/hidden-bodies.css",
+      "sha256": "325828879f2735296cb2bc518890664ef0cb1f81199ae32c82b6875a818bffbd"
+    },
+    {
+      "path": "src/hidden-bodies.js",
+      "sha256": "f9285547825cbb2ca5fe4da51676ebb1499cd7573ada324806787f5916de30bf"
+    },
+    {
+      "path": "src/hidden-body-forms.js",
+      "sha256": "39668d606bc3bdc56a42391cb3c20ff93307283eacb1a0156fca6c843429bc62"
+    },
+    {
+      "path": "src/hidden-body-history.js",
+      "sha256": "b8d7095297f298cd851b5d49b953b43a3ed6bc1f5ac4b6d9bf6db58f7a08ac62"
+    },
+    {
+      "path": "src/hidden-body-operations.js",
+      "sha256": "5e66fa45681b8a2d3c2fd4e37b5ae8f53a5fdf6c07524149adf660c186b54389"
+    },
+    {
+      "path": "src/hive-command-ui.js",
+      "sha256": "fd08ebc5fd4b8325f18925f42a5da86be333c848cbb25f6c941bf277ad32ae04"
+    },
+    {
+      "path": "src/hive-command.js",
+      "sha256": "4b39bb16dce2a6638c368fd192bea764a328d99603000c3beca2fa6c15ade5d4"
+    },
+    {
+      "path": "src/hive-mutations-content.js",
+      "sha256": "f49c1b7161a3ed1dda7ffaca0827c9f813df67696e4169e93a043d9a9b8b8072"
+    },
+    {
+      "path": "src/hive-mutations-ui.js",
+      "sha256": "acc8ada81c09faf42d1438b903fb269362a781bd81fb2292a0d2306f916b414b"
+    },
+    {
+      "path": "src/hive-mutations.js",
+      "sha256": "2e332a8110152d56b6a026d1d34d4b8810dd6950c93b362e9964ae526b2f9bb5"
+    },
+    {
+      "path": "src/horizons-ui.js",
+      "sha256": "62dfd68fa693e5ae5e42bf093ef3fa0719ea056512b244ec91896dd20e666ec1"
+    },
+    {
+      "path": "src/human-agendas-content.js",
+      "sha256": "ec1105607024f698396a6280dadbfeaf536f798a7780d0fa2b72073ccad68653"
+    },
+    {
+      "path": "src/human-agendas-ui.js",
+      "sha256": "3de0776a8d176eae5f5fe792821174a493a0a3f5c2eda006d2a6f665873f00fc"
+    },
+    {
+      "path": "src/human-agendas.js",
+      "sha256": "45079f8444a53492d96912e9ba33f426f4b214bf40ce5741d249a1827afcbb4d"
+    },
+    {
+      "path": "src/human-coalition-logistics.js",
+      "sha256": "d3ea31963cecbd9f6253d45629eb4403638d1bf39c21c2ef428518b7135e68f5"
+    },
+    {
+      "path": "src/human-coalition-transport.js",
+      "sha256": "a07805f754c5efe592ef23cbbbeea9c2f726fdeb3185a0ecc3b5a02edcf662fc"
+    },
+    {
+      "path": "src/human-coalitions-content.js",
+      "sha256": "85205799068d796921293ac9f880dad0dce8bd367b3e2412f046c03b1b9918c7"
+    },
+    {
+      "path": "src/human-coalitions-ui.css",
+      "sha256": "d612fa83652ae85b4785f1c0f6ac8e66999f38043121f041bf18eaeb74cbdab6"
+    },
+    {
+      "path": "src/human-coalitions-ui.js",
+      "sha256": "05d44e811743f49218dc2fc3d2f86e93d5c4036ea4d3287cb9a6d89b34096eb5"
+    },
+    {
+      "path": "src/human-coalitions.js",
+      "sha256": "f652c6cb6b461a8baa258fcbbc2da20f70888ff2383cc948e41e98430a650b20"
+    },
+    {
+      "path": "src/human-cooperation.js",
+      "sha256": "7e0694220f6887e09a16f920d667eac890dcc001a9539b0784c1b259d10dfdc2"
+    },
+    {
+      "path": "src/human-regional-services.js",
+      "sha256": "6c0d8076793260def7468399d7eac8f51cbc0aaa569af63ea3ceabed47de2486"
+    },
+    {
+      "path": "src/hunger-ambitions-content.js",
+      "sha256": "3a2047ec9305bd601ab5fb182f014434ed0dc515c698ebb12e44b540ddea885d"
+    },
+    {
+      "path": "src/hunger-ambitions-ui.js",
+      "sha256": "6aa85201ba65b978a53725f71f7a647ac1944820174ac8fe7fd06ffe7610f224"
+    },
+    {
+      "path": "src/hunger-ambitions.js",
+      "sha256": "b3d6d261660b139326b0e256ae9312898c5a3418e8604f29e4ed03c58879d2c5"
+    },
+    {
+      "path": "src/hunger-biosphere-ui.js",
+      "sha256": "ffca1eed5451000afc0f02c7be41ec742a21a33afb7b303fa5670b6e9188d58e"
+    },
+    {
+      "path": "src/hunger-biosphere.js",
+      "sha256": "c5eb7fa91859c6b643e97b1630f04ac7974a5570238e99fe6db518484025ee26"
+    },
+    {
+      "path": "src/hunger-communities-content.js",
+      "sha256": "6875ff421a7b510a80789c63b7793717c832254a3e9643b1cf6de20926f39c49"
+    },
+    {
+      "path": "src/hunger-communities-ui.js",
+      "sha256": "8ee3d038203dd2e97e5ee9612e276ff044e4fcaabdb8f967739595a64e31f518"
+    },
+    {
+      "path": "src/hunger-communities.js",
+      "sha256": "9d34a7d73747dbfed4b7271b00bf332849a6d515e82a9c1c7cf55feb9c8fb922"
+    },
+    {
+      "path": "src/hunger-domain-area-arithmetic.js",
+      "sha256": "8081c6fbe8f500ccbe02a112ea201c086d200e9537d24a39eb24237412cbbbd5"
+    },
+    {
+      "path": "src/hunger-domain-source-arithmetic.js",
+      "sha256": "de4cfb822de0828b02a7266ee471eb8af8da1d792f694b16a029831a0de79df4"
+    },
+    {
+      "path": "src/hunger-domains-ui.js",
+      "sha256": "92d9749cdedd1be36b82b644744de1d7e57dda8c795de0a42ca0fa37d8d0397c"
+    },
+    {
+      "path": "src/hunger-domains.js",
+      "sha256": "311723b6f854b54774f5b5fd1ab20d783c6ee45312f162dd2e097efec872b47b"
+    },
+    {
+      "path": "src/hunger-incorporation-content.js",
+      "sha256": "4d1b28c21240a07b7db92a8c4a0a5ef23e4a66cab0cc390fd4e5b7b67c328e8e"
+    },
+    {
+      "path": "src/hunger-incorporation-ui.js",
+      "sha256": "ff0f74c2886fcb01c62fe4a360e4074ce24f2bcfed674bd9778332ca39ed5f22"
+    },
+    {
+      "path": "src/hunger-incorporation.js",
+      "sha256": "1ec9e563c89d6e0e534a24b6387c21980e1a04de8ddd7fce7cb03256f94ede62"
+    },
+    {
+      "path": "src/hunger-marine-content.js",
+      "sha256": "70b4034d5a37fe552e4754698dc5fa70b7a6c7322662a838f7b52c6799cc634f"
+    },
+    {
+      "path": "src/hunger-marine-ui.js",
+      "sha256": "4a5ee191bdce891b2b4399741064f9ce434162de58f4de648e3bc081d9e5c0eb"
+    },
+    {
+      "path": "src/hunger-marine.js",
+      "sha256": "af1f23d88d75c46e616c9a1ca8af463457b28d95b242232a8408e3e68369fb06"
+    },
+    {
+      "path": "src/hunger-minds-content.js",
+      "sha256": "9f8c04dfa4495099035ec0b081dfadd47d2fa9fff7096004410e5e2c803f653e"
+    },
+    {
+      "path": "src/hunger-minds-continuity.js",
+      "sha256": "23acc273911506bfc696a67e12b02b2ffb33351bf0582e60f2d3b2248abc806d"
+    },
+    {
+      "path": "src/hunger-minds-ui.js",
+      "sha256": "f027125bc77e966d51e0bc482b431ac1556c95ae57cf3df5afeb1b3e7c2c33e3"
+    },
+    {
+      "path": "src/hunger-minds.js",
+      "sha256": "221041d6860a846dbff718b22f7cb46ac7e1ebab419391713443d5b032e3cbab"
+    },
+    {
+      "path": "src/hunger-narrative.js",
+      "sha256": "dea1aa2e4d0f845358d6fca75852168f6cb12f8da108bfd2533d8b9bcbc78fa9"
+    },
+    {
+      "path": "src/hunger-ocean-choices.js",
+      "sha256": "1da9c17d12d5bda2a6c0cdd3a955767a33a18651b651e7454b0e6861b5e6eec6"
+    },
+    {
+      "path": "src/hunger-ocean-content.js",
+      "sha256": "49595da25a7fea804da224c9b4c06b05ae659950920a34dda37ff6fc1e258311"
+    },
+    {
+      "path": "src/hunger-ocean-ui.js",
+      "sha256": "bb537efcfb88651f61ad26f8149cee120bc0a4e673f32a170c3a82abf4eb7aa1"
+    },
+    {
+      "path": "src/hunger-ocean.js",
+      "sha256": "ab868f3e8fdb9ae06943cfc8f38ef87c373626e20ed66cb9ca4773fe4024f092"
+    },
+    {
+      "path": "src/hunger-outcomes.js",
+      "sha256": "1e1e47604dc0affb81ebb6023fd226abea9715688f4787ae9f5ee03696ab25fe"
+    },
+    {
+      "path": "src/hunger-paths-content.js",
+      "sha256": "1efbd768082f4ed51fc8398484119199a6d572cecaebc421df6a35a1529286b3"
+    },
+    {
+      "path": "src/hunger-paths-ui.js",
+      "sha256": "8e7f2d00a9d493b2b70b3c3b980f9766a5c2d384d6c92ab124d5b43dcb647c24"
+    },
+    {
+      "path": "src/hunger-paths.js",
+      "sha256": "66faee50db568162c31e356f597b3d645d5782685b3b11de130c2334054c6a7e"
+    },
+    {
+      "path": "src/hunger-response-content.js",
+      "sha256": "cd4bb010d6d50bc46a836321a49625bd62ef0d6ffc5eba812eb8d2620afd86fc"
+    },
+    {
+      "path": "src/hunger-response-ui.js",
+      "sha256": "accaba8413b339b1f042ab1cbfce5024b51208f888a3875d1291830fc47b54cb"
+    },
+    {
+      "path": "src/hunger-response.js",
+      "sha256": "467e8fae97da405662c1b77e210024030636e22315763fd5cc8c664ea661cfd3"
+    },
+    {
+      "path": "src/hunger-services-ui.js",
+      "sha256": "72025f91de53668f8105cdd4c9ae5704575dbbb354a07f32c01a51918d2c2d3a"
+    },
+    {
+      "path": "src/hunger-services.js",
+      "sha256": "8d36820c645af324a9419449e896bdef5b8c7557501e5a6614babe6f19d1cfaa"
+    },
+    {
+      "path": "src/hunger-sovereignty-content.js",
+      "sha256": "ced89f2be421e4bb2032c481a5984cdf795596722eeafa228be8d3043de91fcd"
+    },
+    {
+      "path": "src/hunger-sovereignty-ui.js",
+      "sha256": "dae5e092c432d5365a79d0b27a6532b83bba45989247cb0143170efd36d878c4"
+    },
+    {
+      "path": "src/hunger-sovereignty.js",
+      "sha256": "a39e616eab9ee96fb79921d3d4ad21db4665e56def9b2f346a55d00b16244dcf"
+    },
+    {
+      "path": "src/hunger-swarm-content.js",
+      "sha256": "646f57533e088ac4ac5852b45283e7932463597355f0f33d6df5de2251d83d31"
+    },
+    {
+      "path": "src/hunger-swarm-retention.js",
+      "sha256": "9d1d66d5aad8fc3fff5d4b60bd22576f4dd5acabdabee1de2ae6a20e56db5142"
+    },
+    {
+      "path": "src/hunger-swarm-ui.js",
+      "sha256": "a9c30014bd79b2ac9eb7aebb87208ab8b0ab1960831b3aaa79f0ab20bb2ca13a"
+    },
+    {
+      "path": "src/hunger-swarm.js",
+      "sha256": "6838704696474fd9132b3efb3edc83ecd45869bdafa5b4e4e21cfe8fda70b174"
+    },
+    {
+      "path": "src/hunger-unification-ui.js",
+      "sha256": "c31b2d8ccd511b608ed982efda0cc9f4d14ed52e5b2e1d786ce29a02c40d2a25"
+    },
+    {
+      "path": "src/hunger-unification.js",
+      "sha256": "08a63d557af51fe3110e4407b879a66f27025310aebc99ac88046ca0092c801f"
+    },
+    {
+      "path": "src/hunger.css",
+      "sha256": "1df685f478c612952bd546876742e1707c33b19f4766f07678876252ee11cd5e"
+    },
+    {
+      "path": "src/hunger.js",
+      "sha256": "c12974fadba62c79be549c84def1b6a459b3eb7fb4e1079c3f972e0f04291b6c"
+    },
+    {
+      "path": "src/identity-ui.js",
+      "sha256": "2f32e1f22c2d8877a8391747ed332c687f8f9a4575ff01f1d3d24532da6ff269"
+    },
+    {
+      "path": "src/identity.js",
+      "sha256": "3300ce9ee6dc859eb4a988871822f431b9611086116d855442c739949973e4df"
+    },
+    {
+      "path": "src/institution-passengers.js",
+      "sha256": "ca737af07d62286b0aee11897f4b00ded010f07c8a53811827f6fd4afbdf7d99"
+    },
+    {
+      "path": "src/institutions-ui.js",
+      "sha256": "bfddc3e2f4f2ea2178d87076093988fe8d1cbcb5eeddaad8e2ce800388dc2fb0"
+    },
+    {
+      "path": "src/institutions.js",
+      "sha256": "e9044a45620b185e36169d3c5d1f57be24578bc21c27309cffcaeb6b7c90dff9"
+    },
+    {
+      "path": "src/interlocking-approaches.js",
+      "sha256": "c5a21d07aba921c6f7f58177a8a04c854ada6866a71c46ef61f99f73efa5e156"
+    },
+    {
+      "path": "src/knowledge-dominion-ui.js",
+      "sha256": "9aa99010b2a9e2b6049ede70053d983d1d262dcf5c67cce4d5180758a7fd7660"
+    },
+    {
+      "path": "src/knowledge-life-ui.js",
+      "sha256": "df2cb42389a22d494cb6025238c6805f3acbe284c40a767344879ed40875b5d3"
+    },
+    {
+      "path": "src/knowledge-lineage-ui.js",
+      "sha256": "ee4a1eecd762c57599b305073e3d89c4390ab6fbd35c761329015a89aacd22e1"
+    },
+    {
+      "path": "src/knowledge-local-life-ui.js",
+      "sha256": "c7ff8d5353fa7878589bfc1ef78c7e93c14a7ddc40fab624979460cb80280c83"
+    },
+    {
+      "path": "src/knowledge-policy-ui.js",
+      "sha256": "e718135dec9a5339b8c2f493f491ec36f70d8a9aff3d28ba28c63f3661c6cd22"
+    },
+    {
+      "path": "src/knowledge-presentation-ui.js",
+      "sha256": "b7881f8bf8221b3f6ddce22d36622c0c6e953d47e9c5084cf70238bd08753767"
+    },
+    {
+      "path": "src/knowledge-territory-ui.js",
+      "sha256": "1300fc16d240e6e94de6680aa23d153c9b524709feec2e92eff6ec5ba36a1991"
+    },
+    {
+      "path": "src/late-content.js",
+      "sha256": "aa360e984721105552915f50f6bd13fd6ee5159cc8218853d68d05f9cde8070d"
+    },
+    {
+      "path": "src/late-ui.js",
+      "sha256": "6501e3f8a19aa7bb808a3a1846b2f8d4d4cc2f27ee1f6d05020e77260da5e52b"
+    },
+    {
+      "path": "src/late.js",
+      "sha256": "8b7aea415c521074502a70e6acc4c0fd763756afc294d885517b5db15ffbdcb3"
+    },
+    {
+      "path": "src/lazy-details-ui.js",
+      "sha256": "3fb8e033a035d4b3327f53e4122e161305418769ea9335f983c21159d4106f56"
+    },
+    {
+      "path": "src/life-account-ui.js",
+      "sha256": "199bb25cc8e1ee00e35c25be2b9b75097ceb47901b499b5639e864ac7b0b2c16"
+    },
+    {
+      "path": "src/life-account.js",
+      "sha256": "92f1b28fa6529deb4ae4a42b9fca5d3ccddf62f6190aebd314eb3ddb7ca2b313"
+    },
+    {
+      "path": "src/life-body-ui.js",
+      "sha256": "9f7d9b73f0d5681671227f051144cf0bfaeddc73c722c41f71fbd26bbe326a76"
+    },
+    {
+      "path": "src/life-body.css",
+      "sha256": "d420ac63826591e5e7dfe33000f78ef4db1be4f34a8a66082a2ca7b9be131f1c"
+    },
+    {
+      "path": "src/life-body.js",
+      "sha256": "d29a850967d2e93bc01c4315f826ff2e43c2b2e73299119422f5e1f145f4332b"
+    },
+    {
+      "path": "src/life-expansion.css",
+      "sha256": "4103cdb6ead35c1033c8454aab87807c75bfa1718ec3e4a3e7723ae3f8ca8dbe"
+    },
+    {
+      "path": "src/life-expansion.js",
+      "sha256": "09cc2f0dd655ec8b56505a3db2953cdead4d10b3f30d45d1515b0458d6824652"
+    },
+    {
+      "path": "src/life-history.js",
+      "sha256": "8558b1529596e15734abeff2b4baf36bd6c5656ba15616c7aea538703bd3dc7c"
+    },
+    {
+      "path": "src/life-politics-content.js",
+      "sha256": "4ea38523cf3a8e37438e2f78b8f2be3cd833b9343520e928cdea128f3047c51d"
+    },
+    {
+      "path": "src/life-politics-ui.js",
+      "sha256": "23b8cb1f875dd60acda1952d575b113c125a5d2b7678913e91cde00de88b0d7d"
+    },
+    {
+      "path": "src/life-politics.js",
+      "sha256": "9d58a35580c083a83ed5d52bb8bac682c97a5ec222b42535839cfdde06d30162"
+    },
+    {
+      "path": "src/life-rhythm-ui.js",
+      "sha256": "b99a2da4e35ff68db793f175c28f5c911e2ae6189c54cc74c2a4899cb5d2f2a8"
+    },
+    {
+      "path": "src/life-rhythm.css",
+      "sha256": "2563ae219afddf524187de68ad83696612d8112ddf86a4820795464e3a7e1fff"
+    },
+    {
+      "path": "src/life-rhythm.js",
+      "sha256": "b317eb9b767c1d09a926753b68953f95f9d378553b7d5b98e581cf3b74195b27"
+    },
+    {
+      "path": "src/life-story-content.js",
+      "sha256": "2a2ddfa7227a69e78d8c594dd5d3ffe392864cfda11ce44f3e92a70fe8a772c8"
+    },
+    {
+      "path": "src/life-story-rhythm.js",
+      "sha256": "038f1a0e879458b9c398d492d9ec49fa297be9fefff444fd1a425968d5567978"
+    },
+    {
+      "path": "src/life-story-ui.js",
+      "sha256": "0c0bafedb8959b169c00770e70f6b7987fb0856254868272b5573fe427e53a53"
+    },
+    {
+      "path": "src/life-story.js",
+      "sha256": "b4c10c34f971863de94d931c27f53c870ea1e2ea19e53b011cb464adc7710b3d"
+    },
+    {
+      "path": "src/life-world-content.js",
+      "sha256": "25bef415ac8308e7176158593665d32c1604827578e03a197aec0ef8985a2d2f"
+    },
+    {
+      "path": "src/life-world-ui.js",
+      "sha256": "0fb60eddf83a6ddfec2fff60f3d8a67dabfc393321047279c65040fda4960555"
+    },
+    {
+      "path": "src/life-world.js",
+      "sha256": "ff87c7a9c6c8fc5a3b6a3508be5e52180828bad138eb8a3977fdc442613d1d87"
+    },
+    {
+      "path": "src/living-anatomy-art.js",
+      "sha256": "e4d754a32db2d334901d24b5a36f01458a738995b4c233d2c7832e3f9bcb0900"
+    },
+    {
+      "path": "src/living-area-ui.js",
+      "sha256": "076108f20a3fc72638737b6329c00aadae42e3926038c58baba6106426f2cc8b"
+    },
+    {
+      "path": "src/living-area.css",
+      "sha256": "63c847875e46cb7d71f9bce2e12c9e40f11747225c9279a1249b2a0c1f63617f"
+    },
+    {
+      "path": "src/living-area.js",
+      "sha256": "9041dede9311607299381d21cb5711f4bd1b1145e2cb448e79d3713c73899918"
+    },
+    {
+      "path": "src/living-body-network.js",
+      "sha256": "3142dd8aefef6a2b18bedb852244f83bc9f13decd5cb67d05d0b1488006e6dd6"
+    },
+    {
+      "path": "src/living-conflict-content.js",
+      "sha256": "8fd4e3cd3d1e9b14710bc3cfb64fc2b0bca3211e5242a279dbf4982ac8ef1f5b"
+    },
+    {
+      "path": "src/living-conflict-links.js",
+      "sha256": "9004312c77d5c0f5c1f4a172c27b834126d65043d8a3447aecf9ffaac5c556c9"
+    },
+    {
+      "path": "src/living-conflict-ui.js",
+      "sha256": "7e92557f07feb436ea0f2a70aac9eb8d98cf4aefa89133b981be5a1f43e3323f"
+    },
+    {
+      "path": "src/living-conflict.js",
+      "sha256": "f8d93ee98b09848f1867c1cac926ff035470d238e920b18d4d2d5881644c4c95"
+    },
+    {
+      "path": "src/living-earth-life-content.js",
+      "sha256": "dabd92ee3ab219f2c1aac38680953e02f56fb87517285c128a44d6e2f86c66ea"
+    },
+    {
+      "path": "src/living-earth-story-content.js",
+      "sha256": "deae56a907fc932b050e5a51f1876d2b99f4653310286e491a5858d9ca72abaf"
+    },
+    {
+      "path": "src/living-earth-story-ui.js",
+      "sha256": "feabad5f50509e2e217736d630e41b47d235e2a094bd18b7d0b9cb0dec35f21f"
+    },
+    {
+      "path": "src/living-earth-story.js",
+      "sha256": "297c38d5f1d15ad1310fda3733880c18a0c11f8879a36417300fdfc58ece9fdf"
+    },
+    {
+      "path": "src/living-interior-ui.js",
+      "sha256": "c10405907377c233af950509e0a4bd65a4e418036c426d26d1a49f136bae10da"
+    },
+    {
+      "path": "src/living-landscape.js",
+      "sha256": "a49c58e659e9ac108d48bfff36df5a0149edc6cc2f14fb1a86d57570eaa174b9"
+    },
+    {
+      "path": "src/living-organism-conflicts.js",
+      "sha256": "1cc1340cdc89abeff2d7d778ca659dd66f0ccced54f4aa39d630073cafe0f63a"
+    },
+    {
+      "path": "src/living-organism-crises.js",
+      "sha256": "cf3cd9d65452b12874bded3e297aff9ec4fd811e4bb22a568bbdbab047af3bf8"
+    },
+    {
+      "path": "src/living-organism-systems.js",
+      "sha256": "ce19cbe90594925a02cbe3b24baf798b259605eaf02572ad72042a0ad311b55e"
+    },
+    {
+      "path": "src/living-organism-ui.js",
+      "sha256": "a33a2c3749b5559b6d179984cecd3f7d42200302cd9351236b7b341e423e2730"
+    },
+    {
+      "path": "src/living-planet-content.js",
+      "sha256": "f2cbc3f5fdf9da11d39384d2566fcc2b41ca811d9bb6756ca58cd8054f4048c2"
+    },
+    {
+      "path": "src/living-planet-domain-effects.js",
+      "sha256": "7f522d541f383f3a6b81d72c11535da6a2bb99164b6cb26f781067c6d109ada3"
+    },
+    {
+      "path": "src/living-planet-ui.js",
+      "sha256": "a53242fda1a7ec1518e206e757187eab77af870f0e31781386b91ed7fa1277c2"
+    },
+    {
+      "path": "src/living-planet.js",
+      "sha256": "8c29726ae1d3f354a470317b9738c92dd877ad3fff50a8fdf965b706377d3f25"
+    },
+    {
+      "path": "src/living-regional-scenes.js",
+      "sha256": "9d14cd2eab8185503b9a2933447c3ddcda3cee0614471fe9060b938c04d39bf0"
+    },
+    {
+      "path": "src/living-world-guidance-ui.js",
+      "sha256": "ff2091eaceccbfdf8eb543b07ffeede3bccbf02158f7261d757ca409ab99a074"
+    },
+    {
+      "path": "src/living-world-guidance.css",
+      "sha256": "3454f1dee8acfbdc0b21bcf22747543de7530d0349c187d97c4accfe366f00f7"
+    },
+    {
+      "path": "src/living-world-guidance.js",
+      "sha256": "13c2aa99a8728442dc669db20cb5baca3551bf7713974be33b6b729339945b4e"
+    },
+    {
+      "path": "src/local-habitat.js",
+      "sha256": "9f9c6d3c2266ae0adeb48646ec963681a68edf47d4c2bfbb83e14c503cb13d3e"
+    },
+    {
+      "path": "src/local-organism-ui.js",
+      "sha256": "c773ebd2be6e4ad98599e3f0d844a52a4f09abef79146ec50080bde3e651fcb3"
+    },
+    {
+      "path": "src/local-organism.css",
+      "sha256": "c5415f351ff894e1b33cd0b27a5bb03dde6f1c5e25da5ed1f20e2f00424524c6"
+    },
+    {
+      "path": "src/microbial-help-ui.js",
+      "sha256": "9c90b60b3dbbe51962da5160cff02e0e89357f7a929e9b80cb99e05365fb8c79"
+    },
+    {
+      "path": "src/microbial-origin-ui.js",
+      "sha256": "a13a61262062401395a1640bc3f70aaad0539391eea2a9c25b9129b4a83da638"
+    },
+    {
+      "path": "src/microbial-origin.css",
+      "sha256": "ae39c534aef89f390bcc806b06166cf0c7b665df309ee3752d959c45d6b191ae"
+    },
+    {
+      "path": "src/microbial-origin.js",
+      "sha256": "6c6b68848b1182b83c42aa65458ef2ff05f7f45568cc6c118519f72707e8ebf8"
+    },
+    {
+      "path": "src/migration-campaign-ui.js",
+      "sha256": "ea63822e425c91cea59058476b8488cbe325ba2db8aa84e7a6a9eb902772cbfe"
+    },
+    {
+      "path": "src/migration-campaign.js",
+      "sha256": "337b37b18d6a69d95fbded61c43225cc3cbd7a48e89bae170e8fb25ea80f6671"
+    },
+    {
+      "path": "src/migration-proof.js",
+      "sha256": "2b708d29d5452be9b3cd888e3f8a6799a0cec91b40723f3051a1fce60934c222"
+    },
+    {
+      "path": "src/migration-residence.js",
+      "sha256": "be00ed0b37951d3d048caa25dfab15d8c525a92455a652717045df8b34597d3e"
+    },
+    {
+      "path": "src/mind-continuity-content.js",
+      "sha256": "81fc0364795b0f8fc3d35df7fd3354dd7d4ef6e7dbc25e47e754c3d4f8ea6b5f"
+    },
+    {
+      "path": "src/mind-continuity-ui.js",
+      "sha256": "9146cce36bc4b5ef411ff50eab554c7647180e8ce91e3ef42fd5d97f735a1cd0"
+    },
+    {
+      "path": "src/mind-continuity.js",
+      "sha256": "27dcef8a05586563dfd04fb35213113a1eae50cfbed4d003cdd68bf7b17f0e22"
+    },
+    {
+      "path": "src/mobility.js",
+      "sha256": "cb9a24e75c7f9d88ce651d388ba50ea7e4abbef597f0727d0c13bd04cbbd6d53"
+    },
+    {
+      "path": "src/mother-berths.js",
+      "sha256": "e662bf21165dce2354caa4ca5cd6a3e7f5191205a1c74b621a2899a7b7b98bc7"
+    },
+    {
+      "path": "src/mother-strategy.js",
+      "sha256": "2794b632e02158193bb392bd53747fe445b5df8b8026b0eb852db73aa6c5fee7"
+    },
+    {
+      "path": "src/mother-ui.js",
+      "sha256": "288800987e03465b652cce63a44b0be582390b9970aab9f4cfe67d20fae4a733"
+    },
+    {
+      "path": "src/mother.js",
+      "sha256": "18c44a44dbc661e881757a56728dd855cddf4d57f9e6502cf637492acc0855f4"
+    },
+    {
+      "path": "src/named-household-identity.js",
+      "sha256": "66c6bb3a7fce53ac01d182fc6fa2fa55572f6b996e0333481e0ffa0f2c623c34"
+    },
+    {
+      "path": "src/narrative-cohesion.js",
+      "sha256": "9348307d9dd091d22d1fe9bfaa4678c566c46ac97dcb8595eda116dff034fd7d"
+    },
+    {
+      "path": "src/navigation-ui.js",
+      "sha256": "8bb5197ff0aaf1f3d451c2d6281384eb8444ad96184e19e273965f8c2a1fe6f3"
+    },
+    {
+      "path": "src/neural-retention-ui.js",
+      "sha256": "dd22f8de7a76129be26ca8bf5a904d26862115d50cf1b98f5902727004cb2016"
+    },
+    {
+      "path": "src/neural-trace-narrative.js",
+      "sha256": "b7b5d1cb48ff5fb0acb02fa5cc30879753b3645b96babb1792a476f88fe1a832"
+    },
+    {
+      "path": "src/opening-guidance-ui.js",
+      "sha256": "4cc361b6784e889d78897443cd98b81a00067b7e3c62cbb54ad9ca79fb84283e"
+    },
+    {
+      "path": "src/opening-guidance.css",
+      "sha256": "029c107d0f40f2abd04134d991bba7dbf25965ddaa620398b3ab88332696c296"
+    },
+    {
+      "path": "src/opening-guidance.js",
+      "sha256": "01f9c45bb992a65ea1c0d8b307789ddb7aeef12ca6b97e758a6f378f4d082847"
+    },
+    {
+      "path": "src/operational-independence.js",
+      "sha256": "40dd0cb37dfa2d4a6ce87ff212916b081ab10e60d90ab8a52db883771846aa87"
+    },
+    {
+      "path": "src/organism-paths.js",
+      "sha256": "7a813eb89dd431da1fe83dbcaa7ba5fe98b29410eae26424098ee7ced12e330b"
+    },
+    {
+      "path": "src/origins-ui.js",
+      "sha256": "21b0ff3ffa955496b7da1c72e8609496e21cf051a609f12474654b11d85a736b"
+    },
+    {
+      "path": "src/origins.js",
+      "sha256": "1736e5bf268997c0f73e33d6ac6407fd4ce076435a65332c28054eb52755ed6c"
+    },
+    {
+      "path": "src/passenger-portrait-identity.js",
+      "sha256": "6036a3ea036224d1a487ad36fbd6c8a83b65f42566dc599ebab6fce19befaaec"
+    },
+    {
+      "path": "src/physical-scale-ui.js",
+      "sha256": "c580c4e517569fca576a936466a3890d85b61536f9897c10cb2b005072485f5f"
+    },
+    {
+      "path": "src/physical-scale.js",
+      "sha256": "e30c3ca6a030b67902ae5b0f40080166b9baa8506bd9c56b663c25c046da787b"
+    },
+    {
+      "path": "src/planetary-awakening-anatomy.js",
+      "sha256": "796e6592a4ee229b85388f1ce6fdff105df35789af937040ebe79132b6934712"
+    },
+    {
+      "path": "src/planetary-awakening-content.js",
+      "sha256": "c157959b025d0f2dcaa71fca295244d4abfe89cdea189519f982161c67f65aae"
+    },
+    {
+      "path": "src/planetary-awakening-hunt.js",
+      "sha256": "214a306378660d97c42095fe70d0719df1796d213c647d8c3ee1809dc732d57b"
+    },
+    {
+      "path": "src/planetary-awakening-ui.js",
+      "sha256": "2a02410860a8ad7721d64a0a1c381315d4cc64b9b4d135d204a9cefd8af37138"
+    },
+    {
+      "path": "src/planetary-awakening.css",
+      "sha256": "567b6ff48083e11216b10debdd3506a0631cda34d664986a1dcd9b422a0c3422"
+    },
+    {
+      "path": "src/planetary-awakening.js",
+      "sha256": "351f6ed2d681822d6a22d018c6fd30b69499991208b35fc11c694f5aba54e842"
+    },
+    {
+      "path": "src/planetary-biological-routes.js",
+      "sha256": "6ceadc635fe4ea795599b628d7dcc30c7d47b1087697118fe4bb03c9770d2d83"
+    },
+    {
+      "path": "src/planetary-cognition-content.js",
+      "sha256": "adbb63aa9f8ce32a41651bd4813a11988fcd708172eb71fa6e8ce4d244b8ace1"
+    },
+    {
+      "path": "src/planetary-cognition-preview.js",
+      "sha256": "3705a298ab5d403757f53605a1b580925442dc92b452edd5ec6456309edabf61"
+    },
+    {
+      "path": "src/planetary-cognition.js",
+      "sha256": "acdbfc37112bc1313e01a39ce91b30b054e318b818362d495017ae39c911e900"
+    },
+    {
+      "path": "src/planetary-continuity.js",
+      "sha256": "dfa4300274556bce16e2c28647ec9b53906c5a258a403726622e8316f0e2974d"
+    },
+    {
+      "path": "src/planetary-custody-policy.js",
+      "sha256": "db74e71517f06be76091b0f0f23e1b812b0016457e76d8c9e9e1ec6da49722dc"
+    },
+    {
+      "path": "src/planetary-development-content.js",
+      "sha256": "f9924ef4df260c50667ee274ba3e38838791b6f053ae8fbe020a41381afa5738"
+    },
+    {
+      "path": "src/planetary-development-ui.js",
+      "sha256": "87188fa4590db0ee95be066e927a8e29cce15c3cdfa552d3ca17eee7115e5626"
+    },
+    {
+      "path": "src/planetary-development.js",
+      "sha256": "ddd4e2ec80e2d13529c0d50f3642d5522e2e1554184f44c0a5396099338ce922"
+    },
+    {
+      "path": "src/planetary-ending-history.js",
+      "sha256": "b9d0d9e8a93e26f7ebbd728a384bf1824921960f7b71d287a618cf48dd5bfd3b"
+    },
+    {
+      "path": "src/planetary-engagement.js",
+      "sha256": "d3a80851401f05d56b0610af3408e5e6520c89184debe4fc81f56390ac93b81b"
+    },
+    {
+      "path": "src/planetary-frontier-ui.js",
+      "sha256": "3283a0fa81bbeaaa12373edd7e0fc82ad481171f53bcac25e99e7d870b116b25"
+    },
+    {
+      "path": "src/planetary-frontier.js",
+      "sha256": "99fcec09c96a6a479363d735283624b47808434c5564ff7a732a2956783d2352"
+    },
+    {
+      "path": "src/planetary-geography-ui.js",
+      "sha256": "65b59abe8d22be2006abb8b33f7164bd704cdd6d772d123feba11e9bd8064763"
+    },
+    {
+      "path": "src/planetary-geography.js",
+      "sha256": "05703ca40154dc391f679beb3f6d6b76e18b3656e3dca531c72f0c5a31aaeef8"
+    },
+    {
+      "path": "src/planetary-harvest-command.js",
+      "sha256": "096789b334771512d818705687cdf4947d8c64adeeb82f32f5f0fe9917970cfc"
+    },
+    {
+      "path": "src/planetary-invasion-ui.js",
+      "sha256": "3b6ee2bb4e4e178dfba60d2eef3f2db078a0c6720e33987a5ff8abd8e035d459"
+    },
+    {
+      "path": "src/planetary-invasion.css",
+      "sha256": "7323167dfa797482ea37f24a1de2f89d47d4a0ed4cd6fe6cee1dde79258d152c"
+    },
+    {
+      "path": "src/planetary-invasion.js",
+      "sha256": "e5c404ff232e2c1c4a4a11beb518393c250d86edfb66310c740d79a5a1fd9f1b"
+    },
+    {
+      "path": "src/planetary-knowledge-content.js",
+      "sha256": "e7a36331b29971ba17ce2c3a2fd5d5ddf4d4616b215b3dead5d145d3c4ae87b1"
+    },
+    {
+      "path": "src/planetary-knowledge-ui.js",
+      "sha256": "5f6edfd086fef40b94aef3fe18acceff7ba5c5181c2cf98f7e6bed8a11c889df"
+    },
+    {
+      "path": "src/planetary-knowledge.js",
+      "sha256": "dd3ef9c8c7a5ad8e042f2bf47a6f3d30a1bbe1eedc50af31e48fe641db4b67ab"
+    },
+    {
+      "path": "src/planetary-landscape-art.js",
+      "sha256": "377e6607083665115e46aa882afd37afa938e13393c3a6d7a1374c9aad3cef30"
+    },
+    {
+      "path": "src/planetary-local-fuel-maintenance.js",
+      "sha256": "b24197bd64b3834261291b410bcad0ccdf6b4fbb45c249e68089a3c86769fb03"
+    },
+    {
+      "path": "src/planetary-lunar-content.js",
+      "sha256": "5d33210843862b59b4d61597b7aacae975a256e8d9856eb3a80fe49bf2f3c927"
+    },
+    {
+      "path": "src/planetary-lunar-ui.js",
+      "sha256": "47db3775d754c2d3ac55820b7752630d157fdb21ba3f78a21e365e1d78b80b49"
+    },
+    {
+      "path": "src/planetary-lunar.js",
+      "sha256": "173d727ca4aa152e55f314bf0bbea36ce3f94e497321f19171644ba2559da3a8"
+    },
+    {
+      "path": "src/planetary-metabolism-content.js",
+      "sha256": "2ed4793f4494d31edec19c5502d0a3aad097f1779c0c18ea0086e9524101fb27"
+    },
+    {
+      "path": "src/planetary-metabolism.js",
+      "sha256": "379c0606fe8853898a02cbc8329313e3332bab988f8fabb803dd0526dfb83307"
+    },
+    {
+      "path": "src/planetary-milestone-news.js",
+      "sha256": "e5bf84ecf9f7257a0ed20b4cee59eaddfa79ccac8d28ae02049a3f9911553191"
+    },
+    {
+      "path": "src/planetary-neural-harvest.js",
+      "sha256": "2d27f1dddcdaae1dcd2a281336c8a803077be3c98c6dd266aced2c7fce5b7435"
+    },
+    {
+      "path": "src/planetary-neural-support.js",
+      "sha256": "36774cc97a71a8a1500275aca88cc16d6729c415572b45ba37176f81321ec7ee"
+    },
+    {
+      "path": "src/planetary-news.js",
+      "sha256": "60b64c618d0d9c7a6f3c108cb828ec21d8997614f48023604f2bf3fbc497831d"
+    },
+    {
+      "path": "src/planetary-nuclear-content.js",
+      "sha256": "1176a521cd3a9a3e071acc0bdf163068cbd13d98986aa9fe4fd3743b7aada1a4"
+    },
+    {
+      "path": "src/planetary-nuclear.js",
+      "sha256": "22b656fc9d70a57fb91309661e9fc34aaad891ae849ed5c8e32653f88127b39a"
+    },
+    {
+      "path": "src/planetary-operation-status.js",
+      "sha256": "986fdf3e92fec5d8444b28a6854a91e7c814817f15d47def06ee9f214c4ab1ef"
+    },
+    {
+      "path": "src/planetary-opportunities.js",
+      "sha256": "de23d92b3dd0bad8058dc33d64e0f1c07a0735bac72b935f6fd4236c53ce1308"
+    },
+    {
+      "path": "src/planetary-outcome-plans-ui.js",
+      "sha256": "e0a817747e15fa73c16afa855290fe1d7dcfcdb202a199af6ffb2fa18da7fb0a"
+    },
+    {
+      "path": "src/planetary-outcome-plans.js",
+      "sha256": "f5b36f5e1047958bd3f4aaa723c00e17bec3e1cef90133263d649ea067064d3a"
+    },
+    {
+      "path": "src/planetary-physical-material.js",
+      "sha256": "c82dacb22c6be4714776cdcd8ccc4ca46a3852837c21af2e4cbc1c8bf412d3e2"
+    },
+    {
+      "path": "src/planetary-physiology-ui.js",
+      "sha256": "7bd647ccd19c00b84881547ffe718a189396a3b3fe20aa31cbbe5e541924f8ce"
+    },
+    {
+      "path": "src/planetary-physiology.js",
+      "sha256": "c41f53f96b884250cdac4a1bbb721889a560ef2678e619d1105eb2d7ceac499b"
+    },
+    {
+      "path": "src/planetary-progression.js",
+      "sha256": "0dee659682973c8c881c021bd819c4c7089316f9055f670ca99ffc57fa5fd132"
+    },
+    {
+      "path": "src/planetary-response-network-content.js",
+      "sha256": "8a5c0132b59f0cc1fd9b140698d5498a0cba983f73359f6c4e42dfac0053e56c"
+    },
+    {
+      "path": "src/planetary-response-network.js",
+      "sha256": "0ce128ff85ecb421226775fe95d9e6981bde3ae80fd1599d961e5a6f7c2d7d2b"
+    },
+    {
+      "path": "src/planetary-scale-content.js",
+      "sha256": "1def4ef6c50094e93c5bc6de2ef3696409833c053e074b7e4a01c2f8fba22b07"
+    },
+    {
+      "path": "src/planetary-scale-ecology.js",
+      "sha256": "82b85bb49dea40a9290db7da88b87d9eee0dce800165f6e723cbee052d74ba4f"
+    },
+    {
+      "path": "src/planetary-scale.js",
+      "sha256": "e4c403fbbef1f1fc3010bcb2a360acdc2ade6f75fdc8ea9a16b3dbd8a3b566a4"
+    },
+    {
+      "path": "src/planetary-services-ui.js",
+      "sha256": "ec23821ba6bf0db236eb709cae9c43cffedc63b1dfbe78006e2e7698ff1f0aba"
+    },
+    {
+      "path": "src/planetary-shared-construction.js",
+      "sha256": "24076f5aa85bcbfc4dc44acf2ea40a04d8d7d9ae7b706f41e8f3a0ef408eb53a"
+    },
+    {
+      "path": "src/planetary-source-arithmetic.js",
+      "sha256": "9324eb295502281943685da798cafd6044d2613249a7f9d86136f6b88aec4953"
+    },
+    {
+      "path": "src/planetary-substrate-content.js",
+      "sha256": "2df77e88fbd9af540485bb25d92a2c68c2bdb506333db26940d161c45d9aa103"
+    },
+    {
+      "path": "src/planetary-substrate-ui.js",
+      "sha256": "f037aff9edaa199793b23ac3c2cf15335766d41ebced653cf05afd321edbb643"
+    },
+    {
+      "path": "src/planetary-substrate.js",
+      "sha256": "22420128cc9e866565722b8b3ad2b12a88ae7156b3271d3c9ec894c068bd95f9"
+    },
+    {
+      "path": "src/planetary-theater-content.js",
+      "sha256": "78f2ad9c39314edc21c292fcd4ab9ab86d1f691ef792bb30b5e33455c626f456"
+    },
+    {
+      "path": "src/planetary-theaters.js",
+      "sha256": "bd586113253e531b0980a6ce6de4aab516141be0537a094b7a86655d7d1744e7"
+    },
+    {
+      "path": "src/planetary-war-content.js",
+      "sha256": "844a2f7ddc5d8c2e4a7c858c1a3b00b6417d49dae7bef3b6110718ed096d9d5e"
+    },
+    {
+      "path": "src/planetary-war-operations-ui.js",
+      "sha256": "47bc058df3e3d3a69b7480cbfc6f7b7d42e85791f2a9258d73c44f8ca5f246c5"
+    },
+    {
+      "path": "src/planetary-war-operations.js",
+      "sha256": "dbf0234a8ee44533cf8bd6623ed3c87ef3f5f6987485218ab46722c25c99be37"
+    },
+    {
+      "path": "src/planetary-war.js",
+      "sha256": "e48844cb96ff1169e06d1ab1168bc5f529a41da708ca75529088553e49f73bef"
+    },
+    {
+      "path": "src/planetary-world-ui.js",
+      "sha256": "6313053a6fcb1ab8fa06384e52c00ab9895fed2686395c7e094637ee4049a0aa"
+    },
+    {
+      "path": "src/planetary-world.css",
+      "sha256": "7ae5fdc868e7bf22166f4e27702f264c3ed204054b8894019f9a507930b7f555"
+    },
+    {
+      "path": "src/planning-expansion.js",
+      "sha256": "e45f775254aca1ad3c8fdc36a2605cc4b55e0c8bb14d5c6c86116d8ff887e6d0"
+    },
+    {
+      "path": "src/planning-navigation.js",
+      "sha256": "0c11ba6ec53b4f421ab804e4ace664e312df5fa0d297ebfc7f3e67bff2a6f89f"
+    },
+    {
+      "path": "src/planning-ui.js",
+      "sha256": "6b557ac6556217dcc48ca427e6511a37ef7c350a7011a9eeadff13446ecd61f6"
+    },
+    {
+      "path": "src/planning.js",
+      "sha256": "7d14b6c6a6470907611d1fa0140ca695cc5875170ec2db3d7180943878c04dd8"
+    },
+    {
+      "path": "src/predatory-campaign-content.js",
+      "sha256": "18e3c508c6ecf0796539aecf877c83e037b026223cc13602d2c2e157fc70e634"
+    },
+    {
+      "path": "src/predatory-campaign-ui.js",
+      "sha256": "f868d944a8f32698caaab33c2a7b82e67133c8fd56a28e0e28acb6bb0d888408"
+    },
+    {
+      "path": "src/predatory-campaign.js",
+      "sha256": "f4687e84ca0a77730f39fcb9ffc6cca80f7153cfa21ce725144644f0f87057b4"
+    },
+    {
+      "path": "src/predatory-finale-ui.js",
+      "sha256": "b44c05c080743869c8f506e58cc52812fcbce7e063980657ddae9667fdff08d6"
+    },
+    {
+      "path": "src/predatory-finale.js",
+      "sha256": "fb93340e94aaf909a15c12139853e30d05b3132d858ea22c66912bca7fc5454e"
+    },
+    {
+      "path": "src/predatory-growth-ui.js",
+      "sha256": "6c02188e2986c674de10d3667e82c517257e0c57e1a083591cb286b10c1537f7"
+    },
+    {
+      "path": "src/predatory-growth.js",
+      "sha256": "3b2bcb07f128acc62ad3fbaaff2dc1a3204f9b43238fa86037a4ad1851b49b34"
+    },
+    {
+      "path": "src/predatory-lineage-history.js",
+      "sha256": "bdd350593c6af02475281d659d5b4e7cc9ed19847c40e0d2c5b228eb5443cd64"
+    },
+    {
+      "path": "src/predatory-lineage-ui.js",
+      "sha256": "4e3772ccb1216929e06486078e1f58a314fe990a19c49e61f3e43199306b7713"
+    },
+    {
+      "path": "src/predatory-lineage.js",
+      "sha256": "eaac03d278ea583fd8cc655535b58a21e5999e0c7ae2771d479d1b9e3224eaaa"
+    },
+    {
+      "path": "src/preferences-ui.js",
+      "sha256": "27db0fec2b4700afbdbe90b9149c0223d0dd0e66f2d045b0902d90acb1036686"
+    },
+    {
+      "path": "src/preferences.css",
+      "sha256": "4478ceaae43db66b6a11cae4c20a46010205e86b35fa590ef0e623837a3fd7a5"
+    },
+    {
+      "path": "src/preferences.js",
+      "sha256": "bbee1314f950898215abc1fdad937e8f6c81e6386867dccd0b3954c0cd767bf0"
+    },
+    {
+      "path": "src/production-ui.js",
+      "sha256": "d2da93929f40f26b710084d42bf1a9c481f9e84237f67eb11f1e7a9a401ad211"
+    },
+    {
+      "path": "src/production.js",
+      "sha256": "23e80365bbda86e2fff77abd36131c8377389fe35469905b87c476bb59ff6d1f"
+    },
+    {
+      "path": "src/progressive-ui.js",
+      "sha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+    },
+    {
+      "path": "src/project-wait.js",
+      "sha256": "a49aa6990da164a24e9022d191b33b7836d0a6cd7addaab6ba2e6be615a59d94"
+    },
+    {
+      "path": "src/realtime-clock.js",
+      "sha256": "6cbbd23d9716dd859fee3eb1e5451559b731da0c394f027b421e5a30604bcf86"
+    },
+    {
+      "path": "src/realtime-receipt.js",
+      "sha256": "b2be9e3201f040507f2e258f68d987c055c988efef1a8413ff4ed26e06d526c9"
+    },
+    {
+      "path": "src/received-horizons.js",
+      "sha256": "5532e872ca01a64215f050ac5854ec0d1a08f22776fb65839b86c19d04ff7377"
+    },
+    {
+      "path": "src/received-territory.js",
+      "sha256": "a13c8ad31db94a2942d7ec0b976ed81f9f4c8d53beaa5773e2256e84a92d581c"
+    },
+    {
+      "path": "src/region-scale.js",
+      "sha256": "2b352880fd6c4eac617adfeb822b28190b872b7590f9758abced07b27da27aa0"
+    },
+    {
+      "path": "src/regional-development-ui.js",
+      "sha256": "30cbede966d543efeb9a83ed99c7f738da6c09a4c494e6a6e7e6e913fa9751e0"
+    },
+    {
+      "path": "src/regional-development.js",
+      "sha256": "e03d1aaa261acb25efa8f9841e57ff39720d9a4e23738ae5449fed84840b397c"
+    },
+    {
+      "path": "src/regional-mobility-ui.js",
+      "sha256": "0ce1c0a77c8e10f7d2cebd1af28d6708226111fbff98c3f856b7eb85b2c262de"
+    },
+    {
+      "path": "src/regional-mobility.js",
+      "sha256": "52ba3888fc2d56fe3b47102fbc0fefac99ad8ae94d30a7b3ad01b7a73bff8368"
+    },
+    {
+      "path": "src/regional-transport-ui.js",
+      "sha256": "e3918df397d0ae0fdb02e6d7b090c9fd97dd0f6aa25d8893ae7ad35b056fd916"
+    },
+    {
+      "path": "src/regional-transport.js",
+      "sha256": "398dcb2a6546f4b0522440544681b0e0b6dcd01625f16c93a7ccfa9117584015"
+    },
+    {
+      "path": "src/render-cadence.js",
+      "sha256": "8f706b0b278ea49a8b42752d6028d706d99cb449cede0770edac6a48da91dd9e"
+    },
+    {
+      "path": "src/report-display-sharing.js",
+      "sha256": "c38a54140bb42c402d2bde0f56fface4e32c14cce9611f77c6e5e18ee919ed29"
+    },
+    {
+      "path": "src/revelation.js",
+      "sha256": "74b4d700553a7ad6eb2c0542f703a6ef80dae842358e327269438ddceb0b9161"
+    },
+    {
+      "path": "src/settlement-identity.js",
+      "sha256": "c16a1e3a450948e773168cf797dc612d5c34418b52625885ba6e47635df5849c"
+    },
+    {
+      "path": "src/settlement.js",
+      "sha256": "c40dae1856c0cdeeac961826c04c30e30d5c39d2ad988802489e093dbb578a85"
+    },
+    {
+      "path": "src/sibling-diplomacy.js",
+      "sha256": "927f832fce1440b348359d03b168a7b55305c71d5e27c0a8d482db7b6889be81"
+    },
+    {
+      "path": "src/sibling-plans.js",
+      "sha256": "4b31ece7891bc48a198847bea715805b58853885a463a9a63bd59f9650ea3bd9"
+    },
+    {
+      "path": "src/sibling-rival.js",
+      "sha256": "4c9803f128fa9344fe0c5382762c1edb671e7c0692a7532216f71967f80ac5b8"
+    },
+    {
+      "path": "src/sibling-ui.js",
+      "sha256": "28303cf8ffb2745d7795c8e04b168a3cedc2488369ae15e2cb278b8ead5d792b"
+    },
+    {
+      "path": "src/sibling.js",
+      "sha256": "4d227ce2596c60d8b8ac8f05196e6e19847835509d3ef114a666d2adc5deed12"
+    },
+    {
+      "path": "src/simulation-worker.js",
+      "sha256": "cb5c92f79419f509f49f2bd9ee9315c20b08eaef5d6dbe524c1b50857c47ff87"
+    },
+    {
+      "path": "src/story-consequences.js",
+      "sha256": "83a8b996eb1cd51da54fc694260e2e72d9775d5e4cf0f8825824843abb1b7b26"
+    },
+    {
+      "path": "src/story-content.js",
+      "sha256": "559d1dc277f42c52893f3ae5378a3b94b73470dfd282d7a9b52ea2dba1d034db"
+    },
+    {
+      "path": "src/story-ui.js",
+      "sha256": "637477971e420e83d393b247d4f1b23a72a692c0740bfd3877866c148c30dee3"
+    },
+    {
+      "path": "src/story.js",
+      "sha256": "7a241ba62fb926273d0e949e29b5bb32cc9b0501363b1843a51912fd3438510c"
+    },
+    {
+      "path": "src/strategic-operations-ui.js",
+      "sha256": "5c949db05e326896addc801e2b343e178e6688786901b0b7549a759715815266"
+    },
+    {
+      "path": "src/strategic-operations.js",
+      "sha256": "31fdc7ba944cb2058d0a217f35d3ba6748bd6edec3031600279ed681eacdd718"
+    },
+    {
+      "path": "src/styles.css",
+      "sha256": "154d9834ac9a8d3c04d6023e37887bf726a1c0ec693efc4af58ccd14c9d072fd"
+    },
+    {
+      "path": "src/sustainable-human-front.js",
+      "sha256": "2c85b8778bd61294ab5eee059cf136a92e1da2bd2c4ac5e8b9708eae4c1344f5"
+    },
+    {
+      "path": "src/swarm-physical-view.js",
+      "sha256": "9a5116c2617599e477f78160c19d4763d6e2fb0af413f0cf119296420391dd30"
+    },
+    {
+      "path": "src/swarm-raid-fleets.js",
+      "sha256": "8ff916b32e1bd78f4a40ba592a8e9c2982ab64fb680c331e68bb1e8dc9294d60"
+    },
+    {
+      "path": "src/swarm-raids-content.js",
+      "sha256": "2a36c2d652ac1a7cb531b5465bfb606ef7e44fca8bc92356be019472262c5959"
+    },
+    {
+      "path": "src/swarm-raids-ui.js",
+      "sha256": "c841d59dbb6d4e2849b692f56f6e94f2f553c200601e31a3bcb59075df261a8a"
+    },
+    {
+      "path": "src/swarm-raids.js",
+      "sha256": "edc0c443bd8b6e5744ce3d416dd576a6a5f98e1d75f184463424b9cac18744a2"
+    },
+    {
+      "path": "src/ui-performance.js",
+      "sha256": "b34b432ce154c775a755e8a985b73135b8ea33147f06a3eec0be849f9196e409"
+    },
+    {
+      "path": "src/ui-response-capture.js",
+      "sha256": "7f44b2a7c9bdd6f818fa96740c73443739c36aa8270c93af7fa67788b87ac6b7"
+    },
+    {
+      "path": "src/unified-architecture.js",
+      "sha256": "8f3a7d62542237ee42a52ab2de6576106770c07eeb29927d18f45fbf80e0cff5"
+    },
+    {
+      "path": "src/view-worker.js",
+      "sha256": "04b0af9d4458c5b2ed02a5bb0213187d0b688d61e9714c748e73bb3f68da6381"
+    },
+    {
+      "path": "src/visitor-custody.js",
+      "sha256": "f87ce2698aac3801445ba2e4aba70b1fb93317192d1cc8cdd8aebd193f32b4e6"
+    },
+    {
+      "path": "src/visuals.js",
+      "sha256": "a62707de621de968113d3dc88d37a4356c93deba916f0fcfd90db48138e5af17"
+    },
+    {
+      "path": "src/world-content.js",
+      "sha256": "a451ba1c634fbd92fb4d923f4de1e6662c628d4d362cd190473df3ecfdc41273"
+    }
+  ],
+  "afterManifest": [
+    {
+      "path": "src/activity.js",
+      "sha256": "77da371956d66c7ee9fc2c26afa3b35503027c23e4193669bab1659b7e0d544c"
+    },
+    {
+      "path": "src/adaptations.js",
+      "sha256": "fa1f69758b4e18015aa48580a67b6beb82e6e770c507f2be2bb45543941477a7"
+    },
+    {
+      "path": "src/anatomy-ui.js",
+      "sha256": "1aded343955c34624b3c2103fe2f51166b3327cc0c9e12e8e2381e5fd6cdc625"
+    },
+    {
+      "path": "src/anatomy.js",
+      "sha256": "7fc977a6a10e3286f86dd1d5a9ffacf31593bce8b488aa288bb07a11d3b712fc"
+    },
+    {
+      "path": "src/app.js",
+      "sha256": "1b9ace7e90ed377fb181b1278f228c6cb64d54cb44fcec8369abdd30765b25db"
+    },
+    {
+      "path": "src/approach-account-ui.js",
+      "sha256": "44feb3173118eb1479613bfd72335c66b557f68dfaffc2a37374ce20e56f4a67"
+    },
+    {
+      "path": "src/approach-account.js",
+      "sha256": "467290bdc20bcee1347779162d61d2a7425ff18ef75a8c07b4d28ce6a70e8042"
+    },
+    {
+      "path": "src/biological-art-ui.js",
+      "sha256": "daec8a3e9cb109d16615cdf92a9411e0c6102423e2f63dad0d2975069328d772"
+    },
+    {
+      "path": "src/biological-art.js",
+      "sha256": "1966015d94763af9dda8d3df2e05c397c61269f21e8c4d5a78683dc54edfe25e"
+    },
+    {
+      "path": "src/biological-process-ui.js",
+      "sha256": "22ea0d93340907894d4ef67e77012eb72ec06e66cc134d92c9ce58d571ce60be"
+    },
+    {
+      "path": "src/body-cutaway-ui.js",
+      "sha256": "c59df9febeff1d0f924a6101f9a8f78dc2d0693e94c9e4f5c35b8d64fddb0c7c"
+    },
+    {
+      "path": "src/body-cutaway.css",
+      "sha256": "bfea3cd8b5f9df99501f54457ae61985749ca1a4e3a2c8ffd150cc8bb4be6044"
+    },
+    {
+      "path": "src/body-cutaway.js",
+      "sha256": "8dbe330e82f3cdc65517b07e2c08ba6e6ba641b162fbcb5f76f0249db12242ad"
+    },
+    {
+      "path": "src/body-operation.js",
+      "sha256": "e48647fed762d9352108ba9ee264f512909f9ba3697cd0910c60a3c40f692323"
+    },
+    {
+      "path": "src/body-plans-ui.js",
+      "sha256": "66eb225eb0ec05c06b4f445ba181262fb1d507f82646d6adeb4a522554519bc2"
+    },
+    {
+      "path": "src/body-plans.js",
+      "sha256": "7671b4d54e667171e43b6200b90c0241dafb25769d6e1d00a959f000c650f792"
+    },
+    {
+      "path": "src/body-workspace-ui.js",
+      "sha256": "1d83f8d8e56ed2f9d47bd526617cc5264738b627c7dde5c73006163451ed52a2"
+    },
+    {
+      "path": "src/campaign-body-history-ui.js",
+      "sha256": "aae448bb5d7137eb8bf9034a460c4b8f8a34d84926944c0a699b9a858841f77f"
+    },
+    {
+      "path": "src/campaign-body-history.css",
+      "sha256": "b545ee681bdc7b7fa56238764e145b39f56d536c8553425112105c803146988b"
+    },
+    {
+      "path": "src/campaign-body-history.js",
+      "sha256": "0b6065e54145a57ed94f702b8c7b1111a5ff9637777b3800cbeea9b011795b94"
+    },
+    {
+      "path": "src/campaign-command-ui.js",
+      "sha256": "0015868b7683404a38ee4d61683c72bc974388c49f4f21de7a8f6f040af979a1"
+    },
+    {
+      "path": "src/campaign-command.css",
+      "sha256": "2bdac50d3b2393ec8d1ba57ef43275c222b6a12a9dc045011ff2c69c67ff3675"
+    },
+    {
+      "path": "src/campaign-crises-content.js",
+      "sha256": "526b8464a447d662b119f9a00a94c7f27934598255b73423525c3cc95d46d18c"
+    },
+    {
+      "path": "src/campaign-crises-ui.js",
+      "sha256": "273d7dd414df9e147fdf018e69b369bc5807a5848c4c7d41e8148c63014a8805"
+    },
+    {
+      "path": "src/campaign-crises.css",
+      "sha256": "aa882704cb69ee0395fc910a163982d515552f2a45a339f66c913e516cc3f421"
+    },
+    {
+      "path": "src/campaign-crises.js",
+      "sha256": "8599de5346d18cb88b6e7a111b8af84e48ba5003445cd7475393e196f17e872f"
+    },
+    {
+      "path": "src/campaign-frontiers-content.js",
+      "sha256": "a6877e11c0d5b9fa3427a087af86001505f6bbfd008019a6c019fdc0391f064b"
+    },
+    {
+      "path": "src/campaign-frontiers-ui.js",
+      "sha256": "51940130d82530898354c4bfe006de6c9af815f2ed82b4f5f8f5d4011ef2127f"
+    },
+    {
+      "path": "src/campaign-frontiers.css",
+      "sha256": "26b28d1e5d6e693879a17f7a7b9ff4630d8ac2c19ae9f70681c7a50be2f2d48e"
+    },
+    {
+      "path": "src/campaign-frontiers.js",
+      "sha256": "cdb7eab4cdd3c4381412408ee0058fb9c724182cdb1dfe14955dd1bc8d1df661"
+    },
+    {
+      "path": "src/campaign-legacy-content.js",
+      "sha256": "58e0c76ccc01da50d411e99ac09456b3e5f8126b23b23f3177186f269505751e"
+    },
+    {
+      "path": "src/campaign-legacy-ui.js",
+      "sha256": "305bc3d4107fabf18b7961eb8c0748d413b6a5b14b8efde3eab13fb9e2523966"
+    },
+    {
+      "path": "src/campaign-legacy.css",
+      "sha256": "41f615fd2190e59671de6138e3d5eddec5fe4d415c594bf0b3199cec3f70ad84"
+    },
+    {
+      "path": "src/campaign-legacy.js",
+      "sha256": "6798a8251a2460f5a9366d203481a06b5fe77143258b8a6581ef3f7a76204c57"
+    },
+    {
+      "path": "src/campaign-patterns.js",
+      "sha256": "58fc4687ba9d9bf89dc06dcb320436f979124919f7414d55db0291ca824fb3bc"
+    },
+    {
+      "path": "src/campaign-priorities.js",
+      "sha256": "31495ed6ac3244efb62d2d04b9083b7fcb71ffb4ca7916eeae49c81ce88caa05"
+    },
+    {
+      "path": "src/campaign-residents-content.js",
+      "sha256": "40306a94ad6d741e4c591a156c4b9fe76888bdeee7ee58844a3446309968c6a3"
+    },
+    {
+      "path": "src/campaign-residents-ui.js",
+      "sha256": "528779471f3c15c9b4362f57011909db5d877dbd124f9390077c3144092188a8"
+    },
+    {
+      "path": "src/campaign-residents.css",
+      "sha256": "f3cfc71866df3cae108373ca0eff85ed7e8f06c2e82a2864f7a1ae4c129da93f"
+    },
+    {
+      "path": "src/campaign-residents.js",
+      "sha256": "e2584600264991272abc5876f4ee1bf1aa5c41de082ce93a3695729214957e4a"
+    },
+    {
+      "path": "src/campaign-rivals-content.js",
+      "sha256": "df8a05e4cee97ac1140032d88ae4a7b27b461d4004e3db0e887bc3676d9a666d"
+    },
+    {
+      "path": "src/campaign-rivals-ui.js",
+      "sha256": "b4d20767cf1a56a6cdd0052cabfa10c141ea4d552ed9356e031ff0ff777c52f0"
+    },
+    {
+      "path": "src/campaign-rivals.css",
+      "sha256": "0fb159e9a2fba13eb3fafe6783b4865028dbca895ef42bacc6484bc00c492017"
+    },
+    {
+      "path": "src/campaign-rivals.js",
+      "sha256": "364b75fc7c42be05579fce9b355a294a398a0294b18783b2a3729a67f16250ec"
+    },
+    {
+      "path": "src/campaign-save.js",
+      "sha256": "cc455be1bad2e48e7349f4f3fb0e4a31df706d84c151a4cc2f8449336569727c"
+    },
+    {
+      "path": "src/campaign-stories-ui.js",
+      "sha256": "6959b96feb38cdc8e04db174be37fbac7b343e3aa416735831b0341849fd07dd"
+    },
+    {
+      "path": "src/campaign-stories.css",
+      "sha256": "05612080b9f010bed272d4a2f0c0293172fc771f87688509a2a438d25d09a8c3"
+    },
+    {
+      "path": "src/campaign-stories.js",
+      "sha256": "2ff6feadcd37580e82117ed26dfc4d0935bea95bfa0cdb3c1dc4eaca3c4df492"
+    },
+    {
+      "path": "src/campaign-strategy.js",
+      "sha256": "b3ca6020113f5c6579a4bbb3bf0da7b8dabcf27646c7a95e31078e2e07b5633d"
+    },
+    {
+      "path": "src/campaign-theaters.js",
+      "sha256": "9e428e8180b02886204c0c356fcb036f2603130f6ac50e83b2d5bbe72a7e2d75"
+    },
+    {
+      "path": "src/campaign-ui.js",
+      "sha256": "b77660ae9febe5dd6d9d596ef2481157aeac962b20ffde9532b00fcda9a94047"
+    },
+    {
+      "path": "src/campaign.js",
+      "sha256": "52eac33bf0494b16bfe82066bc96426309f87e8a5924a1b3658c8441fd7a3794"
+    },
+    {
+      "path": "src/cellular-allocation-input.js",
+      "sha256": "ae14633613ae9604369fc7e52f2764ce25d71e4e353326e044b5b17cfa92b77a"
+    },
+    {
+      "path": "src/cellular-ecology.js",
+      "sha256": "bdf984c9b2c60abfb605c4233705960ae2bee92c373d45ae56294e0f8967830f"
+    },
+    {
+      "path": "src/cellular-habitat.js",
+      "sha256": "9f903cc8ab7fbb9c8edf5369a1ca97fc9cba948720476f8aaf162a2a01a49545"
+    },
+    {
+      "path": "src/cellular-physiology.js",
+      "sha256": "3dbbd4cedd690fce864fa244fd26e94b073826fb6504641fd29262c8f5451b64"
+    },
+    {
+      "path": "src/cellular-predation.js",
+      "sha256": "cad9a90da9dd9ad5c5c66fbb01a619da00a5b86c4807f87f2d20ad7f3fa59dd1"
+    },
+    {
+      "path": "src/civic-commitments.js",
+      "sha256": "9200406d04ba6735ff519d25b6005ac9399c841c7ed113bd7334ab5df96e164e"
+    },
+    {
+      "path": "src/civic-finance.js",
+      "sha256": "9e591f7be397921c5e0f2f42394c2fae214b326f2c7f51bef90f8d53742bcb3f"
+    },
+    {
+      "path": "src/civic-powers-access.js",
+      "sha256": "1f2d445f511fe46dbf0ac1e8a45fbd60bc14c5365b8e7d27bb01985ab86a953f"
+    },
+    {
+      "path": "src/civic-powers-content.js",
+      "sha256": "125350a46df2923508fb1c945bd8525bfaadad41ec50cc4a3c9420d72ad098c1"
+    },
+    {
+      "path": "src/civic-powers-ui.js",
+      "sha256": "46c82bdf7c641c22678afad30a261ae021fa2a13f3d6b39c833ad25f9abe94e6"
+    },
+    {
+      "path": "src/civic-powers.js",
+      "sha256": "663097cf40d72652b36ca88b0b0603864f79f29a624a4495e18df9f84a82cfbd"
+    },
+    {
+      "path": "src/civilization-scale-content.js",
+      "sha256": "98241262d7a5f940d6a37ddd2e047aca358e3387bbcdf01eca55ddf6cb6b63f2"
+    },
+    {
+      "path": "src/civilization-scale.js",
+      "sha256": "54b14756eac3f4d5d963cb1d558ba3836ad1668417fbb0d9767a7949c296f240"
+    },
+    {
+      "path": "src/coexistence-body-content.js",
+      "sha256": "913884e618894ace78f4335346045da496c1cc085d045f920b48fe82e3eb0238"
+    },
+    {
+      "path": "src/coexistence-body.js",
+      "sha256": "5e0d46a975be5b0aedc4bc6179fb20cc13f829a8ec0838e133c9775c87ab44be"
+    },
+    {
+      "path": "src/coexistence-cities-content.js",
+      "sha256": "5ad8a86f8d346b891598b410bd51ceb655c1adc496021765afdefada245acf67"
+    },
+    {
+      "path": "src/coexistence-cities.js",
+      "sha256": "20ade59d09e526229814777cb7c8ad068bf3b16697054237900e892ad839f428"
+    },
+    {
+      "path": "src/coexistence-lives-content.js",
+      "sha256": "27c209efc536e8cc6ec6c7efb112089ca4cee8861f9d8aa7760b837196212418"
+    },
+    {
+      "path": "src/coexistence-lives.js",
+      "sha256": "a63aa2a6b00046df96505e33806eaf7c2594c1eeaf444fa7270fef6998e46b2f"
+    },
+    {
+      "path": "src/coexistence-occupation-content.js",
+      "sha256": "fff9552675580addfc3089871c6af6fcd1365d05dce10ff417b5e0727bb314aa"
+    },
+    {
+      "path": "src/coexistence-occupation.js",
+      "sha256": "d12d550bfed7308945a8495ca169e19b1e874abc11ba1646a48b242890ac52fd"
+    },
+    {
+      "path": "src/coexistence-ui.js",
+      "sha256": "68c4af671aae85f4fc3976d6b089eeb517da16e5160b7295f9acc1cae50e4947"
+    },
+    {
+      "path": "src/coexistence.css",
+      "sha256": "af6efe34690c8feb1ddda178d0ce9e1743705261a9902abf787a9a0610a3499d"
+    },
+    {
+      "path": "src/cohort-portrait-reservations.js",
+      "sha256": "ac1a60e582d0667998c356a3f06aa3caa9a8dd407db5101b4be42cb3fb66fbf8"
+    },
+    {
+      "path": "src/community-hunt-archive.js",
+      "sha256": "eed283b1ed78fb84d73c868c6dd5f008fea76bc03f9a6239df9f32e35ad51e87"
+    },
+    {
+      "path": "src/community-hunt-ledger.js",
+      "sha256": "a8627974b0497135a8966e4c9eea37e0d14c5e7dffb6009fcb5d30c5916ac67d"
+    },
+    {
+      "path": "src/community-hunting-ui.js",
+      "sha256": "fe48d0bf28b526cae191962eea54abd28d6fb1ecb8d949a73f6e038093146ddc"
+    },
+    {
+      "path": "src/community-hunting.css",
+      "sha256": "597759f489dde22152b06afbc2dc476266d3241a9b73384c1d51a8c2f847c4d3"
+    },
+    {
+      "path": "src/community-hunting.js",
+      "sha256": "c25b5cc8647157b3c47583df04a3a9a48bd80068c7ac104d239ffdb08867a747"
+    },
+    {
+      "path": "src/compact-navigation-ui.js",
+      "sha256": "f2f3911a531bb2533de0638c03597aeb218e10bcac2aed2b9930f98813e7542e"
+    },
+    {
+      "path": "src/configurations-ui.js",
+      "sha256": "a121a57f9faa4ec426ed8be51542e5c7dc2b97dec903e0832647e8ff950b1fee"
+    },
+    {
+      "path": "src/configurations.js",
+      "sha256": "943d227bd174efa22c700f7affd481323649db69d7b2612b6bb02fae796502e9"
+    },
+    {
+      "path": "src/content.js",
+      "sha256": "2655c0123cece83b706cedfdefd976aac0667c194174f4086b4d7abeac1e349e"
+    },
+    {
+      "path": "src/contested-body-content.js",
+      "sha256": "3e5549a42ffa9470f382465da01cf04cf5b5a3ff89c6dc1eb8faa27a8d37bbf0"
+    },
+    {
+      "path": "src/contested-body.js",
+      "sha256": "26c31b16c9345609f94fa09fe0aa418c90939c7fce9671fd8613576812f8feb5"
+    },
+    {
+      "path": "src/contested-freight-content.js",
+      "sha256": "fcdfe86335d49036cabdd541d1c683e2e6a5de0f21eede9517da920d5b93ce1c"
+    },
+    {
+      "path": "src/contested-freight.js",
+      "sha256": "092ff7438653917a958f2cd7fdd463050361114e8ca5e3f3eeb014c830d07e3b"
+    },
+    {
+      "path": "src/contested-planet.js",
+      "sha256": "d56442cc41f7790bc4ce1678ecc645288b695bcc073f72eecc342e53d644e2cc"
+    },
+    {
+      "path": "src/contested-politics-content.js",
+      "sha256": "e8e2a6c653c9cfe12d920661ff0577438fb87d6636b5926dc7c0dcc8ce50d8c7"
+    },
+    {
+      "path": "src/contested-politics.js",
+      "sha256": "02e757ef51a136e0522cd9ae223dcf498907392f308a9ec5fe8dc945e3881748"
+    },
+    {
+      "path": "src/contested-strategy-content.js",
+      "sha256": "1881b05c46960b9e93b8e4e6978d5c1b9af6bf3cdb3fbccc745612fad101ef21"
+    },
+    {
+      "path": "src/contested-strategy.js",
+      "sha256": "c40a2a9f8efe0bc8f94c0fe1d4095f310f012ea35e0fdbec0f4b7e57a79b9a53"
+    },
+    {
+      "path": "src/contested-ui.js",
+      "sha256": "f9a51e3ca5ff94a0e421c35f2ccaf7166a5507c724a4796a459cd54a8ae07b6a"
+    },
+    {
+      "path": "src/contested.css",
+      "sha256": "2e35091fd9eee586c663f66fdec2e042aab1961e67854820ebc202c6d14ed16b"
+    },
+    {
+      "path": "src/contextual-movement-ui.js",
+      "sha256": "ef054013e046ec4ddb481ef396e127eea7b82f9ddd94814a07d6086f361bae6d"
+    },
+    {
+      "path": "src/continuation.js",
+      "sha256": "eefdd6c309f92be97645d8498e35bbbd46350eca1612ce047ec9aaa3e35b0d6d"
+    },
+    {
+      "path": "src/cooperation-programmes-ui.js",
+      "sha256": "21a6526d7f655a27d4e56ee092c1533dcc4cd4a04afeb816f961b1aa7534e2bb"
+    },
+    {
+      "path": "src/cooperation-programmes.js",
+      "sha256": "5e6962ae71fa1a6edab47d08e54cf75d0ad0c1899207e345f5b70fa8ea6d0868"
+    },
+    {
+      "path": "src/coordination-ui.js",
+      "sha256": "59967578a7ab06dc98ab526513e7a15bf742e591bec82c29ec0cc9e9ddeee52f"
+    },
+    {
+      "path": "src/coordination.js",
+      "sha256": "0512076c19c9aba8b9162ce973660f3e4b27f9b2d05c4bb69011a21df6a5ba1e"
+    },
+    {
+      "path": "src/current-local-controls-ui.js",
+      "sha256": "e0983859e3508d6cd6c1be7b3adfdc7b7dc8a2ae8f2bf1ca24a680117c29be8b"
+    },
+    {
+      "path": "src/daughter-plans-ui.js",
+      "sha256": "74f861587d08ac863fe18d9b358efcf2b14b46c8440d2d4a8783eccd97b28c54"
+    },
+    {
+      "path": "src/daughter-plans.js",
+      "sha256": "4b1ce7bbe06502377e2871ffee49d084dcb4579aafdb2f6f791c511319f51b74"
+    },
+    {
+      "path": "src/deprecated-paths.js",
+      "sha256": "3647a8654dc57dc2a5474f044acc423258a8245b58828b85c38e7caf66031f27"
+    },
+    {
+      "path": "src/descendants.js",
+      "sha256": "81509d2d92892f472e99a3c5e90ea083c1aa599675f3dd59dce64668417013c7"
+    },
+    {
+      "path": "src/devouring-campaign.js",
+      "sha256": "5064b3bc5cf34976e181dcb1857603ee674714eeea0c47c8116fa11a34fa7c2b"
+    },
+    {
+      "path": "src/distributed-body-content.js",
+      "sha256": "f37fc0cd03662e2ba80601cd2583a4e97a40a5c4c64ced111c9ff19103d47aae"
+    },
+    {
+      "path": "src/distributed-body-ui.js",
+      "sha256": "923b808feec0fa71d763820d3898fdf8e3370940e4234d2c8e3038d0378342b6"
+    },
+    {
+      "path": "src/distributed-body.js",
+      "sha256": "3e9a77d515943ecfdb13ad000c7dc1cef623179e7b03a3183c1b8ba4074b2742"
+    },
+    {
+      "path": "src/dom-patch.js",
+      "sha256": "4243e0af6bfbc0c5a62ff9ad9baf240b0cb8d9e4d803264e22d612832d153422"
+    },
+    {
+      "path": "src/domain-unification-ui.js",
+      "sha256": "dac3154be3708dcc087d391926f5d51de6f81453237c097e2ffbeb57a3c187d2"
+    },
+    {
+      "path": "src/domain-unification.js",
+      "sha256": "ec1245d9df96fcc1d711d3e341c4f9565bb78be707e32b35aa0c5262ddb01dc3"
+    },
+    {
+      "path": "src/dominion-campaigns-content.js",
+      "sha256": "eef6bc2781db07afb0185fc8e0ac43acc2bb0f5740b2e4007429ba923c0c66d2"
+    },
+    {
+      "path": "src/dominion-campaigns-ui.js",
+      "sha256": "4d86077c8a236ea3c36cd2a1fedb916b071c723e3a9806f68ce4257f6c1d53b9"
+    },
+    {
+      "path": "src/dominion-campaigns.js",
+      "sha256": "0c1d483c21256d6a338f88438de82bd70774966114001026a299896cea67a8d2"
+    },
+    {
+      "path": "src/dominion-ui.js",
+      "sha256": "3160b3665cfbc1724244a943155b4dced43dc54171f1421abeb471a9e4454456"
+    },
+    {
+      "path": "src/dominion.js",
+      "sha256": "1767edd04925202132b3572104aacdff23e921a6c3751c1779d242d993824464"
+    },
+    {
+      "path": "src/earth-demographics.js",
+      "sha256": "01ccee12dba7c86b865b9b4d5fefe6edf7d59ebcdc758a9780fb27cfe9f3ca0e"
+    },
+    {
+      "path": "src/earth-observers-ui.js",
+      "sha256": "eb390855819f96c161f601ad179bbb669c4ab87fa1ef5e9d73e9bf67da65e4d2"
+    },
+    {
+      "path": "src/earth-observers.js",
+      "sha256": "06b05a584852c9b8aa7ce540b98ee79cdc3c84c581be423e3144c2180e146897"
+    },
+    {
+      "path": "src/earth-operational-baselines.js",
+      "sha256": "66a5899f859d22b8a4507edfe729725585868b0d96aa06988b84c79925712db9"
+    },
+    {
+      "path": "src/earth-politics-content.js",
+      "sha256": "54f8320d5d5982e7919b052b33f611981d38262009d4e1bd82ada2973d50aab2"
+    },
+    {
+      "path": "src/earth-politics-ui.js",
+      "sha256": "fbb5c0f016e3ff470b2429de9b6884a69c065a793f4e4bf34aea94c2d318744c"
+    },
+    {
+      "path": "src/earth-politics.js",
+      "sha256": "2ceaef4db5c44807af318d0b2300a188060292246ebde65d2bbf00398de11fea"
+    },
+    {
+      "path": "src/earth-pressure-native.js",
+      "sha256": "69ae65c686e1f1ac7bb325d9f0cf4695b66dfc138700bc03f1319963c1913f9f"
+    },
+    {
+      "path": "src/earth-pressure-retention.js",
+      "sha256": "bc761617138440f2e6ebf21f579868593a6d4650e993c68c99f1ad308763e533"
+    },
+    {
+      "path": "src/earth-pressure-story-content.js",
+      "sha256": "cea773f3139bf4b937168d86b244efa0290c90df856321d882c3873395aaa066"
+    },
+    {
+      "path": "src/earth-pressure-story-ui.js",
+      "sha256": "ccf5904170bd7d01b0f808b582d4ae84e9dd67f0d8d3ef1166dabe6816e5ee57"
+    },
+    {
+      "path": "src/earth-pressure-story.js",
+      "sha256": "b9afbb2d14553d09b8918596235d8ca664a4dc7441b96bb7abf3f0b095191fc7"
+    },
+    {
+      "path": "src/earth-pressure-ui.js",
+      "sha256": "c706a5dc8961841c236a370d32cd310df497ccfe39b2072b979ea1f060e73756"
+    },
+    {
+      "path": "src/earth-setting.js",
+      "sha256": "4c9f6474cea8dace243ddad426ec6755c46853dcc14d0629a83c5d2c72138eb8"
+    },
+    {
+      "path": "src/earth-ui.js",
+      "sha256": "e2305109d39bc6f8741d8a348744cf711f6c3fe3e03db76580b77f9a73342c1f"
+    },
+    {
+      "path": "src/earth-view.js",
+      "sha256": "dca6244f7211e043dc65712e4e62124dcee154dd887ed827d17338ba954dfbad"
+    },
+    {
+      "path": "src/encounter-consumption.js",
+      "sha256": "653890b54877c886472505f352918ae181360b1fa06ed7f529fffc674938c04d"
+    },
+    {
+      "path": "src/engagement-ui.css",
+      "sha256": "af1bde0518e236fd535b0fbf2040d5f63bdda46394483a105a259da3a0e9fd1a"
+    },
+    {
+      "path": "src/engagement-ui.js",
+      "sha256": "9b759d9758dda4f3b65f9d5a38a7dbc7c2045d4c667431ea141aa0321caf6847"
+    },
+    {
+      "path": "src/engine.js",
+      "sha256": "1c689039cf658c35464d458152a7d6822865267d6f15c5d2f1f5b34666336a77"
+    },
+    {
+      "path": "src/epilogue.js",
+      "sha256": "aa00580d86495b7510b99468bff004690cd0238ec303c0310d6b4bb92edcc072"
+    },
+    {
+      "path": "src/evolution-aftermath-ui.js",
+      "sha256": "bb80f3bb04cc9040d9e080c200c72d7f1b8e7f3e6a0777fd6178eda2d4cec4b2"
+    },
+    {
+      "path": "src/evolution-aftermath.css",
+      "sha256": "7ca13e77adcc784b8f2f0dcc6cc4d2435b6d2cfec2b233c6382538bad841b461"
+    },
+    {
+      "path": "src/evolution-aftermath.js",
+      "sha256": "d94cec25217b122f6d8b371d53027ffca7d0b78d0da05456a1ce85a4025b3fdb"
+    },
+    {
+      "path": "src/evolution-body-ui.js",
+      "sha256": "a9e2fbfd6655b7dc98b7f70c25fd56c43b536742c31b3420c34cdaea575578d8"
+    },
+    {
+      "path": "src/evolution-body.js",
+      "sha256": "085fd7f61452865315f0aaccd46984f874a99003addf67a5352f5697356b8acd"
+    },
+    {
+      "path": "src/evolution-conflicts-content.js",
+      "sha256": "1057821ab9d6f4f8a53eedf59691abbc102c26ff45a4477b2dc863b1e3358975"
+    },
+    {
+      "path": "src/evolution-conflicts-ui.js",
+      "sha256": "53aaec13e46d3875cf654de8888984bd139f0b50663914c58e95075d2e14f509"
+    },
+    {
+      "path": "src/evolution-conflicts.js",
+      "sha256": "b8255f6cf32edf31f0b50791c1551eb9cee53a68d560b68e8097f983bb0d6cef"
+    },
+    {
+      "path": "src/evolution-expeditions-content.js",
+      "sha256": "34ed51ef489e298385a145c73bfc970fba7b3a2e06f83bdc36f28108ab65b5b7"
+    },
+    {
+      "path": "src/evolution-expeditions-ui.js",
+      "sha256": "cad25856d3cff56e0891d0f1331d68ae13221167f64f1bcfc5527e3c803821af"
+    },
+    {
+      "path": "src/evolution-expeditions.js",
+      "sha256": "d9edea7197e227eb3822d86ba535bcb8f79ff320b12b9ce8ba7c6a96a9eb5531"
+    },
+    {
+      "path": "src/evolution-mother-ui.js",
+      "sha256": "49f93a0ba929a57955d4a62d692481c44052b3cf8c56161cf861f338b2408956"
+    },
+    {
+      "path": "src/evolution-mother.css",
+      "sha256": "5e7278777b3c7022498f6d755e883466fdb835c9239c335b40da6c7eea4eebb2"
+    },
+    {
+      "path": "src/evolution-mother.js",
+      "sha256": "2e153a0f6b5d7c19f7cacc22095c0c4b03b689557b547a3aa6d5dc35982d2143"
+    },
+    {
+      "path": "src/evolution-panels.css",
+      "sha256": "cfc343880f99b2001a5a943ee4c72a54311b2c8e8cc148e67affe695a19775be"
+    },
+    {
+      "path": "src/evolution-regions-content.js",
+      "sha256": "9e79a98fe1905b4b8fdd98082810725fb8bc3237f095dc4a0b4043df6054873a"
+    },
+    {
+      "path": "src/evolution-regions-ui.js",
+      "sha256": "c4099f7d86621086c1a6bfd16838970582816dd1d7312dad71cf3da763c978fc"
+    },
+    {
+      "path": "src/evolution-regions.css",
+      "sha256": "408767cee4d7735333e2a507d6668ba639c78ea60eab367c089ba7ff36ef5ee7"
+    },
+    {
+      "path": "src/evolution-regions.js",
+      "sha256": "32898d7f38899352eae4797bff9ba5ba6d98779f35a40a92c204c38b4cb07e56"
+    },
+    {
+      "path": "src/evolution-reservations.js",
+      "sha256": "889795dc6012ddb28bffb91cec967b38d3b8ece6c8351860a5f0b3f2302dce5a"
+    },
+    {
+      "path": "src/evolution-society-content.js",
+      "sha256": "b066e52465740bb921026ab3fe5c9eda97bbd87f0cf06606fde14a11eacf277d"
+    },
+    {
+      "path": "src/evolution-society-ui.js",
+      "sha256": "b251d49b0153b17c30a17f9d102ec0a8a5283191706b504d80741995c16fb554"
+    },
+    {
+      "path": "src/evolution-society.css",
+      "sha256": "e8498605562379887610550a83b49a0007f07aee4b3ba81dcad264446e51d912"
+    },
+    {
+      "path": "src/evolution-society.js",
+      "sha256": "367a3246441ff4b2c8f3d7923350bcec82487333797f63ca621c352a37933a74"
+    },
+    {
+      "path": "src/evolution.js",
+      "sha256": "83d739e32e9b8ccee26dc4293608cd15e6c1202db3b948976339384292ecfa51"
+    },
+    {
+      "path": "src/experience-body-ui.js",
+      "sha256": "89e75aace602552fd3ae73a7b49f85c78c76ebf9a6a947fad591181d676f15b9"
+    },
+    {
+      "path": "src/experience-body.css",
+      "sha256": "1143f7ce7f51a4b6452ce330388073ac0750f2f87e42d781d89264d72fbe7a57"
+    },
+    {
+      "path": "src/experience-body.js",
+      "sha256": "f1fce6fd31531a00f584095b596af95aee33c81b69e1f9389eea0e12d1d122fb"
+    },
+    {
+      "path": "src/experience-bonds-content.js",
+      "sha256": "382490d0315738454957bda22c4c7dfcbd63e6faddd036c5ef3d128f11bab377"
+    },
+    {
+      "path": "src/experience-bonds-ui.js",
+      "sha256": "cda57307b93cc330e71b51fad91093e38d5261095eed262f30ae388a776d5b48"
+    },
+    {
+      "path": "src/experience-bonds.css",
+      "sha256": "7a158b2c119b54abdac3a57fc984fcc2deae66198ef4d252fde63ccecc8fda06"
+    },
+    {
+      "path": "src/experience-bonds.js",
+      "sha256": "e0252db7d85093458d9136aa91b927e69db3332f04b6060c8aca45f1e3011c77"
+    },
+    {
+      "path": "src/experience-expansion.js",
+      "sha256": "67cbce3c1ef6c602ac047664fb79ba53a59b44bedaefaaf7fcf4b99171ad2f30"
+    },
+    {
+      "path": "src/experience-finales-ui.js",
+      "sha256": "e308e59ad960bdf496aed5e200fffd95da70088f5cd005b488ba936e94e945f2"
+    },
+    {
+      "path": "src/experience-finales.css",
+      "sha256": "be3682ba892166c766fbd48133f9600c88a53b9cb0f45367631170b0a49c7bb3"
+    },
+    {
+      "path": "src/experience-finales.js",
+      "sha256": "496ce8689d3ab61a6f5d967d72099545dbe71d144e515ba10773807e69ef3861"
+    },
+    {
+      "path": "src/experience-plans-ui.js",
+      "sha256": "286a6a19ef267debc75e3b68feea5125c5b4d7a7991028158106d1c537d974b7"
+    },
+    {
+      "path": "src/experience-plans.css",
+      "sha256": "57adb9c1a6ebbbb8df6c70bd42c4f66b4680d720386156fbcd3bc108402befec"
+    },
+    {
+      "path": "src/experience-plans.js",
+      "sha256": "46b61cf09e0ac2dcaaa58a081c0fd4998ef055c0ae23fd1e0e83aa4c2e455d61"
+    },
+    {
+      "path": "src/experience-world-content.js",
+      "sha256": "decb0aa00f9b7bc4804cb644bf5577a7fdcde2a9edc9e5842281e60d6e86ccd1"
+    },
+    {
+      "path": "src/experience-world-ui.js",
+      "sha256": "4af95a2be007d1acf2b229b5339b45cb8ce3dc7564e06ef360ab8292666ea678"
+    },
+    {
+      "path": "src/experience-world.css",
+      "sha256": "ae7b85ce8f078630399d877fa901bdcf7441bbe8555b54e44929a72bb987a18a"
+    },
+    {
+      "path": "src/experience-world.js",
+      "sha256": "6aea1652b1517852fa9a4e308a3ae74370f9bb63f3427020a8e30d6173d8d446"
+    },
+    {
+      "path": "src/federation-peer-aid.js",
+      "sha256": "2f869469374e80b142286670d6d224cb51158d48edf084e02cc8ac7ec3496f9b"
+    },
+    {
+      "path": "src/federation-ui.js",
+      "sha256": "f867588935a946540bc2af6855e495872eb89369aa92d89d71368cc8da121c52"
+    },
+    {
+      "path": "src/federation-voyages.js",
+      "sha256": "d740e8d45cdf6166322e7738e4bc72f8a6ab2eed35f9742452b035e5f463f61d"
+    },
+    {
+      "path": "src/federation.js",
+      "sha256": "d23f5390f45237f0b28e40bac003adbda885514e24b448963ade9346d15b1506"
+    },
+    {
+      "path": "src/feeding-fronts.js",
+      "sha256": "d1e46f8ceb7a69f89a60ab150fd28ea1e98aeede44dda894cb5513e3e0c346d4"
+    },
+    {
+      "path": "src/feeding-operations.js",
+      "sha256": "571310ee7c1f8226fe370f6a7af3d7a9dc3516e6ac727d084600da5b02f6800f"
+    },
+    {
+      "path": "src/feeding-series.js",
+      "sha256": "d120ef39f02bfc7067b98c25ba57efb15be01a9f19b5bff024a556c3fa10a408"
+    },
+    {
+      "path": "src/first-contact.js",
+      "sha256": "441999b683b8956ec48449e61ac3bca378afdda70a87c733821323d780eaab7d"
+    },
+    {
+      "path": "src/first-hunt.js",
+      "sha256": "65393f48bdc3125a861cd4df0ca31eb4fe9ab69346e169683aa2c893519d86f5"
+    },
+    {
+      "path": "src/fleet-goals.js",
+      "sha256": "22701e6183c421a6c566cb7985bfe41a1d0d7cad38a294e03cdddca661f86503"
+    },
+    {
+      "path": "src/fleet-save.js",
+      "sha256": "e5e6915d89997d2e8dab731553174d8c2172db75d595d9f8ec8df0a0c14d2076"
+    },
+    {
+      "path": "src/fleet-state.js",
+      "sha256": "633c541231dc10c3b135c701543f453c6cf94329580e02560e1bf5b4ee75cc5e"
+    },
+    {
+      "path": "src/fleet-ui.js",
+      "sha256": "a0d228688e5622d453114c9ead3f836fe1264c4c08432851994b595980efcf53"
+    },
+    {
+      "path": "src/fleet.js",
+      "sha256": "0de8de64d7c33fce8613e367066c92ff3c0e9c90078a97571231f36d2d15e516"
+    },
+    {
+      "path": "src/fonts.css",
+      "sha256": "4227dc96c2384c07cc20f75a9d807204e8335ed096108396601df67e7a7fcc7c"
+    },
+    {
+      "path": "src/forces-ui.js",
+      "sha256": "2bd7992844540d3e1cd8a7918517da6ba735dc51bc4503e0fa4915506799a991"
+    },
+    {
+      "path": "src/forces.js",
+      "sha256": "7622f1a929b8ceccde38aadce7cb31fadeeaacd3526ee37bb48ca904cab7e19f"
+    },
+    {
+      "path": "src/governance.js",
+      "sha256": "43859102718cd933abb9127755e5bd349315d27bb2052d191d4c374a9cb4930c"
+    },
+    {
+      "path": "src/harvest-provenance.js",
+      "sha256": "df20111ec70d63e1bf96312e43c7b73d9d7a69166333840df456845ea967de31"
+    },
+    {
+      "path": "src/hidden-bodies-content.js",
+      "sha256": "e578708113c9251a43ee78dca0e3fa279cda3cc8c03fc58de0f0e9c1473f0aaa"
+    },
+    {
+      "path": "src/hidden-bodies-ui.js",
+      "sha256": "1ee9cfe95b4b24c66f9265a20acf4684c8678704267950e2c5aaa8195f12679e"
+    },
+    {
+      "path": "src/hidden-bodies.css",
+      "sha256": "325828879f2735296cb2bc518890664ef0cb1f81199ae32c82b6875a818bffbd"
+    },
+    {
+      "path": "src/hidden-bodies.js",
+      "sha256": "f9285547825cbb2ca5fe4da51676ebb1499cd7573ada324806787f5916de30bf"
+    },
+    {
+      "path": "src/hidden-body-forms.js",
+      "sha256": "39668d606bc3bdc56a42391cb3c20ff93307283eacb1a0156fca6c843429bc62"
+    },
+    {
+      "path": "src/hidden-body-history.js",
+      "sha256": "b8d7095297f298cd851b5d49b953b43a3ed6bc1f5ac4b6d9bf6db58f7a08ac62"
+    },
+    {
+      "path": "src/hidden-body-operations.js",
+      "sha256": "5e66fa45681b8a2d3c2fd4e37b5ae8f53a5fdf6c07524149adf660c186b54389"
+    },
+    {
+      "path": "src/hive-command-ui.js",
+      "sha256": "fd08ebc5fd4b8325f18925f42a5da86be333c848cbb25f6c941bf277ad32ae04"
+    },
+    {
+      "path": "src/hive-command.js",
+      "sha256": "4b39bb16dce2a6638c368fd192bea764a328d99603000c3beca2fa6c15ade5d4"
+    },
+    {
+      "path": "src/hive-mutations-content.js",
+      "sha256": "f49c1b7161a3ed1dda7ffaca0827c9f813df67696e4169e93a043d9a9b8b8072"
+    },
+    {
+      "path": "src/hive-mutations-ui.js",
+      "sha256": "acc8ada81c09faf42d1438b903fb269362a781bd81fb2292a0d2306f916b414b"
+    },
+    {
+      "path": "src/hive-mutations.js",
+      "sha256": "2e332a8110152d56b6a026d1d34d4b8810dd6950c93b362e9964ae526b2f9bb5"
+    },
+    {
+      "path": "src/horizons-ui.js",
+      "sha256": "62dfd68fa693e5ae5e42bf093ef3fa0719ea056512b244ec91896dd20e666ec1"
+    },
+    {
+      "path": "src/human-agendas-content.js",
+      "sha256": "ec1105607024f698396a6280dadbfeaf536f798a7780d0fa2b72073ccad68653"
+    },
+    {
+      "path": "src/human-agendas-ui.js",
+      "sha256": "3de0776a8d176eae5f5fe792821174a493a0a3f5c2eda006d2a6f665873f00fc"
+    },
+    {
+      "path": "src/human-agendas.js",
+      "sha256": "45079f8444a53492d96912e9ba33f426f4b214bf40ce5741d249a1827afcbb4d"
+    },
+    {
+      "path": "src/human-coalition-logistics.js",
+      "sha256": "d3ea31963cecbd9f6253d45629eb4403638d1bf39c21c2ef428518b7135e68f5"
+    },
+    {
+      "path": "src/human-coalition-transport.js",
+      "sha256": "a07805f754c5efe592ef23cbbbeea9c2f726fdeb3185a0ecc3b5a02edcf662fc"
+    },
+    {
+      "path": "src/human-coalitions-content.js",
+      "sha256": "85205799068d796921293ac9f880dad0dce8bd367b3e2412f046c03b1b9918c7"
+    },
+    {
+      "path": "src/human-coalitions-ui.css",
+      "sha256": "d612fa83652ae85b4785f1c0f6ac8e66999f38043121f041bf18eaeb74cbdab6"
+    },
+    {
+      "path": "src/human-coalitions-ui.js",
+      "sha256": "05d44e811743f49218dc2fc3d2f86e93d5c4036ea4d3287cb9a6d89b34096eb5"
+    },
+    {
+      "path": "src/human-coalitions.js",
+      "sha256": "f652c6cb6b461a8baa258fcbbc2da20f70888ff2383cc948e41e98430a650b20"
+    },
+    {
+      "path": "src/human-cooperation.js",
+      "sha256": "7e0694220f6887e09a16f920d667eac890dcc001a9539b0784c1b259d10dfdc2"
+    },
+    {
+      "path": "src/human-regional-services.js",
+      "sha256": "6c0d8076793260def7468399d7eac8f51cbc0aaa569af63ea3ceabed47de2486"
+    },
+    {
+      "path": "src/hunger-ambitions-content.js",
+      "sha256": "3a2047ec9305bd601ab5fb182f014434ed0dc515c698ebb12e44b540ddea885d"
+    },
+    {
+      "path": "src/hunger-ambitions-ui.js",
+      "sha256": "6aa85201ba65b978a53725f71f7a647ac1944820174ac8fe7fd06ffe7610f224"
+    },
+    {
+      "path": "src/hunger-ambitions.js",
+      "sha256": "b3d6d261660b139326b0e256ae9312898c5a3418e8604f29e4ed03c58879d2c5"
+    },
+    {
+      "path": "src/hunger-biosphere-ui.js",
+      "sha256": "ffca1eed5451000afc0f02c7be41ec742a21a33afb7b303fa5670b6e9188d58e"
+    },
+    {
+      "path": "src/hunger-biosphere.js",
+      "sha256": "c5eb7fa91859c6b643e97b1630f04ac7974a5570238e99fe6db518484025ee26"
+    },
+    {
+      "path": "src/hunger-communities-content.js",
+      "sha256": "6875ff421a7b510a80789c63b7793717c832254a3e9643b1cf6de20926f39c49"
+    },
+    {
+      "path": "src/hunger-communities-ui.js",
+      "sha256": "8ee3d038203dd2e97e5ee9612e276ff044e4fcaabdb8f967739595a64e31f518"
+    },
+    {
+      "path": "src/hunger-communities.js",
+      "sha256": "9d34a7d73747dbfed4b7271b00bf332849a6d515e82a9c1c7cf55feb9c8fb922"
+    },
+    {
+      "path": "src/hunger-domain-area-arithmetic.js",
+      "sha256": "8081c6fbe8f500ccbe02a112ea201c086d200e9537d24a39eb24237412cbbbd5"
+    },
+    {
+      "path": "src/hunger-domain-source-arithmetic.js",
+      "sha256": "de4cfb822de0828b02a7266ee471eb8af8da1d792f694b16a029831a0de79df4"
+    },
+    {
+      "path": "src/hunger-domains-ui.js",
+      "sha256": "92d9749cdedd1be36b82b644744de1d7e57dda8c795de0a42ca0fa37d8d0397c"
+    },
+    {
+      "path": "src/hunger-domains.js",
+      "sha256": "311723b6f854b54774f5b5fd1ab20d783c6ee45312f162dd2e097efec872b47b"
+    },
+    {
+      "path": "src/hunger-incorporation-content.js",
+      "sha256": "4d1b28c21240a07b7db92a8c4a0a5ef23e4a66cab0cc390fd4e5b7b67c328e8e"
+    },
+    {
+      "path": "src/hunger-incorporation-ui.js",
+      "sha256": "ff0f74c2886fcb01c62fe4a360e4074ce24f2bcfed674bd9778332ca39ed5f22"
+    },
+    {
+      "path": "src/hunger-incorporation.js",
+      "sha256": "1ec9e563c89d6e0e534a24b6387c21980e1a04de8ddd7fce7cb03256f94ede62"
+    },
+    {
+      "path": "src/hunger-marine-content.js",
+      "sha256": "70b4034d5a37fe552e4754698dc5fa70b7a6c7322662a838f7b52c6799cc634f"
+    },
+    {
+      "path": "src/hunger-marine-ui.js",
+      "sha256": "4a5ee191bdce891b2b4399741064f9ce434162de58f4de648e3bc081d9e5c0eb"
+    },
+    {
+      "path": "src/hunger-marine.js",
+      "sha256": "af1f23d88d75c46e616c9a1ca8af463457b28d95b242232a8408e3e68369fb06"
+    },
+    {
+      "path": "src/hunger-minds-content.js",
+      "sha256": "9f8c04dfa4495099035ec0b081dfadd47d2fa9fff7096004410e5e2c803f653e"
+    },
+    {
+      "path": "src/hunger-minds-continuity.js",
+      "sha256": "23acc273911506bfc696a67e12b02b2ffb33351bf0582e60f2d3b2248abc806d"
+    },
+    {
+      "path": "src/hunger-minds-ui.js",
+      "sha256": "f027125bc77e966d51e0bc482b431ac1556c95ae57cf3df5afeb1b3e7c2c33e3"
+    },
+    {
+      "path": "src/hunger-minds.js",
+      "sha256": "221041d6860a846dbff718b22f7cb46ac7e1ebab419391713443d5b032e3cbab"
+    },
+    {
+      "path": "src/hunger-narrative.js",
+      "sha256": "dea1aa2e4d0f845358d6fca75852168f6cb12f8da108bfd2533d8b9bcbc78fa9"
+    },
+    {
+      "path": "src/hunger-ocean-choices.js",
+      "sha256": "1da9c17d12d5bda2a6c0cdd3a955767a33a18651b651e7454b0e6861b5e6eec6"
+    },
+    {
+      "path": "src/hunger-ocean-content.js",
+      "sha256": "49595da25a7fea804da224c9b4c06b05ae659950920a34dda37ff6fc1e258311"
+    },
+    {
+      "path": "src/hunger-ocean-ui.js",
+      "sha256": "bb537efcfb88651f61ad26f8149cee120bc0a4e673f32a170c3a82abf4eb7aa1"
+    },
+    {
+      "path": "src/hunger-ocean.js",
+      "sha256": "ab868f3e8fdb9ae06943cfc8f38ef87c373626e20ed66cb9ca4773fe4024f092"
+    },
+    {
+      "path": "src/hunger-outcomes.js",
+      "sha256": "1e1e47604dc0affb81ebb6023fd226abea9715688f4787ae9f5ee03696ab25fe"
+    },
+    {
+      "path": "src/hunger-paths-content.js",
+      "sha256": "1efbd768082f4ed51fc8398484119199a6d572cecaebc421df6a35a1529286b3"
+    },
+    {
+      "path": "src/hunger-paths-ui.js",
+      "sha256": "8e7f2d00a9d493b2b70b3c3b980f9766a5c2d384d6c92ab124d5b43dcb647c24"
+    },
+    {
+      "path": "src/hunger-paths.js",
+      "sha256": "66faee50db568162c31e356f597b3d645d5782685b3b11de130c2334054c6a7e"
+    },
+    {
+      "path": "src/hunger-response-content.js",
+      "sha256": "cd4bb010d6d50bc46a836321a49625bd62ef0d6ffc5eba812eb8d2620afd86fc"
+    },
+    {
+      "path": "src/hunger-response-ui.js",
+      "sha256": "accaba8413b339b1f042ab1cbfce5024b51208f888a3875d1291830fc47b54cb"
+    },
+    {
+      "path": "src/hunger-response.js",
+      "sha256": "467e8fae97da405662c1b77e210024030636e22315763fd5cc8c664ea661cfd3"
+    },
+    {
+      "path": "src/hunger-services-ui.js",
+      "sha256": "72025f91de53668f8105cdd4c9ae5704575dbbb354a07f32c01a51918d2c2d3a"
+    },
+    {
+      "path": "src/hunger-services.js",
+      "sha256": "8d36820c645af324a9419449e896bdef5b8c7557501e5a6614babe6f19d1cfaa"
+    },
+    {
+      "path": "src/hunger-sovereignty-content.js",
+      "sha256": "ced89f2be421e4bb2032c481a5984cdf795596722eeafa228be8d3043de91fcd"
+    },
+    {
+      "path": "src/hunger-sovereignty-ui.js",
+      "sha256": "dae5e092c432d5365a79d0b27a6532b83bba45989247cb0143170efd36d878c4"
+    },
+    {
+      "path": "src/hunger-sovereignty.js",
+      "sha256": "a39e616eab9ee96fb79921d3d4ad21db4665e56def9b2f346a55d00b16244dcf"
+    },
+    {
+      "path": "src/hunger-swarm-content.js",
+      "sha256": "646f57533e088ac4ac5852b45283e7932463597355f0f33d6df5de2251d83d31"
+    },
+    {
+      "path": "src/hunger-swarm-retention.js",
+      "sha256": "9d1d66d5aad8fc3fff5d4b60bd22576f4dd5acabdabee1de2ae6a20e56db5142"
+    },
+    {
+      "path": "src/hunger-swarm-ui.js",
+      "sha256": "a9c30014bd79b2ac9eb7aebb87208ab8b0ab1960831b3aaa79f0ab20bb2ca13a"
+    },
+    {
+      "path": "src/hunger-swarm.js",
+      "sha256": "6838704696474fd9132b3efb3edc83ecd45869bdafa5b4e4e21cfe8fda70b174"
+    },
+    {
+      "path": "src/hunger-unification-ui.js",
+      "sha256": "c31b2d8ccd511b608ed982efda0cc9f4d14ed52e5b2e1d786ce29a02c40d2a25"
+    },
+    {
+      "path": "src/hunger-unification.js",
+      "sha256": "08a63d557af51fe3110e4407b879a66f27025310aebc99ac88046ca0092c801f"
+    },
+    {
+      "path": "src/hunger.css",
+      "sha256": "1df685f478c612952bd546876742e1707c33b19f4766f07678876252ee11cd5e"
+    },
+    {
+      "path": "src/hunger.js",
+      "sha256": "c12974fadba62c79be549c84def1b6a459b3eb7fb4e1079c3f972e0f04291b6c"
+    },
+    {
+      "path": "src/identity-ui.js",
+      "sha256": "2f32e1f22c2d8877a8391747ed332c687f8f9a4575ff01f1d3d24532da6ff269"
+    },
+    {
+      "path": "src/identity.js",
+      "sha256": "3300ce9ee6dc859eb4a988871822f431b9611086116d855442c739949973e4df"
+    },
+    {
+      "path": "src/institution-passengers.js",
+      "sha256": "ca737af07d62286b0aee11897f4b00ded010f07c8a53811827f6fd4afbdf7d99"
+    },
+    {
+      "path": "src/institutions-ui.js",
+      "sha256": "bfddc3e2f4f2ea2178d87076093988fe8d1cbcb5eeddaad8e2ce800388dc2fb0"
+    },
+    {
+      "path": "src/institutions.js",
+      "sha256": "e9044a45620b185e36169d3c5d1f57be24578bc21c27309cffcaeb6b7c90dff9"
+    },
+    {
+      "path": "src/interlocking-approaches.js",
+      "sha256": "c5a21d07aba921c6f7f58177a8a04c854ada6866a71c46ef61f99f73efa5e156"
+    },
+    {
+      "path": "src/knowledge-dominion-ui.js",
+      "sha256": "9aa99010b2a9e2b6049ede70053d983d1d262dcf5c67cce4d5180758a7fd7660"
+    },
+    {
+      "path": "src/knowledge-life-ui.js",
+      "sha256": "df2cb42389a22d494cb6025238c6805f3acbe284c40a767344879ed40875b5d3"
+    },
+    {
+      "path": "src/knowledge-lineage-ui.js",
+      "sha256": "ee4a1eecd762c57599b305073e3d89c4390ab6fbd35c761329015a89aacd22e1"
+    },
+    {
+      "path": "src/knowledge-local-life-ui.js",
+      "sha256": "c7ff8d5353fa7878589bfc1ef78c7e93c14a7ddc40fab624979460cb80280c83"
+    },
+    {
+      "path": "src/knowledge-policy-ui.js",
+      "sha256": "e718135dec9a5339b8c2f493f491ec36f70d8a9aff3d28ba28c63f3661c6cd22"
+    },
+    {
+      "path": "src/knowledge-presentation-ui.js",
+      "sha256": "b7881f8bf8221b3f6ddce22d36622c0c6e953d47e9c5084cf70238bd08753767"
+    },
+    {
+      "path": "src/knowledge-territory-ui.js",
+      "sha256": "1300fc16d240e6e94de6680aa23d153c9b524709feec2e92eff6ec5ba36a1991"
+    },
+    {
+      "path": "src/late-content.js",
+      "sha256": "aa360e984721105552915f50f6bd13fd6ee5159cc8218853d68d05f9cde8070d"
+    },
+    {
+      "path": "src/late-ui.js",
+      "sha256": "6501e3f8a19aa7bb808a3a1846b2f8d4d4cc2f27ee1f6d05020e77260da5e52b"
+    },
+    {
+      "path": "src/late.js",
+      "sha256": "8b7aea415c521074502a70e6acc4c0fd763756afc294d885517b5db15ffbdcb3"
+    },
+    {
+      "path": "src/lazy-details-ui.js",
+      "sha256": "3fb8e033a035d4b3327f53e4122e161305418769ea9335f983c21159d4106f56"
+    },
+    {
+      "path": "src/life-account-ui.js",
+      "sha256": "199bb25cc8e1ee00e35c25be2b9b75097ceb47901b499b5639e864ac7b0b2c16"
+    },
+    {
+      "path": "src/life-account.js",
+      "sha256": "92f1b28fa6529deb4ae4a42b9fca5d3ccddf62f6190aebd314eb3ddb7ca2b313"
+    },
+    {
+      "path": "src/life-body-ui.js",
+      "sha256": "9f7d9b73f0d5681671227f051144cf0bfaeddc73c722c41f71fbd26bbe326a76"
+    },
+    {
+      "path": "src/life-body.css",
+      "sha256": "d420ac63826591e5e7dfe33000f78ef4db1be4f34a8a66082a2ca7b9be131f1c"
+    },
+    {
+      "path": "src/life-body.js",
+      "sha256": "d29a850967d2e93bc01c4315f826ff2e43c2b2e73299119422f5e1f145f4332b"
+    },
+    {
+      "path": "src/life-expansion.css",
+      "sha256": "4103cdb6ead35c1033c8454aab87807c75bfa1718ec3e4a3e7723ae3f8ca8dbe"
+    },
+    {
+      "path": "src/life-expansion.js",
+      "sha256": "09cc2f0dd655ec8b56505a3db2953cdead4d10b3f30d45d1515b0458d6824652"
+    },
+    {
+      "path": "src/life-history.js",
+      "sha256": "8558b1529596e15734abeff2b4baf36bd6c5656ba15616c7aea538703bd3dc7c"
+    },
+    {
+      "path": "src/life-politics-content.js",
+      "sha256": "4ea38523cf3a8e37438e2f78b8f2be3cd833b9343520e928cdea128f3047c51d"
+    },
+    {
+      "path": "src/life-politics-ui.js",
+      "sha256": "23b8cb1f875dd60acda1952d575b113c125a5d2b7678913e91cde00de88b0d7d"
+    },
+    {
+      "path": "src/life-politics.js",
+      "sha256": "9d58a35580c083a83ed5d52bb8bac682c97a5ec222b42535839cfdde06d30162"
+    },
+    {
+      "path": "src/life-rhythm-ui.js",
+      "sha256": "b99a2da4e35ff68db793f175c28f5c911e2ae6189c54cc74c2a4899cb5d2f2a8"
+    },
+    {
+      "path": "src/life-rhythm.css",
+      "sha256": "2563ae219afddf524187de68ad83696612d8112ddf86a4820795464e3a7e1fff"
+    },
+    {
+      "path": "src/life-rhythm.js",
+      "sha256": "b317eb9b767c1d09a926753b68953f95f9d378553b7d5b98e581cf3b74195b27"
+    },
+    {
+      "path": "src/life-story-content.js",
+      "sha256": "2a2ddfa7227a69e78d8c594dd5d3ffe392864cfda11ce44f3e92a70fe8a772c8"
+    },
+    {
+      "path": "src/life-story-rhythm.js",
+      "sha256": "038f1a0e879458b9c398d492d9ec49fa297be9fefff444fd1a425968d5567978"
+    },
+    {
+      "path": "src/life-story-ui.js",
+      "sha256": "0c0bafedb8959b169c00770e70f6b7987fb0856254868272b5573fe427e53a53"
+    },
+    {
+      "path": "src/life-story.js",
+      "sha256": "b4c10c34f971863de94d931c27f53c870ea1e2ea19e53b011cb464adc7710b3d"
+    },
+    {
+      "path": "src/life-world-content.js",
+      "sha256": "25bef415ac8308e7176158593665d32c1604827578e03a197aec0ef8985a2d2f"
+    },
+    {
+      "path": "src/life-world-ui.js",
+      "sha256": "0fb60eddf83a6ddfec2fff60f3d8a67dabfc393321047279c65040fda4960555"
+    },
+    {
+      "path": "src/life-world.js",
+      "sha256": "ff87c7a9c6c8fc5a3b6a3508be5e52180828bad138eb8a3977fdc442613d1d87"
+    },
+    {
+      "path": "src/living-anatomy-art.js",
+      "sha256": "e4d754a32db2d334901d24b5a36f01458a738995b4c233d2c7832e3f9bcb0900"
+    },
+    {
+      "path": "src/living-area-ui.js",
+      "sha256": "076108f20a3fc72638737b6329c00aadae42e3926038c58baba6106426f2cc8b"
+    },
+    {
+      "path": "src/living-area.css",
+      "sha256": "63c847875e46cb7d71f9bce2e12c9e40f11747225c9279a1249b2a0c1f63617f"
+    },
+    {
+      "path": "src/living-area.js",
+      "sha256": "9041dede9311607299381d21cb5711f4bd1b1145e2cb448e79d3713c73899918"
+    },
+    {
+      "path": "src/living-body-network.js",
+      "sha256": "3142dd8aefef6a2b18bedb852244f83bc9f13decd5cb67d05d0b1488006e6dd6"
+    },
+    {
+      "path": "src/living-conflict-content.js",
+      "sha256": "8fd4e3cd3d1e9b14710bc3cfb64fc2b0bca3211e5242a279dbf4982ac8ef1f5b"
+    },
+    {
+      "path": "src/living-conflict-links.js",
+      "sha256": "9004312c77d5c0f5c1f4a172c27b834126d65043d8a3447aecf9ffaac5c556c9"
+    },
+    {
+      "path": "src/living-conflict-ui.js",
+      "sha256": "7e92557f07feb436ea0f2a70aac9eb8d98cf4aefa89133b981be5a1f43e3323f"
+    },
+    {
+      "path": "src/living-conflict.js",
+      "sha256": "f8d93ee98b09848f1867c1cac926ff035470d238e920b18d4d2d5881644c4c95"
+    },
+    {
+      "path": "src/living-earth-life-content.js",
+      "sha256": "dabd92ee3ab219f2c1aac38680953e02f56fb87517285c128a44d6e2f86c66ea"
+    },
+    {
+      "path": "src/living-earth-story-content.js",
+      "sha256": "deae56a907fc932b050e5a51f1876d2b99f4653310286e491a5858d9ca72abaf"
+    },
+    {
+      "path": "src/living-earth-story-ui.js",
+      "sha256": "feabad5f50509e2e217736d630e41b47d235e2a094bd18b7d0b9cb0dec35f21f"
+    },
+    {
+      "path": "src/living-earth-story.js",
+      "sha256": "297c38d5f1d15ad1310fda3733880c18a0c11f8879a36417300fdfc58ece9fdf"
+    },
+    {
+      "path": "src/living-interior-ui.js",
+      "sha256": "c10405907377c233af950509e0a4bd65a4e418036c426d26d1a49f136bae10da"
+    },
+    {
+      "path": "src/living-landscape.js",
+      "sha256": "a49c58e659e9ac108d48bfff36df5a0149edc6cc2f14fb1a86d57570eaa174b9"
+    },
+    {
+      "path": "src/living-organism-conflicts.js",
+      "sha256": "1cc1340cdc89abeff2d7d778ca659dd66f0ccced54f4aa39d630073cafe0f63a"
+    },
+    {
+      "path": "src/living-organism-crises.js",
+      "sha256": "cf3cd9d65452b12874bded3e297aff9ec4fd811e4bb22a568bbdbab047af3bf8"
+    },
+    {
+      "path": "src/living-organism-systems.js",
+      "sha256": "ce19cbe90594925a02cbe3b24baf798b259605eaf02572ad72042a0ad311b55e"
+    },
+    {
+      "path": "src/living-organism-ui.js",
+      "sha256": "a33a2c3749b5559b6d179984cecd3f7d42200302cd9351236b7b341e423e2730"
+    },
+    {
+      "path": "src/living-planet-content.js",
+      "sha256": "f2cbc3f5fdf9da11d39384d2566fcc2b41ca811d9bb6756ca58cd8054f4048c2"
+    },
+    {
+      "path": "src/living-planet-domain-effects.js",
+      "sha256": "7f522d541f383f3a6b81d72c11535da6a2bb99164b6cb26f781067c6d109ada3"
+    },
+    {
+      "path": "src/living-planet-ui.js",
+      "sha256": "a53242fda1a7ec1518e206e757187eab77af870f0e31781386b91ed7fa1277c2"
+    },
+    {
+      "path": "src/living-planet.js",
+      "sha256": "8c29726ae1d3f354a470317b9738c92dd877ad3fff50a8fdf965b706377d3f25"
+    },
+    {
+      "path": "src/living-regional-scenes.js",
+      "sha256": "9d14cd2eab8185503b9a2933447c3ddcda3cee0614471fe9060b938c04d39bf0"
+    },
+    {
+      "path": "src/living-world-guidance-ui.js",
+      "sha256": "ff2091eaceccbfdf8eb543b07ffeede3bccbf02158f7261d757ca409ab99a074"
+    },
+    {
+      "path": "src/living-world-guidance.css",
+      "sha256": "3454f1dee8acfbdc0b21bcf22747543de7530d0349c187d97c4accfe366f00f7"
+    },
+    {
+      "path": "src/living-world-guidance.js",
+      "sha256": "13c2aa99a8728442dc669db20cb5baca3551bf7713974be33b6b729339945b4e"
+    },
+    {
+      "path": "src/local-habitat.js",
+      "sha256": "9f9c6d3c2266ae0adeb48646ec963681a68edf47d4c2bfbb83e14c503cb13d3e"
+    },
+    {
+      "path": "src/local-organism-ui.js",
+      "sha256": "c773ebd2be6e4ad98599e3f0d844a52a4f09abef79146ec50080bde3e651fcb3"
+    },
+    {
+      "path": "src/local-organism.css",
+      "sha256": "c5415f351ff894e1b33cd0b27a5bb03dde6f1c5e25da5ed1f20e2f00424524c6"
+    },
+    {
+      "path": "src/microbial-help-ui.js",
+      "sha256": "9c90b60b3dbbe51962da5160cff02e0e89357f7a929e9b80cb99e05365fb8c79"
+    },
+    {
+      "path": "src/microbial-origin-ui.js",
+      "sha256": "a13a61262062401395a1640bc3f70aaad0539391eea2a9c25b9129b4a83da638"
+    },
+    {
+      "path": "src/microbial-origin.css",
+      "sha256": "ae39c534aef89f390bcc806b06166cf0c7b665df309ee3752d959c45d6b191ae"
+    },
+    {
+      "path": "src/microbial-origin.js",
+      "sha256": "6c6b68848b1182b83c42aa65458ef2ff05f7f45568cc6c118519f72707e8ebf8"
+    },
+    {
+      "path": "src/migration-campaign-ui.js",
+      "sha256": "ea63822e425c91cea59058476b8488cbe325ba2db8aa84e7a6a9eb902772cbfe"
+    },
+    {
+      "path": "src/migration-campaign.js",
+      "sha256": "337b37b18d6a69d95fbded61c43225cc3cbd7a48e89bae170e8fb25ea80f6671"
+    },
+    {
+      "path": "src/migration-proof.js",
+      "sha256": "2b708d29d5452be9b3cd888e3f8a6799a0cec91b40723f3051a1fce60934c222"
+    },
+    {
+      "path": "src/migration-residence.js",
+      "sha256": "be00ed0b37951d3d048caa25dfab15d8c525a92455a652717045df8b34597d3e"
+    },
+    {
+      "path": "src/mind-continuity-content.js",
+      "sha256": "81fc0364795b0f8fc3d35df7fd3354dd7d4ef6e7dbc25e47e754c3d4f8ea6b5f"
+    },
+    {
+      "path": "src/mind-continuity-ui.js",
+      "sha256": "9146cce36bc4b5ef411ff50eab554c7647180e8ce91e3ef42fd5d97f735a1cd0"
+    },
+    {
+      "path": "src/mind-continuity.js",
+      "sha256": "27dcef8a05586563dfd04fb35213113a1eae50cfbed4d003cdd68bf7b17f0e22"
+    },
+    {
+      "path": "src/mobility.js",
+      "sha256": "cb9a24e75c7f9d88ce651d388ba50ea7e4abbef597f0727d0c13bd04cbbd6d53"
+    },
+    {
+      "path": "src/mother-berths.js",
+      "sha256": "e662bf21165dce2354caa4ca5cd6a3e7f5191205a1c74b621a2899a7b7b98bc7"
+    },
+    {
+      "path": "src/mother-strategy.js",
+      "sha256": "2794b632e02158193bb392bd53747fe445b5df8b8026b0eb852db73aa6c5fee7"
+    },
+    {
+      "path": "src/mother-ui.js",
+      "sha256": "288800987e03465b652cce63a44b0be582390b9970aab9f4cfe67d20fae4a733"
+    },
+    {
+      "path": "src/mother.js",
+      "sha256": "18c44a44dbc661e881757a56728dd855cddf4d57f9e6502cf637492acc0855f4"
+    },
+    {
+      "path": "src/named-household-identity.js",
+      "sha256": "66c6bb3a7fce53ac01d182fc6fa2fa55572f6b996e0333481e0ffa0f2c623c34"
+    },
+    {
+      "path": "src/narrative-cohesion.js",
+      "sha256": "9348307d9dd091d22d1fe9bfaa4678c566c46ac97dcb8595eda116dff034fd7d"
+    },
+    {
+      "path": "src/navigation-ui.js",
+      "sha256": "8bb5197ff0aaf1f3d451c2d6281384eb8444ad96184e19e273965f8c2a1fe6f3"
+    },
+    {
+      "path": "src/neural-retention-ui.js",
+      "sha256": "dd22f8de7a76129be26ca8bf5a904d26862115d50cf1b98f5902727004cb2016"
+    },
+    {
+      "path": "src/neural-trace-narrative.js",
+      "sha256": "b7b5d1cb48ff5fb0acb02fa5cc30879753b3645b96babb1792a476f88fe1a832"
+    },
+    {
+      "path": "src/opening-guidance-ui.js",
+      "sha256": "4cc361b6784e889d78897443cd98b81a00067b7e3c62cbb54ad9ca79fb84283e"
+    },
+    {
+      "path": "src/opening-guidance.css",
+      "sha256": "029c107d0f40f2abd04134d991bba7dbf25965ddaa620398b3ab88332696c296"
+    },
+    {
+      "path": "src/opening-guidance.js",
+      "sha256": "01f9c45bb992a65ea1c0d8b307789ddb7aeef12ca6b97e758a6f378f4d082847"
+    },
+    {
+      "path": "src/operational-independence.js",
+      "sha256": "40dd0cb37dfa2d4a6ce87ff212916b081ab10e60d90ab8a52db883771846aa87"
+    },
+    {
+      "path": "src/organism-paths.js",
+      "sha256": "7a813eb89dd431da1fe83dbcaa7ba5fe98b29410eae26424098ee7ced12e330b"
+    },
+    {
+      "path": "src/origins-ui.js",
+      "sha256": "21b0ff3ffa955496b7da1c72e8609496e21cf051a609f12474654b11d85a736b"
+    },
+    {
+      "path": "src/origins.js",
+      "sha256": "1736e5bf268997c0f73e33d6ac6407fd4ce076435a65332c28054eb52755ed6c"
+    },
+    {
+      "path": "src/passenger-portrait-identity.js",
+      "sha256": "6036a3ea036224d1a487ad36fbd6c8a83b65f42566dc599ebab6fce19befaaec"
+    },
+    {
+      "path": "src/physical-scale-ui.js",
+      "sha256": "c580c4e517569fca576a936466a3890d85b61536f9897c10cb2b005072485f5f"
+    },
+    {
+      "path": "src/physical-scale.js",
+      "sha256": "e30c3ca6a030b67902ae5b0f40080166b9baa8506bd9c56b663c25c046da787b"
+    },
+    {
+      "path": "src/planetary-awakening-anatomy.js",
+      "sha256": "796e6592a4ee229b85388f1ce6fdff105df35789af937040ebe79132b6934712"
+    },
+    {
+      "path": "src/planetary-awakening-content.js",
+      "sha256": "c157959b025d0f2dcaa71fca295244d4abfe89cdea189519f982161c67f65aae"
+    },
+    {
+      "path": "src/planetary-awakening-hunt.js",
+      "sha256": "214a306378660d97c42095fe70d0719df1796d213c647d8c3ee1809dc732d57b"
+    },
+    {
+      "path": "src/planetary-awakening-ui.js",
+      "sha256": "2a02410860a8ad7721d64a0a1c381315d4cc64b9b4d135d204a9cefd8af37138"
+    },
+    {
+      "path": "src/planetary-awakening.css",
+      "sha256": "567b6ff48083e11216b10debdd3506a0631cda34d664986a1dcd9b422a0c3422"
+    },
+    {
+      "path": "src/planetary-awakening.js",
+      "sha256": "351f6ed2d681822d6a22d018c6fd30b69499991208b35fc11c694f5aba54e842"
+    },
+    {
+      "path": "src/planetary-biological-routes.js",
+      "sha256": "6ceadc635fe4ea795599b628d7dcc30c7d47b1087697118fe4bb03c9770d2d83"
+    },
+    {
+      "path": "src/planetary-cognition-content.js",
+      "sha256": "adbb63aa9f8ce32a41651bd4813a11988fcd708172eb71fa6e8ce4d244b8ace1"
+    },
+    {
+      "path": "src/planetary-cognition-preview.js",
+      "sha256": "3705a298ab5d403757f53605a1b580925442dc92b452edd5ec6456309edabf61"
+    },
+    {
+      "path": "src/planetary-cognition.js",
+      "sha256": "acdbfc37112bc1313e01a39ce91b30b054e318b818362d495017ae39c911e900"
+    },
+    {
+      "path": "src/planetary-continuity.js",
+      "sha256": "dfa4300274556bce16e2c28647ec9b53906c5a258a403726622e8316f0e2974d"
+    },
+    {
+      "path": "src/planetary-custody-policy.js",
+      "sha256": "db74e71517f06be76091b0f0f23e1b812b0016457e76d8c9e9e1ec6da49722dc"
+    },
+    {
+      "path": "src/planetary-development-content.js",
+      "sha256": "f9924ef4df260c50667ee274ba3e38838791b6f053ae8fbe020a41381afa5738"
+    },
+    {
+      "path": "src/planetary-development-ui.js",
+      "sha256": "87188fa4590db0ee95be066e927a8e29cce15c3cdfa552d3ca17eee7115e5626"
+    },
+    {
+      "path": "src/planetary-development.js",
+      "sha256": "ddd4e2ec80e2d13529c0d50f3642d5522e2e1554184f44c0a5396099338ce922"
+    },
+    {
+      "path": "src/planetary-ending-history.js",
+      "sha256": "b9d0d9e8a93e26f7ebbd728a384bf1824921960f7b71d287a618cf48dd5bfd3b"
+    },
+    {
+      "path": "src/planetary-engagement.js",
+      "sha256": "d3a80851401f05d56b0610af3408e5e6520c89184debe4fc81f56390ac93b81b"
+    },
+    {
+      "path": "src/planetary-frontier-ui.js",
+      "sha256": "3283a0fa81bbeaaa12373edd7e0fc82ad481171f53bcac25e99e7d870b116b25"
+    },
+    {
+      "path": "src/planetary-frontier.js",
+      "sha256": "99fcec09c96a6a479363d735283624b47808434c5564ff7a732a2956783d2352"
+    },
+    {
+      "path": "src/planetary-geography-ui.js",
+      "sha256": "65b59abe8d22be2006abb8b33f7164bd704cdd6d772d123feba11e9bd8064763"
+    },
+    {
+      "path": "src/planetary-geography.js",
+      "sha256": "05703ca40154dc391f679beb3f6d6b76e18b3656e3dca531c72f0c5a31aaeef8"
+    },
+    {
+      "path": "src/planetary-harvest-command.js",
+      "sha256": "096789b334771512d818705687cdf4947d8c64adeeb82f32f5f0fe9917970cfc"
+    },
+    {
+      "path": "src/planetary-invasion-ui.js",
+      "sha256": "3b6ee2bb4e4e178dfba60d2eef3f2db078a0c6720e33987a5ff8abd8e035d459"
+    },
+    {
+      "path": "src/planetary-invasion.css",
+      "sha256": "7323167dfa797482ea37f24a1de2f89d47d4a0ed4cd6fe6cee1dde79258d152c"
+    },
+    {
+      "path": "src/planetary-invasion.js",
+      "sha256": "e5c404ff232e2c1c4a4a11beb518393c250d86edfb66310c740d79a5a1fd9f1b"
+    },
+    {
+      "path": "src/planetary-knowledge-content.js",
+      "sha256": "e7a36331b29971ba17ce2c3a2fd5d5ddf4d4616b215b3dead5d145d3c4ae87b1"
+    },
+    {
+      "path": "src/planetary-knowledge-ui.js",
+      "sha256": "5f6edfd086fef40b94aef3fe18acceff7ba5c5181c2cf98f7e6bed8a11c889df"
+    },
+    {
+      "path": "src/planetary-knowledge.js",
+      "sha256": "dd3ef9c8c7a5ad8e042f2bf47a6f3d30a1bbe1eedc50af31e48fe641db4b67ab"
+    },
+    {
+      "path": "src/planetary-landscape-art.js",
+      "sha256": "377e6607083665115e46aa882afd37afa938e13393c3a6d7a1374c9aad3cef30"
+    },
+    {
+      "path": "src/planetary-local-fuel-maintenance.js",
+      "sha256": "b24197bd64b3834261291b410bcad0ccdf6b4fbb45c249e68089a3c86769fb03"
+    },
+    {
+      "path": "src/planetary-lunar-content.js",
+      "sha256": "5d33210843862b59b4d61597b7aacae975a256e8d9856eb3a80fe49bf2f3c927"
+    },
+    {
+      "path": "src/planetary-lunar-ui.js",
+      "sha256": "47db3775d754c2d3ac55820b7752630d157fdb21ba3f78a21e365e1d78b80b49"
+    },
+    {
+      "path": "src/planetary-lunar.js",
+      "sha256": "173d727ca4aa152e55f314bf0bbea36ce3f94e497321f19171644ba2559da3a8"
+    },
+    {
+      "path": "src/planetary-metabolism-content.js",
+      "sha256": "2ed4793f4494d31edec19c5502d0a3aad097f1779c0c18ea0086e9524101fb27"
+    },
+    {
+      "path": "src/planetary-metabolism.js",
+      "sha256": "379c0606fe8853898a02cbc8329313e3332bab988f8fabb803dd0526dfb83307"
+    },
+    {
+      "path": "src/planetary-milestone-news.js",
+      "sha256": "e5bf84ecf9f7257a0ed20b4cee59eaddfa79ccac8d28ae02049a3f9911553191"
+    },
+    {
+      "path": "src/planetary-neural-harvest.js",
+      "sha256": "2d27f1dddcdaae1dcd2a281336c8a803077be3c98c6dd266aced2c7fce5b7435"
+    },
+    {
+      "path": "src/planetary-neural-support.js",
+      "sha256": "36774cc97a71a8a1500275aca88cc16d6729c415572b45ba37176f81321ec7ee"
+    },
+    {
+      "path": "src/planetary-news.js",
+      "sha256": "60b64c618d0d9c7a6f3c108cb828ec21d8997614f48023604f2bf3fbc497831d"
+    },
+    {
+      "path": "src/planetary-nuclear-content.js",
+      "sha256": "1176a521cd3a9a3e071acc0bdf163068cbd13d98986aa9fe4fd3743b7aada1a4"
+    },
+    {
+      "path": "src/planetary-nuclear.js",
+      "sha256": "22b656fc9d70a57fb91309661e9fc34aaad891ae849ed5c8e32653f88127b39a"
+    },
+    {
+      "path": "src/planetary-operation-status.js",
+      "sha256": "986fdf3e92fec5d8444b28a6854a91e7c814817f15d47def06ee9f214c4ab1ef"
+    },
+    {
+      "path": "src/planetary-opportunities.js",
+      "sha256": "de23d92b3dd0bad8058dc33d64e0f1c07a0735bac72b935f6fd4236c53ce1308"
+    },
+    {
+      "path": "src/planetary-outcome-plans-ui.js",
+      "sha256": "e0a817747e15fa73c16afa855290fe1d7dcfcdb202a199af6ffb2fa18da7fb0a"
+    },
+    {
+      "path": "src/planetary-outcome-plans.js",
+      "sha256": "f5b36f5e1047958bd3f4aaa723c00e17bec3e1cef90133263d649ea067064d3a"
+    },
+    {
+      "path": "src/planetary-physical-material.js",
+      "sha256": "c82dacb22c6be4714776cdcd8ccc4ca46a3852837c21af2e4cbc1c8bf412d3e2"
+    },
+    {
+      "path": "src/planetary-physiology-ui.js",
+      "sha256": "7bd647ccd19c00b84881547ffe718a189396a3b3fe20aa31cbbe5e541924f8ce"
+    },
+    {
+      "path": "src/planetary-physiology.js",
+      "sha256": "c41f53f96b884250cdac4a1bbb721889a560ef2678e619d1105eb2d7ceac499b"
+    },
+    {
+      "path": "src/planetary-progression.js",
+      "sha256": "0dee659682973c8c881c021bd819c4c7089316f9055f670ca99ffc57fa5fd132"
+    },
+    {
+      "path": "src/planetary-response-network-content.js",
+      "sha256": "8a5c0132b59f0cc1fd9b140698d5498a0cba983f73359f6c4e42dfac0053e56c"
+    },
+    {
+      "path": "src/planetary-response-network.js",
+      "sha256": "0ce128ff85ecb421226775fe95d9e6981bde3ae80fd1599d961e5a6f7c2d7d2b"
+    },
+    {
+      "path": "src/planetary-scale-content.js",
+      "sha256": "1def4ef6c50094e93c5bc6de2ef3696409833c053e074b7e4a01c2f8fba22b07"
+    },
+    {
+      "path": "src/planetary-scale-ecology.js",
+      "sha256": "82b85bb49dea40a9290db7da88b87d9eee0dce800165f6e723cbee052d74ba4f"
+    },
+    {
+      "path": "src/planetary-scale.js",
+      "sha256": "e4c403fbbef1f1fc3010bcb2a360acdc2ade6f75fdc8ea9a16b3dbd8a3b566a4"
+    },
+    {
+      "path": "src/planetary-services-ui.js",
+      "sha256": "ec23821ba6bf0db236eb709cae9c43cffedc63b1dfbe78006e2e7698ff1f0aba"
+    },
+    {
+      "path": "src/planetary-shared-construction.js",
+      "sha256": "24076f5aa85bcbfc4dc44acf2ea40a04d8d7d9ae7b706f41e8f3a0ef408eb53a"
+    },
+    {
+      "path": "src/planetary-source-arithmetic.js",
+      "sha256": "9324eb295502281943685da798cafd6044d2613249a7f9d86136f6b88aec4953"
+    },
+    {
+      "path": "src/planetary-substrate-content.js",
+      "sha256": "2df77e88fbd9af540485bb25d92a2c68c2bdb506333db26940d161c45d9aa103"
+    },
+    {
+      "path": "src/planetary-substrate-ui.js",
+      "sha256": "f037aff9edaa199793b23ac3c2cf15335766d41ebced653cf05afd321edbb643"
+    },
+    {
+      "path": "src/planetary-substrate.js",
+      "sha256": "22420128cc9e866565722b8b3ad2b12a88ae7156b3271d3c9ec894c068bd95f9"
+    },
+    {
+      "path": "src/planetary-theater-content.js",
+      "sha256": "78f2ad9c39314edc21c292fcd4ab9ab86d1f691ef792bb30b5e33455c626f456"
+    },
+    {
+      "path": "src/planetary-theaters.js",
+      "sha256": "bd586113253e531b0980a6ce6de4aab516141be0537a094b7a86655d7d1744e7"
+    },
+    {
+      "path": "src/planetary-war-content.js",
+      "sha256": "844a2f7ddc5d8c2e4a7c858c1a3b00b6417d49dae7bef3b6110718ed096d9d5e"
+    },
+    {
+      "path": "src/planetary-war-operations-ui.js",
+      "sha256": "47bc058df3e3d3a69b7480cbfc6f7b7d42e85791f2a9258d73c44f8ca5f246c5"
+    },
+    {
+      "path": "src/planetary-war-operations.js",
+      "sha256": "dbf0234a8ee44533cf8bd6623ed3c87ef3f5f6987485218ab46722c25c99be37"
+    },
+    {
+      "path": "src/planetary-war.js",
+      "sha256": "c029b079655eb4f8f0410e4d8d185c75306f613f26a69c418c7cb23ddee97194"
+    },
+    {
+      "path": "src/planetary-world-ui.js",
+      "sha256": "6313053a6fcb1ab8fa06384e52c00ab9895fed2686395c7e094637ee4049a0aa"
+    },
+    {
+      "path": "src/planetary-world.css",
+      "sha256": "7ae5fdc868e7bf22166f4e27702f264c3ed204054b8894019f9a507930b7f555"
+    },
+    {
+      "path": "src/planning-expansion.js",
+      "sha256": "e45f775254aca1ad3c8fdc36a2605cc4b55e0c8bb14d5c6c86116d8ff887e6d0"
+    },
+    {
+      "path": "src/planning-navigation.js",
+      "sha256": "0c11ba6ec53b4f421ab804e4ace664e312df5fa0d297ebfc7f3e67bff2a6f89f"
+    },
+    {
+      "path": "src/planning-ui.js",
+      "sha256": "6b557ac6556217dcc48ca427e6511a37ef7c350a7011a9eeadff13446ecd61f6"
+    },
+    {
+      "path": "src/planning.js",
+      "sha256": "7d14b6c6a6470907611d1fa0140ca695cc5875170ec2db3d7180943878c04dd8"
+    },
+    {
+      "path": "src/predatory-campaign-content.js",
+      "sha256": "18e3c508c6ecf0796539aecf877c83e037b026223cc13602d2c2e157fc70e634"
+    },
+    {
+      "path": "src/predatory-campaign-ui.js",
+      "sha256": "f868d944a8f32698caaab33c2a7b82e67133c8fd56a28e0e28acb6bb0d888408"
+    },
+    {
+      "path": "src/predatory-campaign.js",
+      "sha256": "f4687e84ca0a77730f39fcb9ffc6cca80f7153cfa21ce725144644f0f87057b4"
+    },
+    {
+      "path": "src/predatory-finale-ui.js",
+      "sha256": "b44c05c080743869c8f506e58cc52812fcbce7e063980657ddae9667fdff08d6"
+    },
+    {
+      "path": "src/predatory-finale.js",
+      "sha256": "fb93340e94aaf909a15c12139853e30d05b3132d858ea22c66912bca7fc5454e"
+    },
+    {
+      "path": "src/predatory-growth-ui.js",
+      "sha256": "6c02188e2986c674de10d3667e82c517257e0c57e1a083591cb286b10c1537f7"
+    },
+    {
+      "path": "src/predatory-growth.js",
+      "sha256": "3b2bcb07f128acc62ad3fbaaff2dc1a3204f9b43238fa86037a4ad1851b49b34"
+    },
+    {
+      "path": "src/predatory-lineage-history.js",
+      "sha256": "bdd350593c6af02475281d659d5b4e7cc9ed19847c40e0d2c5b228eb5443cd64"
+    },
+    {
+      "path": "src/predatory-lineage-ui.js",
+      "sha256": "4e3772ccb1216929e06486078e1f58a314fe990a19c49e61f3e43199306b7713"
+    },
+    {
+      "path": "src/predatory-lineage.js",
+      "sha256": "eaac03d278ea583fd8cc655535b58a21e5999e0c7ae2771d479d1b9e3224eaaa"
+    },
+    {
+      "path": "src/preferences-ui.js",
+      "sha256": "27db0fec2b4700afbdbe90b9149c0223d0dd0e66f2d045b0902d90acb1036686"
+    },
+    {
+      "path": "src/preferences.css",
+      "sha256": "4478ceaae43db66b6a11cae4c20a46010205e86b35fa590ef0e623837a3fd7a5"
+    },
+    {
+      "path": "src/preferences.js",
+      "sha256": "bbee1314f950898215abc1fdad937e8f6c81e6386867dccd0b3954c0cd767bf0"
+    },
+    {
+      "path": "src/production-ui.js",
+      "sha256": "d2da93929f40f26b710084d42bf1a9c481f9e84237f67eb11f1e7a9a401ad211"
+    },
+    {
+      "path": "src/production.js",
+      "sha256": "23e80365bbda86e2fff77abd36131c8377389fe35469905b87c476bb59ff6d1f"
+    },
+    {
+      "path": "src/progressive-ui.js",
+      "sha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+    },
+    {
+      "path": "src/project-wait.js",
+      "sha256": "a49aa6990da164a24e9022d191b33b7836d0a6cd7addaab6ba2e6be615a59d94"
+    },
+    {
+      "path": "src/realtime-clock.js",
+      "sha256": "6cbbd23d9716dd859fee3eb1e5451559b731da0c394f027b421e5a30604bcf86"
+    },
+    {
+      "path": "src/realtime-receipt.js",
+      "sha256": "b2be9e3201f040507f2e258f68d987c055c988efef1a8413ff4ed26e06d526c9"
+    },
+    {
+      "path": "src/received-horizons.js",
+      "sha256": "5532e872ca01a64215f050ac5854ec0d1a08f22776fb65839b86c19d04ff7377"
+    },
+    {
+      "path": "src/received-territory.js",
+      "sha256": "a13c8ad31db94a2942d7ec0b976ed81f9f4c8d53beaa5773e2256e84a92d581c"
+    },
+    {
+      "path": "src/region-scale.js",
+      "sha256": "2b352880fd6c4eac617adfeb822b28190b872b7590f9758abced07b27da27aa0"
+    },
+    {
+      "path": "src/regional-development-ui.js",
+      "sha256": "30cbede966d543efeb9a83ed99c7f738da6c09a4c494e6a6e7e6e913fa9751e0"
+    },
+    {
+      "path": "src/regional-development.js",
+      "sha256": "e03d1aaa261acb25efa8f9841e57ff39720d9a4e23738ae5449fed84840b397c"
+    },
+    {
+      "path": "src/regional-mobility-ui.js",
+      "sha256": "0ce1c0a77c8e10f7d2cebd1af28d6708226111fbff98c3f856b7eb85b2c262de"
+    },
+    {
+      "path": "src/regional-mobility.js",
+      "sha256": "52ba3888fc2d56fe3b47102fbc0fefac99ad8ae94d30a7b3ad01b7a73bff8368"
+    },
+    {
+      "path": "src/regional-transport-ui.js",
+      "sha256": "e3918df397d0ae0fdb02e6d7b090c9fd97dd0f6aa25d8893ae7ad35b056fd916"
+    },
+    {
+      "path": "src/regional-transport.js",
+      "sha256": "398dcb2a6546f4b0522440544681b0e0b6dcd01625f16c93a7ccfa9117584015"
+    },
+    {
+      "path": "src/render-cadence.js",
+      "sha256": "8f706b0b278ea49a8b42752d6028d706d99cb449cede0770edac6a48da91dd9e"
+    },
+    {
+      "path": "src/report-display-sharing.js",
+      "sha256": "c38a54140bb42c402d2bde0f56fface4e32c14cce9611f77c6e5e18ee919ed29"
+    },
+    {
+      "path": "src/revelation.js",
+      "sha256": "74b4d700553a7ad6eb2c0542f703a6ef80dae842358e327269438ddceb0b9161"
+    },
+    {
+      "path": "src/settlement-identity.js",
+      "sha256": "c16a1e3a450948e773168cf797dc612d5c34418b52625885ba6e47635df5849c"
+    },
+    {
+      "path": "src/settlement.js",
+      "sha256": "c40dae1856c0cdeeac961826c04c30e30d5c39d2ad988802489e093dbb578a85"
+    },
+    {
+      "path": "src/sibling-diplomacy.js",
+      "sha256": "927f832fce1440b348359d03b168a7b55305c71d5e27c0a8d482db7b6889be81"
+    },
+    {
+      "path": "src/sibling-plans.js",
+      "sha256": "4b31ece7891bc48a198847bea715805b58853885a463a9a63bd59f9650ea3bd9"
+    },
+    {
+      "path": "src/sibling-rival.js",
+      "sha256": "4c9803f128fa9344fe0c5382762c1edb671e7c0692a7532216f71967f80ac5b8"
+    },
+    {
+      "path": "src/sibling-ui.js",
+      "sha256": "28303cf8ffb2745d7795c8e04b168a3cedc2488369ae15e2cb278b8ead5d792b"
+    },
+    {
+      "path": "src/sibling.js",
+      "sha256": "4d227ce2596c60d8b8ac8f05196e6e19847835509d3ef114a666d2adc5deed12"
+    },
+    {
+      "path": "src/simulation-worker.js",
+      "sha256": "cb5c92f79419f509f49f2bd9ee9315c20b08eaef5d6dbe524c1b50857c47ff87"
+    },
+    {
+      "path": "src/story-consequences.js",
+      "sha256": "83a8b996eb1cd51da54fc694260e2e72d9775d5e4cf0f8825824843abb1b7b26"
+    },
+    {
+      "path": "src/story-content.js",
+      "sha256": "559d1dc277f42c52893f3ae5378a3b94b73470dfd282d7a9b52ea2dba1d034db"
+    },
+    {
+      "path": "src/story-ui.js",
+      "sha256": "637477971e420e83d393b247d4f1b23a72a692c0740bfd3877866c148c30dee3"
+    },
+    {
+      "path": "src/story.js",
+      "sha256": "7a241ba62fb926273d0e949e29b5bb32cc9b0501363b1843a51912fd3438510c"
+    },
+    {
+      "path": "src/strategic-operations-ui.js",
+      "sha256": "5c949db05e326896addc801e2b343e178e6688786901b0b7549a759715815266"
+    },
+    {
+      "path": "src/strategic-operations.js",
+      "sha256": "31fdc7ba944cb2058d0a217f35d3ba6748bd6edec3031600279ed681eacdd718"
+    },
+    {
+      "path": "src/styles.css",
+      "sha256": "154d9834ac9a8d3c04d6023e37887bf726a1c0ec693efc4af58ccd14c9d072fd"
+    },
+    {
+      "path": "src/sustainable-human-front.js",
+      "sha256": "2c85b8778bd61294ab5eee059cf136a92e1da2bd2c4ac5e8b9708eae4c1344f5"
+    },
+    {
+      "path": "src/swarm-physical-view.js",
+      "sha256": "9a5116c2617599e477f78160c19d4763d6e2fb0af413f0cf119296420391dd30"
+    },
+    {
+      "path": "src/swarm-raid-fleets.js",
+      "sha256": "8ff916b32e1bd78f4a40ba592a8e9c2982ab64fb680c331e68bb1e8dc9294d60"
+    },
+    {
+      "path": "src/swarm-raids-content.js",
+      "sha256": "2a36c2d652ac1a7cb531b5465bfb606ef7e44fca8bc92356be019472262c5959"
+    },
+    {
+      "path": "src/swarm-raids-ui.js",
+      "sha256": "c841d59dbb6d4e2849b692f56f6e94f2f553c200601e31a3bcb59075df261a8a"
+    },
+    {
+      "path": "src/swarm-raids.js",
+      "sha256": "edc0c443bd8b6e5744ce3d416dd576a6a5f98e1d75f184463424b9cac18744a2"
+    },
+    {
+      "path": "src/ui-performance.js",
+      "sha256": "b34b432ce154c775a755e8a985b73135b8ea33147f06a3eec0be849f9196e409"
+    },
+    {
+      "path": "src/ui-response-capture.js",
+      "sha256": "7f44b2a7c9bdd6f818fa96740c73443739c36aa8270c93af7fa67788b87ac6b7"
+    },
+    {
+      "path": "src/unified-architecture.js",
+      "sha256": "8f3a7d62542237ee42a52ab2de6576106770c07eeb29927d18f45fbf80e0cff5"
+    },
+    {
+      "path": "src/view-worker.js",
+      "sha256": "04b0af9d4458c5b2ed02a5bb0213187d0b688d61e9714c748e73bb3f68da6381"
+    },
+    {
+      "path": "src/visitor-custody.js",
+      "sha256": "f87ce2698aac3801445ba2e4aba70b1fb93317192d1cc8cdd8aebd193f32b4e6"
+    },
+    {
+      "path": "src/visuals.js",
+      "sha256": "a62707de621de968113d3dc88d37a4356c93deba916f0fcfd90db48138e5af17"
+    },
+    {
+      "path": "src/world-content.js",
+      "sha256": "a451ba1c634fbd92fb4d923f4de1e6662c628d4d362cd190473df3ecfdc41273"
+    }
+  ],
+  "changedPaths": [
+    "src/planetary-war.js"
+  ],
+  "sourceReview": {
+    "schemaVersion": 1,
+    "reviewer": "/root/review_hidden_body_integration",
+    "reviewedAt": "2026-10-27T01:36:36Z",
+    "verdict": "approved-exact-native-retask-departure-repair",
+    "beforeRevision": "3fc5738d948a3cbcaec0eab3175bb43f38cbe998",
+    "afterRevision": "67416845603b4bdfead5ab472f37170aef9c9e01",
+    "checkedHead": "67416845603b4bdfead5ab472f37170aef9c9e01",
+    "beforeFingerprint": "50303408c76fa499612f5a056a4a28a15e59d721f074279f42477d62c90e1ada",
+    "afterFingerprint": "d70620b9d771621d6b6c86bc8ccd28023d5f752e1bed742fa1ade76acd843642",
+    "files": [
+      {
+        "path": "src/planetary-war.js",
+        "beforeSha256": "e48844cb96ff1169e06d1ab1168bc5f529a41da708ca75529088553e49f73bef",
+        "afterSha256": "c029b079655eb4f8f0410e4d8d185c75306f613f26a69c418c7cb23ddee97194",
+        "currentMatchesAfter": true,
+        "assessment": "After successful ordinary quote/payment, clear the previous journey departure observation before assigning the new order start. Existing moving-order witness checks may assign a new timestamp; no other order receives departure knowledge."
+      }
+    ],
+    "assessment": {
+      "nativeSemanticsChanged": true,
+      "presentationOnly": false,
+      "strictRestoreValidatorUnchanged": true,
+      "noStateMutationAtVersionBoundary": true,
+      "noPopulationMaterialTerritoryOrCostGrant": true,
+      "allExistingRouteWitnessAndPaymentPredicatesUnchanged": true,
+      "scope": "Only this exact one-file revision/hash pair. Native current-order chronology correction; not a generic native change allowance or save sanitization.",
+      "transitionContract": "Record an explicit distinct native-repair source transition at accepted checkpoint 067 without changing state, elapsed time or its prior journal. Then replay the exact attempted public paid defense order and all 600 ordinary quarter-steps. The ordinary human retask clears the old observation when it occurs. Do not edit the malformed diagnostic, forgive it during restore, refund the attempted costs, or treat this as a display bridge.",
+      "permittedEffect": "For the independently replayed 067 to 21886.5 segment, the complete final state differs from the preserved failed diagnostic only by removal of formation-36.playerObservedDepartureAt (old value 21016); new order startedAt remains 21856. All authoritative events, population, material, payments and elapsed time are identical.",
+      "knowledgeMeaning": "A dated departure witness belongs to that paid journey, not later interdiction or defense. Actual later witnessed movement still assigns its new timestamp; unwitnessed movement does not. Current news projection may cease displaying the old departure because its existing reportability predicate consults the current formation stamp. Archived event bytes are preserved; identical displayed news is not claimed.",
+      "limits": [
+        "This is an explicitly repaired current-save continuation, not a pristine campaign entirely played on the final version.",
+        "The failed 068 remains diagnostic evidence, not an accepted checkpoint. No full-prefix replay is claimed or required by this bounded approval.",
+        "No new browser acceptance, ending, strict performance remeasurement or final release gate is established."
+      ]
+    },
+    "focusedEvidence": [
+      {
+        "command": "timeout 45s node --test tests/planetary-human-retask-v054.test.js",
+        "result": "1 passed, 0 failed",
+        "independentlyRunAt": "2026-10-27T01:36:36Z",
+        "cases": "Actual input hash; stale diagnostic still rejected; paid 24M defense; 600 quarter-steps; arrival/retask exact restore; complete-state single-field comparison; genuinely affordable distant unobserved departure remains unobserved and restores exactly."
+      },
+      {
+        "command": "timeout 30s node --test --test-name-pattern='route cut intercepts only a locally witnessed departure' tests/planetary-war-operations-v047.test.js",
+        "result": "1 passed, 0 failed",
+        "independentlyRunAt": "2026-10-27T01:32:44Z",
+        "cases": "Existing explicitly authored focused fixture: actual paid witnessed evacuation is targetable and delayed by paid local interception; absent observed departure is not targetable. Not another earned campaign."
+      }
+    ],
+    "actualCheckpointEvidence": {
+      "inputPath": "artifacts/v054-continuous/067-southern-cone-crossing/checkpoint.json",
+      "inputFileSha256": "bce4b142b26c85c7ec533889f752b942fb61e65055903a9dacc60b433034295d",
+      "inputStateSha256": "c760adfc7c4070346890696849cfe4d4bf9682d4ad676158e1d1347ee9782a4f",
+      "inputElapsed": 21736.5,
+      "inputJournalRows": 7221,
+      "inputJournalVerified": true,
+      "inputSourceFingerprint": "50303408c76fa499612f5a056a4a28a15e59d721f074279f42477d62c90e1ada",
+      "inputExactRestore": true,
+      "failedDiagnosticPath": "artifacts/v054-continuous/068-paid-route-defense/diagnostic-state.json",
+      "failedDiagnosticFileSha256": "26e8fe4a6c69a1ecdf2db3080be650c9db2ce47a862e33a58836028fb1f6b887",
+      "failedDiagnosticStateSha256": "26e8fe4a6c69a1ecdf2db3080be650c9db2ce47a862e33a58836028fb1f6b887",
+      "attemptedOrdersPath": "artifacts/v054-continuous/068-paid-route-defense/attempted-orders.json",
+      "attemptedOrdersFileSha256": "792c9358c3ca880dee226b3f4252ed8201a7d36d24bb4d3bf28e96d5e3d3a8e4",
+      "commands": [
+        {
+          "at": 21736.5,
+          "action": "planetary-metabolism-grow",
+          "payload": {
+            "theaterId": "ocn_southern",
+            "role": "defense",
+            "amountKg": 24000000
+          },
+          "why": "Pay actual local reserve for dedicated boundary tissue rather than stripping existing feeding or cognition; only surviving mature defense can oppose the witnessed supplied blockade."
+        }
+      ],
+      "nativeQuarterSteps": 600,
+      "afterElapsed": 21886.5,
+      "differencesFromFailedDiagnostic": [
+        {
+          "path": "planetaryWar.formations[id=planetary-formation-36].playerObservedDepartureAt",
+          "before": 21016,
+          "after": "absent"
+        }
+      ],
+      "afterStateSha256": "99db250f4e7e21a914db227ebc2027a1ea12bd3a2b536223a7b98cefaeaea95a",
+      "completeStateComparison": true,
+      "archivedEventsUnchanged": true,
+      "exactRestore": true,
+      "ending": null,
+      "assistance": [],
+      "scope": "Independent diagnostic replay from a copy of the actual accepted checkpoint through the public engine. No campaign adoption or prior record changes by this reviewer."
+    },
+    "runtimeEditedByReviewer": false
+  },
+  "reviewEvidence": "Exact independently reviewed native human-retask observation-lifetime correction; not a presentation equivalence claim."
+}

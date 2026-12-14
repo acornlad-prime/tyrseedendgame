@@ -1,0 +1,15 @@
+{
+  "kind": "actual continuous fresh-life prefix before composite report delivery",
+  "elapsed": 2333.5,
+  "sourceCommit": "1bd049ae8ab6d7f53f4b48030a11993419f1ba58",
+  "originalProof": {
+    "headHash": "bf1f61f7191b1ed0368091364b98ff44e01c46ee03ec2954cd3a87aadaf20678",
+    "stateSha256": "df3107892daaa060ed1c080c2931a5e1f288a46e1dd7c23c2efd35534e9a4bf5",
+    "elapsed": 2333.5,
+    "records": 2414,
+    "sourceFingerprint": "464c271d6e67b1d63c3af7432b6aaaad866e8410e001fe2f7ac7e104a2248058"
+  },
+  "stateSha256": "df3107892daaa060ed1c080c2931a5e1f288a46e1dd7c23c2efd35534e9a4bf5",
+  "assistance": [],
+  "boundary": "Regression starts at earned actual continuous prefix; not itself the entire fresh-to-ending acceptance."
+}

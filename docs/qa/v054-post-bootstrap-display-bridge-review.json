@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "/root/review_hidden_body_integration",
+  "reviewedAt": "2026-10-27T00:20:12.795Z",
+  "verdict": "approved-exact-presentation-only-bridge",
+  "beforeRevision": "75b010cc5027aa4ec3d54d8d622e30b3d0f1cfbb",
+  "afterRevision": "1396632018bc755c29d14e3f57c273bc12e2e9ba",
+  "checkedHead": "1396632018bc755c29d14e3f57c273bc12e2e9ba",
+  "files": [
+    {
+      "path": "src/planetary-knowledge-ui.js",
+      "beforeSha256": "dcdbe8fbe5a6a6bf0283df6661628da69eec4c67da8cd04dc19bf97dac49dd8f",
+      "afterSha256": "509829881a4ad4420764a48d999c1db66f621cdd7af131468773864e3d60ca93",
+      "currentMatchesAfter": true,
+      "assessment": "Guidance presents existing paid local-reserve infiltration brood and its maturation before optional whole-body reshaping. New button only prepares the existing grow form with actual mature infiltration deficit; it neither commits an order nor grants tissue."
+    }
+  ],
+  "assessment": {
+    "fullRuntimeDiffReviewed": true,
+    "nativeCommandTickRestoreSemanticsUnchanged": true,
+    "normalNativeGetViewAndQuoteOwnershipPreserved": true,
+    "noAuthoritativeStateMutationIntroduced": true,
+    "onlyReviewedUIFileChanged": true,
+    "scope": "Only this exact file hash pair and 75b010c→1396632 revision pair; not a generic renderer allowance.",
+    "unchanged": "All other src bytes, including native knowledge/bootstrap owner, content, engine, getView, workers, scheduling and performance instrumentation, are identical across this delta.",
+    "limitations": [
+      "Does not admit the earlier native bootstrap without its own exact prefix replay.",
+      "Does not prove earned sample return, research, marine expression, crossing, campaign completion, browser acceptance or a new performance measurement.",
+      "Transition must preserve the actual predecessor, full source manifests and unchanged campaign state/time."
+    ]
+  },
+  "nativeOwnerProof": {
+    "path": "src/planetary-knowledge.js",
+    "beforeEqualsAfter": true,
+    "sha256": "dd3ef9c8c7a5ad8e042f2bf47a6f3d30a1bbe1eedc50af31e48fe641db4b67ab"
+  },
+  "focusedEvidence": [
+    {
+      "command": "node --test --test-name-pattern='actual founder exposes' tests/planetary-knowledge-bootstrap-v054.test.js",
+      "result": "1 passed, 0 failed",
+      "independentlyRunAt": "2026-10-27T00:19:50Z",
+      "covers": "Actual founder guidance and unchanged native attention rejection; input state remains unchanged. Not a browser execution."
+    }
+  ],
+  "runtimeEditedByReviewer": false
+}

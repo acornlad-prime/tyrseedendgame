@@ -1,0 +1,596 @@
+{
+  "startedAt": "2026-10-22T22:22:36.998Z",
+  "status": "passed",
+  "checks": [
+    {
+      "label": "fresh-custom-rest-sensing",
+      "width": 1440,
+      "nativeSeconds": 128.75,
+      "paidCostKg": 1.7990444746957507e-11,
+      "midwayProgress": 0.6000000000000002,
+      "assistance": []
+    },
+    {
+      "label": "earned-remodel",
+      "width": 1440,
+      "sha256": "ca4f6ea9525056bb18cc418d6ca67da248e3cecadceb9bc80b979c78bd5f55b0",
+      "assistance": []
+    },
+    {
+      "label": "early-emerged",
+      "width": 1440,
+      "sha256": "830ad022e397b17503659f8e2c221555947e0d4eb7765417ce4cf5f58ea3129f",
+      "effects": {
+        "siteId": "hollow",
+        "intakeMultiplier": 1.049,
+        "maintenanceMultiplier": 1.02065,
+        "adaptedMassKg": 0,
+        "exposureMultiplier": 0.951875,
+        "defenseMultiplier": 1.048125,
+        "sensoryMultiplier": 1.04725,
+        "templateMassKg": 1.8580697504601997,
+        "tissueShares": {
+          "digestion": 0.35,
+          "transport": 0.25,
+          "protection": 0.25,
+          "sensing": 0.15
+        },
+        "maturity": 0.35,
+        "roleMaturity": {
+          "digestion": 0.35,
+          "transport": 0.35,
+          "protection": 0.35,
+          "sensing": 0.35
+        },
+        "retainedShare": 0,
+        "adaptation": null
+      },
+      "feedingTradeoff": {
+        "shelteredIntakeKgPerSecond": 0.11227623747706397,
+        "intensiveIntakeKgPerSecond": 0.19648341558486196,
+        "shelteredExposurePerSecond": 0.0151,
+        "intensiveExposurePerSecond": 0.0302,
+        "patch": "surface"
+      },
+      "assistance": []
+    },
+    {
+      "label": "early-first-feeder",
+      "width": 1440,
+      "sha256": "592753b5b6b40b11bd67ee8caeee6f3bc56f684e01dcd2319b474f4203183e6c",
+      "effects": {
+        "siteId": "hollow",
+        "intakeMultiplier": 1.049,
+        "maintenanceMultiplier": 1.02065,
+        "adaptedMassKg": 0,
+        "exposureMultiplier": 0.951875,
+        "defenseMultiplier": 1.048125,
+        "sensoryMultiplier": 1.04725,
+        "templateMassKg": 19.8580697504602,
+        "tissueShares": {
+          "digestion": 0.35,
+          "transport": 0.25,
+          "protection": 0.25,
+          "sensing": 0.15
+        },
+        "maturity": 0.35,
+        "roleMaturity": {
+          "digestion": 0.35,
+          "transport": 0.35,
+          "protection": 0.35,
+          "sensing": 0.35
+        },
+        "retainedShare": 0,
+        "adaptation": null
+      },
+      "assistance": []
+    },
+    {
+      "label": "first-human-public-observe",
+      "width": 1440,
+      "sha256": "9bf999840bf4b652f4d320f763e92003cfb66eb5ff63d3343bd507d1ac311b5d",
+      "response": "observe",
+      "assistance": []
+    },
+    {
+      "label": "fresh-custom-rest-sensing",
+      "width": 390,
+      "nativeSeconds": 127.75,
+      "paidCostKg": 1.788219084967907e-11,
+      "midwayProgress": 0.6000000000000002,
+      "assistance": []
+    },
+    {
+      "label": "earned-remodel",
+      "width": 390,
+      "sha256": "ca4f6ea9525056bb18cc418d6ca67da248e3cecadceb9bc80b979c78bd5f55b0",
+      "assistance": []
+    },
+    {
+      "label": "early-emerged",
+      "width": 390,
+      "sha256": "830ad022e397b17503659f8e2c221555947e0d4eb7765417ce4cf5f58ea3129f",
+      "effects": {
+        "siteId": "hollow",
+        "intakeMultiplier": 1.049,
+        "maintenanceMultiplier": 1.02065,
+        "adaptedMassKg": 0,
+        "exposureMultiplier": 0.951875,
+        "defenseMultiplier": 1.048125,
+        "sensoryMultiplier": 1.04725,
+        "templateMassKg": 1.8580697504601997,
+        "tissueShares": {
+          "digestion": 0.35,
+          "transport": 0.25,
+          "protection": 0.25,
+          "sensing": 0.15
+        },
+        "maturity": 0.35,
+        "roleMaturity": {
+          "digestion": 0.35,
+          "transport": 0.35,
+          "protection": 0.35,
+          "sensing": 0.35
+        },
+        "retainedShare": 0,
+        "adaptation": null
+      },
+      "feedingTradeoff": {
+        "shelteredIntakeKgPerSecond": 0.11227623747706397,
+        "intensiveIntakeKgPerSecond": 0.19648341558486196,
+        "shelteredExposurePerSecond": 0.0151,
+        "intensiveExposurePerSecond": 0.0302,
+        "patch": "surface"
+      },
+      "assistance": []
+    },
+    {
+      "label": "early-first-feeder",
+      "width": 390,
+      "sha256": "592753b5b6b40b11bd67ee8caeee6f3bc56f684e01dcd2319b474f4203183e6c",
+      "effects": {
+        "siteId": "hollow",
+        "intakeMultiplier": 1.049,
+        "maintenanceMultiplier": 1.02065,
+        "adaptedMassKg": 0,
+        "exposureMultiplier": 0.951875,
+        "defenseMultiplier": 1.048125,
+        "sensoryMultiplier": 1.04725,
+        "templateMassKg": 19.8580697504602,
+        "tissueShares": {
+          "digestion": 0.35,
+          "transport": 0.25,
+          "protection": 0.25,
+          "sensing": 0.15
+        },
+        "maturity": 0.35,
+        "roleMaturity": {
+          "digestion": 0.35,
+          "transport": 0.35,
+          "protection": 0.35,
+          "sensing": 0.35
+        },
+        "retainedShare": 0,
+        "adaptation": null
+      },
+      "assistance": []
+    },
+    {
+      "label": "first-human-public-observe",
+      "width": 390,
+      "sha256": "9bf999840bf4b652f4d320f763e92003cfb66eb5ff63d3343bd507d1ac311b5d",
+      "response": "observe",
+      "assistance": []
+    }
+  ],
+  "accessibility": [
+    {
+      "label": "fresh-frozen",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "unknown-colony",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "sensed-colony",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "custom-preview-live-10x",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "custom-refit-midway",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "custom-refit-completed",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "connected-branch-flows",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "earned-mid-remodel",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "earned-remodel-completed",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "early-emerged",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "early-emerged-reload",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "early-first-feeder",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "early-first-feeder-reload",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "first-human-pending",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "first-human-observed",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "label": "fresh-frozen",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "unknown-colony",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "sensed-colony",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "custom-preview-live-10x",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "custom-refit-midway",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "custom-refit-completed",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "connected-branch-flows",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "earned-mid-remodel",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "earned-remodel-completed",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "early-emerged",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "early-emerged-reload",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "early-first-feeder",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "early-first-feeder-reload",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "first-human-pending",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "label": "first-human-observed",
+      "width": 390,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "coverageGaps": [
+    "Fresh browser play ends after colony customization. Later segments import byte-identical earned checkpoints; this is not a full browser campaign or a pacing benchmark."
+  ],
+  "runtimeSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+  "harnessSha256": "b38772b81c58d90d41318a588d630a6f406d712399af289b583276be6679d73b",
+  "gitCommit": "ef41c98cbdb4a28fdb0cb4be46e8abdecba0de45",
+  "checkpointCompatibility": [
+    {
+      "name": "early-colony",
+      "sourceFingerprint": "76073254465745c1fc1e7046fe8a3b55a06abf715186fe3299a1ebfca7ab27e2",
+      "currentSourceFingerprint": "9a03718c8cd45d0e9c3c6b9195b32744e25141dd9eb781161ead61a7b4efa250",
+      "allowedChanges": [
+        {
+          "path": "src/app.js",
+          "earnedSha256": "8daa4b8115b8e01020420fbcca5eb971b3d2e551bb28f05e8217350903aa7500",
+          "currentSha256": "a38a52c96164610fa2f94b05a108896cf6287dd2954091edcd92b320103107a6"
+        },
+        {
+          "path": "src/microbial-origin-ui.js",
+          "earnedSha256": "c225690e4ee7d3fc0f754e17a46c5f18d913e3d8e51986c1dc6d08cc4b07e3fe",
+          "currentSha256": "32ac56d75603f0ddcf059203b1eda958c93b25295b02d59f50120af6e2d81a78"
+        },
+        {
+          "path": "src/opening-guidance-ui.js",
+          "earnedSha256": "3e4c1401b5e1e780389b9354fbcbc5e415520e85a7b1075aa3cb075d1bbbc7ff",
+          "currentSha256": "38049ad17dce3fbc44d1291ff296315518e4933dfe380c1fa59b1d3c07fa8e4b"
+        },
+        {
+          "path": "src/progressive-ui.js",
+          "earnedSha256": "6608353ac9377f07b53c3a4e562da4f91cee81e1c05776814fc41df333b1a2e3",
+          "currentSha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+        }
+      ],
+      "runtimeSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+      "compatibilityRecordSha256": "3e01aec669ae44032310c8437e37848e2cc55e70c6e715fde4eb6025bfca5f96",
+      "simulationDependencyFingerprint": "96a2b6120aecd4d1386a49559f67ae72ec1d929828f66c3277c76a850a570bea"
+    },
+    {
+      "name": "specialist-mid-remodel",
+      "sourceFingerprint": "76073254465745c1fc1e7046fe8a3b55a06abf715186fe3299a1ebfca7ab27e2",
+      "currentSourceFingerprint": "9a03718c8cd45d0e9c3c6b9195b32744e25141dd9eb781161ead61a7b4efa250",
+      "allowedChanges": [
+        {
+          "path": "src/app.js",
+          "earnedSha256": "8daa4b8115b8e01020420fbcca5eb971b3d2e551bb28f05e8217350903aa7500",
+          "currentSha256": "a38a52c96164610fa2f94b05a108896cf6287dd2954091edcd92b320103107a6"
+        },
+        {
+          "path": "src/microbial-origin-ui.js",
+          "earnedSha256": "c225690e4ee7d3fc0f754e17a46c5f18d913e3d8e51986c1dc6d08cc4b07e3fe",
+          "currentSha256": "32ac56d75603f0ddcf059203b1eda958c93b25295b02d59f50120af6e2d81a78"
+        },
+        {
+          "path": "src/opening-guidance-ui.js",
+          "earnedSha256": "3e4c1401b5e1e780389b9354fbcbc5e415520e85a7b1075aa3cb075d1bbbc7ff",
+          "currentSha256": "38049ad17dce3fbc44d1291ff296315518e4933dfe380c1fa59b1d3c07fa8e4b"
+        },
+        {
+          "path": "src/progressive-ui.js",
+          "earnedSha256": "6608353ac9377f07b53c3a4e562da4f91cee81e1c05776814fc41df333b1a2e3",
+          "currentSha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+        }
+      ],
+      "runtimeSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+      "compatibilityRecordSha256": "3e01aec669ae44032310c8437e37848e2cc55e70c6e715fde4eb6025bfca5f96",
+      "simulationDependencyFingerprint": "96a2b6120aecd4d1386a49559f67ae72ec1d929828f66c3277c76a850a570bea"
+    },
+    {
+      "name": "early-emerged",
+      "sourceFingerprint": "76073254465745c1fc1e7046fe8a3b55a06abf715186fe3299a1ebfca7ab27e2",
+      "currentSourceFingerprint": "9a03718c8cd45d0e9c3c6b9195b32744e25141dd9eb781161ead61a7b4efa250",
+      "allowedChanges": [
+        {
+          "path": "src/app.js",
+          "earnedSha256": "8daa4b8115b8e01020420fbcca5eb971b3d2e551bb28f05e8217350903aa7500",
+          "currentSha256": "a38a52c96164610fa2f94b05a108896cf6287dd2954091edcd92b320103107a6"
+        },
+        {
+          "path": "src/microbial-origin-ui.js",
+          "earnedSha256": "c225690e4ee7d3fc0f754e17a46c5f18d913e3d8e51986c1dc6d08cc4b07e3fe",
+          "currentSha256": "32ac56d75603f0ddcf059203b1eda958c93b25295b02d59f50120af6e2d81a78"
+        },
+        {
+          "path": "src/opening-guidance-ui.js",
+          "earnedSha256": "3e4c1401b5e1e780389b9354fbcbc5e415520e85a7b1075aa3cb075d1bbbc7ff",
+          "currentSha256": "38049ad17dce3fbc44d1291ff296315518e4933dfe380c1fa59b1d3c07fa8e4b"
+        },
+        {
+          "path": "src/progressive-ui.js",
+          "earnedSha256": "6608353ac9377f07b53c3a4e562da4f91cee81e1c05776814fc41df333b1a2e3",
+          "currentSha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+        }
+      ],
+      "runtimeSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+      "compatibilityRecordSha256": "3e01aec669ae44032310c8437e37848e2cc55e70c6e715fde4eb6025bfca5f96",
+      "simulationDependencyFingerprint": "96a2b6120aecd4d1386a49559f67ae72ec1d929828f66c3277c76a850a570bea"
+    },
+    {
+      "name": "early-first-feeder",
+      "sourceFingerprint": "76073254465745c1fc1e7046fe8a3b55a06abf715186fe3299a1ebfca7ab27e2",
+      "currentSourceFingerprint": "9a03718c8cd45d0e9c3c6b9195b32744e25141dd9eb781161ead61a7b4efa250",
+      "allowedChanges": [
+        {
+          "path": "src/app.js",
+          "earnedSha256": "8daa4b8115b8e01020420fbcca5eb971b3d2e551bb28f05e8217350903aa7500",
+          "currentSha256": "a38a52c96164610fa2f94b05a108896cf6287dd2954091edcd92b320103107a6"
+        },
+        {
+          "path": "src/microbial-origin-ui.js",
+          "earnedSha256": "c225690e4ee7d3fc0f754e17a46c5f18d913e3d8e51986c1dc6d08cc4b07e3fe",
+          "currentSha256": "32ac56d75603f0ddcf059203b1eda958c93b25295b02d59f50120af6e2d81a78"
+        },
+        {
+          "path": "src/opening-guidance-ui.js",
+          "earnedSha256": "3e4c1401b5e1e780389b9354fbcbc5e415520e85a7b1075aa3cb075d1bbbc7ff",
+          "currentSha256": "38049ad17dce3fbc44d1291ff296315518e4933dfe380c1fa59b1d3c07fa8e4b"
+        },
+        {
+          "path": "src/progressive-ui.js",
+          "earnedSha256": "6608353ac9377f07b53c3a4e562da4f91cee81e1c05776814fc41df333b1a2e3",
+          "currentSha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+        }
+      ],
+      "runtimeSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+      "compatibilityRecordSha256": "3e01aec669ae44032310c8437e37848e2cc55e70c6e715fde4eb6025bfca5f96",
+      "simulationDependencyFingerprint": "96a2b6120aecd4d1386a49559f67ae72ec1d929828f66c3277c76a850a570bea"
+    },
+    {
+      "name": "early-first-contact",
+      "sourceFingerprint": "76073254465745c1fc1e7046fe8a3b55a06abf715186fe3299a1ebfca7ab27e2",
+      "currentSourceFingerprint": "9a03718c8cd45d0e9c3c6b9195b32744e25141dd9eb781161ead61a7b4efa250",
+      "allowedChanges": [
+        {
+          "path": "src/app.js",
+          "earnedSha256": "8daa4b8115b8e01020420fbcca5eb971b3d2e551bb28f05e8217350903aa7500",
+          "currentSha256": "a38a52c96164610fa2f94b05a108896cf6287dd2954091edcd92b320103107a6"
+        },
+        {
+          "path": "src/microbial-origin-ui.js",
+          "earnedSha256": "c225690e4ee7d3fc0f754e17a46c5f18d913e3d8e51986c1dc6d08cc4b07e3fe",
+          "currentSha256": "32ac56d75603f0ddcf059203b1eda958c93b25295b02d59f50120af6e2d81a78"
+        },
+        {
+          "path": "src/opening-guidance-ui.js",
+          "earnedSha256": "3e4c1401b5e1e780389b9354fbcbc5e415520e85a7b1075aa3cb075d1bbbc7ff",
+          "currentSha256": "38049ad17dce3fbc44d1291ff296315518e4933dfe380c1fa59b1d3c07fa8e4b"
+        },
+        {
+          "path": "src/progressive-ui.js",
+          "earnedSha256": "6608353ac9377f07b53c3a4e562da4f91cee81e1c05776814fc41df333b1a2e3",
+          "currentSha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+        }
+      ],
+      "runtimeSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+      "compatibilityRecordSha256": "3e01aec669ae44032310c8437e37848e2cc55e70c6e715fde4eb6025bfca5f96",
+      "simulationDependencyFingerprint": "96a2b6120aecd4d1386a49559f67ae72ec1d929828f66c3277c76a850a570bea"
+    }
+  ],
+  "provenance": {
+    "catalogSha256": "63e9c06951fd44808762d0216a3e94bb07bdb05f82f431068d2454ca892e08c8",
+    "sourceFingerprint": "76073254465745c1fc1e7046fe8a3b55a06abf715186fe3299a1ebfca7ab27e2",
+    "checkpoints": [
+      {
+        "name": "early-colony",
+        "sha256": "f3fad5ba51f0a9c508c27728784895a0d951c92db9787d0696f54a23ac3a37ba"
+      },
+      {
+        "name": "specialist-mid-remodel",
+        "sha256": "ca4f6ea9525056bb18cc418d6ca67da248e3cecadceb9bc80b979c78bd5f55b0"
+      },
+      {
+        "name": "early-emerged",
+        "sha256": "830ad022e397b17503659f8e2c221555947e0d4eb7765417ce4cf5f58ea3129f"
+      },
+      {
+        "name": "early-first-feeder",
+        "sha256": "592753b5b6b40b11bd67ee8caeee6f3bc56f684e01dcd2319b474f4203183e6c"
+      },
+      {
+        "name": "early-first-contact",
+        "sha256": "9bf999840bf4b652f4d320f763e92003cfb66eb5ff63d3343bd507d1ac311b5d"
+      }
+    ]
+  },
+  "build": {
+    "manifestSha256": "75c6cf8d970feb4a6f9181288f09f28d9441194fb5c217f293e53699576bee7e",
+    "sourceSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+    "assetSha256": "a56387c8e11c438a50b81dba1f1f22e26561c8e394f418f7f91b9ca62b69d0df",
+    "assetPath": "assets/a56387c8e11c438a",
+    "bundler": {
+      "name": "esbuild",
+      "version": "0.28.2"
+    }
+  },
+  "coldStartup": [
+    {
+      "width": 1440,
+      "navigationMs": 994.375544,
+      "firstControlsMs": 2237.1622380000003,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 1440,
+      "navigationMs": 758.192024,
+      "firstControlsMs": 1829.680980000001,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 1440,
+      "navigationMs": 756.7490199999957,
+      "firstControlsMs": 1818.9399419999972,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 1440,
+      "navigationMs": 757.0093479999996,
+      "firstControlsMs": 1823.2016589999985,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 1440,
+      "navigationMs": 765.1585619999969,
+      "firstControlsMs": 1814.1765099999975,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 390,
+      "navigationMs": 744.6284450000021,
+      "firstControlsMs": 1802.7495659999986,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 390,
+      "navigationMs": 755.2414560000034,
+      "firstControlsMs": 1809.487943,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 390,
+      "navigationMs": 735.983539000008,
+      "firstControlsMs": 1779.4309270000085,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 390,
+      "navigationMs": 761.3057770000014,
+      "firstControlsMs": 1815.8341070000024,
+      "worldReportStatus": "Updating this world report…"
+    },
+    {
+      "width": 390,
+      "navigationMs": 735.9932160000026,
+      "firstControlsMs": 1819.1941230000084,
+      "worldReportStatus": "Updating this world report…"
+    }
+  ],
+  "finishedAt": "2026-10-22T22:24:18.745Z"
+}

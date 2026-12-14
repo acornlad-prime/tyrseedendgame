@@ -1,0 +1,24 @@
+# Evidence files that current tests still read, kept at their historical paths.
+# Move each into tests/fixtures (and update its test) or retire the test; then remove it here.
+artifacts/v054-native-retask-repair-067.json
+artifacts/v054-native-root-repair-057.json
+docs/qa/gameplay-v061/input-sector-post.json
+docs/qa/gameplay-v061/performance-current-sector-10-input.json
+docs/qa/planetary-entry-v065/inputs/blind-checkpoint-07.json
+docs/qa/reactive-adult-layout-only-20261022.patch
+docs/qa/reactive-browser-build-manifest.json
+docs/qa/reactive-browser-layout-build-manifest.json
+docs/qa/reactive-browser-layout-result.json
+docs/qa/reactive-browser-passed-result.json
+docs/qa/v054-composite-receipt-input/provenance.json
+docs/qa/v054-composite-receipt-input/state.json.gz
+docs/qa/v054-final-source-bridge-review.json
+docs/qa/v054-hidden-inputs/mature.json
+docs/qa/v054-physical-process-inputs/refit.json
+docs/qa/v054-post-bootstrap-display-bridge-review.json
+docs/qa/v055-news-inputs/reactive.json.gz.b64
+docs/qa/v057-feedback-inputs/molt.json
+docs/qa/v057-feedback-inputs/news.json.gz.b64
+docs/qa/v058-colony-inputs/earned-colony.json
+docs/qa/v058-fresh-path/colony-004/checkpoint.json
+docs/qa/v061-gameplay-inputs/sector-post.json

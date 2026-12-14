@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "/root/review_hidden_body_integration",
+  "reviewedAt": "2026-10-27T00:01:05.652Z",
+  "verdict": "approved-exact-projection-presentation-only-bridge",
+  "beforeRevision": "f04105315bc15180c0d2a3b9bf1e0da2f2c34898",
+  "afterRevision": "a411d389542555d49f75b5242986f40d107ac18e",
+  "checkedHead": "ae19da95746f4ad1e63c0fb78205148e3d4d2598",
+  "sourceTrees": {
+    "before": "56f53250a4c2fc2994fe4a8443ade8c274b056ce",
+    "after": "5b762b3fdc89c7f04232d3601ca3f5953f4c56ee",
+    "currentMatchesAfter": true
+  },
+  "files": [
+    {
+      "path": "src/app.js",
+      "beforeSha256": "0124084cc69ec040ac50dcf65d5d3400b590eaefe7cb914570a06cc433efa66c",
+      "afterSha256": "1b9ace7e90ed377fb181b1278f228c6cb64d54cb44fcec8369abdd30765b25db",
+      "currentMatchesAfter": true,
+      "assessment": "After an already completed successful native planetary command, clears only ephemeral invasionPreview. Native invocation/payload/result, authority state, clocks, worker scheduling, save and metric paths unchanged."
+    },
+    {
+      "path": "src/biological-process-ui.js",
+      "beforeSha256": "cda63ad07dc58565cf789419807d44563dfb53835d03ae9844af2f6a6bcf98c3",
+      "afterSha256": "22ea0d93340907894d4ef67e77012eb72ec06e66cc134d92c9ce58d571ce60be",
+      "currentMatchesAfter": true,
+      "assessment": "Adds escaped actual paid-job target name to existing refit heading only; phase, activity, payment and state unchanged."
+    },
+    {
+      "path": "src/engine.js",
+      "beforeSha256": "53858e74dddd232a78c23d580d4e4a83060322f162725dbfcd7c5a114ab01257",
+      "afterSha256": "1c689039cf658c35464d458152a7d6822865267d6f15c5d2f1f5b34666336a77",
+      "currentMatchesAfter": true,
+      "assessment": "Only getView forwards explicit immutableDisplay boolean into synchronous source-read scope. Command, step, restore and save paths untouched."
+    },
+    {
+      "path": "src/planetary-cognition.js",
+      "beforeSha256": "df6c54d0f6cb93f1b898bc1e5204cf54e70ec68571c45b731d0380ab5cd3ee0d",
+      "afterSha256": "acdbfc37112bc1313e01a39ce91b30b054e318b818362d495017ae39c911e900",
+      "currentMatchesAfter": true,
+      "assessment": "Opt-in display reuses actual idle allocation rows and component-filtered arrays keyed by exact allocation.rows identity plus component. Default path retains prior copies. Sharing is finally-scoped, never installed on simulation owners."
+    },
+    {
+      "path": "src/planetary-invasion-ui.js",
+      "beforeSha256": "7e1f2b6bc189f69bb2bdd2a36abcc13244f06f7c6d620de4a2f385316037ccef",
+      "afterSha256": "412addd8b2126c775368d9dac0c066b45a1a35e7854f19792d50fa280967c449",
+      "currentMatchesAfter": true,
+      "assessment": "Adds escaped existing-front identity, requested anatomy/fuel and destination to transfer review; native import quote accepts these exact requested amounts or rejects. Separates conditional later attention in collapsed disclosure from current allocation. Read-only HTML; no command payload, availability or owner mutation."
+    },
+    {
+      "path": "src/predatory-growth-ui.js",
+      "beforeSha256": "130c747494ad7862ab41953aa5dd11db0d471d869f61da474093cbb4a2e7e86f",
+      "afterSha256": "6c02188e2986c674de10d3667e82c517257e0c57e1a083591cb286b10c1537f7",
+      "currentMatchesAfter": true,
+      "assessment": "Labels actual job.form separately from next comparison selection. Native action payloads and availability unchanged. Pre-existing ephemeral selection writes unchanged; no authoritative state writes added."
+    },
+    {
+      "path": "src/view-worker.js",
+      "beforeSha256": "2aebc1605847b7840b2d22507c5684a725a38ea43a7791ce283d2e6e093e0e00",
+      "afterSha256": "04b0af9d4458c5b2ed02a5bb0213187d0b688d61e9714c748e73bb3f68da6381",
+      "currentMatchesAfter": true,
+      "assessment": "Explicit worker opt-in replaces posthoc interning. Complete values cross structured clone; all projection work remains timed. No simulation action or authority adoption."
+    }
+  ],
+  "assessment": {
+    "fullRuntimeDiffReviewed": true,
+    "nativeCommandTickRestoreSemanticsUnchanged": true,
+    "normalNativeGetViewAndQuoteOwnershipPreserved": true,
+    "noAuthoritativeStateMutationIntroduced": true,
+    "completeDisplayValuesPreserved": true,
+    "displayAliasesSameReportOnly": true,
+    "rendererSharedRowConsumersReadOnly": true,
+    "scope": "Only these seven exact file hashes and this before/after revision pair; not a generic allowlist.",
+    "limitations": [
+      "Does not execute or bypass native replay, modify a campaign checkpoint, or prove campaign completion.",
+      "Does not certify strict latency, sustained 10x, or browser visual acceptance.",
+      "Same-life transition must retain its actual predecessor and provenance; earlier native changes require their own replay evidence."
+    ]
+  },
+  "sourceBodyProof": [
+    {
+      "path": "src/engine.js",
+      "functionExports": 28,
+      "unchangedFunctionExports": 27,
+      "changedFunctionExports": [
+        "getView"
+      ],
+      "nativeEntryPoints": [
+        {
+          "name": "act",
+          "sha256": "fd2c969768d205d7fe9c9ed70a77a1a257baa72c6825a3f5e591ca2f6d4ed047",
+          "beforeEqualsAfter": true
+        },
+        {
+          "name": "restoreGame",
+          "sha256": "aeab0712033b4cb7dba270277d84393c6a5af380f5d1b73c0715b6f988c539b4",
+          "beforeEqualsAfter": true
+        },
+        {
+          "name": "step",
+          "sha256": "a771bb8f1910d95fd8c103909f4977be27fbdac4cf39664ac55201e58cf58105",
+          "beforeEqualsAfter": true
+        }
+      ]
+    },
+    {
+      "path": "src/planetary-cognition.js",
+      "functionExports": 20,
+      "unchangedFunctionExports": 18,
+      "changedFunctionExports": [
+        "planetaryCognitionProjection",
+        "withPlanetaryCognitionSourceRead"
+      ],
+      "nativeEntryPoints": [
+        {
+          "name": "planetaryCognitionAction",
+          "sha256": "65b5a1491c89484839ab2e995aec37ad87d6c3c2e86f3ac6c518e4268a7952db",
+          "beforeEqualsAfter": true
+        },
+        {
+          "name": "planetaryCognitionQuote",
+          "sha256": "69aa5f9a9257711d60662d6cdbce57d072f0ef366c8441f9113ac714f4ae1bf0",
+          "beforeEqualsAfter": true
+        },
+        {
+          "name": "planetaryCognitionTick",
+          "sha256": "b641741a9dbfbeb2f745f740d5964509ee1a0c52b715c77a3f4ebe2110110de8",
+          "beforeEqualsAfter": true
+        },
+        {
+          "name": "restorePlanetaryCognition",
+          "sha256": "78266068b66d081f26e0f7535fbb643db9ca76b39cfd695deb203a25ee48ba5b",
+          "beforeEqualsAfter": true
+        }
+      ]
+    }
+  ],
+  "sourceBodyProofMethod": "Exact function.toString comparison of before/current module exports. Baseline imports resolve current dependencies; this establishes source-body identity, not an old-engine behavioral run.",
+  "focusedEvidence": [
+    {
+      "command": "node --test tests/immutable-display-report-v054.test.js",
+      "result": "3 passed, 0 failed",
+      "independentlyRunAt": "2026-10-26T23:26:35Z",
+      "covers": "Complete native/display equality, structured-clone transport, frozen full-panel rendering, no cross-frame aliases, default ownership, changed fuel/plans/links and state nonmutation."
+    },
+    {
+      "command": "node --test --test-name-pattern='paid refit|paid tissue|current paid|committed' tests/biological-process-ui-v054.test.js",
+      "result": "1 passed, 0 failed",
+      "independentlyRunAt": "2026-10-26T23:39:36Z",
+      "covers": "Actual paid design despite unrelated picker selection; rendered native report remains unchanged."
+    },
+    {
+      "command": "node --test tests/planetary-commit-clarity-v054.test.js",
+      "result": "3 passed, 0 failed",
+      "independentlyRunAt": "2026-10-27T00:00:02Z",
+      "covers": "Extracted success/failure/unrelated preview invalidation branch; collapsed conditional attention; actual 041 native view with authored front/payload/quote fixture. This is not full-browser proof or an actual import-action execution."
+    }
+  ],
+  "runtimeEditedByReviewer": false,
+  "preservedPriorReview": {
+    "path": "docs/qa/v054-source-bridge-before-clarity-review.json",
+    "fileSha256": "d4bca40ed6194becc3e2969a1723dee62be756a687ffc7d30ece74c23ec85425",
+    "canonicalObjectSha256": "5595f033074050b5f3ee05dfb1df6632b247950b325d99205f600142eeeb0be3",
+    "afterRevision": "31121797766271ca8c720ba18d4527532af56fd5"
+  },
+  "clarityDeltaAttribution": {
+    "beforeRevision": "31121797766271ca8c720ba18d4527532af56fd5",
+    "afterRevision": "a411d389542555d49f75b5242986f40d107ac18e",
+    "changedPaths": [
+      "src/app.js",
+      "src/planetary-invasion-ui.js"
+    ],
+    "files": [
+      {
+        "path": "src/app.js",
+        "beforeSha256": "0124084cc69ec040ac50dcf65d5d3400b590eaefe7cb914570a06cc433efa66c",
+        "afterSha256": "1b9ace7e90ed377fb181b1278f228c6cb64d54cb44fcec8369abdd30765b25db"
+      },
+      {
+        "path": "src/planetary-invasion-ui.js",
+        "beforeSha256": "7e1f2b6bc189f69bb2bdd2a36abcc13244f06f7c6d620de4a2f385316037ccef",
+        "afterSha256": "412addd8b2126c775368d9dac0c066b45a1a35e7854f19792d50fa280967c449"
+      }
+    ],
+    "classification": "Display copy/disclosure and ephemeral successful-order preview invalidation; not literally text-only.",
+    "nativeOwnerAndReportProjectionBytesUnchanged": true,
+    "workerAndSchedulingLogicUnchanged": true,
+    "performanceInstrumentationAndAcceptanceFieldsUnchanged": true,
+    "performanceAttribution": "Existing performance results remain measurements of their recorded source/checkpoint. This exact display-only delta is reviewed for attribution, not remeasured at the new revision and not a new strict-pass claim.",
+    "nativeProofRetention": "The five previously reviewed files are byte-identical to 3112179; prior exported native act/step/restore/quote source-body identity and default getView ownership evidence remain applicable."
+  }
+}

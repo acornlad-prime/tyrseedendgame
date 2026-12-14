@@ -53,33 +53,15 @@ test('v0.37 proof rejects omitted manifest files and altered entrypoint HTML',as
     await assert.rejects(verifyContactBuild({root}),/Exact built HTML/);
   }finally{await rm(root,{recursive:true,force:true});}
 });
-test('contact acceptance is new, bounded and does not enable old gameplay suites',async()=>{
-  const workflow=await readFile(new URL('../.github/workflows/pages.yml',import.meta.url),'utf8');
-  assert.match(workflow,/options: \[[^\n]*contact-browser/);
-  assert.match(workflow,/ref: 1f2b9f1c46bd68725f583e56f2e24d005ea7f499/);
-  assert.match(workflow,/300s node scripts\/contact-browser-smoke\.mjs/);
-  for(const title of ['Explicit manual code diagnostics','Reactive cellular acceptance (earned checkpoints only)','Cellular desktop and mobile browser acceptance','Opening interface acceptance (focused development branch)','Cached-save browser acceptance']){
-    const block=workflow.slice(workflow.indexOf(`- name: ${title}`)).split('\n      - ')[0];
-    assert.ok(block.includes("github.event.inputs.checks != 'contact-browser'"),`${title} excluded from narrow contact mode`);
-  }
+// The v0.77 workflow-routing assertions were removed with the old pages.yml; the harness rules remain.
+test('contact acceptance harness drives the real UI without injected state',async()=>{
   const harness=await readFile(new URL('../scripts/contact-browser-smoke.mjs',import.meta.url),'utf8');
   assert.match(harness,/!preflightOnly&&!process.env.CI/);
   assert.doesNotMatch(harness,/localStorage\.setItem|addInitScript|\.evaluate\([^\n]*(?:act\(|step\(|firstContact\s*=)/);
   assert.doesNotMatch(harness,/\[data-action="next"\].*\.click/);
 });
 
-test('completed contact release routes only to its locked verifier, never acceptance or old suites',async()=>{
-  const workflow=await readFile(new URL('../.github/workflows/pages.yml',import.meta.url),'utf8');
-  assert.match(workflow,/options: \[[^\n]*contact-release/);
-  assert.match(workflow,/45s node scripts\/verify-contact-browser\.mjs/);
-  for(const title of ['Explicit manual code diagnostics','Verify completed cellular release evidence (no browser rerun)','Verify completed reactive release evidence (no browser rerun)','Install browser test runner','Reactive cellular acceptance (earned checkpoints only)','Cellular desktop and mobile browser acceptance','Opening interface acceptance (focused development branch)','Cached-save browser acceptance']){
-    const block=workflow.slice(workflow.indexOf(`- name: ${title}`)).split('\n      - ')[0];
-    assert.ok(block.includes("github.event.inputs.checks != 'contact-release'"),`${title} excluded from completed contact release`);
-  }
-  for(const title of ['Check out pinned v0.36 static layout baseline','Build pinned baseline for one paused paired measurement','First contact and compact mobile acceptance (earned saves only)']){
-    const block=workflow.slice(workflow.indexOf(`- name: ${title}`)).split('\n      - ')[0];
-    assert.ok(block.includes("github.event.inputs.checks == 'contact-browser'"));assert.ok(!block.includes("checks == 'contact-release'"));
-  }
+test('completed contact verifier never launches a browser or replays gameplay',async()=>{
   const verifier=await readFile(new URL('../scripts/verify-contact-browser.mjs',import.meta.url),'utf8');
   assert.doesNotMatch(verifier,/chromium|playwright|\.launch\(|runFirstContact|stepGame\(/);
 });
