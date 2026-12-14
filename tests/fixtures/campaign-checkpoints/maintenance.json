@@ -4766,7 +4766,7 @@
       ],
       "exemption": {
         "test": "tests/news-revamp-v077.test.js",
-        "reason": "v077 read-only narrative runtime: reusable authored receipt projections exercise both chain endings, exact native event/capability/source links, missing/invalid event counterexamples, shared receipt limits and recurring background pacing. Immutable pre-revamp browser histories exercise exact old text/read-state and large-cursor preservation. No native gameplay is granted or advanced; this is not earned campaign or elapsed gameplay pacing evidence. Browser presentation acceptance remains separate."
+        "reason": "v077 read-only narrative runtime: reusable authored receipt projections exercise both chain endings, exact native event/capability/source links, missing/invalid event counterexamples, shared receipt limits and recurring background pacing. Immutable pre-revamp browser histories exercise exact old text/read-state and large-cursor preservation. No native gameplay is granted or advanced; this is not earned campaign or elapsed gameplay pacing evidence. Browser presentation acceptance remains separate. v0.78 adds exact archival preservation for twelve retired editorial slots and suppresses replacement publication when the earlier edition already appears in this life; all twelve branches are covered by authored native-adapter/save boundaries."
       }
     },
     "src/world-news-horror-catalog.js": {
@@ -4811,15 +4811,13 @@
       ]
     },
     "src/creature-horror.js": {
-      "exemption": {
-        "test": "tests/creature-horror-v076.test.js",
-        "reason": "v0.76 adds 120 read-only continuations to sixty stable body records across twenty native-owner contracts. Authored finite projection states cover all new prose, native condition/date/source constraints, stable identity, no owner mutation and urgent/recent source diversity. Three legal circulation sites prove all six circulation continuations accessible. Existing body integration checks remain; these are not earned anatomy, new sensory connections or new travel outcomes."
-      },
       "focusedTests": [
-        "tests/creature-horror-v076.test.js",
-        "tests/creature-horror-v075.test.js",
-        "tests/causal-body-narrative-v069.test.js"
-      ]
+        "tests/creature-horror-v077.test.js"
+      ],
+      "exemption": {
+        "test": "tests/creature-horror-v077.test.js",
+        "reason": "v0.78 selects the revised prose catalog only; authored projection tests retain all 60 stable native passage identities, current/historical dates, gate coverage and nonmutation. No campaign mechanics change."
+      }
     },
     "src/creature-horror-content.js": {
       "exemption": {
@@ -4938,6 +4936,24 @@
       "exemption": {
         "test": "tests/news-revamp-v077.test.js",
         "reason": "Read-only geopolitical worldlines: all current event-gated reactions are reached through native observation/anatomy/arrival/war-event/processing adapters from authored owner boundaries. Exact event and publisher geography, capabilities, outcomes, dead reporters and immutable save proofs have counterexamples. Baseline selection covers all world rows with system spacing. Consumption requires its independent processing receipt and cannot resolve a prior capture. These are bounded adapter projections, not an earned campaign or political simulation effects."
+      }
+    },
+    "src/creature-horror-v078-content.js": {
+      "focusedTests": [
+        "tests/prose-v078.test.js"
+      ],
+      "exemption": {
+        "test": "tests/prose-v078.test.js",
+        "reason": "v0.78 replaces 18 literary projections without changing native gates or physical owners. Existing authored creature projection coverage in tests/creature-horror-v077.test.js covers all 60 variants, dates, identity, nonmutation and selection limits. These are finite authored inputs, not earned anatomy or campaign progression."
+      }
+    },
+    "src/world-geopolitics-v078-content.js": {
+      "focusedTests": [
+        "tests/prose-v078.test.js"
+      ],
+      "exemption": {
+        "test": "tests/prose-v078.test.js",
+        "reason": "v0.78 replaces 12 editorial slots with distinct IDs and unchanged native metadata. tests/news-revamp-v077.test.js exercises native evidence adapters, all revised legacy exact-text archives, anti-reprint behavior and source budgets. Fictional political decisions create no simulation outcomes."
       }
     }
   }

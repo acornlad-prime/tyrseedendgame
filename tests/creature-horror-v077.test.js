@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {CREATURE_HORROR_PASSAGES as legacy} from '../src/creature-horror-content.js';
 import {CREATURE_V076_HORROR_PASSAGES as retired} from '../src/creature-horror-v076-content.js';
-import {CREATURE_V077_HORROR_PASSAGES as scenes} from '../src/creature-horror-v077-content.js';
+import {CREATURE_V078_HORROR_PASSAGES as scenes} from '../src/creature-horror-v078-content.js';
 import {creatureHorrorCandidates,creatureHorrorNarrative} from '../src/creature-horror.js';
 import {PLANETARY_THEATERS} from '../src/planetary-theater-content.js';
 import {sample} from './helpers/creature-horror-projection-v076.js';

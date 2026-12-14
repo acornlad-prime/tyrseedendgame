@@ -5,13 +5,14 @@ import {HORROR_V077_NEWS_ARCS as arcs,HORROR_V077_NEWS_ARC_ARTICLES as installme
 import {HORROR_V077_NEWS_ARTICLES as reports} from '../src/world-news-horror-v077-catalog.js';
 import {HORROR_V077_NEWS_INDEX as reportIndex} from '../src/world-news-horror-v077-index.js';
 import {WORLD_BACKGROUND_V077_ARTICLES as background,WORLD_BACKGROUND_V077_INDEX as backgroundIndex} from '../src/world-background-v077-content.js';
-import {WORLD_GEOPOLITICS_V077_ARTICLES as geopolitical,WORLD_GEOPOLITICS_V077_INDEX as geopoliticalIndex} from '../src/world-geopolitics-v077-content.js';
+import {WORLD_GEOPOLITICS_V078_ARTICLES as geopolitical,WORLD_GEOPOLITICS_V078_INDEX as geopoliticalIndex} from '../src/world-geopolitics-v078-content.js';
 import {selectNewsArc,recordNewsArc,validateNewsArcs} from '../src/world-news-arcs.js';
 import {restoreWorldNews,worldNewsTick,worldNewsEvidence,recordWorldNewsWarEvent,recordWorldNewsProcessing,newsPublicationCurrent} from '../src/world-news.js';
 import {PLANETARY_NAMED_SITE_THEATERS,PLANETARY_THEATERS} from '../src/planetary-theater-content.js';
 import {newsRelatedReports} from '../src/world-news-ui.js';
 import {createFoodVulnerability,resolveFoodCondition,recordFoodWitness,prepareFoodCountermeasure,foodVulnerabilityTick} from '../src/food-vulnerability.js';
 import {newsState,receipt} from './helpers/news-v077-projections.js';
+import {WORLD_GEOPOLITICS_V077_ARTICLES as priorGeopolitics} from '../src/world-geopolitics-v077-content.js';
 import {WORLD_NEWS_ARCS as oldArcs} from '../src/world-news-arcs-content.js';
 import {HORROR_NEWS_ARCS as v075Arcs} from '../src/horror-news-arcs-content.js';
 import {HORROR_V076_NEWS_ARCS as v076Arcs} from '../src/horror-news-arcs-v076-content.js';
@@ -173,8 +174,32 @@ test('geopolitical consumption requires its own processing proof and is not a ca
  const capture=geopoliticalIndex.find(a=>a.trigger==='captivity'),loss=geopoliticalIndex.find(a=>a.trigger==='consumption');assert(capture&&loss);const s=nativeWorldline(capture);worldNewsTick(s);assert.equal(s.worldNews.publications[0]?.articleId,capture.id);s.worldNews.cursors.consumption=[...backgroundIndex,...geopoliticalIndex,...reportIndex].filter(a=>a.trigger==='consumption').findIndex(a=>a.id===loss.id);s.elapsed+=60;worldNewsTick(s);assert(!s.worldNews.publications.some(p=>p.articleId===loss.id),'Capture alone never produces a loss account');
  const t=nativeWorldline(loss);worldNewsTick(t);const p=t.worldNews.publications[0];assert.equal(p.articleId,loss.id);assert.equal(p.arc,undefined);assert.equal(p.evidence.eventKind,'people-processed');assert.equal(p.evidence.proof.receiptId,'native-processing-receipt');assert(!p.evidence.id.includes('native-operation'));const bad=structuredClone(t.worldNews);delete bad.publications[0].evidence.proof;assert.throws(()=>restoreWorldNews(bad,t));
 });
-test('G077031 needs a witnessed United States territorial win with actual secured area',()=>{
- const a=geopoliticalIndex.find(a=>a.id==='G077031');assert(a);assert.equal(a.trigger,'territorial_loss');assert(a.eventTheaterIds.includes('na_us'));assert(a.eventKinds.includes('swarm-won'));
+test('G078031 needs a witnessed United States territorial win with actual secured area',()=>{
+ const a=geopoliticalIndex.find(a=>a.id==='G078031');assert(a);assert.equal(a.trigger,'territorial_loss');assert(a.eventTheaterIds.includes('na_us'));assert(a.eventKinds.includes('swarm-won'));
  const positive=nativeWorldline(a);worldNewsTick(positive);assert.equal(positive.worldNews.publications[0]?.articleId,a.id);assert.equal(positive.worldNews.publications[0].evidence.theaterId,'na_us');assert.deepEqual(restoreWorldNews(positive.worldNews,positive),positive.worldNews);
  for(const override of [{securedAreaKm2:0},{securedAreaKm2:-1},{eventKind:'swarm-withdrawn'},{eventKind:'swarm-defeated'}]){const s=nativeWorldline(a,override);assert(!worldNewsEvidence(s).some(e=>e.trigger==='territorial_loss'));worldNewsTick(s);assert(!s.worldNews.publications.some(p=>p.articleId===a.id));}
+});
+
+// v0.78 revises prose without rewriting dated v0.77 publications or minting
+// another publication from their original observation.
+test('all twelve revised geopolitical articles preserve exact old archives and suppress editorial reprints',()=>{
+ for(const a of geopoliticalIndex.filter(a=>a.priorArticleId)){
+  const old=priorGeopolitics.find(p=>p.id===a.priorArticleId);
+  let s;
+  if(a.trigger==='world'){
+   s=newsState();s.worldNews.nextArcAt=160;s.worldNews.nextReactionAt=130;
+   s.worldNews.cursors.world=[...backgroundIndex,...geopoliticalIndex].filter(p=>p.trigger==='world').findIndex(p=>p.id===a.id);
+  }else s=nativeWorldline(a);
+  worldNewsTick(s);assert.equal(s.worldNews.publications[0]?.articleId,a.id);
+  const p=s.worldNews.publications[0];
+  Object.assign(p,{articleId:old.id,headline:old.headline,body:old.body,place:old.place,category:old.category});
+  const archived=structuredClone(p);
+  assert.deepEqual(restoreWorldNews(s.worldNews,s),s.worldNews,old.id);
+  assert.equal(newsPublicationCurrent(s,p),false,'Retired edition is archived, not a current dispatch');
+  for(const key of ['headline','body','place','category']){const bad=structuredClone(s.worldNews);bad.publications[0][key]+=' changed';assert.throws(()=>restoreWorldNews(bad,s),old.id+': '+key);}
+  for(let i=0;i<35;i++){s.elapsed+=120;worldNewsTick(s);}
+  assert.deepEqual(s.worldNews.publications[0],archived);
+  assert(!s.worldNews.publications.some(p=>p.articleId===a.id),'Revision cannot repeat an existing subject');
+  assert.deepEqual(restoreWorldNews(s.worldNews,s),s.worldNews);
+ }
 });

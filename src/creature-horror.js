@@ -1,4 +1,4 @@
-import {CREATURE_V077_HORROR_PASSAGES as CREATURE_HORROR_PASSAGES} from './creature-horror-v077-content.js';
+import {CREATURE_V078_HORROR_PASSAGES as CREATURE_HORROR_PASSAGES} from './creature-horror-v078-content.js';
 import {awakeningComponentReadiness} from './planetary-awakening-anatomy.js';
 import {planetaryTheaterDefinition} from './planetary-theater-content.js';
 const rows=x=>Array.isArray(x)?x:[],n=x=>Number.isFinite(x)?Math.max(0,x):0;
