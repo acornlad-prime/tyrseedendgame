@@ -5,3 +5,9 @@ node_modules/
 .qa/
 
 browser-results/
+
+# Generated evidence and test output stay out of the repository (CI keeps them as artifacts).
+artifacts/
+docs/qa/
+docs/evidence/
+test-results/

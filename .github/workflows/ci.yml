@@ -1,0 +1,79 @@
+name: Test and deploy
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Repository hygiene (no evidence dumps, no oversized files)
+        run: npm run check:repo
+      - run: npm run build
+      - name: Unit and behavior tests
+        run: npm run test:ci
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  browser:
+    # Desktop/mobile interaction, old-save import and axe accessibility audits.
+    # KNOWN BROKEN since v0.40: tests/fixtures/release-ui-v1 snapshots predate the
+    # microscopic opening and `npm run fixtures:ui:generate` cannot rebuild them yet.
+    # The old pages.yml skipped this step on main; here it runs visibly but does not
+    # block deploys until the fixture builder is updated. Remove continue-on-error then.
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+      options: --user 1001 --shm-size=1gb
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm install --no-save --package-lock=false playwright@1.56.1 axe-core@4.10.3
+      - run: npm run build
+      - run: timeout --signal=TERM --kill-after=15s 900s npm run test:browser
+      - name: Keep screenshots and logs for 7 days (never committed)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-results
+          path: browser-results
+          retention-days: 7
+          if-no-files-found: ignore
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [test]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
