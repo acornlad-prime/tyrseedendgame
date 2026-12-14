@@ -1,0 +1,9 @@
+{
+  "sourceCommit": "1de367f7956a9ac3f9f2d65b98587040472f3a09",
+  "sourcePath": "docs/qa/v032/fresh/migratory-unified/checkpoint.json.gz",
+  "checkpointElapsed": 16254.75,
+  "sequence": 1973,
+  "eventHash": "de774e4d4421a0f98e559fb1d4673159d7c865d7d3fe2b6361758866d9491922",
+  "compressedSha256": "ddcecb98b4003e36c844822a7e1b5892324cbc4f50da31b06b54fd45035304f9",
+  "purpose": "Read-only copy of genuine fresh Migration checkpoint. Regression branches from this saved state; it does not replay or alter the active campaign journal tail."
+}

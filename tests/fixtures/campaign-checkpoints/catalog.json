@@ -1,0 +1,1137 @@
+{
+  "format": 1,
+  "saveVersion": 32,
+  "sources": {
+    "release-ui": {
+      "kind": "ui-bundle",
+      "path": "tests/fixtures/release-ui-v1/origins/84a13ba5f3f056fa04600dfc5aae137a2dca2f2ddc5d6c38c5cc77b3ec80cb5a/snapshots.json.gz.b64",
+      "archiveSha256": "2ed68fdcf95744a19f8e614649ab309da0968a9a834939d4a76d8e214d5af987",
+      "bundleSha256": "84a13ba5f3f056fa04600dfc5aae137a2dca2f2ddc5d6c38c5cc77b3ec80cb5a"
+    },
+    "proposal": {
+      "kind": "state-json",
+      "path": "tests/fixtures/campaign-checkpoints/proposal-terms.json",
+      "archiveSha256": "0b89ae1d87e7e8d22c1cdb510356bb714bd4d1c09ef28fac68fd472d5b5dbc45"
+    },
+    "interlocking-dominion-authored": {
+      "kind": "state-json",
+      "path": "tests/fixtures/campaign-checkpoints/interlocking-dominion-authored.json",
+      "archiveSha256": "e1b21daa8042fa5304a4d76de791698ee1ef0c5dfeb069c0ea7c9d2c24a2614e"
+    },
+    "interlocking-cooperation-authored": {
+      "kind": "state-json",
+      "path": "tests/fixtures/campaign-checkpoints/interlocking-cooperation-authored.json",
+      "archiveSha256": "de728db5757fef01b527b748c4c85ab82b03df347a483beb10d83cae783fe5c3"
+    },
+    "interlocking-migration-authored": {
+      "kind": "state-json",
+      "path": "tests/fixtures/campaign-checkpoints/interlocking-migration-authored.json",
+      "archiveSha256": "7e9bd9a198732a17e4390d50f73725c061e438e593470fb0962f745c91b8de54"
+    },
+    "interlocking-domain-authored": {
+      "kind": "state-json",
+      "path": "tests/fixtures/campaign-checkpoints/interlocking-domain-authored.json",
+      "archiveSha256": "2818a0310934408925069a72f4ad187ae069d4fea89cdb3912fe595f4a92de1d"
+    },
+    "interlocking-feeding-earned": {
+      "kind": "state-json",
+      "path": "tests/fixtures/campaign-checkpoints/interlocking-feeding-earned.json",
+      "archiveSha256": "72ef959eb8e5f56ee8f5650d9681240eed1921eabb63ce5869c0a6575d79fef8"
+    },
+    "living-native-body": {
+      "kind": "state-json",
+      "path": "tests/fixtures/living-organism/native-body-v1.json",
+      "archiveSha256": "2c88c89114eda2ead5b6c9830171855871b7c07eb0b5b1a510ffd558b258ef9b"
+    },
+    "living-native-response": {
+      "kind": "state-json",
+      "path": "tests/fixtures/planetary-response/native-front-v1.json",
+      "archiveSha256": "5e2abf9b92fe72c44ea55e8b409bb3680f054ef237dcb498cc73f83c6fc474d4"
+    },
+    "living-native-path-ready": {
+      "kind": "state-json",
+      "path": "tests/fixtures/living-organism/native-path-ready-v1.json",
+      "archiveSha256": "c78f115588af5324de099c9fedac2cd4577cd5852727fbfb842227b66f878b29"
+    },
+    "predatory-finale-network-v040": {
+      "kind": "state-json",
+      "path": "tests/fixtures/predatory-finale-v040/network-ready.json",
+      "archiveSha256": "a6d8827b58c5bb75fc940ffa882b4a89e4ef09c528ce03bf62b0245d65bbfc1a"
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "stellarExtension",
+      "sourceId": "release-ui",
+      "fixtureId": "stellarExtension",
+      "stateSha256": "c80a98bacb84857c7edd5c32401a2f5aebe6cf568a9a93566221ab7678af4abd",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "authored-native-prepared",
+        "originalSourceSha256": "bedc6e20b05a559d1cfb67708bd148ec572e3c6dbf9df666ea25bb076bf2f618",
+        "originalStateSha256": "f2e61055ea0e965a211b3ff00136b7c941d635363db73865e5f3d40d9743fd38",
+        "migrations": [
+          {
+            "fromBundleSha256": "e67b12068faade694d741c070f16f603f6b75f4104f78944b1f6d531e45b4e93",
+            "sourceSha256": "aae50ef33899b4f6374885afb06cb21081d84039d7523b0ae162f5475ac61a56",
+            "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+            "change": {
+              "before": "f2e61055ea0e965a211b3ff00136b7c941d635363db73865e5f3d40d9743fd38",
+              "after": "c80a98bacb84857c7edd5c32401a2f5aebe6cf568a9a93566221ab7678af4abd"
+            }
+          }
+        ],
+        "claim": "Prepared regression input with native receipts, not an earned campaign or pacing evidence."
+      }
+    },
+    {
+      "id": "stellarProbation",
+      "sourceId": "release-ui",
+      "fixtureId": "stellarProbation",
+      "stateSha256": "62bf1705419051eb835a98a2b31d82f9ef7aa331800ddebcd9d2ad1addf7fdbf",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "authored-native-prepared",
+        "originalSourceSha256": "bedc6e20b05a559d1cfb67708bd148ec572e3c6dbf9df666ea25bb076bf2f618",
+        "originalStateSha256": "cebdf2da11d50a84d6c5cb34dbbff40054136b438d2ec95c613796c3484addee",
+        "migrations": [
+          {
+            "fromBundleSha256": "e67b12068faade694d741c070f16f603f6b75f4104f78944b1f6d531e45b4e93",
+            "sourceSha256": "aae50ef33899b4f6374885afb06cb21081d84039d7523b0ae162f5475ac61a56",
+            "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+            "change": {
+              "before": "cebdf2da11d50a84d6c5cb34dbbff40054136b438d2ec95c613796c3484addee",
+              "after": "62bf1705419051eb835a98a2b31d82f9ef7aa331800ddebcd9d2ad1addf7fdbf"
+            }
+          }
+        ],
+        "claim": "Prepared regression input with native receipts, not an earned campaign or pacing evidence."
+      }
+    },
+    {
+      "id": "stellarInspected",
+      "sourceId": "release-ui",
+      "fixtureId": "stellarInspected",
+      "stateSha256": "605674c605baccc163627b949b5bcc7bf0e1076b2be07776b3403c2ad2a1e8ab",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "authored-native-prepared",
+        "originalSourceSha256": "bedc6e20b05a559d1cfb67708bd148ec572e3c6dbf9df666ea25bb076bf2f618",
+        "originalStateSha256": "ec3b43c41c30ac6265724e6e69a757e829881df6a1e2a14a6cc3e982a88fe5a1",
+        "migrations": [
+          {
+            "fromBundleSha256": "e67b12068faade694d741c070f16f603f6b75f4104f78944b1f6d531e45b4e93",
+            "sourceSha256": "aae50ef33899b4f6374885afb06cb21081d84039d7523b0ae162f5475ac61a56",
+            "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+            "change": {
+              "before": "ec3b43c41c30ac6265724e6e69a757e829881df6a1e2a14a6cc3e982a88fe5a1",
+              "after": "605674c605baccc163627b949b5bcc7bf0e1076b2be07776b3403c2ad2a1e8ab"
+            }
+          }
+        ],
+        "claim": "Prepared regression input with native receipts, not an earned campaign or pacing evidence."
+      }
+    },
+    {
+      "id": "cooperationSafeguard",
+      "sourceId": "release-ui",
+      "fixtureId": "cooperationSafeguard",
+      "stateSha256": "92cc3731e87f82c594ce16711b98f459a59e99872b50d56959685d87ce68e5e0",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "authored-native-prepared",
+        "originalSourceSha256": "bedc6e20b05a559d1cfb67708bd148ec572e3c6dbf9df666ea25bb076bf2f618",
+        "originalStateSha256": "0613ec0cdf1e95316a2368218d70315f19e5f6d74b96fb2c9428a3c6a6c0c927",
+        "migrations": [
+          {
+            "fromBundleSha256": "e67b12068faade694d741c070f16f603f6b75f4104f78944b1f6d531e45b4e93",
+            "sourceSha256": "aae50ef33899b4f6374885afb06cb21081d84039d7523b0ae162f5475ac61a56",
+            "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+            "change": {
+              "before": "0613ec0cdf1e95316a2368218d70315f19e5f6d74b96fb2c9428a3c6a6c0c927",
+              "after": "92cc3731e87f82c594ce16711b98f459a59e99872b50d56959685d87ce68e5e0"
+            }
+          }
+        ],
+        "claim": "Prepared regression input with native receipts, not an earned campaign or pacing evidence."
+      }
+    },
+    {
+      "id": "planetaryMigrationArrival",
+      "sourceId": "release-ui",
+      "fixtureId": "planetaryMigrationArrival",
+      "stateSha256": "a14027cd1f115d5cec4a7f7c8fc01811d02a0092933fec25e4b7dd6d29e6d92a",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "authored-native-prepared",
+        "originalSourceSha256": "bedc6e20b05a559d1cfb67708bd148ec572e3c6dbf9df666ea25bb076bf2f618",
+        "originalStateSha256": "a14027cd1f115d5cec4a7f7c8fc01811d02a0092933fec25e4b7dd6d29e6d92a",
+        "migrations": [
+          {
+            "fromBundleSha256": "e67b12068faade694d741c070f16f603f6b75f4104f78944b1f6d531e45b4e93",
+            "sourceSha256": "aae50ef33899b4f6374885afb06cb21081d84039d7523b0ae162f5475ac61a56",
+            "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+            "change": null
+          }
+        ],
+        "claim": "Prepared regression input with native receipts, not an earned campaign or pacing evidence."
+      }
+    },
+    {
+      "id": "repairSupply",
+      "sourceId": "release-ui",
+      "fixtureId": "repairSupply",
+      "stateSha256": "fdb727bab1f6cbff3e8e9c62176bc0403fe31f5a20ade03ca69a28bfdd691b5c",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "authored-native-prepared",
+        "originalSourceSha256": "bedc6e20b05a559d1cfb67708bd148ec572e3c6dbf9df666ea25bb076bf2f618",
+        "originalStateSha256": "3c97194495eb1282f640ea86ad64a5a8e0ce2cbce8c773c0cd2b3aaff60c1242",
+        "migrations": [
+          {
+            "fromBundleSha256": "e67b12068faade694d741c070f16f603f6b75f4104f78944b1f6d531e45b4e93",
+            "sourceSha256": "aae50ef33899b4f6374885afb06cb21081d84039d7523b0ae162f5475ac61a56",
+            "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+            "change": {
+              "before": "3c97194495eb1282f640ea86ad64a5a8e0ce2cbce8c773c0cd2b3aaff60c1242",
+              "after": "fdb727bab1f6cbff3e8e9c62176bc0403fe31f5a20ade03ca69a28bfdd691b5c"
+            }
+          }
+        ],
+        "claim": "Prepared regression input with native receipts, not an earned campaign or pacing evidence."
+      }
+    },
+    {
+      "id": "proposalTerms",
+      "sourceId": "proposal",
+      "stateSha256": "30cfe0209f4bda05cf16fc5bd5cfdbe5dd97114458d36d868428eecdeeb055df",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "explicit-authored-native-prepared",
+        "originalSourceSha256": "b8985f3ce01a850154744a0ecb4428caa448aae5b524df6d1574bdadffd63cd4",
+        "originalStateSha256": "30cfe0209f4bda05cf16fc5bd5cfdbe5dd97114458d36d868428eecdeeb055df",
+        "migrations": [],
+        "construction": "prepareEngagementBrowserFixture then public life-engagement-start; zero native ticks.",
+        "claim": "Authored initial resources and access; not earned playthrough evidence."
+      }
+    },
+    {
+      "id": "interlockingUnificationPetition",
+      "sourceId": "release-ui",
+      "fixtureId": "nativePetition",
+      "stateSha256": "1addbce1c52f933ccec77bd30b0023bae8931d984e52f83e5fe5bbe95d9ffe20",
+      "provenance": {
+        "kind": "authored",
+        "sourceClassification": "authored-native-prepared",
+        "originalSourceSha256": "2ed68fdcf95744a19f8e614649ab309da0968a9a834939d4a76d8e214d5af987",
+        "originalStateSha256": "1addbce1c52f933ccec77bd30b0023bae8931d984e52f83e5fe5bbe95d9ffe20",
+        "migrations": [],
+        "claim": "Adopted immutable nativePetition fixture: its civic institution was paid and maintained natively. Starting anatomy/access remain authored, not earned campaign evidence."
+      }
+    },
+    {
+      "id": "interlocking-dominion-authored",
+      "sourceId": "interlocking-dominion-authored",
+      "stateSha256": "f16462df2d7381efea6cf7df6f7a7ef0c288f95aa123cda9c7ad2e39d9c6fa48",
+      "provenance": {
+        "kind": "authored",
+        "originalSourceSha256": "e1b21daa8042fa5304a4d76de791698ee1ef0c5dfeb069c0ea7c9d2c24a2614e",
+        "originalStateSha256": "f16462df2d7381efea6cf7df6f7a7ef0c288f95aa123cda9c7ad2e39d9c6fa48",
+        "migrations": [],
+        "preparation": {
+          "source": "tests/helpers/interlocking-approach-checkpoint.js",
+          "sourceSha256": "fb7a8711ab4c53f1b5e39ae672bf83bf7d00119a1a6bc9b95cde5fd01e1ec3e7"
+        },
+        "claim": "Frozen authored native-owner starting boundary; no earned campaign, pacing or completed outcome claim. Runtime loads immutable bytes without prerequisite reconstruction."
+      }
+    },
+    {
+      "id": "interlocking-cooperation-authored",
+      "sourceId": "interlocking-cooperation-authored",
+      "stateSha256": "8c93bd3c977e3ddac65a8a5ae5fd08f3e95666cd7aeec79e3349feecfeb5f29f",
+      "provenance": {
+        "kind": "authored",
+        "originalSourceSha256": "de728db5757fef01b527b748c4c85ab82b03df347a483beb10d83cae783fe5c3",
+        "originalStateSha256": "8c93bd3c977e3ddac65a8a5ae5fd08f3e95666cd7aeec79e3349feecfeb5f29f",
+        "migrations": [],
+        "preparation": {
+          "source": "tests/helpers/cooperation-checkpoint.js",
+          "sourceSha256": "9d54011d11c9bda1a264726bbf64b59206f4861b2ab413ec2519653ed75aedc4"
+        },
+        "claim": "Frozen authored native-owner starting boundary; no earned campaign, pacing or completed outcome claim. Runtime loads immutable bytes without prerequisite reconstruction."
+      }
+    },
+    {
+      "id": "interlocking-migration-authored",
+      "sourceId": "interlocking-migration-authored",
+      "stateSha256": "608f3a95a754c580edf80494f4e9e3db5544540e5fb2bb855950c43b8af937c1",
+      "provenance": {
+        "kind": "authored",
+        "originalSourceSha256": "7e9bd9a198732a17e4390d50f73725c061e438e593470fb0962f745c91b8de54",
+        "originalStateSha256": "608f3a95a754c580edf80494f4e9e3db5544540e5fb2bb855950c43b8af937c1",
+        "migrations": [],
+        "preparation": {
+          "source": "scripts/helpers/migration-host-checkpoint.mjs",
+          "sourceSha256": "3d236dae2a92cccad429818839226c8ef4d10a2bb0bd582b4dd3fc771fbd3fb4",
+          "upstream": {
+            "kind": "authored",
+            "sourceFixture": "stellarInspected",
+            "sourceArchiveSha256": "2ed68fdcf95744a19f8e614649ab309da0968a9a834939d4a76d8e214d5af987",
+            "sourceStateSha256": "605674c605baccc163627b949b5bcc7bf0e1076b2be07776b3403c2ad2a1e8ab",
+            "branchStateSha256": "608f3a95a754c580edf80494f4e9e3db5544540e5fb2bb855950c43b8af937c1",
+            "changes": [
+              "Existing ark is authored at adjacent pelagos before the segment.",
+              "Pelagos and rendezvous contact is authored as received before the segment.",
+              "Native restore supplies only schema defaults; no full campaign or prior voyage is claimed."
+            ],
+            "claim": "Paid hosted-receiving construction regression input, not earned travel, route completion, or pacing evidence."
+          }
+        },
+        "claim": "Frozen authored native-owner starting boundary; no earned campaign, pacing or completed outcome claim. Runtime loads immutable bytes without prerequisite reconstruction."
+      }
+    },
+    {
+      "id": "interlocking-domain-authored",
+      "sourceId": "interlocking-domain-authored",
+      "stateSha256": "363ab3d5a3a84e2f8106c6908de458035e260513305608b39dd3ff4af63cad3a",
+      "provenance": {
+        "kind": "authored",
+        "originalSourceSha256": "2818a0310934408925069a72f4ad187ae069d4fea89cdb3912fe595f4a92de1d",
+        "originalStateSha256": "363ab3d5a3a84e2f8106c6908de458035e260513305608b39dd3ff4af63cad3a",
+        "migrations": [],
+        "preparation": {
+          "source": "tests/fixtures/domain-identity-checkpoint.js",
+          "sourceSha256": "d85065bc956fbaa0fb98741f0789d39f04fa1cc9683adb4a40f821d4f88f5f12"
+        },
+        "claim": "Frozen authored mature body, paid district ledger, regional charter and communication link premises. Not earned scale, campaign, consent to identity loss, or pacing evidence. Runtime reads frozen bytes without prerequisite construction."
+      }
+    },
+    {
+      "id": "interlocking-feeding-earned",
+      "sourceId": "interlocking-feeding-earned",
+      "stateSha256": "72c016edce3c11d24e9c841f1dcc442523bc66d144a5f00500705d7299820e04",
+      "provenance": {
+        "kind": "earned-derived",
+        "originalSourceSha256": "c5895e12f723dc5f2b6fb0094d456071b0755a48786fa4a24e94edfef0285c7b",
+        "originalStateSha256": "98fbad0508a23e2086d23dce4cef1474c1bde3abb21f309497fdd2393b3cc5f5",
+        "migrations": [
+          {
+            "method": "Explicit v0.23 native restore to current schema and ordinary Coast UI selection; no advancement or grants",
+            "sourceSha256": "7924f509c43f0a9600de59baebd046a5a1d9f083a9159948c9644f46366c190b",
+            "change": {
+              "before": "98fbad0508a23e2086d23dce4cef1474c1bde3abb21f309497fdd2393b3cc5f5",
+              "after": "72c016edce3c11d24e9c841f1dcc442523bc66d144a5f00500705d7299820e04"
+            }
+          }
+        ],
+        "preparation": {
+          "kind": "earned-derived",
+          "source": "tests/fixtures/earned-v023/dominion-inheritance-latest.json.gz.b64",
+          "sourceArchiveSha256": "c5895e12f723dc5f2b6fb0094d456071b0755a48786fa4a24e94edfef0285c7b",
+          "sourceBytesSha256": "98fbad0508a23e2086d23dce4cef1474c1bde3abb21f309497fdd2393b3cc5f5",
+          "sourceStateSha256": "98fbad0508a23e2086d23dce4cef1474c1bde3abb21f309497fdd2393b3cc5f5",
+          "restoredStateSha256": "f734fb3594d564eb24f461aa01ae2d5b38f5b65a9fa43b58cee79e3fe04b06a5",
+          "branchStateSha256": "72c016edce3c11d24e9c841f1dcc442523bc66d144a5f00500705d7299820e04",
+          "claim": "Historical earned body and actual occupations, explicit current native schema migration and Coast UI selection only. Not a freshly earned current-runtime campaign or pacing result."
+        },
+        "claim": "Historical earned body and actual occupations, explicit current native schema migration and Coast UI selection only. Not a freshly earned current-runtime campaign or pacing result."
+      }
+    },
+    {
+      "id": "living-native-body",
+      "sourceId": "living-native-body",
+      "stateSha256": "2c88c89114eda2ead5b6c9830171855871b7c07eb0b5b1a510ffd558b258ef9b",
+      "provenance": {
+        "kind": "authored",
+        "originalSourceSha256": "2c88c89114eda2ead5b6c9830171855871b7c07eb0b5b1a510ffd558b258ef9b",
+        "originalStateSha256": "2c88c89114eda2ead5b6c9830171855871b7c07eb0b5b1a510ffd558b258ef9b",
+        "migrations": [],
+        "claim": "Authored anatomy/material boundary. All measured changes are public paid actions."
+      }
+    },
+    {
+      "id": "living-native-response",
+      "sourceId": "living-native-response",
+      "stateSha256": "5e2abf9b92fe72c44ea55e8b409bb3680f054ef237dcb498cc73f83c6fc474d4",
+      "provenance": {
+        "kind": "authored",
+        "originalSourceSha256": "5e2abf9b92fe72c44ea55e8b409bb3680f054ef237dcb498cc73f83c6fc474d4",
+        "originalStateSha256": "5e2abf9b92fe72c44ea55e8b409bb3680f054ef237dcb498cc73f83c6fc474d4",
+        "migrations": [],
+        "claim": "Authored frontier. Native destruction, observation and autonomous paid response follow."
+      }
+    },
+    {
+      "id": "living-native-path-ready",
+      "sourceId": "living-native-path-ready",
+      "stateSha256": "c78f115588af5324de099c9fedac2cd4577cd5852727fbfb842227b66f878b29",
+      "provenance": {
+        "kind": "earned-derived",
+        "originalSourceSha256": "c78f115588af5324de099c9fedac2cd4577cd5852727fbfb842227b66f878b29",
+        "originalStateSha256": "c78f115588af5324de099c9fedac2cd4577cd5852727fbfb842227b66f878b29",
+        "migrations": [],
+        "claim": "All measured research, negotiated joint works, consent, identity transformation and support were native paid work after the stated authored boundary. Not a fresh campaign or pacing result.",
+        "parentCheckpoint": "interlockingUnificationPetition",
+        "trace": "tests/fixtures/living-organism/native-path-ready-v1.provenance.json"
+      }
+    },
+    {
+      "id": "predatory-finale-network-v040",
+      "sourceId": "predatory-finale-network-v040",
+      "stateSha256": "a6d8827b58c5bb75fc940ffa882b4a89e4ef09c528ce03bf62b0245d65bbfc1a",
+      "provenance": {
+        "kind": "authored",
+        "originalSourceSha256": "f54a55068d965dd3e035ef910397182aa450cf9b32b4f05a06f04d542fea961f",
+        "originalStateSha256": "a6d8827b58c5bb75fc940ffa882b4a89e4ef09c528ce03bf62b0245d65bbfc1a",
+        "migrations": [],
+        "claim": "Authored finite holdings and anatomy; actual405-second paid marine route continuation. Finale construction, provisions and maturation are not granted.",
+        "trace": "tests/fixtures/predatory-finale-v040/setup.json"
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "stellar-consent-extension",
+      "checkpointId": "stellarExtension",
+      "coverage": "Immediate paid extension of inspected local consent; no renewal timer claim.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "pause"
+          },
+          {
+            "at": 0,
+            "action": "agreement-extend",
+            "payload": {
+              "id": "agreement-1",
+              "siteId": "lunar_refuge",
+              "sourceId": "lunar_refuge"
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "named-site-consent",
+            "path": "governance.agreements.0.siteIds.1",
+            "equals": "lunar_refuge"
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "support-window-ready",
+      "checkpointId": "stellarInspected",
+      "coverage": "Already completed paid 360-second proof window; only transition exercised.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "pause"
+          },
+          {
+            "at": 0,
+            "action": "life-human-contract-cooperate",
+            "payload": {
+              "id": "human-1"
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "cooperating",
+            "path": "humanAgendas.contracts.0.status",
+            "equals": "cooperating"
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "support-window-probation",
+      "checkpointId": "stellarProbation",
+      "coverage": "Immediate premature-cooperation rejection; does not replay paid support duration.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "pause"
+          },
+          {
+            "at": 0,
+            "action": "life-human-contract-cooperate",
+            "payload": {
+              "id": "human-1"
+            },
+            "expectedOk": false
+          }
+        ],
+        "milestones": [],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "mass-arrival-receipt",
+      "checkpointId": "planetaryMigrationArrival",
+      "coverage": "Existing authored million-person arrival receipt only; does not run Migration campaign.",
+      "plan": {
+        "actions": [],
+        "milestones": [
+          {
+            "id": "million-arrived",
+            "path": "regionalTransport.arrivals.domain:asia",
+            "equals": 1000000
+          },
+          {
+            "id": "no-loss",
+            "path": "regionalTransport.lostPopulation",
+            "equals": 0
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "proposal-decline",
+      "checkpointId": "proposalTerms",
+      "coverage": "Public decline of unaccepted proposal; zero ticks.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "life-engagement-abandon",
+            "payload": {
+              "id": "engagement-2"
+            },
+            "when": {
+              "path": "planetaryEngagement.operations.0.status",
+              "equals": "terms"
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "declined",
+            "path": "planetaryEngagement.operations.0.status",
+            "equals": "declined"
+          },
+          {
+            "id": "no-broken-promise",
+            "path": "planetaryEngagement.institutions.0.broken",
+            "equals": 0
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "allowInitialDecisionAction": true,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "interlocking-neutral-restore",
+      "checkpointId": "proposalTerms",
+      "coverage": "Immutable prior campaign input gains only explicitly neutral approach owners. This is compatibility evidence, not gameplay completion or pacing.",
+      "plan": {
+        "actions": [],
+        "milestones": [
+          {
+            "id": "migrationCampaign-neutral-schema",
+            "path": "migrationCampaign.version",
+            "equals": 1
+          },
+          {
+            "id": "cooperationProgrammes-neutral-schema",
+            "path": "cooperationProgrammes.version",
+            "equals": 1
+          },
+          {
+            "id": "dominionCampaigns-neutral-schema",
+            "path": "dominionCampaigns.version",
+            "equals": 1
+          },
+          {
+            "id": "hungerUnification-neutral-schema",
+            "path": "hungerUnification.version",
+            "equals": 1
+          },
+          {
+            "id": "domainUnification-neutral-schema",
+            "path": "domainUnification.version",
+            "equals": 1
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "interlocking-unification-petition",
+      "checkpointId": "interlockingUnificationPetition",
+      "coverage": "Public paid request for exact irreversible identity consent at a genuinely maintained institution; no consent or transition is granted by this scenario.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "life-unification-petition",
+            "payload": {
+              "siteId": "metropolis",
+              "institutionId": "institution-1",
+              "count": 10
+            },
+            "when": {
+              "path": "hungerUnification.jobs.length",
+              "equals": 0
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "paid-identity-petition",
+            "path": "hungerUnification.jobs.0.kind",
+            "equals": "petition"
+          },
+          {
+            "id": "no-early-consent",
+            "path": "hungerUnification.decisions.length",
+            "equals": 0
+          },
+          {
+            "id": "no-early-unification",
+            "path": "hungerUnification.tissues.length",
+            "equals": 0
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true,
+        "allowInitialDecisionAction": true
+      }
+    },
+    {
+      "id": "interlocking-dominion-paid",
+      "checkpointId": "interlocking-dominion-authored",
+      "coverage": "Actual public paid dominion native transition from frozen authored starting boundary.",
+      "plan": {
+        "allowInitialDecisionAction": true,
+        "actions": [
+          {
+            "action": "jurisdiction-open",
+            "payload": {
+              "authorityId": "CHL",
+              "sourceId": "city",
+              "approachId": "city",
+              "method": "submission",
+              "groupIds": [
+                "g1"
+              ],
+              "support": 120,
+              "confirm": true
+            },
+            "at": 0,
+            "when": {
+              "path": "dominionCampaigns.campaigns.length",
+              "equals": 0
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "dominion-paid-0",
+            "path": "dominionCampaigns.campaigns.length",
+            "equals": 1
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "interlocking-cooperation-paid",
+      "checkpointId": "interlocking-cooperation-authored",
+      "coverage": "Actual public paid cooperation native transition from frozen authored starting boundary.",
+      "plan": {
+        "allowInitialDecisionAction": true,
+        "actions": [
+          {
+            "action": "cooperation-propose",
+            "payload": {
+              "order": "grid-first"
+            },
+            "at": 0,
+            "when": {
+              "path": "cooperationProgrammes.programmes.length",
+              "equals": 0
+            }
+          },
+          {
+            "action": "cooperation-commit",
+            "payload": {
+              "id": "cooperation-1",
+              "key": "grid"
+            },
+            "at": 0
+          }
+        ],
+        "milestones": [
+          {
+            "id": "cooperation-paid-0",
+            "path": "cooperationProgrammes.programmes.0.status",
+            "equals": "building"
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "interlocking-migration-paid",
+      "checkpointId": "interlocking-migration-authored",
+      "coverage": "Actual public paid migration native transition from frozen authored starting boundary.",
+      "plan": {
+        "allowInitialDecisionAction": true,
+        "actions": [
+          {
+            "action": "migration-host-homes",
+            "payload": {
+              "siteId": "rendezvous"
+            },
+            "at": 0,
+            "when": {
+              "path": "lineage.jobs.length",
+              "equals": 0
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "migration-paid-0",
+            "path": "lineage.jobs.length",
+            "gte": 1
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "conversion-identity-consent-complete",
+      "checkpointId": "interlockingUnificationPetition",
+      "coverage": "Exact paid identity discussion completes through native allocation; no people transformed and no biomass payout.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "pause",
+            "payload": {}
+          },
+          {
+            "at": 0,
+            "action": "life-unification-petition",
+            "payload": {
+              "siteId": "metropolis",
+              "institutionId": "institution-1",
+              "count": 10
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "specific-consent",
+            "path": "hungerUnification.decisions.0.count",
+            "equals": 10
+          },
+          {
+            "id": "paid-work-complete",
+            "path": "hungerUnification.jobs.0.status",
+            "equals": "complete"
+          }
+        ],
+        "progressPaths": [
+          "hungerUnification.jobs.0.progress"
+        ],
+        "maxSimSeconds": 60,
+        "maxSteps": 240,
+        "maxWallMs": 15000,
+        "watchdogSteps": 240,
+        "allowInitialDecisionAction": true,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "conversion-identity-proposal-cancel",
+      "checkpointId": "interlockingUnificationPetition",
+      "coverage": "Cancel the paid discussion without manufacturing consent, identities or material.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "pause",
+            "payload": {}
+          },
+          {
+            "at": 0,
+            "action": "life-unification-petition",
+            "payload": {
+              "siteId": "metropolis",
+              "institutionId": "institution-1",
+              "count": 10
+            }
+          },
+          {
+            "at": 0,
+            "action": "life-unification-cancel",
+            "payload": {
+              "id": "unification-job-1"
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "cancelled",
+            "path": "hungerUnification.jobs.0.status",
+            "equals": "cancelled"
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "allowInitialDecisionAction": true,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "conversion-identity-maintained",
+      "checkpointId": "interlockingUnificationPetition",
+      "coverage": "Paid exact discussion, strategy transition, true living unification and120sec supplied support through public native engine. Authored source, no full campaign or pacing claim.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "pause"
+          },
+          {
+            "at": 0,
+            "action": "life-unification-petition",
+            "payload": {
+              "siteId": "metropolis",
+              "institutionId": "institution-1",
+              "count": 10
+            }
+          },
+          {
+            "at": 0,
+            "action": "life-hunger-policy-strategy",
+            "payload": {
+              "id": "conversion",
+              "sourceId": "metropolis"
+            }
+          },
+          {
+            "at": 121,
+            "action": "life-unification-unify",
+            "payload": {
+              "siteId": "metropolis",
+              "count": 10,
+              "decisionId": "identity-unification-job-1",
+              "confirm": true
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "living-unity",
+            "path": "hungerUnification.tissues.0.count",
+            "equals": 10
+          },
+          {
+            "id": "maintained",
+            "path": "hungerUnification.tissues.0.sustained",
+            "gte": 120
+          }
+        ],
+        "progressPaths": [
+          "hungerUnification.jobs.0.progress",
+          "hungerUnification.jobs.1.progress",
+          "hungerSovereignty.pending.progress",
+          "hungerUnification.tissues.0.sustained"
+        ],
+        "maxSimSeconds": 400,
+        "maxSteps": 1600,
+        "maxWallMs": 60000,
+        "watchdogSteps": 600,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "interlocking-domain-petition",
+      "checkpointId": "interlocking-domain-authored",
+      "coverage": "Public in-place domain identity petition spends300 native regional material, preserving gateway census; no identity consent or outcome granted.",
+      "plan": {
+        "allowInitialDecisionAction": true,
+        "actions": [
+          {
+            "at": 0,
+            "action": "domain-unification-petition",
+            "payload": {
+              "domainId": "asia",
+              "districtId": "district-1",
+              "count": 1000,
+              "agreementId": "civilization-1"
+            },
+            "when": {
+              "path": "domainUnification.jobs.length",
+              "equals": 0
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "paid-domain-petition",
+            "path": "domainUnification.jobs.0.kind",
+            "equals": "petition"
+          },
+          {
+            "id": "no-early-domain-consent",
+            "path": "domainUnification.decisions.length",
+            "equals": 0
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "interlocking-domain-maintained",
+      "checkpointId": "interlocking-domain-authored",
+      "coverage": "Native in-place1000-person exact identity decision, paid work,100 compact source batches and120s maintained support. Named gateway is not the source; global living population conserved. Authored starting capital, not earned scale.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "domain-unification-petition",
+            "payload": {
+              "domainId": "asia",
+              "districtId": "district-1",
+              "count": 1000,
+              "agreementId": "civilization-1"
+            }
+          },
+          {
+            "at": 2,
+            "action": "domain-unification-unify",
+            "payload": {
+              "domainId": "asia",
+              "districtId": "district-1",
+              "count": 1000,
+              "mode": "voluntary",
+              "decisionId": "identity-domain-unification-job-1",
+              "confirm": true
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "domain-identity",
+            "path": "domainUnification.tissues.0.count",
+            "equals": 1000
+          },
+          {
+            "id": "domain-maintained",
+            "path": "domainUnification.tissues.0.sustained",
+            "gte": 120
+          }
+        ],
+        "progressPaths": [
+          "domainUnification.jobs.0.progress",
+          "domainUnification.jobs.1.progress",
+          "domainUnification.tissues.0.sustained"
+        ],
+        "maxSimSeconds": 180,
+        "maxSteps": 720,
+        "maxWallMs": 60000,
+        "watchdogSteps": 240,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "interlocking-feeding-consumed",
+      "checkpointId": "interlocking-feeding-earned",
+      "coverage": "Actual paid local processing from historical earned body and occupations; real native allocator and bounded exact outcome source. No campaign rebuild.",
+      "plan": {
+        "actions": [
+          {
+            "at": 0,
+            "action": "life-incorporation-feed-series",
+            "payload": {
+              "siteId": "coast",
+              "count": 1,
+              "confirm": true
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "one-consumed",
+            "path": "hungerIncorporation.feedSeries.0.consumed",
+            "equals": 1
+          },
+          {
+            "id": "one-completion",
+            "path": "hungerIncorporation.feedSeries.0.completed",
+            "equals": 1
+          }
+        ],
+        "progressPaths": [
+          "hungerIncorporation.feedSeries.0.work.progress"
+        ],
+        "maxSimSeconds": 120,
+        "maxSteps": 480,
+        "maxWallMs": 60000,
+        "watchdogSteps": 240,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    },
+    {
+      "id": "predatory-finale-paid-start",
+      "checkpointId": "predatory-finale-network-v040",
+      "coverage": "Public final-body start debits3600kg and creates the exact native180-second,2-attention,6-energy project without80% world cleanup. Full240-second maturation branches are replayed by scripts/predatory-finale-native-scenario.mjs.",
+      "plan": {
+        "allowInitialDecisionAction": true,
+        "actions": [
+          {
+            "at": 0,
+            "action": "predatory-finale-start",
+            "payload": {
+              "kind": "departure",
+              "broodSize": "seed",
+              "anchorIds": [
+                "southern",
+                "uplands"
+              ]
+            }
+          }
+        ],
+        "milestones": [
+          {
+            "id": "paid-finalbody",
+            "path": "predatoryFinale.current.status",
+            "equals": "building"
+          },
+          {
+            "id": "no-instant-ending",
+            "path": "ending",
+            "equals": null
+          }
+        ],
+        "progressPaths": [],
+        "maxSimSeconds": 0.25,
+        "maxSteps": 1,
+        "maxWallMs": 10000,
+        "watchdogSteps": 1,
+        "milestonesMode": "all",
+        "requireActionsComplete": true
+      }
+    }
+  ],
+  "coverageGaps": [
+    {
+      "id": "earned-ending-eligibility",
+      "reason": "The legacy generic catalog does not adopt a normalized ending checkpoint across other approaches. The separate reusable devouring scenario tests/fixtures/departure-earned-v071/scenario.js now records an earned preparation-to-planetary-organism ending and exact restore in docs/qa/departure-earned-v071; do not confuse this scoped closure with every ending or a fresh campaign."
+    },
+    {
+      "id": "consent-renewal",
+      "reason": "Catalog covers inspected named-site extension, not expiry/renewal of time-limited consent."
+    },
+    {
+      "id": "support-window-duration",
+      "reason": "Ready/probation checkpoints cover boundaries, not elapsed paid-window continuity."
+    },
+    {
+      "id": "interlocking-campaign-outcomes",
+      "reason": "Neutral restore scenario covers only additive old-save compatibility. Campaign decisions, physiological continuity, interrupted support and jurisdiction settlements are exercised by focused domain fixtures and tests, not an adopted earned full-campaign checkpoint. No fresh campaign or pacing claim."
+    }
+  ],
+  "supplementalScenarios": [
+    {
+      "id": "earned-hunt-survey-restore-v072",
+      "kind": "immutable-earned-restore-regression",
+      "input": {
+        "path": "docs/qa/decision-pass-v069/after/final-hunt/terminal.json.gz",
+        "sha256": "6e33768d4e3ae1c369a30e9ee1c09f736775fe2033ee5725c587fe2f6acac8c7"
+      },
+      "provenance": "docs/qa/decision-pass-v069/after/final-hunt/result.json",
+      "test": "tests/planetary-hunt-survey-restore-v072.test.js",
+      "command": "node --test tests/planetary-hunt-survey-restore-v072.test.js",
+      "content": [
+        "src/planetary-awakening-hunt.js"
+      ],
+      "nativeStepsRun": 0,
+      "coverage": "Exact full-save restore for the genuine completed survey, plus explicitly authored negative clones for underwork, source ownership, time and material constraints. Historical native timing is retained, not repeated."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "kind": "authored-catastrophe-on-earned-checkpoint",
+  "resourceGrants": false,
+  "identityGrants": false,
+  "continuationGranted": false,
+  "endingManuallyCleared": false,
+  "actions": [
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-2"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-5"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-9"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-19"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-29"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-48"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-61"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-92"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-105"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-148"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-161"
+    },
+    {
+      "kind": "authored-catastrophe-native-owner",
+      "owner": "destroyArk",
+      "vesselId": "vessel-219"
+    },
+    {
+      "kind": "authored-assault",
+      "siteId": "hollow",
+      "strength": 1000000000000000000,
+      "choice": "stand"
+    },
+    {
+      "kind": "authored-assault",
+      "siteId": "marsh",
+      "strength": 1000000000000000000,
+      "choice": "stand"
+    },
+    {
+      "kind": "authored-assault",
+      "siteId": "quarry",
+      "strength": 1000000000000000000,
+      "choice": "stand"
+    },
+    {
+      "kind": "authored-assault",
+      "siteId": "city",
+      "strength": 1000000000000000000,
+      "choice": "stand"
+    },
+    {
+      "kind": "authored-assault",
+      "siteId": "ridge",
+      "strength": 1000000000000000000,
+      "choice": "stand"
+    },
+    {
+      "kind": "authored-assault",
+      "siteId": "coast",
+      "strength": 1000000000000000000,
+      "choice": "stand"
+    },
+    {
+      "action": "planetary-metabolism-hold",
+      "payload": {
+        "theaterId": "as_south"
+      }
+    },
+    {
+      "nativeSeconds": 0.25
+    }
+  ],
+  "beforeIdentity": {
+    "name": "The unnamed",
+    "elapsed": 23793
+  },
+  "proof": {
+    "holderId": "as_south",
+    "kind": "theater",
+    "name": "South Asian river plains",
+    "effectiveEquivalentMinds": 247879085.29973158,
+    "minimumAttention": 0.25
+  },
+  "nativeSeconds": 0.25,
+  "input": {
+    "supported": {
+      "id": "supported",
+      "path": "tests/fixtures/planetary-mind-v045/earned-supported-half-billion-v1.json.gz.b64",
+      "manifestPath": "tests/fixtures/planetary-mind-v045/earned-supported-half-billion-v1-manifest.json",
+      "stateSha256": "360c869d82a56b5c9330f17a2e3bbd58d49547179e49972e7637bfd50841fdb5",
+      "fileSha256": "0e0714d203fed22653c86142284fe52da1bdb504b848be09a0b9efa304ad133e",
+      "manifestSha256": "0b8ea22832aba31c3545d15182728fc8a07319657dcbdf56be3f1f83f937e507",
+      "sourceFingerprint": "78489e7ca6eedd3e3ea90f6fa4ed8c39183648a43ae5eadeb3808f4fcbbab767",
+      "runnerSha256": "64c774eb6cfcd3bbaa3bb402096a0044014c70e664dbc84ab77a66a43fed0001",
+      "policySha256": "bc707ca7cea5cd4e89edecf92c8d2c9c986ac4a6c2837e8c0c4be7468eb9fb4b",
+      "journal": {
+        "records": 43,
+        "headHash": "1abc956a3ae4609e4b2754acaba23c5eabc9160acc72e80a9a1c5a2c911198b3"
+      },
+      "elapsed": 23793,
+      "restoredPausedSha256": "dcfc7972a678fc2b844c7e7cfcc495d4187991c7fdb3161f007c9bd8dd5a044b",
+      "ancestryLimitation": "Pinned earned manifests and current-owner restoration are checked, not a replay or retroactive certification of the historical campaign."
+    },
+    "earth": {
+      "id": "earth",
+      "path": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-launch-ready-v1.json.gz.b64",
+      "manifestPath": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-launch-ready-v1-manifest.json",
+      "stateSha256": "63e85ab14aaf5768dcaf5254dd47185685464f91021083593eb801c9864f7885",
+      "fileSha256": "1db451ba538b5f6e697857311030f4a47d26b1b277131caa1202cafb1a63245f",
+      "manifestSha256": "4c8b5f076cd116c6e35f018f442395bba8b68967a479405225882f2641e9a971",
+      "sourceFingerprint": "1505d1ba416bb87d2570135e1118b80ca4ec61cdab3e3f2decdb36ecd92948d9",
+      "runnerSha256": "166913be9d17c074afbffcea96a22563457cf103a8cc7487eb6ed698fa6c3b32",
+      "policySha256": "521dfa71651d0adf356b3c90a0f8bb15686192a234c42b2fc36b2f5914732da6",
+      "journal": {
+        "records": 18,
+        "headHash": "b15172ef8375e815209dd119c6e523dcd4d4d8ac13e6dd12c05fe46256c9b781"
+      },
+      "elapsed": 49952.5,
+      "restoredPausedSha256": "98fc7fa717d55adecdb43f9d564c66ffb7d033c71a4c6294b8ed46f4e459fac8",
+      "ancestryLimitation": "Pinned earned manifests and current-owner restoration are checked, not a replay or retroactive certification of the historical campaign."
+    },
+    "terminal": {
+      "id": "terminal",
+      "path": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-ending-v1.json.gz.b64",
+      "manifestPath": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-ending-v1-manifest.json",
+      "stateSha256": "85fa77113ec21ba77606f448a016826ed108ccb153a10ace4533bba2ec75e8d9",
+      "fileSha256": "e6cf9ab3117eb9c9873ecdf62570fe9e3ce63696bfb312d6eb27199c635459da",
+      "manifestSha256": "ce58bdbf3fb57c9da36d0f6f523bfbe8ed3d15b1d459310f8702f461906e8535",
+      "sourceFingerprint": "a4ca5235e1b51065c1fc38025035d9a24fae68641534405b92a1f1967007afb3",
+      "runnerSha256": "166913be9d17c074afbffcea96a22563457cf103a8cc7487eb6ed698fa6c3b32",
+      "policySha256": "7df64847e7697811c49d711188208f221e35737cc020a3e3e3aea818a2e0690e",
+      "journal": {
+        "records": 242,
+        "headHash": "891b3425d64eb0dea534726d1777d4b1f0256e0232c342c495124fecc0de87c4"
+      },
+      "elapsed": 52502.5,
+      "restoredPausedSha256": "96c2f6bbea37e487bcc99523bdf33da06bd867055a81ed681f7b38c0714ef4aa",
+      "ancestryLimitation": "Pinned earned manifests and current-owner restoration are checked, not a replay or retroactive certification of the historical campaign."
+    }
+  },
+  "inputStateSha256": "dcfc7972a678fc2b844c7e7cfcc495d4187991c7fdb3161f007c9bd8dd5a044b",
+  "stateSha256": "943be1b72ba6a093b07a006e6fb88ab168479dc47c745b2c095d20f5d0757872"
+}

@@ -1,0 +1,51 @@
+/* Page decisions first; shared context stays compact and readable. */
+#app .workspace{padding-top:16px}
+#app .page-heading{margin-bottom:12px;gap:16px}
+#app .heading-copy h1{font-size:29px;margin-top:5px}
+#app .heading-copy .subtitle{margin-top:5px;font-size:13px;line-height:1.4}
+#app .page-heading .objective{font-size:12px}
+#app .sidebar{max-height:calc(100dvh - var(--status-shell-height) - 88px);padding-top:12px;gap:12px}
+#app .sidebar .identity h2{font-size:23px;margin:5px 0}
+#app .navigation{gap:3px}
+#app .nav-button{padding:9px 11px;min-height:40px}
+#app .sidebar-progress{padding-top:8px}
+#app .sidebar-progress>p{display:none}
+#app .global-help{white-space:nowrap;padding:7px 10px}
+#app .compact-strategic-warning{padding:10px 14px;margin:0 0 12px}
+#app .compact-strategic-warning>strong{font-size:13px}
+#app .compact-strategic-warning p{margin:4px 0;font-size:13px;line-height:1.45}
+#app .compact-strategic-warning summary{padding:4px 0;min-height:0;font-size:12px}
+#app .compact-strategic-warning .small-button{padding:5px 9px;min-height:32px;font-size:12px}
+#app .screen-work-summary{padding:12px 16px;margin:12px 0}
+#app .screen-work-summary h2{font-size:19px;margin:0 0 6px}
+#app .screen-work-summary p{font-size:13px;line-height:1.5;margin:6px 0}
+#app .screen-work-links{display:flex;flex-wrap:wrap;gap:8px}
+#app .invasion-command>h2{font-size:22px;margin:5px 0}
+#app .invasion-command>p{margin:5px 0}
+#app .invasion-command>dl.invasion-metrics{margin:8px 0}
+#app .goal-planner{margin-top:18px}
+#app .disabled-action-reason{display:block;font-size:12px;line-height:1.4;color:var(--orange);max-width:38em}
+@media(max-width:760px){#app .sidebar{max-height:none}#app .heading-copy h1{font-size:25px}#app .global-help{font-size:12px;padding:6px}#app .screen-work-summary{padding:10px 12px}}
+#app .planet-world-intro{margin-bottom:10px;padding:0;gap:12px}
+#app .planet-world-intro h2{font-size:22px;margin:4px 0}
+#app .planet-world-intro p{font-size:13px;margin:4px 0}
+#app .planet-world-goal{display:none}
+#app .planet-world-account{margin:8px 0 12px}
+#app .planet-world-account>summary{font-size:13px;padding:7px 0;cursor:pointer}
+#app .screen-unlock{padding:8px 12px;border-left:3px solid var(--green);font-size:13px;margin:8px 0}
+#app .screen-task-note,.territory-supply-summary{font-size:13px;line-height:1.5}
+#app .earth-scope-header .resource{width:100%;display:flex;justify-content:space-between;gap:12px;padding-block:8px}
+#app .earth-scope-header .resource-scope{font-size:12px;max-width:85ch}
+#app .screen-unlock>details{display:inline-block;margin:0 8px}
+#app .screen-unlock>details[open]{display:block}
+/* Modal owns the interaction plane, including the formerly higher fixed ticker. */
+#modal-root .modal-backdrop{z-index:60}
+#modal-root .modal{max-height:calc(100dvh - 48px)}
+@media(max-width:760px){#modal-root .modal{max-height:calc(100dvh - 24px)}}
+#app .earth-scope-header{grid-template-columns:minmax(0,1fr)}
+#app .earth-scope-header .resource-scope{max-width:none}
+#app .earth-scope-header .resource>div{flex:1}
+#app .earth-scope-header .small-button{flex:none;white-space:nowrap}
+#app .planet-map-situation{padding:8px 14px;margin:0;font-size:13px;line-height:1.4}
+#app .body-status>.body-workspace-tools{padding:6px 0 10px;margin-bottom:8px}
+#app .body-status .body-workspace-tools button{min-height:36px;padding:6px 10px}

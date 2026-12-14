@@ -1,0 +1,15 @@
+{
+  "kind": "earned-development-continuation",
+  "source": "artifacts/planetary-invasion-v044/earned-global-02/final.json",
+  "sourceSha256": "5959d596789c1cce35620532e9c19da8bb2bc0c13947db457b66bf88453d7260",
+  "sourceFingerprint": "3ae2efab5d7960b2393307ebabdfe725beeb0c65ad5b33c2e69b04e7bde95617",
+  "stateSha256": "87821113a025081a98deca708864458721bff20250a709871d65eced19478056",
+  "initialNativeSeconds": 19762.25,
+  "finalNativeSeconds": 20163,
+  "resourceGrants": [],
+  "bodyGrants": [],
+  "authorityGrants": [],
+  "endingCleared": false,
+  "exactRestore": true,
+  "notes": "Actual nuclear escalation and paid neural retention from the same earned global lineage. Later warning-pause/UI changes were verified separately; this is not a full final-build replay."
+}

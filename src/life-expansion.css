@@ -1,0 +1,22 @@
+/* Shared limits keep optional campaign depth usable on narrow screens. */
+.life-navigation {display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+#life-rhythm,#life-story,#life-politics-section,#life-world {scroll-margin-top:24px;min-width:0}
+#life-rhythm > .panel,#life-story > .panel,#life-politics-section > .panel,#life-world > .panel {margin-bottom:20px}
+[data-life-form] {display:flex;flex-wrap:wrap;align-items:end;gap:12px}
+[data-life-form] label {display:flex;flex-direction:column;gap:5px;max-width:100%;font-size:12px;color:var(--muted)}
+[data-life-form] input,[data-life-form] select {max-width:100%;min-width:0;background:var(--bg,#101310);color:var(--text,#e3e8df);border:1px solid var(--border,#343d32);border-radius:5px;padding:8px;font:inherit}
+[data-life-form] select {width:min(100%,320px)}
+[data-life-form] input[type=number] {width:110px}
+.life-navigation button {white-space:normal}
+@media(max-width:600px){[data-life-form] {align-items:stretch}[data-life-form] label {width:100%}[data-life-form] select {width:100%}.life-navigation button{flex:1 1 130px}}
+@media(prefers-reduced-motion:reduce){[id^=life-] *,[class^=life-] * {animation:none!important;transition:none!important}}
+
+.life-section {padding:18px;border:1px solid var(--line);border-radius:8px;margin:18px 0;background:var(--surface)}
+.life-section>summary {cursor:pointer;font-family:var(--mono);font-size:14px;min-height:36px;padding:8px 0;color:var(--green)}
+.life-section>.panel,.life-section>div {margin-top:18px}
+.life-story-group,.life-story-panel>.panel {padding:20px;margin:18px 0}
+.life-story-thread {min-width:0;padding:14px;border:1px solid var(--line);border-radius:6px}
+.life-story-moment p,.life-story-thread p {line-height:1.6;overflow-wrap:anywhere}
+.life-story-moment .choice {width:100%;text-align:left}
+.life-story-choice {margin:18px 0}
+.life-story-panel .card-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}

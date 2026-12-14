@@ -1,0 +1,91 @@
+.invasion-command{max-width:1480px;margin:0 auto 24px}.invasion-command h2{font-size:1.65rem}.invasion-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.invasion-metrics>div{padding:12px;background:#172b2d;border:1px solid #435459;border-radius:8px}.invasion-metrics dt{font-size:.8rem;color:#b4c3bd}.invasion-metrics dd{margin:6px 0 0;font-size:1.1rem;color:#f2d7c1}.invasion-map svg{width:100%;max-height:430px;display:block}.invasion-map p{font-size:.8rem;color:var(--muted)}.invasion-map [role=button]{cursor:pointer}.invasion-map [role=button]:focus circle{stroke:#fff;stroke-width:3}.invasion-workspace{display:grid;grid-template-columns:minmax(280px,.8fr) minmax(360px,1.2fr);gap:24px;margin-top:20px}.invasion-orders details{border-bottom:1px solid #3d5153;padding:12px 0}.invasion-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.invasion-command label{display:grid;gap:5px;font-size:.86rem}.invasion-command input,.invasion-command select{max-width:100%;min-width:0;width:100%;padding:8px;background:#132327;color:#eee1cf;border:1px solid #617171;border-radius:4px}.invasion-command button{margin:5px 5px 5px 0}.invasion-preview{border:1px solid #b99e78;background:#29322d;padding:16px;margin:16px 0;border-radius:8px}.invasion-command small{display:block}.invasion-orders h4{margin:12px 0 5px}.invasion-command p{overflow-wrap:anywhere}.invasion-theater{position:sticky;top:12px;align-self:start}.invasion-final-cradles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media(max-width:760px){.invasion-workspace{grid-template-columns:1fr}.invasion-theater{position:static}.invasion-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.invasion-fields,.invasion-final-cradles{grid-template-columns:1fr}}
+.invasion-finale{margin-top:1rem;padding:1rem;border:1px solid #725763;border-radius:.6rem;background:#231e25}.invasion-finale ul{padding-left:1.3rem}.invasion-orders details details{margin:.5rem 0}.invasion-map svg [role=button]{cursor:pointer}.invasion-map svg [role=button]:focus{outline:none;filter:brightness(1.5)}
+.invasion-body-status{padding:14px;background:#17272a;border:1px solid #415155;border-radius:8px;margin:16px 0}.invasion-body-status h4{margin:0 0 10px}.invasion-role-list{padding-left:18px}.invasion-role-list li{margin:12px 0}.invasion-role-list span{display:block;font-size:.84rem;color:#b8c7c0;margin-top:4px}.invasion-orders .invasion-source{padding:12px;border:1px solid #5b6460;border-radius:8px;margin:12px 0;background:#172326}.invasion-source>summary{font-weight:600;color:#e9d2bc}.invasion-source details{padding:10px 0}.invasion-garrison{padding:10px;border-left:3px solid #d99ab5;background:#262b2c}.invasion-operation{border-top:1px solid #485459;margin:16px 0;padding-top:4px}.invasion-command button:disabled{cursor:not-allowed;opacity:.55}.invasion-command summary{cursor:pointer;line-height:1.5}.invasion-theater{position:static}.invasion-map .invasion-map-hit{stroke:none!important}.invasion-map [role=button]:focus .invasion-map-marker{stroke:#fff0cd;stroke-width:3}.invasion-footprint{pointer-events:none}.invasion-ground{padding:14px 16px;margin:8px 0 18px;background:#14262a;border:1px solid #465956;border-radius:8px}.invasion-ground h4{margin:0 0 5px}.invasion-ground>p{margin:5px 0 12px}.invasion-ground-row{display:grid;grid-template-columns:145px minmax(0,1fr);gap:5px 12px;margin:12px 0}.invasion-ground-row>span{font-size:.84rem;color:#d0dbcd}.invasion-ground-row>small{grid-column:2;color:#b5c3b8;font-size:.77rem}.invasion-ground-track{display:flex;height:18px;overflow:hidden;background:#091719;border:1px solid #647069;border-radius:3px;position:relative}.invasion-ground-track>span{height:100%;flex:none}.invasion-land-unconsumed{background:#527c5e}.invasion-land-exhausted{background:repeating-linear-gradient(135deg,#765c45 0 4px,#3e342c 4px 6px)}.invasion-land-converted{background:#a69354}.invasion-land-held{background:#8c94a6}.invasion-land-network{background:#dd98b9}.invasion-ground-contested::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 12px,#ed966f77 12px 15px);pointer-events:none}.invasion-preview p{max-width:100ch}.invasion-workspace>section{min-width:0}@media(max-width:760px){.invasion-ground-row{grid-template-columns:1fr;gap:5px}.invasion-ground-row>small{grid-column:1}.invasion-ground{padding:12px}.invasion-command h2{font-size:1.4rem}}
+.invasion-artery{margin:18px 0;padding:14px;border:1px solid #8c7484;border-radius:8px;background:#29232a}.invasion-artery>h4{margin-top:0}.invasion-artery>p{font-size:.86rem}.invasion-artery>details:first-of-type>summary{font-weight:600;color:#f0c3d8}
+.invasion-development{margin:14px 0;padding:12px;border:1px solid #847653;border-radius:7px;background:#302e24}.invasion-development h4{margin:0 0 10px}.invasion-development h5{font-size:.9rem;margin:16px 0 8px}.invasion-development p{font-size:.84rem;line-height:1.5}.invasion-brood-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}.invasion-brood-metrics dt{font-size:.78rem;color:#ccc9b9}.invasion-brood-metrics dd{font-size:1.12rem;margin:4px 0;color:#efe0bf}.invasion-priority-status{font-weight:600;color:#f0dfb8}.invasion-development details{border-top:1px solid #5f5b46;padding-top:8px}.invasion-artery-access{padding:8px 10px;margin:10px 0;background:#162a27;border-left:3px solid #80a88b}.invasion-artery-access p{margin:5px 0;font-size:.82rem}.invasion-artery-access.invasion-route-restricted{background:#352722;border-left-color:#e3a079}.invasion-artery-access strong{color:#f2d8c1}
+.invasion-world-harvest{margin:20px 0;padding:18px;border:1px solid #aa876b;border-radius:9px;background:#302722}.invasion-world-harvest h3{margin:4px 0 10px}.invasion-world-harvest>.invasion-fields{max-width:660px}.invasion-world-harvest p{max-width:110ch;line-height:1.5}.invasion-world-harvest>details{border-top:1px solid #72604f;padding-top:10px;margin-top:14px}.invasion-world-harvest li{margin:8px 0}.invasion-harvest-stop{padding:10px 12px;margin:12px 0;border:1px solid #a27468;border-radius:6px;background:#392623}.invasion-harvest-stop button{font-weight:700;border-color:#ce907c}.invasion-harvest-stop small{color:#e4c8b5}.invasion-harvest-warning{border-left:3px solid #dfad76;padding-left:12px;color:#f0d5b8}
+
+.invasion-identity{padding:10px 12px;margin:12px 0;border-left:3px solid #a999bf;background:#272631}.invasion-identity p,.invasion-identity small{font-size:.84rem;line-height:1.5}.invasion-material-account{margin:12px 0;padding:12px 16px;border:1px solid #4b6460;border-radius:8px;background:#17272a}.invasion-material-account>summary{font-weight:600}.invasion-material-account .invasion-metrics dd{font-size:.9rem;overflow-wrap:anywhere}.invasion-material-account>p{font-size:.84rem;line-height:1.5}
+
+.invasion-native-supply{margin:12px 0;padding:10px 12px;background:#21302c;border:1px solid #536c60;border-radius:6px}.invasion-native-supply>p{font-size:.84rem}.invasion-native-shipment{margin:12px 0;padding:12px;border:1px solid #536c60;border-radius:6px;background:#1b2a28}.invasion-native-shipment>p{font-size:.84rem;line-height:1.5}.invasion-native-shipment details{border-top:1px solid #4a6056;padding-top:8px}
+
+.invasion-ready-starter{grid-column:1/-1;padding:12px;border:1px solid #6d7960;border-radius:6px;background:#253027}.invasion-ready-starter>strong{color:#e2dfb4}.invasion-ready-starter>p,.invasion-starter-note{font-size:.84rem;line-height:1.5}.invasion-ready-starter .invasion-advanced-amounts{margin:10px 0 0;padding:8px 0 0;border-top:1px solid #61705b;border-bottom:0}.invasion-transport-estimate{padding:12px;margin:12px 0;border:1px solid #b99e78;border-radius:6px;background:#1d2b2b}.invasion-transport-estimate h4{margin:0 0 8px}.invasion-transport-warning{border-left:3px solid #e0a579;padding-left:12px;color:#f1d1b3}
+
+.invasion-route-shipment{margin:12px 0;padding:12px;border:1px solid #685b67;border-radius:6px;background:#24252b}.invasion-route-shipment>h4{margin:0 0 8px}.invasion-route-shipment p{font-size:.84rem;line-height:1.5}.invasion-route-shipment>details{border-top:1px solid #625964;padding-top:8px}
+
+.invasion-native-owner{padding:10px 12px;border-left:3px solid #b4a4c2;background:#2b2731;font-size:.85rem;line-height:1.5}.invasion-native-owner>strong{display:block;margin-bottom:4px}
+
+.invasion-artery-construction{margin:12px 0;padding:12px;border:1px solid #827654;border-radius:6px;background:#302d24}.invasion-artery-construction h4,.invasion-artery-construction h5{margin:0 0 8px;font-size:.92rem}.invasion-artery-construction p{font-size:.84rem;line-height:1.5}
+
+.invasion-reclamation{margin:14px 0;padding:12px;border:1px solid #86725d;border-radius:6px;background:#2b2925}.invasion-reclamation>summary{font-weight:600}.invasion-reclamation p,.invasion-cognition p,.invasion-nuclear p{font-size:.84rem;line-height:1.5}.invasion-cognition{padding:14px;margin:16px 0;border:1px solid #6a6682;border-radius:8px;background:#262734}.invasion-cognition>h4,.invasion-nuclear>h4{margin:0 0 10px}.invasion-cognition details{padding:10px 0;border-top:1px solid #5b5b70}.invasion-plan{margin:12px 0;padding:10px;background:#1b252c;border-left:3px solid #a29abf}.invasion-plan h5{font-size:.92rem;margin:0 0 8px}.invasion-nuclear-warnings{margin:16px 0;padding:14px 18px;border:2px solid #db9569;border-radius:8px;background:#3b2925}.invasion-nuclear-warnings h3{margin:0 0 10px;color:#f2cba8}.invasion-nuclear-warnings p{font-size:.9rem;margin:8px 0}.invasion-nuclear{margin:16px 0;padding:14px;border:1px solid #a47a58;border-radius:8px;background:#312b24}.invasion-nuclear-warning{border-top:1px solid #8d7057;margin-top:12px;padding-top:8px}.invasion-neural-consequence,.invasion-reclaim-forecast,.invasion-plan-forecast,.invasion-nuclear-forecast{padding:8px 12px;margin:10px 0;background:#19282b;border-left:3px solid #b4a48a}
+
+.invasion-meld-body{display:flex;align-items:center;gap:16px;margin:12px 0;padding:10px;background:#1c232c;border-radius:6px}.invasion-meld-body svg{width:180px;min-width:140px;height:90px}.invasion-meld-body figcaption{max-width:60ch;font-size:.82rem;line-height:1.5}.meld-arteries{fill:none;stroke:#839bb0;stroke-width:7}.meld-support{fill:#676183;stroke:#c0a5b5;stroke-width:2}.meld-folds{fill:none;stroke:#ded0d0;stroke-width:3;stroke-linecap:round}.meld-brood{fill:#514d62;stroke:#b8a2bc;stroke-dasharray:3 3}.is-isolated .meld-arteries{stroke:#715d5a;stroke-dasharray:7 5}
+
+/* Planetary decisions use the full desktop workspace, not a narrow sidebar. */
+.invasion-workspace{grid-template-columns:minmax(0,1fr)}
+.invasion-local-summary{padding:16px;margin:16px 0;border:1px solid #61796e;border-radius:8px;background:#20312b}
+.invasion-local-summary h3{margin:0 0 8px}.invasion-local-summary p{margin:8px 0;max-width:110ch}
+.invasion-local-summary .invasion-metrics{margin:10px 0}.invasion-primary-orders>h3{margin-top:20px}
+.invasion-theater-account{border-top:1px solid #52635a;padding-top:14px}.invasion-theater-account>summary{font-weight:600}
+.invasion-quote-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.invasion-quote-headline{font-weight:600;color:#f1dfbd}
+.planetary-resources .resource{min-width:0}.planetary-resources .resource-value{font-size:clamp(1rem,1.45vw,1.5rem)}
+.resource-scope{display:block;font-size:.7rem;color:var(--muted);line-height:1.45;margin-top:4px}
+@media(min-width:1100px){.invasion-fields{grid-template-columns:repeat(3,minmax(0,1fr))}.invasion-fields>.invasion-ready-starter{grid-column:1/-1}}
+
+/* A single local growth workspace, not parallel full-height management panels. */
+.invasion-living-front{margin:1rem 0;padding:1rem;border:1px solid var(--line,#385247);border-radius:.8rem;background:rgba(52,91,64,.09)}
+.invasion-frontier-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:.75rem 0}
+.invasion-frontier-metrics dt{font-size:.8rem;opacity:.8}.invasion-frontier-metrics dd{margin:.25rem 0;font-weight:650}
+.invasion-living-front>details{margin-top:.65rem}.invasion-fixed-anatomy{padding:.65rem 0;border-bottom:1px solid var(--line,#385247)}
+.invasion-living-front .invasion-fields{align-items:end}.invasion-living-front .invasion-fields>details{grid-column:1/-1}
+.invasion-living-front summary{cursor:pointer}.invasion-frontier-quote{padding:.5rem 0}
+@media(max-width:700px){.invasion-frontier-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Later-game touch controls retain the same native quotes and disclosures. */
+@media(max-width:760px){
+ .invasion-command :is(button,select,input,summary){min-height:44px;box-sizing:border-box}
+ .invasion-command :is(button,summary){white-space:normal;overflow-wrap:anywhere}
+ .invasion-command summary{padding-block:10px}
+ .invasion-command :is(label,.invasion-metrics>div,.invasion-frontier-metrics>div){min-width:0}
+ .invasion-command :is(dd,small,li){overflow-wrap:anywhere}
+ .invasion-command button{max-width:100%}
+ .invasion-meld-body{flex-direction:column;align-items:flex-start;margin-inline:0}
+ .invasion-meld-body svg{max-width:100%;min-width:0}
+ .invasion-meld-body figcaption{min-width:0;overflow-wrap:anywhere}
+ .invasion-command :is(button,select,input,summary):focus-visible{outline:3px solid var(--green);outline-offset:2px}
+}
+
+/* Local decisions stay above the world accounts. Native radios keep filtering
+   usable without dispatching an order or touching simulation state. */
+.operations-decision { border-left: 3px solid var(--accent, #a5b98c); padding: .4rem 1rem; margin-bottom: 1.2rem; }
+.operations-development { display: grid; grid-template-columns: repeat(auto-fit,minmax(12rem,1fr)); gap: .7rem; }
+.operations-development dt { font-weight: 700; }
+.operations-development dd { margin: .3rem 0; }
+.operations-priority { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 1rem 0; }
+.operations-priority label { display: inline-flex; align-items: center; gap: .3rem; }
+.operations-priority input { width: auto; }
+.operations-priority-results article { padding: .7rem 0; border-bottom: 1px solid #7774; }
+.operations-decision:has(input[value="decision"]:checked) [data-operation-priority]:not([data-operation-priority="decision"]),
+.operations-decision:has(input[value="progressing"]:checked) [data-operation-priority]:not([data-operation-priority="progressing"]),
+.operations-decision:has(input[value="blocked"]:checked) [data-operation-priority]:not([data-operation-priority="blocked"]),
+.operations-decision:has(input[value="reconnaissance"]:checked) [data-operation-priority]:not([data-operation-priority="reconnaissance"]) { display: none; }
+.operations-scope { font-size: .85em; opacity: .8; }
+
+/* The same paid-work language is used in triage and the organ/artery controls. */
+.regional-work-card{border:1px solid var(--border,#46524a);border-radius:.6rem;padding:.85rem;margin:.6rem 0;background:rgba(10,22,18,.25)}
+.regional-work-card header{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;flex-wrap:wrap}
+.work-state{font-weight:700;font-size:.86rem;color:var(--muted,#c2c9b8)}
+.regional-work-card.is-blocked{border-left:3px solid #cf9a65}.regional-work-card.is-blocked .work-state{color:#e8b887}
+.regional-work-card.is-progressing .work-state{color:#b8d4a7}
+.regional-work-card .work-diagnosis{font-size:.9rem;line-height:1.45}
+.regional-work-card progress{width:100%;height:.4rem;accent-color:#acbe96}
+.regional-work-card details{font-size:.88rem;margin:.6rem 0}.regional-work-card details p{line-height:1.45}
+.regional-work-card .operations-development{margin:.5rem 0}.regional-work-card .screen-work-links{display:flex;gap:.5rem;flex-wrap:wrap}
+@media(max-width:760px){.regional-work-card{padding:.7rem}.regional-work-card .operations-development{grid-template-columns:1fr}.regional-work-card .screen-work-links button{min-height:44px}}
+
+/* Owner names stay visible when the detailed cards are filtered. */
+.operations-paid-summary{list-style:none;padding:0;margin:.65rem 0;font-size:.86rem}
+.operations-paid-summary li{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;padding:.2rem 0}
+.operations-paid-summary li>span{min-width:0;overflow-wrap:anywhere}
+.operations-paid-summary button{flex-shrink:0;margin:0;padding:.2rem .5rem}
+@media(max-width:760px){.operations-paid-summary li{align-items:center}.operations-paid-summary button{min-height:44px}}

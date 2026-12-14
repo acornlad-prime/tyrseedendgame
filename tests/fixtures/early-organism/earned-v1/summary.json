@@ -1,0 +1,385 @@
+{
+  "kind": "earned",
+  "assistance": [],
+  "terminal": true,
+  "expectedTerminal": {
+    "stage": "emerged",
+    "feeder": 1,
+    "connected": "meltwater",
+    "metabolism": "mixed"
+  },
+  "nativeSeconds": 547,
+  "computeSeconds": 6.23354257,
+  "cpuSeconds": 8.097296,
+  "longestChosenActionIdleSeconds": 154,
+  "successfulCommandCount": 15,
+  "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+  "failures": [],
+  "checkpoints": [
+    {
+      "id": "frozen",
+      "path": "frozen.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 0,
+      "sha256": "6637410223a3eac90c2f90f4909139e38de8b1dec2f0f7da42259a46e9501f10",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "cell",
+      "path": "cell.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 12,
+      "sha256": "a821119024e94d6facd081e84ec0fbbc52b5e3ee8798535f653e2c7de073eaa2",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "colony",
+      "path": "colony.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 37,
+      "sha256": "1da96a4b3494bdbae74928423a0bada92733c6568e7778ecfca57c090d053b6e",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "habitat",
+      "path": "habitat.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 113,
+      "sha256": "4cf60da95a72f1fa8d2c8e4ddb3389718be52e673a5ea795dd8dffd9aaa4488c",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "tissue",
+      "path": "tissue.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 288,
+      "sha256": "74c2e9f59f33ef2f4a4a0bedb5b494a9bf3a0a9cdcaad3ec6318723470bd4b7b",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "emerged",
+      "path": "emerged.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 346,
+      "sha256": "77dd87d89817bfd174fc3806b7dfa79ddb89b6f1805f566c7a1aaba80a12ca28",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "first-feeder",
+      "path": "first-feeder.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 464,
+      "sha256": "ccad5620895e49ca022e5e30111ef59db8aee4fcf8331be6143943da1727e56e",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "first-connected-source",
+      "path": "first-connected-source.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 509,
+      "sha256": "18905a787370ebad46eb1c9547c30a521a7f5b573dc8ecbdebf2aabcd6e033bf",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "decision-boundary",
+      "path": "decision-boundary.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 545.25,
+      "sha256": "c973f2d6a47fd7c9bd55cfef54423978c496586ee02e0a7a3a61fa555e9c73c9",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "connected-mixed-body",
+      "path": "connected-mixed-body.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 547,
+      "sha256": "6c1d3284fe3315b59166c2da5a31d714e57daf3a4cdfb2b83c994130b0c979ce",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "final",
+      "path": "final.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 547,
+      "sha256": "6c1d3284fe3315b59166c2da5a31d714e57daf3a4cdfb2b83c994130b0c979ce",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    }
+  ],
+  "commands": [
+    {
+      "at": 0,
+      "action": "life-microbe-start",
+      "p": {
+        "id": "thaw"
+      },
+      "message": "Follow the returning warmth. The committed material stays with this growth."
+    },
+    {
+      "at": 12,
+      "action": "life-microbe-sense",
+      "p": {},
+      "message": "For eight seconds, divert feeding effort into tracing the nearby gradient."
+    },
+    {
+      "at": 12,
+      "action": "life-microbe-start",
+      "p": {
+        "id": "colony-station"
+      },
+      "message": "Cling to the sample. The committed material stays with this growth."
+    },
+    {
+      "at": 20,
+      "action": "life-microbe-move",
+      "p": {
+        "id": "surface"
+      },
+      "message": "Paid tissue changed how you live in this patch."
+    },
+    {
+      "at": 37,
+      "action": "life-microbe-encounter",
+      "p": {
+        "id": "digest"
+      },
+      "message": "Nearby cells became food from the finite local source."
+    },
+    {
+      "at": 63,
+      "action": "life-microbe-start",
+      "p": {
+        "id": "habitat"
+      },
+      "message": "Reach the richer film. The committed material stays with this growth."
+    },
+    {
+      "at": 113,
+      "action": "life-microbe-allocation",
+      "p": {
+        "id": "growth"
+      },
+      "message": "Your living priority changed. Food already gathered remains yours."
+    },
+    {
+      "at": 208,
+      "action": "life-microbe-allocation",
+      "p": {
+        "id": "reserve"
+      },
+      "message": "Your living priority changed. Food already gathered remains yours."
+    },
+    {
+      "at": 228,
+      "action": "life-microbe-start",
+      "p": {
+        "id": "tissue"
+      },
+      "message": "Thicken into visible tissue. The committed material stays with this growth."
+    },
+    {
+      "at": 296,
+      "action": "life-microbe-start",
+      "p": {
+        "id": "emerge"
+      },
+      "message": "Grow the first compact body. The committed material stays with this growth."
+    },
+    {
+      "at": 450,
+      "action": "build",
+      "p": {
+        "id": "feeder"
+      },
+      "message": ""
+    },
+    {
+      "at": 464,
+      "action": "local-habitat",
+      "p": {
+        "kind": "survey",
+        "id": "meltwater"
+      },
+      "message": "Trace Meltwater channel"
+    },
+    {
+      "at": 491,
+      "action": "local-habitat",
+      "p": {
+        "kind": "connect",
+        "id": "meltwater"
+      },
+      "message": "Extend to Meltwater channel"
+    },
+    {
+      "at": 522,
+      "action": "local-habitat",
+      "p": {
+        "kind": "metabolism",
+        "id": "mixed"
+      },
+      "message": "Grow mixed metabolic tissue"
+    },
+    {
+      "at": 545.25,
+      "action": "choice",
+      "p": {
+        "id": "withdraw"
+      },
+      "message": ""
+    }
+  ],
+  "final": {
+    "stage": "emerged",
+    "reserveKg": 11.380235725623056,
+    "feedstockKg": 2139.8813581244967,
+    "localHabitat": {
+      "version": 1,
+      "siteId": "hollow",
+      "started": true,
+      "initialStockKg": 2191.1565984971962,
+      "selectedId": "meltwater",
+      "metabolism": "mixed",
+      "nodes": [
+        {
+          "id": "sediment",
+          "known": true,
+          "connected": true,
+          "health": 1,
+          "consumedKg": 19.980550899354263,
+          "investmentKg": 0,
+          "wasteKg": 0.9636589394931905
+        },
+        {
+          "id": "fissure",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "carcass",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "meltwater",
+          "known": true,
+          "connected": true,
+          "health": 1,
+          "consumedKg": 18.430485458776065,
+          "investmentKg": 8,
+          "wasteKg": 1.4786947689589849
+        },
+        {
+          "id": "brine",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "borehole",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "waste",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "shore",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        }
+      ],
+      "organs": {
+        "digestion": 0,
+        "transport": 0,
+        "insulation": 0
+      },
+      "gutKg": 7.881615002478108,
+      "extractedKg": 38.4110363581303,
+      "externalInputKg": 0,
+      "assimilatedKg": 28.087067647200026,
+      "wasteKg": 2.4423537084521736,
+      "spentKg": 18,
+      "reclaimedKg": 0,
+      "job": null,
+      "recent": [
+        {
+          "at": 346,
+          "text": "Your first body feeds from sheltered sediment. Trace nearby routes before that finite pocket runs out. The source, gut and usable reserve are separate."
+        },
+        {
+          "at": 464,
+          "text": "Trace Meltwater channel committed: 0 kg, 20 seconds. Existing feeding continues."
+        },
+        {
+          "at": 484,
+          "text": "Trace Meltwater channel completed. "
+        },
+        {
+          "at": 491,
+          "text": "Extend to Meltwater channel committed: 8 kg, 18 seconds. Existing feeding continues."
+        },
+        {
+          "at": 509,
+          "text": "Extend to Meltwater channel completed. The feeding source has changed; intake and oxygen conditions now follow this route."
+        },
+        {
+          "at": 522,
+          "text": "Grow mixed metabolic tissue committed: 10 kg, 25 seconds. Existing feeding continues."
+        },
+        {
+          "at": 547,
+          "text": "Grow mixed metabolic tissue completed. "
+        }
+      ],
+      "lastRate": 0.4356567908805621
+    },
+    "firstContactPhase": "quiet"
+  }
+}

@@ -1,0 +1,214 @@
+.microbial-origin-panel{padding:28px;border-color:#425a57;background:linear-gradient(140deg,#18282b,#141c19 65%);margin-bottom:24px}.micro-heading{display:flex;align-items:center;justify-content:space-between;gap:24px}.micro-heading h2{font:42px/1.1 var(--serif);margin:9px 0 15px}.micro-heading .eyebrow{color:#b0cecb}.micro-location{font:10px/1.8 var(--mono);color:#c3d6cc;max-width:200px;border:1px solid #3d5551;padding:9px 12px;border-radius:4px}.micro-intro{font:13px/1.9 var(--sans);color:var(--muted);max-width:880px}.micro-stages{padding:0;list-style:none;display:flex;gap:8px;margin:26px 0}.micro-stages li{flex:1;position:relative;border-bottom:2px solid #35433c;padding-bottom:12px;font:10px/1.6 var(--sans);color:#96a499}.micro-stages li span{display:block;font:11px var(--mono);margin-bottom:6px}.micro-stages .current{border-color:#cadbb1;color:#e3efd1}.micro-stages .complete{border-color:#709b94;color:#b0ccc2}.micro-main{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:22px}.micro-viewport{position:relative;overflow:hidden;border:1px solid #385958;border-radius:6px;align-self:start}.micro-viewport svg{display:block;width:100%;height:auto;min-height:260px}.micro-membrane{fill:#a4c48c22;stroke:#c6e1ac;stroke-width:2}.micro-inner{fill:#a4c48c12;stroke:#c6e1ac55;stroke-width:1}.micro-pattern{fill:none;stroke:#dbe9b6;stroke-width:2}.micro-grain{fill:#c6e1ac}.micro-bubble{fill:none;stroke:#accaca25}.micro-film{fill:#a8c09b14;stroke:#9ab49b66;stroke-width:3;stroke-dasharray:3 5}.micro-ice{fill:#678f9a33;stroke:#b3d5db55;stroke-width:1}.micro-crack{fill:none;stroke:#afdfec66;stroke-width:2}.micro-visible-body{fill:url(#micro-life);stroke:#b8cfac;stroke-width:2}.micro-fold{fill:none;stroke:#324f42;stroke-width:8;stroke-linecap:round;opacity:.65}.micro-body-edge{fill:none;stroke:#a3bf96;stroke-width:5;stroke-linecap:round}.micro-view-label{font:9px var(--mono);fill:#a3c5c4;letter-spacing:2px}.micro-view-caption{font:10px var(--sans);fill:#b3cac4}.micro-scale-mark{stroke:#a5bbb0;fill:none}.micro-scale-mark text{stroke:none;fill:#a5bbb0;font:8px var(--mono)}.micro-growing{position:absolute;right:14px;top:15px;font:9px var(--mono);color:#d9e8ba;background:#203b32d9;border:1px solid #647f60;padding:6px 8px;border-radius:3px}.micro-account{padding:4px 0}.micro-account>div:not(.eyebrow){border-bottom:1px solid #35473d;padding:17px 0}.micro-account span,.micro-account small{display:block;color:var(--muted);font:10px/1.7 var(--sans)}.micro-account strong{display:block;font:24px/1.4 var(--mono);color:#d8e8bf;margin:4px 0}.micro-account p{font:10px/1.8 var(--sans);color:var(--muted);margin-top:15px}.micro-options{margin-top:22px}.micro-route-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.micro-option{padding:18px;border:1px solid #3e5141;background:#16251e;border-radius:5px}.micro-option h3,.micro-job h3{font:26px/1.2 var(--serif);margin-bottom:10px}.micro-option p{font:11px/1.8 var(--sans);color:var(--muted);margin:10px 0}.micro-option .micro-price{color:#c9d7b4;font:10px/1.8 var(--mono)}.micro-option button{min-height:40px;margin-top:6px}.micro-job{margin-top:23px;padding:20px;border:1px solid #536c4e;background:#233321;border-radius:5px}.micro-job>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:16px}.micro-job strong{font:10px var(--mono);color:#cbd6bc}.micro-job p{font:11px/1.8 var(--sans);color:var(--muted);margin-top:10px}.micro-job .progress-track{height:7px;background:#101c16;overflow:hidden;border-radius:4px}.micro-job .progress-track i{display:block;height:100%;background:#b9cf99}.micro-instincts{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:21px}.micro-instincts button{min-height:38px}.micro-sensed{font:11px/1.8 var(--sans);color:#b8d3bf}.micro-scale-note{font:10px/1.8 var(--sans);color:var(--muted);margin-top:19px;max-width:800px}.micro-origin-memory{margin:22px 0;padding:18px;border:1px solid var(--line);border-radius:5px;color:var(--muted);font:11px/1.8 var(--sans)}.micro-origin-memory summary{cursor:pointer;color:var(--green)}.micro-origin-memory p{margin-top:12px}.micro-origin-memory li{margin:8px 0}.micro-stage-frozen .micro-cell{opacity:.65}.micro-stage-cell .micro-inner,.micro-stage-colony .micro-inner,.micro-stage-habitat .micro-inner{animation:micro-breathe 5s ease-in-out infinite;animation-delay:var(--micro-delay)}@keyframes micro-breathe{50%{opacity:.35}}@media(max-width:1050px){.micro-main{grid-template-columns:minmax(0,1fr)}.micro-account{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.micro-account>.eyebrow,.micro-account>p{grid-column:1/-1}.micro-account>div:not(.eyebrow){padding:7px 0 12px}.micro-account strong{font-size:20px}}@media(max-width:650px){.microbial-origin-panel{padding:18px}.micro-heading{display:block}.micro-heading h2{font-size:34px}.micro-location{display:inline-block;margin-bottom:16px;max-width:none}.micro-route-options{grid-template-columns:1fr}.micro-stages{gap:4px}.micro-stages li{font-size:8px}.micro-account{grid-template-columns:1fr}.micro-account>div:not(.eyebrow){display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0 10px}.micro-account strong{grid-column:2;grid-row:1/3;text-align:right}.micro-account small{grid-column:1}.micro-viewport svg{min-height:190px}.micro-job>div:first-child{display:block}.micro-job strong{display:block;margin-bottom:12px}}@media(prefers-reduced-motion:reduce){.micro-inner{animation:none!important}}
+/* Cellular choices stay compact: conditions first, alternatives on demand. */
+.micro-cellular{margin:22px 0;border:1px solid #425e55;border-radius:6px;overflow:hidden;background:#13231f}.micro-current-conditions,.micro-cellular-details,.micro-encounter{padding:16px 18px}.micro-cellular h3{font:24px/1.2 var(--serif);margin:0 0 8px}.micro-cellular h4{font:14px/1.5 var(--sans);color:#dfebcb;margin:0 0 8px}.micro-cellular p{font:11px/1.8 var(--sans);color:#b8c8bc;margin:8px 0}.micro-cellular .micro-pressure{border-left:3px solid #c3bd83;padding:6px 12px;color:#e5dfbc}.micro-cellular-details{border-top:1px solid #354d42}.micro-cellular-details summary{cursor:pointer;font:12px/1.6 var(--sans);color:#d6e7bf;min-height:28px}.micro-cellular-options,.micro-patch-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:12px}.micro-cellular-choice,.micro-patch{padding:14px;border:1px solid #395045;border-radius:5px;background:#172a23}.micro-cellular .is-current{border-color:#9aaf7e;background:#223425}.micro-cellular button{min-height:40px;white-space:normal}.micro-cellular .blocked-reason{color:#cbb990}.micro-patch strong{font:12px/1.8 var(--mono);color:#d0e4c0}.micro-patch dl{margin:10px 0;font:11px/1.8 var(--sans)}.micro-patch dl>div{display:flex;justify-content:space-between;gap:12px}.micro-patch dt{color:#a8c4bc}.micro-patch dd{margin:0;color:#d4ddcc}.micro-shape-icon{width:54px;height:54px;float:right;margin:0 0 8px 8px;fill:#a4c48c33;stroke:#c6e1ac;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.micro-branches{fill:none;stroke:#9eb386;stroke-width:12;stroke-linecap:round;opacity:.75}.micro-cellular>.micro-next-choice,.micro-cellular>.micro-sensed{margin:12px 18px}.micro-encounter{border-top:1px solid #536a4b;background:#1c2b20}@media(max-width:650px){.micro-current-conditions,.micro-cellular-details,.micro-encounter{padding:12px}.micro-cellular-options,.micro-patch-map{grid-template-columns:1fr}.micro-cellular h3{font-size:21px}}
+.micro-readiness{padding:16px 18px;border-top:1px solid #52674a;background:#233120}.micro-readiness progress{width:100%;height:10px;accent-color:#bbcf98}.micro-cellular .micro-slot-preview{color:#d8dfbe;border-left:2px solid #859b67;padding-left:12px}
+/* Living decisions stay above optional reference choices. */
+.micro-situation,.micro-network,.micro-tissue,.micro-maturity,.micro-retained-template{padding:16px 18px;margin:14px 0;border:1px solid #59735a;border-radius:6px;background:#1d2c23;color:#dce6cb}
+.micro-situation h3,.micro-network h3,.micro-tissue h3,.micro-maturity h3,.micro-retained-template h3{font:23px/1.3 var(--serif);margin:0 0 10px}
+.micro-situation p,.micro-network p,.micro-tissue p,.micro-maturity p,.micro-retained-template p,.micro-neighbors,.micro-live-warnings{font:13px/1.6 var(--sans);margin:8px 0}
+.micro-live-warnings,.micro-neighbors{padding-left:20px}.micro-live-warnings li,.micro-neighbors li{margin:8px 0}.micro-live-warnings span{color:#e8e3b5}
+.micro-live-readings,.micro-tissue-ledger{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:12px;margin:12px 0}.micro-live-readings div,.micro-tissue-ledger div{padding:9px;border:1px solid #3b5343;border-radius:4px}.micro-live-readings dt,.micro-tissue-ledger dt{font:12px/1.5 var(--sans);color:#b9ccba}.micro-live-readings dd,.micro-tissue-ledger dd{margin:5px 0 0;font:14px/1.5 var(--mono);font-variant-numeric:tabular-nums}
+.micro-network{margin:0;border-width:1px 0;border-radius:0}.micro-network svg{width:100%;max-height:190px;display:block}.micro-network-link path{stroke:#a9c48a;stroke-width:4;fill:none}.micro-network-node circle{fill:#253c32;stroke:#75987b;stroke-width:2}.micro-network-node.is-current circle{fill:#74875a;stroke:#e0e9ba}.micro-network-node text{fill:#d0ddc4;font:12px var(--sans)}
+.micro-tissue-share{height:8px;display:flex;overflow:hidden;border-radius:5px;margin:12px 0}.micro-tissue-share span{min-width:0}.micro-tissue-share [data-tissue="digestion"]{background:#c4ba7f}.micro-tissue-share [data-tissue="transport"]{background:#8bc1b5}.micro-tissue-share [data-tissue="protection"]{background:#ae98bf}.micro-tissue-share [data-tissue="sensing"]{background:#9cc87e}
+.micro-remodel-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}.micro-remodel-controls label{display:grid;gap:6px;font:13px/1.5 var(--sans)}.micro-remodel-controls input{width:100%;min-height:44px;background:#14221b;color:#e4ebd3;border:1px solid #78936b;padding:8px;border-radius:4px;box-sizing:border-box}
+.micro-maturity-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.micro-maturity-options article{padding:12px;border:1px solid #496349;border-radius:4px}.micro-maturity-options h4{font:16px/1.4 var(--sans);margin:0 0 8px}
+.microbial-origin-panel button:focus-visible,.microbial-origin-panel summary:focus-visible,.microbial-origin-panel input:focus-visible,.micro-retained-template button:focus-visible{outline:3px solid #e1edb2;outline-offset:4px}.microbial-origin-panel button,.micro-maturity button{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}.microbial-origin-panel summary{min-height:36px;align-content:center}.microbial-origin-panel article,.microbial-origin-panel section,.micro-main>*{min-width:0}.microbial-origin-panel,.micro-retained-template{overflow-wrap:anywhere}.micro-cellular p,.micro-cellular-choice p,.micro-patch dl,.micro-account small,.micro-account span{font-size:12px}.micro-viewport svg{max-height:none}.micro-viewport{max-height:none}
+@media(max-width:650px){.micro-situation,.micro-network,.micro-tissue,.micro-maturity,.micro-retained-template{padding:12px}.micro-maturity-options{grid-template-columns:1fr}.micro-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.micro-stages li{font-size:11px}.micro-network-node text{font-size:13px}}
+.micro-tissue-ledger small{display:block;margin-top:5px;color:#bdccae;font:11px/1.5 var(--sans)}.micro-tissue progress,.micro-maturity progress{width:100%;height:10px;accent-color:#b8cc92}.micro-remodel-job{padding:12px;border-left:3px solid #bbcf98;background:#273924}.micro-tissue form{padding-top:14px;margin-top:14px;border-top:1px solid #506343}.micro-tissue form button{margin-top:8px}
+
+/* Only the original v4 film, before its first feeder: decisions must not bury organs. */
+.early-film-body{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.early-film-body>.early-film-decisions{grid-column:1/-1;padding:18px}
+.early-film-body .anatomy-stage{height:275px}
+.early-film-body .feed-hint{padding:0 18px;line-height:1.7}
+.early-film-body .micro-retained-template{margin:0 0 16px;padding:12px 14px}
+.early-film-body .micro-retained-template h3{font-size:20px;margin:0 0 6px}
+.early-film-body .micro-retained-template p{margin:6px 0}
+.early-film-body .adult-film-choices{margin:0;padding:0;border:0;background:none}
+.early-film-body .adult-film-choices>h3{margin:0 0 8px}
+.early-film-body .adult-film-choices>h4{margin:16px 0 8px}
+.early-film-body .adult-film-choices>.micro-instincts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin:0;align-items:start}
+.early-film-body .adult-film-choices .micro-instincts>div{min-width:0;padding:10px;border:1px solid var(--line);border-radius:4px}
+.early-film-body [data-film-quote]{font:12px/1.6 var(--sans);margin:8px 0 0}
+.early-film-body .adult-film-choices button{min-height:44px;max-width:100%;white-space:normal}
+.early-film-body .adult-film-explanation{margin-top:12px}
+.early-film-body .micro-origin-memory{margin:12px 0 0;padding:10px 12px}
+.early-film-body summary{cursor:pointer;min-height:32px;align-content:center}
+.early-film-body button:focus-visible,.early-film-body summary:focus-visible{outline:3px solid #e1edb2;outline-offset:3px}
+@media(max-width:950px){.early-film-body{grid-template-columns:1fr}.early-film-body>.early-film-decisions{order:2}.early-film-body .anatomy-stage{height:220px}}
+
+/* Decision-first mobile flow: compact measured facts, never collapsed live choices. */
+.micro-resources{margin:12px 0;border:1px solid #4b6450;border-radius:5px;background:#14241c;padding:12px}
+.micro-resources dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0}
+.micro-resources dl>div{min-width:0}
+.micro-resources dt{font:13px/1.4 var(--sans);color:#b9ccba}
+.micro-resources dd{margin:4px 0 0;font:17px/1.4 var(--mono);color:#dce6cb;font-variant-numeric:tabular-nums}
+.micro-resources>p{margin:10px 0 0;padding-top:8px;border-top:1px solid #354d42;font:12px/1.5 var(--sans);color:#b9ccba}
+.micro-immediate-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.micro-immediate-actions button{flex:1 1 160px;font-size:13px}
+/* Beat the global #app small-button floor; disabled choices need the same target. */
+#app .microbial-origin-panel button,#app .early-film-body button{min-height:44px}
+.micro-reference{margin:10px 0;font:13px/1.6 var(--sans);color:var(--muted)}
+.micro-reference>summary{font:13px/1.5 var(--sans);color:var(--green);min-height:44px;cursor:pointer;align-content:center}
+.micro-reference>p{font:13px/1.6 var(--sans);margin:8px 0}
+.micro-main{grid-template-columns:1fr;margin-top:16px;gap:0}
+.micro-viewport{max-width:680px}
+.micro-viewport svg{min-height:0}
+.micro-account-reference{align-self:start}
+.micro-priorities>p{font:13px/1.55 var(--sans);margin:8px 0;color:#bdccae}
+.micro-priorities>.micro-instincts{gap:8px;margin:10px 0}
+.micro-priorities>.micro-instincts>button{font-size:13px}
+.micro-live-readings,.micro-tissue-ledger{gap:8px}
+.micro-tissue-ledger small{font-size:12px;line-height:1.5}
+.early-film-next{margin:0 16px 14px;position:relative;z-index:1;font:13px/1.55 var(--sans);color:#bdccae}
+.early-film-next p{margin:0}
+.early-film-links{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:4px}
+.early-film-links .planning-link{font-size:13px;min-height:44px}
+.early-film-body .adult-film-choices>.micro-instincts{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:8px}
+.early-film-body .adult-film-choices .film-comparison-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;align-items:center;padding:10px}
+.early-film-body .film-comparison-row.is-current{border-color:#82956b;background:#223021}
+.early-film-body .film-comparison-row button{text-align:left;font-size:13px;line-height:1.4;padding:8px}
+.early-film-body .film-comparison-row [data-film-quote]{margin:0;font:12px/1.5 var(--sans)}
+.early-film-body .film-comparison-row [data-film-quote]>span{display:block}
+.early-film-body .film-comparison-row [data-film-quote]>span:first-child{font-weight:600;color:#dce6cb}
+.early-film-body :is(.planning-link,.site-picker){min-height:44px}
+.early-film-body .planning-link:focus-visible,.early-film-body [tabindex]:focus-visible{outline:3px solid #e1edb2;outline-offset:3px}
+@media(max-width:760px){
+  .compact-section-nav-mobile-redundant{display:none}
+}
+@media(max-width:650px){
+  /* The active colony card already states the stage, place, resources and next work. */
+  #app .micro-opening-workspace{padding-top:10px}
+  #app .micro-opening-workspace>.page-heading{display:none}
+  .microbial-origin-panel{padding:14px}
+  .micro-heading h2{font-size:30px;margin:7px 0 10px}
+  .micro-heading .micro-location{margin-bottom:8px;padding:6px 8px;font-size:11px}
+  .micro-intro{line-height:1.55;margin:8px 0}
+  .micro-stages{margin:14px 0;gap:8px}
+  .micro-stages li{padding-bottom:6px}
+  .micro-stages li span{display:inline;margin-right:4px}
+  .micro-resources dl,.micro-live-readings,.micro-tissue-ledger{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .micro-resources dd{font-size:16px}
+  .micro-live-readings div,.micro-tissue-ledger div{padding:8px}
+  .micro-live-readings dt,.micro-tissue-ledger dt{font-size:13px}
+  .micro-live-readings dd,.micro-tissue-ledger dd{font-size:13px;line-height:1.45}
+  .micro-situation,.micro-tissue,.micro-maturity{padding:12px;margin:12px 0}
+  .micro-live-warnings{padding-left:18px}
+  .micro-live-warnings li{margin:6px 0}
+  .micro-network svg{max-height:115px}
+  .micro-network p,.micro-neighbors{font-size:13px;line-height:1.5}
+  .micro-neighbors li{margin:6px 0}
+  .micro-option{padding:12px}
+  .micro-option p{font-size:13px;line-height:1.5;margin:8px 0}
+  .micro-option .micro-price{font-size:12px;line-height:1.5}
+  .micro-option h3,.micro-job h3{font-size:23px;margin:0 0 8px}
+  .micro-cellular-choice,.micro-patch{padding:12px}
+  .micro-cellular p,.micro-cellular-choice p{line-height:1.5}
+  .microbial-origin-panel summary{min-height:44px}
+  #app .micro-resources>p,#app .micro-situation>p,#app .micro-reference>p{font-size:13px;line-height:1.5}
+  .early-film-body{gap:12px}
+  .early-film-body .anatomy-stage{height:140px}
+  .early-film-body .panel-head{padding:12px 14px}
+  .early-film-body .organism-caption{font-size:18px;padding:0 12px}
+  .early-film-body .feeding-controls{margin:10px 14px}
+  .early-film-body .anatomy-footer{padding:10px 14px}
+  .early-film-body .feed-hint{font:13px/1.5 var(--sans);margin-bottom:12px}
+  .early-film-body .panel-description{font-size:13px;line-height:1.5;padding:0 14px 10px}
+  .early-film-body .organ-card{padding:12px}
+  .early-film-body .organ-heading h3{font-size:15px}
+  .early-film-body .organ-description{font-size:13px;line-height:1.5;min-height:0}
+  .early-film-body .organ-effect{font:12px/1.5 var(--sans);margin-top:8px}
+  .early-film-body .organ-cost,.early-film-body .blocked-reason{font:12px/1.5 var(--sans)}
+  .early-film-body .organ-bottom{margin-top:8px;padding-top:8px}
+  .early-film-body .organ-bottom button{font-size:13px;min-height:44px}
+  .early-film-body>.early-film-decisions{padding:12px}
+  .early-film-body .micro-retained-template{padding:10px;margin-bottom:12px}
+  .early-film-body .adult-film-choices>h4{margin:12px 0 6px}
+  .early-film-body .adult-film-choices>.micro-instincts{grid-template-columns:1fr}
+  .early-film-body summary{min-height:44px}
+}
+@media(max-width:359px){
+  .micro-resources dl,.micro-live-readings,.micro-tissue-ledger{grid-template-columns:1fr}
+  .early-film-body .adult-film-choices .film-comparison-row{grid-template-columns:1fr}
+  .micro-immediate-actions{display:grid;grid-template-columns:1fr}
+}
+
+/* Larger-text preference keeps comparisons readable rather than squeezing columns. */
+@media(max-width:650px){
+  html[data-text-size="large"] .micro-resources dl,html[data-text-size="large"] .micro-live-readings,html[data-text-size="large"] .micro-tissue-ledger,html[data-text-size="large"] .early-film-body .adult-film-choices .film-comparison-row{grid-template-columns:1fr}
+  html[data-text-size="large"] :is(.micro-resources,.micro-live-readings,.micro-tissue-ledger) :is(dt,dd){font-size:1rem}
+}
+
+#opening-organ-choices:focus-visible,#opening-feeding-strategy:focus-visible{outline:3px solid #e1edb2;outline-offset:3px}
+
+/* Desktop: keep the living body and its source account beside real decisions.
+   DOM order remains decision-first on mobile and for keyboard navigation. */
+.micro-decision-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.85fr);gap:22px;align-items:start}
+.micro-decision-workspace>*{min-width:0}
+.micro-live-body{position:sticky;top:16px}
+.micro-live-body .micro-main{margin-top:14px}
+.micro-live-body .micro-viewport{max-width:none}
+.micro-live-body .micro-network{border:1px solid #425e55;border-radius:5px;margin-top:12px}
+.micro-next-decision{padding:12px 14px;border-left:3px solid #b8cd8d;background:#233321;font:13px/1.55 var(--sans);margin:12px 0}
+.micro-next-decision>strong{color:#dce8bf}.micro-next-decision p{margin:6px 0 0;color:#c6d2bb}
+.micro-flow-account{padding:14px;border:1px solid #4b6450;border-radius:5px;background:#14241c;margin-top:12px;font:13px/1.55 var(--sans)}
+.micro-flow-account h3{font:23px/1.3 var(--serif);margin:0 0 10px;color:#dce6cb}
+.micro-flow-account p{margin:8px 0;color:#b9ccba}
+.micro-flow-source span{display:block;font-size:12px;color:#c5d69e}
+.micro-flow-chain{display:flex;flex-wrap:wrap;gap:5px 9px;list-style:none;padding:0;margin:12px 0;color:#dce6cb;font-size:12px}
+.micro-flow-chain li+li:before{content:'→';padding-right:9px;color:#8ca77d}
+.micro-flow-account dl{margin:10px 0}.micro-flow-account dl>div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #31463a;padding:7px 0}
+.micro-flow-account dt{color:#b9ccba}.micro-flow-account dd{margin:0;font-family:var(--mono);color:#dce6cb;text-align:right;font-variant-numeric:tabular-nums}
+.micro-flow-account dl>div:last-child{font-weight:600;border-bottom:0}
+.micro-flow-limits{padding-left:18px;color:#e4d9a8}.micro-flow-limits li{margin:6px 0}
+.micro-decisions .micro-route-options{grid-template-columns:1fr}
+.micro-decisions .micro-cellular-options{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+@media(min-width:1250px){.micro-decision-workspace{grid-template-columns:minmax(0,1fr) minmax(360px,.85fr)}}
+@media(max-width:1000px){.micro-decision-workspace{grid-template-columns:1fr}.micro-live-body{position:static}.micro-live-body .micro-main{max-width:none}.micro-live-body .micro-viewport{max-width:680px;margin:auto}}
+@media(max-width:650px){.micro-decision-workspace{gap:4px}.micro-flow-account{padding:12px}.micro-flow-account dd{font-size:12px}.micro-live-body .micro-viewport svg{max-height:220px}.micro-next-decision{padding:10px 12px}}
+
+/* Contextual opening help: hover/focus explains; tap pins; Escape dismisses. */
+.micro-help{display:inline-block;position:relative;vertical-align:middle;font-family:var(--sans);font-weight:400}
+.microbial-origin-panel .micro-help-button{display:inline-grid;place-items:center;min-height:26px;min-width:26px;width:26px;height:26px;padding:0;margin:0 3px;border:1px solid #8eab7a;border-radius:50%;background:#213425;color:#e3edc8;font:13px var(--sans);cursor:help}
+.micro-help-popover{position:absolute;z-index:25;left:0;top:calc(100% + 6px);width:min(340px,75vw);max-height:55vh;overflow:auto;padding:12px;border:1px solid #a5bc8e;border-radius:5px;background:#101d15;color:#e1e9d5;box-shadow:0 7px 25px #0009;font:13px/1.55 var(--sans);text-align:left;white-space:normal}
+.micro-help-popover[hidden]{display:none}.micro-help-button[aria-expanded="true"]{background:#476039}
+.micro-focus-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.micro-focus-actions>*{flex:1 1 150px}.micro-focus-tradeoff{color:#b9c8b1}.micro-next-decision strong{display:block;font-size:15px}.micro-warning-details{margin:8px 0}.micro-warning-details>summary{color:#ebd4a0;font-size:13px;line-height:1.5}.micro-live-readings{gap:7px}.micro-live-readings>div{padding:7px}.micro-live-readings dt{line-height:1.8}.micro-trends{font-size:12px;line-height:1.55}.micro-resources>.micro-failure-help{margin:6px 0 0}.micro-decision-workspace .micro-reference{margin:10px 0}.micro-live-body .micro-main{margin-top:0}.micro-live-body .micro-viewport svg{max-height:260px}.micro-live-body{top:158px}.micro-decisions .micro-options{margin-top:10px}.micro-decisions .micro-option{padding:12px}.micro-decisions .micro-option p{margin:6px 0}.micro-decisions .micro-priorities{padding:12px;margin:10px 0}.micro-decisions .micro-current-conditions{padding:10px}.micro-next-decision{margin-top:0}.micro-resource-summary{margin-bottom:8px}
+@media(max-width:650px){.micro-help-popover{position:fixed;left:16px;right:16px;top:auto;bottom:20px;width:auto;max-height:45vh;overflow:auto}.micro-live-body{position:static}.micro-live-readings{grid-template-columns:repeat(2,minmax(0,1fr))}.micro-next-decision{padding:10px}.micro-focus-actions>*{flex-basis:100%}.micro-next-decision p{font-size:12px}}
+
+.micro-ecology-summary{border-top:1px solid #455542;padding-top:6px;font-size:12px}.micro-ecology-summary p{margin:4px 0}
+
+/* Opening command view: current work and decisions, not a serial reference page. */
+.micro-opening-workspace>.page-heading{display:none}
+.micro-opening-workspace{padding-top:14px}
+.micro-heading h2{margin:4px 0 8px;font-size:30px}
+.micro-resources{margin:8px 0 12px;padding:10px 12px}
+.micro-resources dd{font-size:16px}
+.micro-decision-workspace{gap:16px;grid-template-columns:minmax(0,1.2fr) minmax(290px,1fr)}
+.micro-current-work{padding:10px 12px;margin:0 0 10px;border:1px solid #839f68;border-radius:5px;background:#213321;font:13px/1.45 var(--sans)}
+.micro-current-work h3{font:14px/1.4 var(--sans);color:#c7da9e;margin:0 0 5px}
+.micro-current-work strong{display:block;color:#e4edca}
+.micro-current-work p{margin:4px 0}
+.micro-next-decision{padding:10px 12px;font-size:13px;line-height:1.45}
+.micro-next-blocker{padding-top:7px;border-top:1px solid #4b6041}
+.micro-role-flow{border:1px solid #4b6450;border-radius:5px;padding:12px;background:#14241c;font:13px/1.45 var(--sans)}
+.micro-role-flow h3{font:18px/1.3 var(--serif);margin:0 0 7px;color:#dce6cb}
+.micro-role-flow p{margin:7px 0;color:#c2d0b6}
+.micro-role-flow .micro-process-line{color:#e2eccd;font-weight:600}
+.micro-role-list{list-style:none;padding:0;margin:8px 0;display:grid;gap:5px}
+.micro-role-list strong{color:#dce6cb}
+.micro-role-note{border-top:1px solid #3d503e;padding-top:7px}
+.micro-live-body{position:static}
+.micro-live-body .micro-viewport{margin-top:12px}
+.micro-live-body .micro-viewport svg{max-height:160px}
+.micro-controls>summary{font-weight:600}
+.microbial-origin-panel:has(.micro-stage-frozen) .micro-stages{margin:12px 0}
+.microbial-origin-panel:has(.micro-stage-frozen) .micro-intro{margin:8px 0;font-size:14px;line-height:1.5}
+@media(max-width:1000px){.micro-decision-workspace{grid-template-columns:1fr}.micro-live-body{grid-row:2}}
+@media(max-width:650px){.micro-heading h2{font-size:26px}.micro-role-flow{padding:10px}.micro-resources dd{font-size:14px}}
+.workspace:has(.micro-stage-frozen)>.page-heading{display:none}
+.micro-current-work .progress-track{margin:7px 0;height:6px}
+.micro-focus-actions .micro-current-focus{align-self:center;color:#c7d8b1}
+/* Paid/first growth must look actionable, not like an unstyled paragraph. */
+#app .microbial-origin-panel .primary-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border:1px solid #b7ce8c;border-radius:4px;background:#526b36;color:#f0f5df;font:600 14px/1.4 var(--sans);cursor:pointer}
+#app .microbial-origin-panel .primary-button:hover:not(:disabled){background:#658343}
+#app .microbial-origin-panel .primary-button:disabled{background:#263326;border-color:#59674e;color:#b1bba4;cursor:not-allowed}

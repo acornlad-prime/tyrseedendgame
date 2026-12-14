@@ -1,0 +1,70 @@
+#!/usr/bin/env node
+/** Diagnostic throwaway paired running-work audit; never campaign or release acceptance. */
+import assert from 'node:assert/strict';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {join} from 'node:path';
+import {spawn,execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {createActiveAuditScenario,activityCounts} from './helpers/v047-active-audit-scenario.mjs';
+const option=name=>process.argv.find(a=>a.startsWith(`--${name}=`))?.slice(name.length+3),out=option('output')||'browser-results/active-campaign-v047';
+const sha=x=>createHash('sha256').update(typeof x==='string'?x:JSON.stringify(x)).digest('hex');
+const stats=values=>{const x=values.filter(Number.isFinite).sort((a,b)=>a-b);return{count:x.length,p50:x.length?x[Math.ceil(x.length*.5)-1]:null,p95:x.length?x[Math.ceil(x.length*.95)-1]:null,max:x.length?x.at(-1):null};};
+await mkdir(out,{recursive:true});
+const scenario=await createActiveAuditScenario();
+const report={kind:'planetary-active-work-diagnostic',version:1,passed:false,releaseAcceptance:false,campaignAcceptance:false,directSteps:0,sourceSha:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),build:JSON.parse(await readFile('dist/build-manifest.json','utf8')),harnessSha256:sha(await readFile(import.meta.filename,'utf8')),provenance:scenario.provenance,commands:scenario.commands,fixtureHashes:{idle:sha(scenario.idle),active:sha(scenario.active)},baselineLabel:'idle is a compatibility identifier only: matched earned baseline retains existing background work',recipe:{speeds:[1,10],pairedRounds:3,observationWallSeconds:30,navigationEverySeconds:5,latency:'Trusted browser click to selected target workspace, app ready, then two animation frames; DOM-ready presentation estimate, not hardware display or event-queue latency. Automation click duration reported separately.',workerTiming:'Metadata from real worker dispatch/replies; roundtrip includes transfer/queue/worker work, not transfer alone. Top12 phases are owner instrumentation, not exhaustive totals.'},samples:[],errors:[]};
+const persist=()=>writeFile(join(out,'result.json'),JSON.stringify(report,null,2)+'\n');
+for(const mode of ['idle','active'])await writeFile(join(out,`${mode}.json`),JSON.stringify(scenario[mode]));
+await persist();
+if(process.argv.includes('--preflight-only')){console.log(JSON.stringify({kind:report.kind,fixtureHashes:report.fixtureHashes,counts:{idle:activityCounts(scenario.idle),active:activityCounts(scenario.active)},browserChecksRun:false}));process.exit(0);}
+assert.equal(process.env.GITHUB_ACTIONS,'true','This bounded browser audit runs in the authorized GitHub diagnostic runner.');
+const {chromium}=await import('playwright');let server,browser;
+try{
+ server=spawn(process.execPath,['scripts/serve.mjs','--dist'],{env:{...process.env,PORT:'4198'},stdio:['ignore','pipe','inherit']});
+ await new Promise((resolve,reject)=>{server.stdout.once('data',resolve);server.once('error',reject);server.once('exit',code=>reject(Error(`Server exited ${code}`)));});
+ browser=await chromium.launch({headless:true});report.browser={version:browser.version(),node:process.version};
+ for(const speed of [1,10])for(let round=0;round<3;round++)for(const mode of round%2?['active','idle']:['idle','active']){
+  const context=await browser.newContext({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+  await context.addInitScript(()=>{
+   window.audit={enabled:false,workers:[],inputs:[],activity:[],overflow:false};
+   const NativeWorker=window.Worker;
+   window.Worker=class extends NativeWorker{
+    constructor(...args){super(...args);const pending=new Map(),url=String(args[0]),post=this.postMessage.bind(this);
+     this.postMessage=(data,...rest)=>{if(data?.id!=null)pending.set(data.id,{at:performance.now(),enabled:window.audit.enabled,kind:data.kind});return post(data,...rest);};
+     this.addEventListener('message',({data})=>{const p=pending.get(data.id);if(!p)return;pending.delete(data.id);if(!p.enabled)return;const a=window.audit;if(a.workers.length>=10000){a.overflow=true;return;}const at=performance.now();if(data.state&&at-(a.activity.at(-1)?.at||0)>=1000){const s=data.state,m=s.planetaryMetabolism,values=x=>Object.values(x||{}),live=x=>!['won','withdrawn','defeated','completed','complete','cancelled','failed','lost','recalled'].includes(x.status);a.activity.push({at,elapsed:s.elapsed,paused:s.paused,surges:values(m?.nodes).filter(x=>x.physiology?.surge?.endsAt>s.elapsed).length,knowledge:(s.planetaryWar?.knowledge?.records||[]).filter(x=>['outbound','survey','returning'].includes(x.status)).length,outcomes:(s.planetaryCognition?.outcomePlans?.plans||[]).filter(x=>['ready','waiting','attention'].includes(x.status)).length,operations:(s.planetaryWar?.assaults||[]).filter(live).length,fieldBroods:values(m?.nodes).reduce((n,x)=>n+(x.broods?.length||0),0),arteryBroods:(m?.links||[]).reduce((n,x)=>n+(x.constructionBroods?.length||0),0)});}a.workers.push({receivedAt:at,url,kind:p.kind,id:data.id,roundtripMs:performance.now()-p.at,nativeMs:data.nativeMs,projectionMs:data.projectionMs,consumed:data.consumed,steps:data.steps,phases:data.phases,error:data.error});});
+    }
+   };
+   document.addEventListener('click',event=>{const el=event.target.closest?.('.navigation [data-tab]');if(!window.audit.enabled||!event.isTrusted||!el)return;const row={tab:el.dataset.tab,startedAt:performance.now(),runningUi:document.querySelector('.time-controls [data-action="pause"]')?.getAttribute('aria-label')==='Pause',completed:false};window.audit.inputs.push(row);
+    const check=()=>{if(performance.now()-row.startedAt>15000){row.timeout=true;return;}if(document.querySelector(`#app[aria-busy="false"] main[data-key="workspace-${row.tab}"]`)&&document.querySelector(`.navigation [data-tab="${row.tab}"][aria-current="page"]`)){requestAnimationFrame(()=>requestAnimationFrame(()=>{row.ms=performance.now()-row.startedAt;row.completed=true;}));}else requestAnimationFrame(check);};requestAnimationFrame(check);
+   },true);
+  });
+  const page=await context.newPage();page.setDefaultTimeout(20000);page.on('pageerror',e=>report.errors.push({mode,speed,round,message:e.message}));
+  const ready=()=>page.waitForFunction(()=>!!document.querySelector('#app[aria-busy="false"] main.workspace:not([inert])'));
+  const saved=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('the-long-hunger:v1')));
+  await page.goto('http://127.0.0.1:4198',{waitUntil:'networkidle'});await page.locator('[data-ui="begin-life"]').click();await page.locator('[data-ui="tutorial-continue"]').click();await ready();
+  await page.getByRole('button',{name:'Settings and saves',exact:true}).click();const chooser=page.waitForEvent('filechooser');await page.getByRole('button',{name:'Import memory',exact:true}).click();await(await chooser).setFiles(join(out,`${mode}.json`));
+  await page.waitForFunction(elapsed=>{const s=JSON.parse(localStorage.getItem('the-long-hunger:v1'));return s?.elapsed===elapsed&&s?.paused===true;},scenario[mode].elapsed);
+  for(let i=0;i<4&&await page.locator('[data-ui="tutorial-continue"]').isVisible();i++)await page.locator('[data-ui="tutorial-continue"]').click();await ready();
+  assert.deepEqual(await saved(),scenario[mode],'Public import changed the prepared diagnostic fixture');
+  await page.locator('.navigation [data-tab="operations"]').click();await ready();
+  await page.locator(`.time-controls [data-action="speed"][data-value="${speed}"]`).click();await page.waitForFunction(speed=>JSON.parse(localStorage.getItem('the-long-hunger:v1'))?.speed===speed,speed);
+  const before=await saved(),id=`${speed}x-${round+1}-${mode}`;await writeFile(join(out,`${id}-before.json`),JSON.stringify(before));
+  const sample={id,speed,round:round+1,mode,completed:false,before:activityCounts(before),beforeSha256:sha(before),inputs:[]};report.samples.push(sample);await persist();
+  await page.evaluate(()=>{window.audit.enabled=true;window.audit.startedAt=performance.now();});await page.locator('.time-controls [data-action="pause"]').click();
+  await page.waitForFunction(()=>JSON.parse(localStorage.getItem('the-long-hunger:v1'))?.paused===false);
+  const start=await page.evaluate(()=>window.audit.startedAt);
+  for(let i=0;i<6;i++){
+   const remaining=start+(i+1)*5000-await page.evaluate(()=>performance.now());if(remaining>0)await page.waitForTimeout(remaining);
+   const tab=i%2?'operations':'body',t=performance.now();await page.locator(`.navigation [data-tab="${tab}"]`).click();await page.waitForFunction(count=>window.audit.inputs.length>=count&&window.audit.inputs[count-1].completed,i+1);sample.inputs.push({tab,automationClickThroughReadyMs:performance.now()-t});
+  }
+  const observed=await saved();sample.interrupted=!!(observed.paused||observed.event||observed.ending||observed.lifeStory?.pending);
+  if(!observed.paused&&!observed.event&&!observed.ending&&!observed.lifeStory?.pending){await page.locator('.time-controls [data-action="pause"]').click();await page.waitForFunction(()=>JSON.parse(localStorage.getItem('the-long-hunger:v1'))?.paused===true);}
+  const end=await page.evaluate(()=>performance.now()),after=await saved(),diagnostics=await page.evaluate(()=>{window.audit.enabled=false;return{...window.audit,recentUiTimings:window.longHungerPerformance?.read()||[]};});
+  const exposure=Object.fromEntries(['surges','knowledge','outcomes','operations','fieldBroods','arteryBroods'].map(key=>{let ms=0;const rows=diagnostics.activity.filter(r=>r.at>=start&&r.at<=end);for(let i=0;i<rows.length;i++)if(rows[i][key]>0)ms+=(rows[i+1]?.at??end)-rows[i].at;return[key,{observedActiveWallSeconds:ms/1000,fractionOfWallWindow:ms/(end-start)}];}));
+  Object.assign(sample,{exposure,exposureMethod:'Last observed worker-state status until next observed reply, roughly 1wall-second sampling; initial unobserved interval excluded. Historical mixed workload, not all-window stress.',completed:true,wallSeconds:(end-start)/1000,nativeSeconds:after.elapsed-before.elapsed,achievedSpeed:(after.elapsed-before.elapsed)/((end-start)/1000),after:activityCounts(after),afterSha256:sha(after),inputLatency:stats(diagnostics.inputs.map(r=>r.ms)),diagnostics});
+  await writeFile(join(out,`${id}-after.json`),JSON.stringify(after));await page.screenshot({path:join(out,`${id}.png`)});await persist();
+  assert(sample.nativeSeconds>0,'Running observation made no native progress');assert(!diagnostics.overflow,'Worker diagnostic ring overflowed');await context.close();
+ }
+ report.summary=[1,10].flatMap(speed=>['idle','active'].map(mode=>{const rows=report.samples.filter(s=>s.speed===speed&&s.mode===mode);return{speed,mode,throughput:stats(rows.map(s=>s.achievedSpeed)),inputLatency:stats(rows.flatMap(s=>s.diagnostics.inputs.map(r=>r.ms))),interruptedSamples:rows.filter(s=>s.interrupted).length};}));
+ report.passed=report.errors.length===0&&report.samples.length===12&&report.samples.every(s=>s.completed&&!s.interrupted&&s.diagnostics.inputs.every(r=>r.runningUi&&r.completed));await persist();assert(report.passed,'Diagnostic observation interrupted or browser errors occurred; retain evidence, do not claim clean active-work measurement');
+}catch(error){report.failure=error.stack||String(error);await persist();throw error;}finally{await browser?.close();server?.kill();}
+console.log(JSON.stringify({passed:report.passed,output:out,summary:report.summary},null,2));

@@ -1,0 +1,331 @@
+{
+  "format": 1,
+  "kind": "earned-derived",
+  "assistance": [],
+  "parent": {
+    "path": "tests/fixtures/early-organism/earned-hunt-v2-targeted/aftermath.json",
+    "sha256": "7b6a09c1c73be848ded65bdac7ad4d37cd9ea736d1878578438dd7e1b222c0e2",
+    "kind": "earned-derived",
+    "sourceFingerprint": "49ab5c0dbbb84aecaf3545af7d760b0976ff20ad833a8302ad0e945d025cdc93",
+    "assistance": []
+  },
+  "nativeStepSeconds": 0.25,
+  "nativeStart": 956,
+  "nativeEnd": 1758.25,
+  "nativeSeconds": 802.25,
+  "stopReason": "150-second compute budget reached",
+  "claim": "Actual unassisted native policy result, preserved before waste cleanup. Two repeated catches completed. This was a partial continuation stopped by its compute budget, not a completed campaign.",
+  "runnerCaveat": "The diagnostic runner was optimized on disk while this older process ran. Do not use its end-of-run file hash as executable provenance. Exact accepted public commands are preserved below; starting-state hash and all loaded source hashes are recorded.",
+  "sourceFingerprintAtStart": "a125f03f5fa088d36db7c11e0f6a0ad2ba73f480a0d9b5fd5c525c3acfc83902",
+  "commands": [
+    {
+      "at": 956,
+      "action": "local-habitat",
+      "p": {
+        "kind": "organ",
+        "id": "digestion"
+      },
+      "why": "The previous meal fills the gut. Expand processing before adding intake.",
+      "message": "Expand digestive lining",
+      "reserveBefore": 72.3124068890448,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 976,
+      "action": "local-habitat",
+      "p": {
+        "kind": "survey",
+        "id": "fissure"
+      },
+      "why": "Expose another finite source during real preparation/search work.",
+      "message": "Trace this nearby gradient",
+      "reserveBefore": 63.69929289809478,
+      "feedback": "Digestion cannot keep up with intake. Food is accumulating in the gut."
+    },
+    {
+      "at": 996,
+      "action": "local-habitat",
+      "p": {
+        "kind": "survey",
+        "id": "carcass"
+      },
+      "why": "Expose another finite source during real preparation/search work.",
+      "message": "Trace this nearby gradient",
+      "reserveBefore": 70.57610177794463,
+      "feedback": "Digestion cannot keep up with intake. Food is accumulating in the gut."
+    },
+    {
+      "at": 1002,
+      "action": "build",
+      "p": {
+        "id": "feeder"
+      },
+      "why": "This group needs 3 operating feeding tendrils at this body. Buddy/escort protection changes the build plan.",
+      "message": "",
+      "reserveBefore": 72.58138709432828,
+      "feedback": "Digestion cannot keep up with intake. Food is accumulating in the gut."
+    },
+    {
+      "at": 1016,
+      "action": "community-hunt",
+      "p": {
+        "id": "direct",
+        "caseId": "community-hunt-1"
+      },
+      "why": "Brace a direct strike: 17 kg and 38 seconds. Prepare enough tendrils to stop the entire group. A direct strike leaves more residue.",
+      "message": "Preparation committed.",
+      "reserveBefore": 48.165188114072926,
+      "feedback": "Digestion cannot keep up with intake. Food is accumulating in the gut."
+    },
+    {
+      "at": 1017,
+      "action": "local-habitat",
+      "p": {
+        "kind": "survey",
+        "id": "brine"
+      },
+      "why": "Expose another finite source during real preparation/search work.",
+      "message": "Trace this nearby gradient",
+      "reserveBefore": 31.48771627445361,
+      "feedback": "Digestion cannot keep up with intake. Food is accumulating in the gut."
+    },
+    {
+      "at": 1037,
+      "action": "local-habitat",
+      "p": {
+        "kind": "survey",
+        "id": "borehole"
+      },
+      "why": "Expose another finite source during real preparation/search work.",
+      "message": "Trace this nearby gradient",
+      "reserveBefore": 37.81047893049444,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1054,
+      "action": "stance",
+      "p": {
+        "id": "balanced"
+      },
+      "why": "Preparation is complete. Resume intake to bring this group within reach.",
+      "message": "",
+      "reserveBefore": 43.006391879161384,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1055,
+      "action": "local-habitat",
+      "p": {
+        "kind": "select",
+        "id": "meltwater"
+      },
+      "why": "Use oxygen-rich water after preparation, accepting exposure.",
+      "message": "Feed at Meltwater channel",
+      "reserveBefore": 43.3072668408465,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1057,
+      "action": "local-habitat",
+      "p": {
+        "kind": "survey",
+        "id": "waste"
+      },
+      "why": "Expose another finite source during real preparation/search work.",
+      "message": "Trace this nearby gradient",
+      "reserveBefore": 44.43319349963726,
+      "feedback": "Shared circulation limits intake across the active sources. Broaden transport or suspend an inefficient branch."
+    },
+    {
+      "at": 1077,
+      "action": "local-habitat",
+      "p": {
+        "kind": "survey",
+        "id": "shore"
+      },
+      "why": "Expose another finite source during real preparation/search work.",
+      "message": "Trace this nearby gradient",
+      "reserveBefore": 55.32632330193115,
+      "feedback": "Shared circulation limits intake across the active sources. Broaden transport or suspend an inefficient branch."
+    },
+    {
+      "at": 1094.75,
+      "action": "choice",
+      "p": {
+        "id": "attack"
+      },
+      "why": "Prepared 2-person group is in range; accept missing-person and residue consequences.",
+      "message": "This case now follows its community’s response.",
+      "reserveBefore": 64.49622488262182,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1095,
+      "action": "stance",
+      "p": {
+        "id": "conceal"
+      },
+      "why": "Catch resolved. Reduce fresh evidence while investigators check the missing return.",
+      "message": "",
+      "reserveBefore": 64.62236923109074,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1096,
+      "action": "local-habitat",
+      "p": {
+        "kind": "select",
+        "id": "sediment"
+      },
+      "why": "Sheltered intake trades throughput for a quieter aftermath.",
+      "message": "Feed at Sheltered sediment",
+      "reserveBefore": 65.1261512470476,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1097,
+      "action": "community-hunt",
+      "p": {
+        "id": "purge",
+        "caseId": "community-hunt-1"
+      },
+      "why": "Pay to bury physical residue at this body. Missing-person records remain.",
+      "message": "Local evidence changed.",
+      "reserveBefore": 65.42651380665855,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1098,
+      "action": "community-hunt",
+      "p": {
+        "id": "purge",
+        "caseId": "community-hunt-1"
+      },
+      "why": "Pay to bury physical residue at this body. Missing-person records remain.",
+      "message": "Local evidence changed.",
+      "reserveBefore": 62.72636657360413,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1453,
+      "action": "build",
+      "p": {
+        "id": "feeder"
+      },
+      "why": "This group needs 5 operating feeding tendrils at this body. Buddy/escort protection changes the build plan.",
+      "message": "",
+      "reserveBefore": 145.36426565662694,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1467,
+      "action": "build",
+      "p": {
+        "id": "feeder"
+      },
+      "why": "This group needs 5 operating feeding tendrils at this body. Buddy/escort protection changes the build plan.",
+      "message": "",
+      "reserveBefore": 112.17584640326561,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1481,
+      "action": "community-hunt",
+      "p": {
+        "id": "direct",
+        "caseId": "community-hunt-2"
+      },
+      "why": "Brace a direct strike: 30 kg and 56 seconds. Prepare enough tendrils to stop the entire group. A direct strike leaves more residue.",
+      "message": "Preparation committed.",
+      "reserveBefore": 70.95795737647671,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1537,
+      "action": "stance",
+      "p": {
+        "id": "balanced"
+      },
+      "why": "Preparation is complete. Resume intake to bring this group within reach.",
+      "message": "",
+      "reserveBefore": 51.809192040950144,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1538,
+      "action": "local-habitat",
+      "p": {
+        "kind": "select",
+        "id": "meltwater"
+      },
+      "why": "Use oxygen-rich water after preparation, accepting exposure.",
+      "message": "Feed at Meltwater channel",
+      "reserveBefore": 51.999132297605996,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1570.25,
+      "action": "choice",
+      "p": {
+        "id": "attack"
+      },
+      "why": "Prepared 3-person group is in range; accept missing-person and residue consequences.",
+      "message": "This case now follows its community’s response.",
+      "reserveBefore": 67.61611512455302,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1571,
+      "action": "stance",
+      "p": {
+        "id": "conceal"
+      },
+      "why": "Catch resolved. Reduce fresh evidence while investigators check the missing return.",
+      "message": "",
+      "reserveBefore": 67.96586863104964,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1572,
+      "action": "local-habitat",
+      "p": {
+        "kind": "select",
+        "id": "sediment"
+      },
+      "why": "Sheltered intake trades throughput for a quieter aftermath.",
+      "message": "Feed at Sheltered sediment",
+      "reserveBefore": 68.43132772543505,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1573,
+      "action": "community-hunt",
+      "p": {
+        "id": "purge",
+        "caseId": "community-hunt-1"
+      },
+      "why": "Pay to bury physical residue at this body. Missing-person records remain.",
+      "message": "Local evidence changed.",
+      "reserveBefore": 68.6211388852808,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    },
+    {
+      "at": 1574,
+      "action": "community-hunt",
+      "p": {
+        "id": "purge",
+        "caseId": "community-hunt-1"
+      },
+      "why": "Pay to bury physical residue at this body. Missing-person records remain.",
+      "message": "Local evidence changed.",
+      "reserveBefore": 65.81082121120397,
+      "feedback": "The gut is full or backing up. Grow digestive lining or let it process the captured food before adding more intake."
+    }
+  ],
+  "checkpoint": {
+    "path": "earned-fouled-gut.json.gz.b64",
+    "archiveSha256": "bef88fa2d23cc0359a967cbc3df93cdc187f757ff5a55999881e644bb65701b0",
+    "stateSha256": "1e39e1e48c8197a0d3bc672063e9771593b6d584e1ea3ad89f77ce94e133fe11",
+    "nativeSeconds": 1758.25
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "human-front-major-witness-v1",
+  "kind": "authored",
+  "assistance": [],
+  "scope": "Standalone native human-front controller continuation, not an earned campaign or whole-engine pacing run.",
+  "authoredSetup": [
+    "Create the current native initial state.",
+    "Set native time to 30 seconds and campaign Act IV for the authored regional test.",
+    "Debit 10000 existing foundry residents and record the exact prospective campaign-source loss receipt.",
+    "Observe that receipt through the actual human witness owner. No force, income, treaty, consent, technology or construction is granted."
+  ],
+  "checkpoint": "tests/fixtures/human-front/authored-v1/checkpoint.json",
+  "sha256": "f0071f0322b4c8960268bd726753337777acc8c6766092b7bf2dc5ff712fddf9",
+  "sourceHashes": {
+    "src/sustainable-human-front.js": "c3d21021c4f9e653c5b2b0b86e9ee5f2b5374906998b89f52f45cb629af66183",
+    "src/human-agendas.js": "46c2e56cdfc74611e3b54c33f01b573d19f5e4cb8a051aebb071a141f162b373",
+    "src/campaign-strategy.js": "9943b07b11351d2f69d02c62f9094f13c93d5e5288e4e700ecea80dc7909c67b",
+    "src/living-conflict.js": "682ef119518c91371b5381bf4a791adfe519faeacfcb6df527a0d011f5f03489",
+    "src/planetary-response-network.js": "8f20c120707e8264fa37059340c1f3df079dd582b273e11cfc0477687b2fbbc3",
+    "src/human-coalitions.js": "8b1b8f854fa1aa53007c01646071481266824501e3c069ee459ea0d7c6f60bdd",
+    "src/hunger-response.js": "467e8fae97da405662c1b77e210024030636e22315763fd5cc8c664ea661cfd3"
+  },
+  "runner": "scripts/human-front-checkpoint.mjs",
+  "runnerSha256": "be18c828f6f77d755eaa28070a78a45af63a4dc57146bf288e9927006be15009",
+  "scenarios": [
+    "paid-worldwide-warning",
+    "remote-defensive-preparation",
+    "workforce-backed-income-projection"
+  ],
+  "nativeStep": 0.25,
+  "nativeBudgetSeconds": 80,
+  "coverage": [
+    "src/sustainable-human-front.js",
+    "src/human-agendas.js",
+    "src/campaign-strategy.js",
+    "src/living-conflict.js",
+    "src/planetary-response-network.js",
+    "src/human-coalitions.js",
+    "src/hunger-response.js"
+  ],
+  "limitations": [
+    "The setup is authored, not earned.",
+    "The continuation advances only the human-front owner in native quarter-second increments; it does not claim full engine or combat integration.",
+    "Income is tested as a read-only quote. Actual campaign bank posting and force recruitment require the integration hooks and a separate integrated check."
+  ]
+}

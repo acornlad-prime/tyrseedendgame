@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {armored} from './helpers/biological-choices-v057.mjs';
+import {createGame,restoreGame,getView,act,step,quoteFoodManagement} from '../src/engine.js';
+import {addFoodCondition} from '../src/food-vulnerability.js';
+const json=x=>JSON.parse(JSON.stringify(x)),same=s=>assert.deepEqual(json(restoreGame(json(s))),json(s));
+function body(){return restoreGame(json(armored().s));}
+test('fresh cell has no premature food-management controls and roundtrips',()=>{const s=createGame();assert.equal(getView(s).foodVulnerability.targets.length,0);assert.equal(quoteFoodManagement(s,'food-inspect',{key:'site:hollow:ecology'}).ok,false);same(s);});
+test('public paid examination uses shared work, detects only after completion and restores',()=>{const s=body(),t=s.sites.find(t=>t.id==='hollow');addFoodCondition(s,'site:hollow:ecology',10,t.feedstock);assert.equal(getView(s).foodVulnerability.sources.length,0);const before=t.biomass;assert(act(s,'food-inspect',{key:'site:hollow:ecology'}).ok);assert.equal(t.biomass,before-.25);same(s);if(s.paused)act(s,'pause');for(let i=0;i<100&&!s.event;i++)step(s,.25);assert.equal(s.foodVulnerability.jobs[0].status,'complete');assert.equal(getView(s).foodVulnerability.sources[0].affectedKg,10);same(s);});
+test('unknown source condition cannot change examination cost or target list',()=>{const a=body(),b=restoreGame(json(a)),t=b.sites.find(t=>t.id==='hollow');addFoodCondition(b,'site:hollow:ecology',10,t.feedstock);assert.deepEqual(quoteFoodManagement(a,'food-inspect',{key:'site:hollow:ecology'}),quoteFoodManagement(b,'food-inspect',{key:'site:hollow:ecology'}));assert.deepEqual(getView(a).foodVulnerability.targets,getView(b).foodVulnerability.targets);});
+test('public draw consumes actual affected source once and isolation blocks new draw',()=>{const s=body(),t=s.sites.find(t=>t.id==='hollow');addFoodCondition(s,'site:hollow:ecology',t.feedstock,t.feedstock);const before=t.biomass,raw=t.feedstock;assert(act(s,'feed').ok);assert.equal(t.feedstock,raw-3);assert(Math.abs(t.biomass-before-1.95)<1e-8);assert(Math.abs(s.foodVulnerability.totals.extraWasteKg-1.05)<1e-8);assert(act(s,'food-isolate',{key:'site:hollow:ecology'}).ok);assert.equal(act(s,'feed').ok,false);same(s);});

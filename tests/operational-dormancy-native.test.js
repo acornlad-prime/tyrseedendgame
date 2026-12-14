@@ -1,0 +1,40 @@
+// Prepared/unearned anatomy isolates operating semantics; every sleep, wake,
+// public-service build and creature commitment below uses native paid commands.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createGame,act,step,getView,restoreGame,quoteDistributedBody,ORGANS,DISCOVERIES} from '../src/engine.js';
+import {distributedBodyOperatingCount,distributedBodyMaintenanceCount} from '../src/distributed-body.js';
+import {physicalScaleView} from '../src/physical-scale.js';
+const added=['senses','nursery','conduit','reef','extractor','relay','carrier_gate','mobile_nursery','canopy_organ','worldroot','void_nursery','archive'];
+const at=(s,id='marsh')=>s.sites.find(t=>t.id===id),close=(a,b)=>assert(Math.abs(a-b)<1e-6,`${a} != ${b}`);
+const call=(s,a,p)=>{const r=act(s,a,p);assert(r.ok,r.message);return r;};
+function install(s,id,n=1,site='marsh'){const t=at(s,site),o=ORGANS.find(o=>o.id===id);t.organs[id]=n;t.organCosts[id]=Array.from({length:n},(_,i)=>Math.ceil(o.cost*1.25**i));}
+function prepared(){const s=createGame('marsh',{initializeMicrobial:false});Object.assign(s,{event:null,paused:false,selectedSite:'marsh'});s.lifeStory.pending=null;s.campaign.act=5;s.discoveries=DISCOVERIES.filter(d=>!d.id.startsWith('experienced_')).map(d=>d.id);at(s).biomass=20000;at(s).reserve=0;for(const [id,n] of Object.entries({collector:8,cortex:3,feeder:2}))install(s,id,n);return s;}
+function run(s,seconds){const until=s.elapsed+seconds;for(let n=0;s.elapsed<until&&n<seconds*5+20;n++){if(s.event)call(s,'choice',{id:s.event.choices.some(c=>c.id==='wait')?'wait':s.event.choices[0].id});if(s.lifeStory.pending)call(s,'life-story-defer',{});if(s.livingEarthStory.pending)call(s,'living-earth-story-defer',{});s.paused=false;step(s,1);}assert(s.elapsed>=until,'Bounded native work did not advance.');}
+for(const organId of added)test(`native ${organId} sleep preserves capital and 15 percent upkeep while removing capability`,()=>{
+ const s=prepared();install(s,organId);if(['conduit','relay','carrier_gate','mobile_nursery','worldroot'].includes(organId)){Object.assign(at(s,'hollow'),{owned:true,discovered:true,owner:null,biomass:1000,health:1});install(s,'heart',1,'hollow');install(s,'collector',2,'hollow');}const t=at(s),d=ORGANS.find(o=>o.id===organId),capital=structuredClone(t.organCosts),mass=physicalScaleView(s).livingMassKg,p={siteId:t.id,organId},before=JSON.stringify(s),quote=quoteDistributedBody(s,'body-sleep',p);assert(quote.ok,quote.reason);assert.equal(JSON.stringify(s),before);
+ const stock=t.biomass;call(s,'body-sleep',p);assert.equal(distributedBodyOperatingCount(s,t,organId),0);close(distributedBodyMaintenanceCount(s,t,organId),.15);close(stock-t.biomass,quote.cost);assert.deepEqual(t.organCosts,capital);assert.equal(t.organs[organId],1);close(physicalScaleView(s).livingMassKg,mass);close(quote.impact.before.maintenance-quote.impact.after.maintenance,d.energy*.85);
+ if(d.transport||organId==='conduit')assert(quote.impact.lostTransport>0);if(organId==='senses')assert.match(act(s,'creature',{siteId:t.id,id:'scout'}).message,/listening tissue/);if(['nursery','mobile_nursery','void_nursery'].includes(organId))assert.match(act(s,'creature',{siteId:t.id,id:'warden'}).message,/nursery/);if(d.rate)assert(quote.impact.lostOutput>0);if(d.attentionSupply)assert(quote.impact.lostAttention>0);if(d.defense)assert(quote.impact.lostDefense>0);
+ assert.deepEqual(restoreGame(structuredClone(s)).distributedBody,s.distributedBody);
+});
+test('native freight sleep removes incident route capacity and a paid wake restores it only after work',()=>{
+ const s=prepared(),target=at(s,'hollow');Object.assign(target,{owned:true,discovered:true,owner:null,biomass:1000,health:1});install(s,'heart',1,'hollow');install(s,'collector',2,'hollow');install(s,'carrier_gate');
+ const p={siteId:'marsh',organId:'carrier_gate'},q=quoteDistributedBody(s,'body-sleep',p);assert(q.ok,q.reason);assert(q.impact.lostTransport>0);close(q.impact.before.transportCapacity-q.impact.after.transportCapacity,q.impact.lostTransport);call(s,'body-sleep',p);
+ const stock=at(s).biomass;call(s,'body-wake',p);const j=s.distributedBody.jobs.at(-1);close(stock-at(s).biomass,j.cost);assert.equal(distributedBodyOperatingCount(s,'marsh','carrier_gate'),0);run(s,1);assert.equal(distributedBodyOperatingCount(s,'marsh','carrier_gate'),0);run(s,j.duration+1);assert.equal(j.status,'completed');assert.equal(distributedBodyOperatingCount(s,'marsh','carrier_gate'),1);assert.equal(act(s,'body-wake',p).ok,false);assert.deepEqual(restoreGame(structuredClone(s)).distributedBody,s.distributedBody);
+});
+test('native paid brood pauses across nursery sleep and resumes only after paid waking',()=>{
+ const s=prepared();install(s,'nursery');call(s,'creature',{siteId:'marsh',id:'warden'});const brood=s.projects.at(-1),paid=brood.cost;call(s,'body-sleep',{siteId:'marsh',organId:'nursery'});assert.equal(getView(s,{includePlanning:false}).projectRates[brood.id].rate,0);run(s,5);assert.equal(brood.progress,0);assert.equal(brood.cost,paid);call(s,'body-wake',{siteId:'marsh',organId:'nursery'});const wake=s.distributedBody.jobs.at(-1);run(s,wake.duration+2);assert.equal(wake.status,'completed');assert(brood.progress>0);assert.equal(brood.cost,paid);
+});
+test('a real paid service protects its last connection, including suspended obligations',()=>{
+ const s=prepared();install(s,'collector',2);install(s,'cortex',1);install(s,'feeder',1);install(s,'conduit');call(s,'life-hunger-service-build',{siteId:'marsh',kind:'carbon'});const service=s.hungerServices.jobs.at(-1),before=JSON.stringify(s),p={siteId:'marsh',organId:'conduit'};assert(service.cost>0);assert.match(quoteDistributedBody(s,'body-sleep',p).reason,/service promise/);assert.equal(act(s,'body-sleep',p).ok,false);assert.equal(JSON.stringify(s),before);
+ service.status='suspended';assert.match(quoteDistributedBody(s,'body-sleep',p).reason,/service promise/);
+});
+test('a quiet core retains actual dormant tissue without paying operating upkeep or waking for free',()=>{
+ const s=prepared(),t=at(s);for(const id of ['senses','nursery','conduit'])install(s,id);for(const organId of ['senses','nursery','conduit','feeder','cortex'])call(s,'body-sleep',{siteId:t.id,organId,amount:t.organs[organId]});call(s,'body-sleep',{siteId:t.id,organId:'collector',amount:8});const capital=structuredClone(t.organCosts),sleepers=structuredClone(s.distributedBody.sleepers),f=getView(s,{includePlanning:false}).siteRates.marsh;assert.equal(f.gather,0);assert.equal(f.maintenanceFactor,1);const health=t.health;run(s,15);assert.equal(t.health,health);assert.deepEqual(t.organCosts,capital);assert.deepEqual(s.distributedBody.sleepers,sleepers);assert.equal(s.distributedBody.jobs.length,0);assert.equal(act(s,'body-sleep',{siteId:t.id,organId:'heart'}).ok,false);
+});
+
+test('real inhabited chambers retain their last nursery while redundant support can sleep',()=>{
+ const s=prepared(),t=at(s,'city'),population=t.population;assert(population>0);Object.assign(t,{owned:true,discovered:true,owner:null,biomass:10000,reserve:0,health:1});s.selectedSite=t.id;for(const [id,n] of Object.entries({heart:1,collector:6,cortex:1,nursery:1,canopy_organ:1,void_nursery:1}))install(s,id,n,t.id);
+ call(s,'life-body-start',{siteId:t.id,id:'living-sanctuary'});const j=s.lifeBody.jobs.at(-1);assert(j.residentCost>0);run(s,j.duration+1);assert(s.lifeBody.layouts.some(l=>l.specializationId==='living-sanctuary'&&l.siteId===t.id));assert.equal(t.population,population);
+ call(s,'body-sleep',{siteId:t.id,organId:'void_nursery'});call(s,'body-sleep',{siteId:t.id,organId:'nursery'});const before=JSON.stringify(s),q=quoteDistributedBody(s,'body-sleep',{siteId:t.id,organId:'canopy_organ'});assert.match(q.reason,/Actual residents/);assert.equal(JSON.stringify(s),before);assert.equal(act(s,'body-sleep',{siteId:t.id,organId:'canopy_organ'}).ok,false);assert.deepEqual(Object.keys(s).filter(k=>k!=='biomass'&&JSON.stringify(s[k])!==JSON.stringify(JSON.parse(before)[k])),[]);assert.equal(t.population,population);
+});

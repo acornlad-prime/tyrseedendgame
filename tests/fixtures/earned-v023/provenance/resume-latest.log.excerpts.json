@@ -1,0 +1,110 @@
+{
+  "originalFile": "resume-latest.log",
+  "originalSha256": "08d14f757989595886678505f20c25556231c640626399363b1d7e6630d43628",
+  "excerpts": [
+    {
+      "line": 1,
+      "text": "{\"label\":\"continental\",\"elapsed\":7039,\"wallSeconds\":0.4040870070000001}"
+    },
+    {
+      "line": 2,
+      "text": "{\"label\":\"marine arrival coast\",\"elapsed\":7039,\"wallSeconds\":0.4915137930000001}"
+    },
+    {
+      "line": 3,
+      "text": "{\"label\":\"marine arrival floodplain\",\"elapsed\":7039,\"wallSeconds\":0.537002141}"
+    },
+    {
+      "line": 4,
+      "text": "{\"label\":\"marine arrival granary\",\"elapsed\":7039,\"wallSeconds\":0.5843289940000002}"
+    },
+    {
+      "line": 5,
+      "text": "{\"label\":\"marine arrival foundry\",\"elapsed\":7039,\"wallSeconds\":0.6202891040000001}"
+    },
+    {
+      "line": 6,
+      "text": "{\"label\":\"first overseas root\",\"elapsed\":7039,\"wallSeconds\":0.6872632670000001}"
+    },
+    {
+      "line": 7,
+      "text": "{\"label\":\"paid cooperative government\",\"elapsed\":7039,\"wallSeconds\":0.7049485040000002}"
+    },
+    {
+      "line": 8,
+      "text": "{\"label\":\"latest\",\"elapsed\":7039,\"wallSeconds\":0.7384033289999999}"
+    },
+    {
+      "line": 10,
+      "text": "{\"label\":\"maintained public water\",\"elapsed\":7264,\"wallSeconds\":14.165492760000001}"
+    },
+    {
+      "line": 11,
+      "text": "{\"label\":\"latest\",\"elapsed\":7639,\"wallSeconds\":28.067529909}"
+    },
+    {
+      "line": 13,
+      "text": "{\"label\":\"marine arrival meridian\",\"elapsed\":7917,\"wallSeconds\":39.040921658}"
+    },
+    {
+      "line": 14,
+      "text": "{\"label\":\"latest\",\"elapsed\":8239,\"wallSeconds\":53.830627652}"
+    },
+    {
+      "line": 16,
+      "text": "{\"label\":\"marine arrival orbital\",\"elapsed\":8702,\"wallSeconds\":71.617696475}"
+    },
+    {
+      "line": 17,
+      "text": "{\"label\":\"latest\",\"elapsed\":8839,\"wallSeconds\":78.040838197}"
+    },
+    {
+      "line": 19,
+      "text": "{\"label\":\"latest\",\"elapsed\":9439,\"wallSeconds\":103.138727688}"
+    },
+    {
+      "line": 21,
+      "text": "{\"label\":\"latest\",\"elapsed\":10039,\"wallSeconds\":126.804007745}"
+    },
+    {
+      "line": 23,
+      "text": "{\"label\":\"packing\",\"elapsed\":10255,\"wallSeconds\":134.821658042}"
+    },
+    {
+      "line": 24,
+      "text": "{\"label\":\"in passage\",\"elapsed\":10336,\"wallSeconds\":137.996221219}"
+    },
+    {
+      "line": 25,
+      "text": "{\"label\":\"stellar arrival\",\"elapsed\":10545,\"wallSeconds\":144.81257367499998}"
+    },
+    {
+      "line": 26,
+      "text": "{\"label\":\"transplanted\",\"elapsed\":10611,\"wallSeconds\":147.89410271399998}"
+    },
+    {
+      "line": 27,
+      "text": "{\"label\":\"latest\",\"elapsed\":10639,\"wallSeconds\":150.35129814}"
+    },
+    {
+      "line": 29,
+      "text": "{\"label\":\"commissioned\",\"elapsed\":10850,\"wallSeconds\":175.92091769799998}"
+    },
+    {
+      "line": 30,
+      "text": "{\"label\":\"paid cooperative government\",\"elapsed\":10850,\"wallSeconds\":175.94097717699998}"
+    },
+    {
+      "line": 31,
+      "text": "{\"label\":\"maintained public water\",\"elapsed\":10850,\"wallSeconds\":175.947198015}"
+    },
+    {
+      "line": 32,
+      "text": "{\"label\":\"stellar-opening\",\"elapsed\":10850,\"wallSeconds\":176.028684364}"
+    },
+    {
+      "line": 33,
+      "text": "CONNECTED_SUCCESS"
+    }
+  ]
+}

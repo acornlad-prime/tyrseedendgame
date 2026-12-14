@@ -1,0 +1,15 @@
+#!/usr/bin/env node
+/** Reuse the accepted sustained recipe; this entry point adds bounds, not new latency definitions. */
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {workerBounds,statistics} from './helpers/v053-runtime-evidence.mjs';
+const option=k=>process.argv.find(x=>x.startsWith(`--${k}=`))?.slice(k.length+3),root=option('baseline-root'),commit=option('baseline-commit'),workload=option('workload')||'prior-workload';
+assert(root&&commit,'Explicit built baseline root and commit required');assert(['prior-workload','active-biological'].includes(workload));
+const out=option('output')||`browser-results/v054-${workload}`;
+execFileSync(process.execPath,['scripts/planetary-paired-runtime-v050.mjs','--sustained','--report-kind=planetary-v054-paired-runtime-diagnostic',`--baseline-label=${option('baseline-label')||'Explicit published v053 versus v054, identical paid historical workload'}`,`--baseline-root=${root}`,`--baseline-commit=${commit}`,`--output=${out}`,...(workload==='active-biological'?['--biological','--published-biological']:[]),...(process.argv.includes('--preflight-only')?['--preflight-only']:[]),...(process.argv.includes('--sanity-only')?['--sanity-only']:[]),...(process.argv.includes('--paired-once')?['--paired-once']:[])],{stdio:'inherit',timeout:720000});
+const report=JSON.parse(readFileSync(`${out}/result.json`));
+const hashFile=p=>createHash('sha256').update(readFileSync(p)).digest('hex');
+report.v054={controlledPriorPair:process.argv.includes('--paired-once'),stoppingRule:process.argv.includes('--paired-once')?'One predeclared60s pair only. Preserve prior failed sanity. If both arms are slow without attributable regression, report hardware-limited evidence; do not repeat until green.':null,sanityOnly:process.argv.includes('--sanity-only'),wrapperSha256:hashFile(import.meta.filename),summaryHelperSha256:hashFile('scripts/helpers/v053-runtime-evidence.mjs'),scope:process.argv.includes('--paired-once')?'One controlled prior-workload pair comparing8d2f3fa with source-identical3112179; not repeated sustained evidence':process.argv.includes('--sanity-only')?'One final-source candidate sanity window; not repeated sustained or paired baseline evidence; original metrics retained':'Current-vs-explicit-published paired historical-workload diagnostic, not campaign/release acceptance; original metrics retained',baselineCommit:commit,workload,workerBounds:report.samples.map(s=>({id:s.id,byKind:workerBounds(s.diagnostics.workers)})),usableTarget:{steady10xMinimum:9.5,preferredUsableInputP95Ms:200,notUniversalSla:true},uiPhaseBounds:report.samples.map(s=>({id:s.id,phaseSamples:s.inputs.flatMap(x=>x.phaseSnapshot?.rows||[]).length,note:'Bounded timing ring snapshots overlap; do not sum them as total CPU or infer exclusive phase accounting.'})),steadyWindows:statistics(report.samples.filter(s=>s.mode==='candidate').map(s=>s.steadyState?.achievedSpeed))};
+writeFileSync(`${out}/result.json`,JSON.stringify(report,null,2)+'\n');

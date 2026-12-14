@@ -1,0 +1,8 @@
+{
+  "purpose": "Diagnostic regression of an actual earned v0.31 canal operating deficit, not a fresh campaign source",
+  "source": "docs/qa/v031/PPAIR/civic-operating-budget-checkpoint.json.gz",
+  "sourceBranch": "development/v031-partnership-fresh",
+  "sourceCommit": "41b16d3a5f798cd39eda2ed90aacce4772d44907",
+  "elapsed": 14602.75,
+  "changesToSavedState": "None. Test restores the saved state and uses public waiver/cancel/start/step actions. No funds, industry or people are injected."
+}

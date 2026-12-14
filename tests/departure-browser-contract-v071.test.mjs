@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {BROWSER_CHECKS_V071} from '../scripts/helpers/departure-browser-cases-v071.mjs';
+import {assertDepartureResumeV071,RECIPE_V071} from '../scripts/verify-departure-v071.mjs';
+import {readFileSync} from 'node:fs';
+test('v071 scopes only earned changed departure controls and actual ending',()=>{assert.deepEqual(BROWSER_CHECKS_V071.map(c=>c.input),['preparation','equipped-hunt','capture','ending']);assert(RECIPE_V071.includes('.github/workflows/checkpoint.yml'));assert(RECIPE_V071.includes('.github/workflows/pages.yml'));assert(RECIPE_V071.includes('docs/qa/departure-v071/browser-source-inputs.json'));});
+test('v071 resume retains only successful cases with exact source build recipe and inputs',()=>{const build={source:'a',recipe:'b'},prior={kind:'departure-browser-v071',build,sessions:[{name:'done',errors:[],checks:[{id:'done',executed:true}]},{name:'failed',errors:[],checks:[{id:'failed',executed:false}]},{name:'errored',errors:['native'],checks:[{id:'errored',executed:true}]}]};assert.deepEqual([...assertDepartureResumeV071(prior,build)],['done']);assert.throws(()=>assertDepartureResumeV071(prior,{...build,source:'changed'}),/exact-identity/);});
+test('automated UI event receipts distinguish trusted clicks from programmatic save and native command proxies',()=>{const source=readFileSync(new URL('../scripts/helpers/departure-browser-cases-v071.mjs',import.meta.url),'utf8');assert.match(source,/trusted:e\.isTrusted/);assert.match(source,/automatedTrustedClicks/);assert.match(source,/programmaticSaveClicks/);assert.match(source,/nativeCommands/);assert.match(source,/humanStudy:false/);assert.match(source,/permanent\(\?:ly\)\? scatter/);});

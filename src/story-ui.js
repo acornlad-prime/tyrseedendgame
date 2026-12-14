@@ -1,0 +1,18 @@
+// Reconstructed presentation over the recovered authored-story view. Read-only.
+const safe=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function storyChronicle(view,helpers={}){
+  const story=view?.story;if(!story)return '';
+  const e=helpers.escape||safe;
+  return `<section class="panel story-chronicle" aria-label="Your continuing relationships"><div class="panel-head"><span class="panel-title">The lives you have touched</span><span>${story.experienced} / ${story.total} moments</span></div><p>These are your actual decisions. Earlier people, places and promises remain part of this life.</p><div class="story-chapters">${story.chapters.map(c=>`<span>Act ${c.act}: ${c.experienced}/${c.total}</span>`).join(' · ')}</div>${story.records.length?story.records.map(r=>`<article class="story-record" data-key="story-record-${e(r.eventId)}-${e(r.daughterId || 'single')}"><div class="eyebrow">Act ${r.act} · ${Math.floor(r.time/60)}m · ${e(r.thread)}</div><h3>${e(r.title)}</h3><p><strong>${e(r.choice)}</strong></p><p>${e(r.outcome)}</p>${r.evidence?`<details><summary>Historical record</summary><p>${e(r.evidence)}</p></details>`:''}${r.focusSiteId?`<button class="small-button secondary" data-tab="map" data-inspect-site="${e(r.focusSiteId)}">Revisit the place</button>`:''}</article>`).join(''):'<p class="empty-state">There are voices you have not met yet.</p>'}</section>`;
+}
+
+/** Available prose uses only currently earned evidence; reading never changes
+ * pending state. Root places this beside continuing correspondence in Life. */
+export function storyOffersPanel(view,helpers={}) {
+ const story=view?.story;if(!story)return '';const e=helpers.escape||safe,offers=story.offers||[];
+ return `<section class="panel story-offers" aria-label="${story.primary?'Available organism moments':'Available personal correspondence'}"><div class="panel-head"><h2>${story.primary?'The body remembers and changes':'Letters from this life'}</h2><span>${offers.length} available</span></div><p>Read whenever you wish. Opening a decision pauses time; waiting never chooses an answer.</p>${story.quiet?`<p class="muted">A real beginning has just happened. There is room to take it in; these conversations remain available if you choose.</p>`:''}${offers.length?offers.map(row=>`<details data-key="story-offer-${e(row.eventKey)}"><summary>${e(row.title)}</summary><div class="eyebrow">Act ${row.act} · ${e(row.thread)}</div>${String(row.body).split('\n\n').map(p=>`<p>${e(p)}</p>`).join('')}${row.evidence?`<details><summary>Historical record</summary><p>${e(row.evidence)}</p></details>`:''}<p class="muted">${e(row.deadlineText)}</p><button class="small-button secondary" data-action="story-open" data-life-payload="${e(JSON.stringify({id:row.id,eventKey:row.eventKey}))}"${row.disabledReason?` disabled aria-disabled="true" title="${e(row.disabledReason)}"`:''}>Pause to consider: ${e(row.title)}</button></details>`).join(''):`<p>${story.primary?'No new moment is waiting. Sensations and consequences appear when their actual conditions are present.':'No personal correspondence is currently waiting. New offers need their actual people, places and history.'}</p>`}</section>`;
+}
+export function storyDecisionControls(view,helpers={}) {
+ if(!view?.story?.pending)return '';const e=helpers.escape||safe;
+ return `<div class="panel-actions"><button class="small-button secondary" data-action="story-defer">${e('Set this question aside without answering')}</button></div><p class="muted">No payment or permission is recorded by deferring. Time stays paused until you resume.</p>`;
+}

@@ -1,0 +1,27 @@
+/* Source-owned local choices share the persistent shell and existing sections. */
+.coexistence-panel{padding:18px;min-width:0;overflow-wrap:anywhere}
+.coexistence-panel h3{font:25px/1.25 var(--serif);margin:0 0 10px}
+.coexistence-panel h4{font:19px/1.35 var(--serif);margin:0 0 7px}
+.coexistence-panel p{font-size:12px;line-height:1.7;margin:8px 0;color:var(--muted)}
+.coexistence-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+.coexistence-next,.coexistence-choice-list,.coexistence-scene-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.coexistence-next .earth-pressure-action,.coexistence-choice-list .earth-pressure-action,.coexistence-scene-choices .earth-pressure-action{padding:12px;border:1px solid var(--line);border-radius:4px;min-width:0}
+.coexistence-panel .small-button{min-height:40px;white-space:normal;line-height:1.5;text-align:left;max-width:100%}
+.coexistence-panel .earth-pressure-cost{color:var(--green);font:11px/1.7 var(--mono)}
+.coexistence-panel .earth-pressure-consequence{color:var(--orange)}
+.coexistence-panel .coexistence-summary{color:var(--text)}
+.coexistence-panel details{margin:14px 0;border-top:1px solid var(--line);padding-top:12px}
+.coexistence-panel summary{font:12px/1.6 var(--sans);color:var(--green);cursor:pointer;min-height:28px}
+.coexistence-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.coexistence-metrics dt{color:var(--muted);font-size:11px;line-height:1.6}
+.coexistence-metrics dd{margin:4px 0 0;font:13px/1.7 var(--mono);color:var(--text)}
+.coexistence-work{padding:12px 14px;margin:12px 0;border-left:2px solid var(--orange);background:var(--surface,#1b2318)}
+.coexistence-work article+article,.coexistence-promise+.coexistence-promise,.coexistence-record+.coexistence-record{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.coexistence-place-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.coexistence-scene-body{padding:12px 0 0}
+.coexistence-scene-body>p{font-size:14px;line-height:1.8;max-width:76ch;color:var(--text)}
+.coexistence-scene-choices>p{grid-column:1/-1}
+.coexistence-panel .blocked-reason{color:var(--orange);font-size:11px;line-height:1.7}
+[id^="territory-coexistence"],[id^="body-coexistence"],[id^="operations-coexistence"],[id^="life-coexistence"],[id^="chronicle-coexistence"]{scroll-margin-top:calc(var(--sticky-ui-height,110px) + 16px)}
+@media(max-width:760px){.coexistence-next,.coexistence-choice-list,.coexistence-scene-choices{grid-template-columns:1fr}.coexistence-panel{padding:16px}.coexistence-panel .small-button{min-height:44px}.coexistence-place-links .small-button{flex:1 1 160px}}
+@media(max-width:400px){.coexistence-metrics{grid-template-columns:1fr}}

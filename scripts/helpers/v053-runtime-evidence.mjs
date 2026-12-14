@@ -1,0 +1,13 @@
+/** Pure summaries: native transitions are quarter-second observations, never inferred browser lifetimes. */
+export const statistics=values=>{const x=values.filter(Number.isFinite).sort((a,b)=>a-b);return {count:x.length,min:x[0]??null,p50:x[Math.ceil(x.length*.5)-1]??null,p95:x[Math.ceil(x.length*.95)-1]??null,max:x.at(-1)??null};};
+export function activeWork(s){
+ const nodes=Object.values(s.planetaryMetabolism?.nodes||{}),live=x=>!['won','withdrawn','defeated','completed','complete','cancelled','failed','lost','recalled'].includes(x.status);
+ return {surges:nodes.filter(n=>n.physiology?.surge?.endsAt>s.elapsed).length,knowledge:(s.planetaryWar?.knowledge?.records||[]).filter(x=>['outbound','survey','returning'].includes(x.status)).length,outcomes:(s.planetaryCognition?.outcomePlans?.plans||[]).filter(x=>['ready','waiting','attention'].includes(x.status)).length,operations:(s.planetaryWar?.assaults||[]).filter(live).length,fieldBroods:nodes.reduce((a,n)=>a+(n.broods?.length||0),0),arteryBroods:(s.planetaryMetabolism?.links||[]).reduce((a,n)=>a+(n.constructionBroods?.length||0),0),biologicalFronts:nodes.filter(n=>n.frontier?.status==='active').length,fixedBroods:nodes.reduce((a,n)=>a+(n.fixedAnatomy||[]).reduce((v,x)=>v+(x.broods?.length||0),0),0),perfusion:nodes.filter(n=>(n.frontier?.perfusion?.cohorts||[]).some(c=>c.amountKg>0)).length};
+}
+export function workerBounds(rows){
+ return Object.fromEntries([...new Set(rows.map(x=>x.kind))].map(kind=>{const r=rows.filter(x=>x.kind===kind);return [kind,{replies:r.length,nativeMs:statistics(r.map(x=>x.nativeMs)),projectionMs:statistics(r.map(x=>x.projectionMs)),roundtripMs:statistics(r.map(x=>x.roundtripMs)),unattributedRoundtripMs:statistics(r.filter(x=>Number.isFinite(x.nativeMs)||Number.isFinite(x.projectionMs)).map(x=>Math.max(0,x.roundtripMs-(x.nativeMs||0)-(x.projectionMs||0)))),interpretation:'Unattributed roundtrip includes cloning, transfer, scheduling, queueing and uninstrumented work. It is an upper bound on transfer, not a transfer measurement; CPU wall timers are not CPU utilization.'}];}));
+}
+export function activityRuns(observations,end){
+ if(!observations.length)return {};
+ return Object.fromEntries(Object.keys(observations[0].counts).map(key=>{const intervals=[];for(let i=0;i<observations.length;i++){const r=observations[i],until=observations[i+1]?.elapsed??end;if(r.counts[key]>0&&until>r.elapsed){const prev=intervals.at(-1);if(prev?.end===r.elapsed)prev.end=until;else intervals.push({start:r.elapsed,end:until});}}return [key,{intervals,activeNativeSeconds:intervals.reduce((a,x)=>a+x.end-x.start,0),rightCensored:observations.at(-1).counts[key]>0}];}));
+}

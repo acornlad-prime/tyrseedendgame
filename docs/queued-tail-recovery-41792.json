@@ -1,0 +1,177 @@
+{
+  "source": {
+    "path": "artifacts/planetary-mind-v045/renewed-productive-fronts-01/final.json",
+    "at": 41792.5,
+    "sha256": "63b5a665a33f8f3eb20883df4114a2afa339bd990fbbd98f65c58ddd96bf639f"
+  },
+  "endAt": 45732.5,
+  "paidDetourFuelKg": {
+    "atlantic": 53260047455.36261,
+    "pacific": 51551114417.40521
+  },
+  "options": [
+    {
+      "name": "Unchanged tail without correction",
+      "payload": {
+        "linkId": "planetary-artery-272",
+        "fromId": "ocn_n_atlantic",
+        "kind": "fuel",
+        "amountKg": 3450000000000
+      },
+      "localRefuelKg": 0,
+      "refuelQuote": null,
+      "nativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 53260047455.36261,
+        "queueSeconds": 0,
+        "loadingSeconds": 268.2075018234235,
+        "travelSeconds": 643.2372881082441,
+        "duration": 911.4447899316676
+      },
+      "quotedArrivalAt": 42703.944789931666,
+      "originalArrivalCapAt": 42742.5,
+      "northAtlantic": {
+        "currentFuelKg": 5367168097576.484,
+        "currentReserveKg": 58965511581.078125,
+        "currentFullBillKgPerSecond": 464045573.6370779,
+        "remainingSeconds": 3940,
+        "tacticalUpperKg": 210695813.07953334,
+        "endingFuelKg": 35357794177.955376,
+        "floor120Kg": 55685468836.44935,
+        "marginAbove120FloorKg": -20327674658.493973
+      },
+      "southAtlanticConditional": {
+        "currentFuelKg": 721197344954.6084,
+        "currentReserveKg": 44007137770.890625,
+        "currentFullBillKgPerSecond": 374995753.30589235,
+        "remainingSeconds": 3940,
+        "tacticalUpperKg": 1064387068.5556065,
+        "endingFuelKg": 111717461934.30817,
+        "floor120Kg": 44999490396.707085,
+        "marginAbove120FloorKg": 66717971537.60108
+      }
+    },
+    {
+      "name": "Trim only uncommitted Atlantic tail buffer",
+      "payload": {
+        "linkId": "planetary-artery-272",
+        "fromId": "ocn_n_atlantic",
+        "kind": "fuel",
+        "amountKg": 3400000000000
+      },
+      "localRefuelKg": 0,
+      "refuelQuote": null,
+      "nativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 52488162709.63272,
+        "queueSeconds": 0,
+        "loadingSeconds": 264.32043657960577,
+        "travelSeconds": 643.2372881082441,
+        "duration": 907.5577246878499
+      },
+      "quotedArrivalAt": 42700.05772468785,
+      "originalArrivalCapAt": 42742.5,
+      "northAtlantic": {
+        "currentFuelKg": 5367168097576.484,
+        "currentReserveKg": 58965511581.078125,
+        "currentFullBillKgPerSecond": 464045573.6370779,
+        "remainingSeconds": 3940,
+        "tacticalUpperKg": 210695813.07953334,
+        "endingFuelKg": 86129678923.68512,
+        "floor120Kg": 55685468836.44935,
+        "marginAbove120FloorKg": 30444210087.23577
+      },
+      "southAtlanticConditional": {
+        "currentFuelKg": 721197344954.6084,
+        "currentReserveKg": 44007137770.890625,
+        "currentFullBillKgPerSecond": 374995753.30589235,
+        "remainingSeconds": 3940,
+        "tacticalUpperKg": 1064387068.5556065,
+        "endingFuelKg": 61717461934.30817,
+        "floor120Kg": 44999490396.707085,
+        "marginAbove120FloorKg": 16717971537.601082
+      }
+    },
+    {
+      "name": "Original tail plus real local refuel",
+      "payload": {
+        "linkId": "planetary-artery-272",
+        "fromId": "ocn_n_atlantic",
+        "kind": "fuel",
+        "amountKg": 3450000000000
+      },
+      "localRefuelKg": 30000000000,
+      "refuelQuote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "ocn_n_atlantic",
+        "amountKg": 30000000000,
+        "costKg": 30000000000
+      },
+      "nativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 53260047455.36261,
+        "queueSeconds": 0,
+        "loadingSeconds": 268.2075018234235,
+        "travelSeconds": 643.2372881082441,
+        "duration": 911.4447899316676
+      },
+      "quotedArrivalAt": 42703.944789931666,
+      "originalArrivalCapAt": 42742.5,
+      "northAtlantic": {
+        "currentFuelKg": 5367168097576.484,
+        "currentReserveKg": 58965511581.078125,
+        "currentFullBillKgPerSecond": 464045573.6370779,
+        "remainingSeconds": 3940,
+        "tacticalUpperKg": 210695813.07953334,
+        "endingFuelKg": 65357794177.955376,
+        "floor120Kg": 55685468836.44935,
+        "marginAbove120FloorKg": 9672325341.506027
+      },
+      "southAtlanticConditional": {
+        "currentFuelKg": 721197344954.6084,
+        "currentReserveKg": 44007137770.890625,
+        "currentFullBillKgPerSecond": 374995753.30589235,
+        "remainingSeconds": 3940,
+        "tacticalUpperKg": 1064387068.5556065,
+        "endingFuelKg": 111717461934.30817,
+        "floor120Kg": 44999490396.707085,
+        "marginAbove120FloorKg": 66717971537.60108
+      }
+    }
+  ],
+  "pacific": {
+    "payload": {
+      "linkId": "planetary-artery-2358",
+      "fromId": "ocn_n_pacific",
+      "kind": "fuel",
+      "amountKg": 3000000000000
+    },
+    "nativeQuote": {
+      "ok": true,
+      "reason": "",
+      "fuelKg": 51551114417.40521,
+      "queueSeconds": 103.1975400483479,
+      "loadingSeconds": 429.59262014504344,
+      "travelSeconds": 715.9877002417392,
+      "duration": 1248.7778604351306
+    },
+    "quotedArrivalAt": 43041.27786043513,
+    "originalArrivalCapAt": 43112.5,
+    "northPacific": {
+      "currentFuelKg": 7956138261166.861,
+      "currentReserveKg": 94574663462472.62,
+      "currentFullBillKgPerSecond": 267320691.2092105,
+      "remainingSeconds": 3940,
+      "tacticalUpperKg": 761318005.226649,
+      "endingFuelKg": 3850582305379.9404,
+      "floor120Kg": 32078482945.10526,
+      "marginAbove120FloorKg": 3818503822434.835
+    }
+  },
+  "snapshotUnchanged": true
+}

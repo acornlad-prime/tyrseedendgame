@@ -1,0 +1,8 @@
+.campaign-section-nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.campaign-section-nav button{white-space:normal;min-height:40px;text-align:left}
+.campaign-section-nav [aria-pressed="true"]{border-color:var(--green);color:var(--green);background:var(--panel)}
+.campaign-stories>p{max-width:72ch;line-height:1.7;color:var(--muted)}
+.ending-ledger{margin:20px 0;text-align:left;border-top:1px solid var(--line);padding-top:12px}
+.ending-ledger summary{cursor:pointer;color:var(--green);padding:8px 0}
+.ending-ledger p{font:12px/1.8 var(--sans);color:var(--muted);white-space:pre-line}
+@media(max-width:600px){.campaign-section-nav{display:grid;grid-template-columns:1fr 1fr}.campaign-section-nav button{font-size:11px}.campaign-stories{padding:15px}}

@@ -1,0 +1,99 @@
+{
+  "format": "lh-campaign-cohesion-v1",
+  "kind": "earned-derived",
+  "assistance": [],
+  "earnedWholeCampaign": false,
+  "unchangedSingleSourceRun": false,
+  "origin": {
+    "path": "tests/fixtures/early-organism/earned-hunt-v2-targeted/aftermath.json",
+    "sha256": "7b6a09c1c73be848ded65bdac7ad4d37cd9ea736d1878578438dd7e1b222c0e2"
+  },
+  "description": "Immutable native-earned Act-III handoff and exact repaired regional terminal. The frozen prefix reached 3914 seconds; terminal 4130 seconds initially failed strict restore. Exactly one bounded finite-stock arithmetic repair was applied, then only the 216-second seam was replayed without assistance. No prior checkpoint or receipt was altered.",
+  "checkpoints": [
+    {
+      "id": "act-iii",
+      "file": "act-iii.json.gz.b64",
+      "stateSha256": "feabc43d441c15665b21e628ca7ccd841b7ab13780db16b65973f675ef8f0324",
+      "archiveSha256": "62cb702ce2978dc20c0ac0f91712c74b14df273f1182364928fcdf8bba4c2945",
+      "nativeSeconds": 3914,
+      "saveVersion": 34,
+      "kind": "earned-derived",
+      "assistance": [],
+      "sourceFingerprint": "509e29a7f203aee3cdc53cb22e1bbbc2a04634b6bb6642ed1b26c79fdd36d6f0",
+      "sourcePath": "artifacts/devouring-handoffs/final-stable-20261023/regional-transition.json",
+      "compressedBytes": 49085,
+      "stateBytes": 236553
+    },
+    {
+      "id": "regional-terminal",
+      "file": "regional-terminal.json.gz.b64",
+      "stateSha256": "e60e59f784375afe66500b3800279050a7c29e7b0cbbe2c60b5b778c71a9005f",
+      "archiveSha256": "25148e4fed48a2bf35a2b32d28b196da11326c008166b8d89416ed37eb5d8a12",
+      "nativeSeconds": 4130,
+      "saveVersion": 34,
+      "kind": "earned-derived",
+      "assistance": [],
+      "sourceFingerprint": "768c0945ff9e713a02908c74a6155bddd75dc4cc8220aa56e6f997d8c42b9fd4",
+      "sourcePath": "artifacts/devouring-handoffs/final-regional-repair-20261023/final.json",
+      "compressedBytes": 57669,
+      "stateBytes": 280835
+    }
+  ],
+  "reports": [
+    {
+      "file": "earned-prefix-summary.json",
+      "sha256": "f4598f6f998beb4bd3d2df821d3e2fcbc224ba8ccd97593ba0540ece0f8da979"
+    },
+    {
+      "file": "failed-validation-correction.json",
+      "sha256": "73041d475163c68e9640cff642565258b2c4b13bea744e89f6e5bb96d58fad2d"
+    },
+    {
+      "file": "regional-seam-summary.json",
+      "sha256": "95ef666a06eda69576df8777aea3be69519967e6d8c4ca14cbb8738efd586cb7"
+    }
+  ],
+  "runtimeRepair": {
+    "reason": "Clamp native processed stock to its actual finite reservation using bounded progress first. Strict importer unchanged.",
+    "files": [
+      {
+        "path": "src/hunger-swarm.js",
+        "beforeSha256": "c3fed237716b2bbc414dda817e91a7cc24181111a2bfa05826d4fd751210d58b",
+        "afterSha256": "747ce780a951c23b918ddb9459587414f1ed381c29edcfba79139ee7970ff3e8"
+      }
+    ]
+  },
+  "seam": {
+    "startId": "act-iii",
+    "endId": "regional-terminal",
+    "nativeStepSeconds": 0.25,
+    "nativeSeconds": 216,
+    "commands": [
+      {
+        "at": 3914,
+        "action": "life-hunger-swarm-foothold",
+        "p": {
+          "siteId": "quarry"
+        },
+        "message": ""
+      },
+      {
+        "at": 3974,
+        "action": "feeding-front-start",
+        "p": {
+          "siteId": "quarry",
+          "receiverId": "hollow",
+          "plan": "infrastructure",
+          "organId": "conduit",
+          "confirm": true
+        },
+        "message": "Source work and bounded growth plan accepted. Processing, delivery and installation remain separate."
+      }
+    ]
+  },
+  "verification": {
+    "load": "node --test tests/campaign-cohesion-fixture.test.js",
+    "nativeSeam": "timeout 35s node scripts/devouring-regional-seam-check.mjs --output=artifacts/devouring-handoffs/new-unique-directory",
+    "loader": "scripts/helpers/campaign-cohesion-fixture.mjs#loadCampaignCohesionCheckpoint"
+  }
+}

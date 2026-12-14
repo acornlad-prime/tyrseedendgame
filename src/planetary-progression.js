@@ -1,0 +1,85 @@
+import {devouringCampaignSelected,devouringCampaignProof,devouringCampaignObjective,devouringCampaignEndingText} from './devouring-campaign.js';
+import {planetaryScaleRegions} from './planetary-scale.js';
+import {PLANETARY_SCALE,PLANETARY_CONTINUITY_BANDS} from './planetary-scale-content.js';
+import {offworldMigrationView} from './settlement.js';
+
+// A projection of the authoritative body, civic and passenger ledgers. No campaign
+// progress flags: losing supply, consent or receiving capacity changes this view.
+export const PLANETARY_PROGRESS = Object.freeze({regionalAreaKm2:1000,continentalAreaKm2:10000,worldAffectedPopulation:100000000,programmeSeconds:120});
+const sum=xs=>xs.reduce((n,x)=>n+x,0), n=x=>Number.isFinite(x)?Math.max(0,x):0;
+const rows=x=>Array.isArray(x)?x:[];
+const sustained=(record,key)=>Math.max(0,...PLANETARY_CONTINUITY_BANDS.filter((band,i)=>n(record?.[key]?.[i])>=120));
+const format=x=>Math.floor(x).toLocaleString('en-US');
+export function planetaryProgressionView(s,api={},forecast=null){
+ const regions=(api.planetaryScaleRegions||planetaryScaleRegions)(s), districts=rows(s.planetaryScale?.districts), civic=s.planetaryCivilization||{}, transfers=rows(s.planetaryScale?.transfers), transport=s.regionalTransport||{};
+ const evidence=regions.map(r=>{
+  const ds=districts.filter(d=>d.regionId===r.id), paidArea=sum(ds.map(d=>Math.min(n(d.areaKm2),n(d.capitalKg)/PLANETARY_SCALE.densityKgPerKm2))), operatingArea=sum(ds.filter(d=>d.operating&&d.operatingFactor>=.99&&d.health>=.9&&d.upkeepKg>0).map(d=>Math.min(n(d.areaKm2),n(d.capitalKg)/PLANETARY_SCALE.densityKgPerKm2)));
+  const service=Math.min(n(r.population),n(r.servedPopulation)), occupation=rows(civic.occupations).find(o=>o.regionId===r.id&&o.status==='active'), occupied=Math.min(service,n(r.population)*Math.min(1,n(occupation?.control)))*(occupation?.service>=.99?1:0);
+  const agreements=rows(civic.agreements).filter(a=>a.regionId===r.id&&a.status==='active'&&a.inspection&&a.withdrawal), autonomous=agreements.some(a=>a.kind==='service')&&!occupation;
+  const cohorts=transfers.filter(t=>t.regionId===r.id&&t.outcome), living=sum(cohorts.map(t=>n(t.livingPopulation))), voluntary=sum(cohorts.filter(t=>t.outcome==='voluntary'&&t.unsupportedSeconds===0&&agreements.some(a=>a.kind==='conversion'&&a.id===t.agreementId)).map(t=>n(t.livingPopulation)));
+  const coerced=sum(cohorts.filter(t=>t.outcome==='forced'&&t.unsupportedSeconds===0&&occupation?.service>=.99&&occupation.control>0).map(t=>n(t.livingPopulation))), sustainedCoerced=sum(cohorts.filter(t=>t.outcome==='forced'&&t.unsupportedSeconds===0&&t.supportedSeconds>=120&&occupation?.service>=.99&&occupation.control>0).map(t=>n(t.livingPopulation)));
+  const arrivals=Math.min(n(transport.arrivals?.[r.id]),n(r.housingCapacity),n(r.population)), continuity=s.planetaryScale?.continuity?.[r.id]||{};
+  const sustainedService=Math.min(service,sustained(continuity,'serviceSecondsByBand')), sustainedOccupation=Math.min(occupied,sustained(continuity,'occupationSecondsByBand')), sustainedArrivals=Math.min(arrivals,sustained(continuity,'settlementSecondsByBand')), sustainedVoluntary=sum(cohorts.filter(t=>t.outcome==='voluntary'&&t.unsupportedSeconds===0&&t.supportedSeconds>=120&&agreements.some(a=>a.kind==='conversion'&&a.id===t.agreementId)).map(t=>n(t.livingPopulation))); 
+  const domainIdentity=r.domainId&&!r.siteId&&r.id===`domain:${r.domainId}`?(api.domainUnificationTotals?.(s,r.domainId)||{}):{};
+  const unifiedTissue=rows(s.hungerUnification?.tissues).filter(b=>r.siteId===b.siteId&&b.status==='supported'&&b.unsupportedSeconds===0);
+  const unifiedPopulation=n(domainIdentity.supportedPopulation)+sum(unifiedTissue.map(b=>n(b.count))), voluntaryUnifiedPopulation=n(domainIdentity.voluntarySupportedPopulation)+sum(unifiedTissue.filter(b=>!b.coercive).map(b=>n(b.count))), forcedUnifiedPopulation=n(domainIdentity.forcedSupportedPopulation)+sum(unifiedTissue.filter(b=>b.coercive).map(b=>n(b.count)));
+  const sustainedVoluntaryUnified=n(domainIdentity.sustainedVoluntaryPopulation)+sum(unifiedTissue.filter(b=>!b.coercive&&b.sustained>=120).map(b=>n(b.count))),sustainedForcedUnified=n(domainIdentity.sustainedForcedPopulation)+sum(unifiedTissue.filter(b=>b.coercive&&b.sustained>=120).map(b=>n(b.count)));
+  const sustainedSeconds=Math.max(0,...rows(continuity.serviceSecondsByBand).map(n));
+  return {regionId:r.id,name:r.name,continent:r.continent,paidAreaKm2:paidArea,operatingAreaKm2:operatingArea,servedPopulation:service,autonomousServedPopulation:autonomous?service:0,occupiedPopulation:occupied,livingIncorporatedPopulation:living,voluntaryPopulation:voluntary,coercedPopulation:coerced,sustainedCoerced,arrivedPopulation:arrivals,affectedPopulation:Math.max(service,occupied,arrivals)+living+unifiedPopulation,maintainedAffectedPopulation:Math.max(sustainedService,sustainedOccupation,sustainedArrivals)+sum(cohorts.filter(t=>t.supportedSeconds>=120&&t.unsupportedSeconds===0).map(t=>n(t.livingPopulation)))+sustainedVoluntaryUnified+sustainedForcedUnified,sustainedSeconds,serviceEquivalentSeconds:service?sum(ds.map(d=>n(d.personSeconds)))/service:0,sustainedService,sustainedAutonomousService:autonomous?sustainedService:0,sustainedOccupation,sustainedArrivals,sustainedVoluntary,rights:agreements.map(a=>a.id),unifiedPopulation,voluntaryUnifiedPopulation,forcedUnifiedPopulation,sustainedVoluntaryUnified,sustainedForcedUnified};
+ });
+ const active=evidence.filter(r=>r.operatingAreaKm2>0), consequential=evidence.filter(r=>r.affectedPopulation>=1000000), continents=[...new Set(consequential.map(r=>r.continent).filter(Boolean))];
+ const maintainedAffectedPopulation=sum(evidence.map(r=>r.maintainedAffectedPopulation)), maintainedContinents=[...new Set(evidence.filter(r=>r.maintainedAffectedPopulation>=1000000).map(r=>r.continent).filter(Boolean))];
+ const physicalAreaKm2=sum(evidence.map(r=>r.paidAreaKm2)), operatingAreaKm2=sum(evidence.map(r=>r.operatingAreaKm2)), affectedPopulation=sum(evidence.map(r=>r.affectedPopulation));
+ const servedPopulation=sum(evidence.map(r=>r.servedPopulation)), autonomousServedPopulation=sum(evidence.map(r=>r.autonomousServedPopulation)), occupiedPopulation=sum(evidence.map(r=>r.occupiedPopulation)), voluntaryPopulation=sum(evidence.map(r=>r.voluntaryPopulation)), arrivedPopulation=sum(evidence.map(r=>r.arrivedPopulation));
+ const voluntaryUnifiedPopulation=sum(evidence.map(r=>r.voluntaryUnifiedPopulation)),forcedUnifiedPopulation=sum(evidence.map(r=>r.forcedUnifiedPopulation)),unifiedPopulation=voluntaryUnifiedPopulation+forcedUnifiedPopulation,forcedIdentityHistory=sum([...rows(s.lifeAccount?.receipts),...rows(s.lifeAccount?.sourceRanges)].filter(e=>['unification','domain-unification'].includes(e.sourceSystem)&&e.outcome==='unified-living'&&e.coercive).map(e=>n(e.people)));
+ const coercedPopulation=sum(evidence.map(r=>r.coercedPopulation));
+ const trips=sum(rows(transport.orders).filter(o=>o.kind==='evacuate'&&o.delivered>0).map(o=>n(o.trips))), forcedPopulation=sum(transfers.filter(t=>t.outcome==='forced'||t.outcome==='fatal').map(t=>n(-t.delta)));
+ const maintained={cooperation:sum(evidence.map(r=>r.sustainedAutonomousService)),dominion:sum(evidence.map(r=>r.sustainedOccupation)),conversion:sum(evidence.map(r=>r.sustainedVoluntaryUnified)),migration:sum(evidence.map(r=>r.sustainedArrivals)),assimilation:sum(evidence.map(r=>r.sustainedForcedUnified))};
+ const body=operatingAreaKm2>=PLANETARY_PROGRESS.regionalAreaKm2;
+ const offworld=offworldMigrationView(s,forecast||api.forecast?.(s)||{});
+ const programmes={
+  cooperation:{qualified:body&&autonomousServedPopulation>=100000000&&evidence.filter(r=>r.autonomousServedPopulation>0).length>=2,people:autonomousServedPopulation,target:100000000},
+  dominion:{qualified:body&&occupiedPopulation>=50000000&&evidence.filter(r=>r.occupiedPopulation>0).length>=2,people:occupiedPopulation,target:50000000},
+  conversion:{qualified:body&&voluntaryUnifiedPopulation>=1000000&&forcedIdentityHistory===0,people:voluntaryUnifiedPopulation,target:1000000},
+  assimilation:{qualified:body&&forcedUnifiedPopulation>=1000000,people:forcedUnifiedPopulation,target:1000000},
+  migration:{qualified:body&&arrivedPopulation>=1000000&&trips>=2,people:arrivedPopulation,target:1000000}
+ };
+ for(const [id,p] of Object.entries(programmes)){p.currentQualified=p.qualified;p.sustainedPeople=maintained[id];p.qualified=p.qualified&&maintained[id]>=p.target;if(id==='cooperation')p.qualified=p.qualified&&evidence.filter(r=>r.sustainedAutonomousService>0).length>=2;if(id==='dominion')p.qualified=p.qualified&&evidence.filter(r=>r.sustainedOccupation>0).length>=2;}
+ // Independent alternatives, not added populations: the same people cannot
+ // qualify twice by occupying a regional port and an offworld settlement.
+ const migration=programmes.migration;
+ migration.regionalPeople=arrivedPopulation;migration.regionalTrips=trips;migration.offworld=offworld;
+ migration.people=Math.max(arrivedPopulation,offworld.people);
+ migration.currentQualified=migration.currentQualified||(body&&offworld.supportedPeople>=1000000&&offworld.landings>=2);
+ migration.qualified=migration.qualified||(body&&offworld.sustainedPeople>=1000000&&offworld.sustainedLandings>=2);
+ migration.sustainedPeople=Math.max(migration.sustainedPeople,offworld.sustainedPeople);
+ const qualifiedProgrammes=Object.keys(programmes).filter(k=>programmes[k].qualified);
+ // A country-sized footprint or a large population alone cannot manufacture a
+ // planetary claim. Multicontinental consequences and a maintained programme coexist.
+ const continental=body&&consequential.length>=2&&affectedPopulation>=100000000&&(operatingAreaKm2>=10000||affectedPopulation>=250000000);
+ const legacy=api.legacyPlanetaryOutcome;
+ const planetary=!!(legacy?.harvest||legacy?.dominion||legacy?.coexistence)||(continental&&maintainedContinents.length>=3&&maintainedAffectedPopulation>=100000000&&qualifiedProgrammes.length>0&&(operatingAreaKm2>=10000||maintainedAffectedPopulation>=1000000000));
+ const devouring=devouringCampaignSelected(s)?devouringCampaignProof(s,api,forecast||api.forecast?.(s)||{}):null;
+ const stage=devouring?(devouring.planetaryQualified?'planetary':devouring.continental?'continental':devouring.regional?'regional':'local'):planetary?'planetary':continental?'continental':body?'regional':'local';
+ if(devouring){const achieved=devouring.swarm.proof.filter(p=>p.met).length;programmes.devouring={qualified:devouring.qualified,currentQualified:devouring.qualified,people:achieved,sustainedPeople:achieved,target:devouring.swarm.proof.length,unit:'native proofs',scope:devouring.scope};if(devouring.qualified)qualifiedProgrammes.push('devouring');}
+ const selected=devouring?'devouring':s.hungerSovereignty?.strategy==='migratory'?'migration':s.hungerSovereignty?.strategy==='conversion'?(forcedIdentityHistory>0?'assimilation':'conversion'):s.hungerSovereignty?.government==='dominion'?'dominion':'cooperation';
+ return {stage,devouring,label:devouring?devouring.label:{local:'Local presence',regional:'Regional landscape organism',continental:'Continental civilization',planetary:'Planetary civilization'}[stage],planetaryQualified:devouring?devouring.planetaryQualified:planetary,physicalAreaKm2,operatingAreaKm2,affectedPopulation,maintainedAffectedPopulation,maintainedContinents,servedPopulation,occupiedPopulation,unifiedPopulation,voluntaryUnifiedPopulation,forcedUnifiedPopulation,voluntaryPopulation,coercedPopulation,arrivedPopulation,continents,consequentialRegions:consequential.length,regions:evidence,programmes,qualifiedProgrammes,selectedProgramme:selected,programme:programmes[selected],sustainedServiceRegions:evidence.filter(r=>r.sustainedSeconds>=120).length,historyNote:'Cumulative person-seconds are service history, not proof of uninterrupted operation.',earlyDepartureAllowed:true};
+}
+export function planetaryProgressionObjective(s,api={},forecast=null){
+ if(s.ending)return null;
+ if(devouringCampaignSelected(s))return devouringCampaignObjective(s,api,forecast||api.forecast?.(s)||{});
+ if((s.campaign?.act||1)<4)return null;
+ const p=planetaryProgressionView(s,api,forecast), ds=rows(s.planetaryScale?.districts);
+ if(!ds.length)return {title:'Take root in the living world',description:'Open Earth. Negotiate regional rights, then seed paid cultivation, circulation and cognition. Your first ark is an option, not a substitute for changing Earth.',progress:0,target:1};
+ if(p.operatingAreaKm2<1000)return {title:'Become a landscape',description:'Grow and supply a regional network covering 1,000 km². Connect real sources and receiving districts; preserve inspection and withdrawal where access is negotiated.',progress:p.operatingAreaKm2,target:1000};
+ if(p.programme.currentQualified&&!p.programme.qualified)return {title:'Keep the transformation alive',description:'Maintain actual supplies, rights and receiving capacity for 120 uninterrupted seconds. Past service totals and a momentary peak do not establish a lasting civilization.',progress:p.programme.sustainedPeople,target:p.programme.target};
+ if(!p.programme.qualified)return {title:{cooperation:'Make civilization depend on real services',dominion:'Maintain a supplied territorial government',conversion:'Maintain a voluntarily unified regional body',assimilation:'Maintain the body formed by forced unification',migration:'Move populations, not a single town'}[p.selectedProgramme],description:{cooperation:'Supply 100 million people across at least two independently consenting regions. Governments retain inspection and the right to withdraw.',dominion:'Feed and administer 50 million controlled residents across at least two occupations. Claims without actual supplies do not count.',conversion:'Maintain one million exactly consenting unified identities in actual living tissue for 120 uninterrupted seconds. Independent residence and civic service do not qualify. This is a regional body, not all Earth.',assimilation:'Maintain tissue formed from one million forcibly unified identities for 120 uninterrupted seconds. Living independent subjects and custody do not qualify. Coercion remains historical fact; no parliament is invented inside the body.',migration:'House and supply one million people for 120 uninterrupted seconds: either regional evacuation arrivals across two trips, or origin-linked evacuees landed offworld by two distinct actual voyages. Queued, aboard, lost and unrecorded passengers do not count.'}[p.selectedProgramme],progress:p.programme.people,target:p.programme.target};
+ if(!p.planetaryQualified)return {title:'Make the transformation planetary',description:'Extend maintained consequences across three continents and at least 100 million distinct affected people, backed by 10,000 km² of operating anatomy or a billion-person reach. Smaller departures remain valid and are named honestly.',progress:p.continents.length,target:3};
+ return {title:'Decide what Earth inherits',description:'Your reach is planetary. Maintain supplies, rights, ecology and receiving settlements while preparing an inheritance. Departure must fund continuity or explicitly record abandonment.',progress:1,target:1};
+}
+export function planetaryProgressionEndingText(s,api={}){
+ if(devouringCampaignSelected(s))return devouringCampaignEndingText(s,api,api.forecast?.(s)||{});
+ const p=planetaryProgressionView(s,api);
+ if(api.legacyPlanetaryOutcome?.harvest||api.legacyPlanetaryOutcome?.dominion||api.legacyPlanetaryOutcome?.coexistence)return `Scale of this inheritance: planetary civilization. ${api.legacyPlanetaryOutcome.description} The regional living-anatomy ledger separately records ${format(p.physicalAreaKm2)} km²; continental territorial and ecological operations are not counted as free living tissue.`;
+ return `Scale of this inheritance: ${p.label.toLowerCase()}. ${format(p.physicalAreaKm2)} km² of paid living anatomy remains, with ${format(p.operatingAreaKm2)} km² operating. ${format(p.servedPopulation)} residents receive services; ${format(p.occupiedPopulation)} are actually supplied under occupation; ${format(p.voluntaryPopulation)} voluntary independent participants remain supported; ${format(p.voluntaryUnifiedPopulation)} exactly consenting identities and ${format(p.forcedUnifiedPopulation)} forcibly unified identities remain as supported non-autonomous tissue; ${format(p.coercedPopulation)} forcibly incorporated people remain alive under supplied occupation; ${format(p.arrivedPopulation)} migrants occupy regional receiving housing. ${format(p.programmes.migration.offworld.people)} origin-linked evacuees occupy offworld homes, with ${format(p.programmes.migration.offworld.sustainedPeople)} supported continuously for 120 seconds across ${p.programmes.migration.offworld.sustainedLandings} qualifying voyages. ${p.planetaryQualified?'The maintained transformation spans multiple continents.':'This is a smaller continuation, not a claim that all Earth was transformed.'} These populations overlap where the same people receive several services; they are not added together as separate humanity.`;
+}

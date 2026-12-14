@@ -1,0 +1,7 @@
+/** Static campaign discoveries, independent of runtime ownership modules. */
+export const CAMPAIGN_PATTERNS = [
+  { id: 'delegation', name: 'A thought that answers back', category: 'INVENT', description: 'Grow a daughter who can manage a heart, its material, and its anatomy. Her decisions will cease to be yours alone.', cost: 140, duration: 100, energy: 2, attention: 1, requires: ['rooting', 'language', 'nursery'] },
+  { id: 'cartography', name: 'The extent of a world', category: 'STUDY', description: 'Read the visitors’ maps. The basin becomes one small cluster of places in a world of institutions and contested ground.', cost: 200, duration: 120, energy: 2, attention: 1, requires: ['language', 'sovereignty'], act: 3 },
+  { id: 'canopy', name: 'A roof that breathes', category: 'INVENT', description: 'Shape membranes that regulate heat and water around living ground. This controlled habitat can keep a food source viable, but its shelter costs continuing metabolic work; it is not material created from nothing.', cost: 240, duration: 150, energy: 3, attention: 1, requires: ['symbiosis'], act: 3 },
+  { id: 'continental', name: 'Thought across a continent', category: 'INVENT', description: 'Coordinate distant roots and preserve local decisions. Opens the continental regions; growing there still requires access and material.', cost: 600, duration: 240, energy: 4, attention: 2, requires: ['cartography', 'delegation'], act: 3 },
+];

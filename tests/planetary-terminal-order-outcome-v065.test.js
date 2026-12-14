@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {restoreGame} from '../src/engine.js';
+import {planetaryTheaterUnavailableTerminalReason} from '../src/planetary-theaters.js';
+import {planetaryMetabolismAction,planetaryMetabolismQuote,planetaryMetabolismTick,planetaryMetabolismProof} from '../src/planetary-metabolism.js';
+import {planetaryWarHarvestAccess} from '../src/planetary-war.js';
+const path=process.env.TERMINAL_ORDER_EXPORT,ids=['sa_amazon','oc_australia','af_central','sa_andes','na_mexico'],api={planetaryWarHarvestAccess};
+const earned=()=>{const bytes=fs.readFileSync(path);assert.equal(createHash('sha256').update(bytes).digest('hex'),'19603673d167e16121fc85e6c985dcb57a2344ff359a83d440de7c36e7f3ded0');const raw=JSON.parse(bytes),s=restoreGame(structuredClone(raw));assert.deepEqual(s,raw);assert.deepEqual(restoreGame(JSON.parse(JSON.stringify(s))),s);assert(planetaryMetabolismProof(s).conserved);return s;};
+for(const id of ids)test(`${id}: unavailable terminal quote spends nothing and existing order stops honestly`,{skip:!path},()=>{const s=earned(),r=s.planetaryTheaters.theaters[id],body=s.planetaryMetabolism.nodes[id],before=structuredClone(r),order=structuredClone(body.standingHarvest),native=structuredClone(s.hungerDomains.domains[r.domainId]),sectors=structuredClone(s.planetaryWar.sectors?.[id]),input=s.planetaryMetabolism.totals.ecologyInputKg;
+ assert(r.stockKg>0&&r.stockKg<=Math.max(1,64*Number.EPSILON*r.initialStockKg));assert.match(planetaryTheaterUnavailableTerminalReason(s,id),/recorded rounding residue/);assert(order.enabled);assert(order.processedKg<order.limitKg);
+ const params={theaterId:id,maxSourceKg:r.stockKg,confirm:true},frozen=structuredClone(s),q=planetaryMetabolismQuote(s,'planetary-metabolism-harvest',params,api);assert.equal(q.ok,false);assert.match(q.reason,/recorded rounding residue/);assert.equal(planetaryMetabolismAction(s,'planetary-metabolism-harvest',params,api).ok,false);assert.deepEqual(s,frozen,'Rejected repeat setup does not change any state');
+ s.elapsed+=.25;planetaryMetabolismTick(s,{},.25,api);assert.equal(body.standingHarvest.enabled,false);assert.deepEqual(body.standingHarvest,{...order,enabled:false});assert.match(body.lastReason,/No additional material was harvested/);assert.deepEqual(s.planetaryTheaters.theaters[id],before);assert.deepEqual(s.hungerDomains.domains[r.domainId],native);assert.deepEqual(s.planetaryWar.sectors?.[id],sectors);assert.equal(s.planetaryMetabolism.totals.ecologyInputKg,input);assert(planetaryMetabolismProof(s).conserved);assert.deepEqual(restoreGame(JSON.parse(JSON.stringify(s))),s);
+});
+test('unavailable trace classifier rejects unsecured, bulk, unbalanced and genuinely executable material',{skip:!path},()=>{const original=earned();for(const edit of [s=>s.planetaryTheaters.theaters.sa_amazon.controlledAreaKm2-=1,s=>s.planetaryTheaters.theaters.sa_amazon.stockKg=1e6,s=>s.planetaryTheaters.theaters.sa_amazon.arithmetic.offsets.stockKg=1e6,s=>s.hungerDomains.domains.south_america.stock=1]){const s=structuredClone(original);edit(s);assert.equal(planetaryTheaterUnavailableTerminalReason(s,'sa_amazon'),'');}});

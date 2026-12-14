@@ -1,0 +1,24 @@
+.life-frontier-world { display: grid; gap: 1rem; }
+.life-frontier-place { padding: 0; overflow: hidden; }
+.life-frontier-place > summary { display: flex; justify-content: space-between; align-items: baseline; gap: .8rem; padding: 1rem 1.15rem; cursor: pointer; list-style: revert; }
+.life-frontier-place-title { font-weight: 650; }
+.life-frontier-status { font-size: .8rem; opacity: .72; text-align: right; }
+.life-frontier-place.is-selected { border-color: var(--accent, #8ec7ad); }
+.life-frontier-place-body { border-top: 1px solid #ffffff1a; padding: 1.1rem; }
+.life-frontier-dilemma { font-size: 1.05rem; line-height: 1.65; }
+.life-frontier-ground { border-left: 3px solid #cfbb853f; padding-left: .8rem; opacity: .85; }
+.life-frontier-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+.life-frontier-option { min-width: 0; padding: 1rem; border: 1px solid #ffffff20; border-radius: .55rem; background: #00000012; }
+.life-frontier-option h4 { margin-top: 0; }
+.life-frontier-option > p, .life-frontier-reaction p { line-height: 1.7; }
+.life-frontier-terms { font-size: .83rem; line-height: 1.6; border-top: 1px solid #ffffff17; margin: 1rem 0; padding-top: .5rem; }
+.life-frontier-terms p { margin: .4rem 0; }
+.life-frontier-option button, .life-frontier-withdraw button, .life-frontier-work button { white-space: normal; max-width: 100%; }
+.life-frontier-current, .life-frontier-reaction { padding: 1rem; margin-top: 1rem; border-radius: .5rem; background: #88bda70b; border: 1px solid #88bda72b; }
+.life-frontier-reaction { border-left: 3px solid #88bda76b; }
+.life-frontier-withdraw { margin-top: 1rem; font-size: .85rem; }
+.life-frontier-withdraw > summary { cursor: pointer; opacity: .75; }
+.life-frontier-loss { color: #dcbcb0; }
+.life-frontier-work article + article { border-top: 1px solid #ffffff1a; margin-top: 1rem; padding-top: .5rem; }
+.life-frontier-work progress { width: 100%; height: .6rem; }
+@media (max-width: 760px) { .life-frontier-choices { grid-template-columns: 1fr; } .life-frontier-place > summary { align-items: flex-start; flex-direction: column; gap: .3rem; } .life-frontier-status { text-align: left; } }

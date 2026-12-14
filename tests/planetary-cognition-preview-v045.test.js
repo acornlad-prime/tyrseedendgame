@@ -1,0 +1,44 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {augmentPlanetaryCognitionQuote} from '../src/planetary-cognition-preview.js';
+import {createPlanetaryMetabolism,planetaryMetabolismQuote,planetaryMetabolismAction} from '../src/planetary-metabolism.js';
+import {planetaryNeuralSupportQuote,planetaryNeuralSupportAction} from '../src/planetary-neural-support.js';
+import {createPlanetaryCognition,planetaryCognitionProjection,planetaryCognitionAttentionDemand,planetaryCognitionAttentionSupply} from '../src/planetary-cognition.js';
+import {planetaryTheaterDefinition} from '../src/planetary-theater-content.js';
+const A='eu_atlantic',D=planetaryTheaterDefinition(A).domainId;
+const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-8*Math.max(1,Math.abs(a),Math.abs(b)),`${a} != ${b}`);
+function fixture(kg=100000){const s={elapsed:1000,sites:[{id:'icevault',owned:true,health:100}],lifeAccount:{receipts:[],sourceRanges:[]},coordination:{attentionOrder:[]},hungerDomains:{jobs:[{id:'front-1',siteId:'icevault',domainId:D,frontCapital:kg,remoteFuel:kg*.25,affectedArea:100,effective:true}],domains:{[D]:{frontCapital:kg}}},planetaryTheaters:{theaters:{[A]:{id:A,domainId:D,stockKg:1e15}},namedSites:{}}};s.planetaryMetabolism=createPlanetaryMetabolism(s);s.planetaryCognition=createPlanetaryCognition(s);return s;}
+function api(){const a={planetaryNeuralMeldStatus:()=>({nodes:[]}),planetaryNeuralLocalConnection:()=>true,planetaryMetabolismOperationalArteries:()=>[],planetaryWarHarvestAccess:()=>({ok:true,securedAreaKm2:10}),hungerDomainsPlanetaryExportQuote:(s,id,p)=>{const j=s.hungerDomains.jobs.find(x=>x.id===id);return {ok:true,capitalKg:p.capitalKg,fuelKg:p.fuelKg,receipt:{receiptId:`planetary-front-${id}`,theaterId:A,capitalKg:p.capitalKg,fuelKg:p.fuelKg,areaKm2:j.affectedArea*p.capitalKg/j.frontCapital,at:s.elapsed}};},hungerDomainsExportPlanetaryFront:(s,id,p)=>{const q=a.hungerDomainsPlanetaryExportQuote(s,id,p),j=s.hungerDomains.jobs.find(x=>x.id===id);j.frontCapital-=q.capitalKg;j.remoteFuel-=q.fuelKg;j.planetaryExport=q.receipt;s.hungerDomains.domains[j.domainId].frontCapital-=q.capitalKg;if(j.frontCapital<=1e-7)j.effective=false;return q;}};a.planetaryCognitionAttentionInputs=state=>({capacity:15+planetaryCognitionAttentionSupply(state,a),used:9.5+planetaryCognitionAttentionDemand(state,a),legacyDemandByCategory:{projects:9.5}});return a;}
+function importBody(s,a){const p={theaterId:A,jobId:'front-1',profile:'balanced'},q=planetaryMetabolismQuote(s,'planetary-metabolism-import-front',p,a);assert.equal(q.ok,true,q.reason);assert.equal(planetaryMetabolismAction(s,'planetary-metabolism-import-front',p,a).ok,true);s.planetaryMetabolism.nodes[A].operatingFactor=1;s.planetaryMetabolism.nodes[A].reserveKg=1e9;return q;}
+function preview(s,a,action,p){const q=action.startsWith('planetary-metabolism-')?planetaryMetabolismQuote(s,action,p,a):planetaryNeuralSupportQuote(s,action,p,a);assert.equal(q.ok,true,q.reason);const before=JSON.stringify(s),beforeQ=JSON.stringify(q),out=augmentPlanetaryCognitionQuote(s,action,p,q,a);assert.equal(JSON.stringify(s),before);assert.equal(JSON.stringify(q),beforeQ);return out;}
+
+test('small and large real import quotes match immediate action; conditional expansion exposes its separate cost',()=>{
+ for(const kg of [70580.15,204480935.91]){const s=fixture(kg),a=api(),p={theaterId:A,jobId:'front-1',profile:'balanced'},q=preview(s,a,'planetary-metabolism-import-front',p),p0=q.attentionProjection;assert.equal(p0.phase,'immediate');assert.equal(p0.projected.capacity,0);close(p0.projected.demand,.1);assert.equal(p0.suppliedProjection.phase,'supplied');assert.equal(p0.suppliedProjection.projected.capacity,15);assert.equal(p0.suppliedProjection.projected.neuralAttentionSupply,0);
+  const actual=structuredClone(s);assert.ok(planetaryMetabolismAction(actual,'planetary-metabolism-import-front',p,a).ok);const immediate=planetaryCognitionProjection(s,{holderId:A,projectedState:actual},a);assert.deepEqual(p0.projected,immediate.projected);actual.planetaryMetabolism.nodes[A].operatingFactor=1;const supplied=planetaryCognitionProjection(s,{holderId:A,projectedState:actual},a);assert.deepEqual(p0.suppliedProjection.projected,supplied.projected);
+  const expand=p0.activationOptions.find(x=>x.commitment==='expand');assert.equal(expand.requiresFurtherAction,true);close(expand.projection.projected.activeKg,.9*kg);close(expand.projection.projected.demand,9.5+.1+.9*kg/100000);assert.equal(expand.projection.projected.neuralAttentionSupply,0);if(kg<1e5)assert.equal(expand.projection.projected.coordinationFactor,1);else assert.ok(expand.projection.projected.coordinationFactor<.01);
+ }
+});
+
+test('import into an existing active body preserves its real order and adds only transferred roles and fuel',()=>{
+ const s=fixture(),a=api();importBody(s,a);const r=s.planetaryMetabolism.nodes[A];r.commitment='expand';r.standingHarvest={enabled:true,limitKg:1e6,processedKg:0};const job={...s.hungerDomains.jobs[0],id:'front-2',frontCapital:10000,remoteFuel:2500};s.hungerDomains.jobs.push(job);s.hungerDomains.domains[D].frontCapital=10000;const q=preview(s,a,'planetary-metabolism-import-front',{theaterId:A,jobId:'front-2',profile:'feeding'});close(q.attentionProjection.projected.activeKg,99000);assert.ok(q.attentionProjection.projected.harvestActive);assert.equal(r.standingHarvest.enabled,true);
+});
+
+test('allocate, harvest and hold quote projections equal their native actions including exact fuel debit',()=>{
+ const s=fixture(),a=api();importBody(s,a);for(const [action,p]of [['planetary-metabolism-harvest',{theaterId:A,commitment:'expand',maxSourceKg:100000,confirm:true}],['planetary-metabolism-allocate',{theaterId:A,profile:'feeding'}],['planetary-metabolism-hold',{theaterId:A}]]){const q=preview(s,a,action,p),actual=structuredClone(s),out=planetaryMetabolismAction(actual,action,p,a);assert.ok(out.ok,out.reason);const native=planetaryCognitionProjection(s,{holderId:A,projectedState:actual},a);assert.deepEqual(q.attentionProjection.projected,native.projected);Object.assign(s,actual);}
+});
+
+test('support and cortex forecasts show immediate brood load, construction and conditional maturity without free brains',()=>{
+ const s=fixture(1e8),a=api();importBody(s,a);const support=preview(s,a,'planetary-neural-support-grow',{theaterId:A,amountKg:20000});assert.equal(support.attentionProjection.projected.developingActiveKg,20000);assert.equal(support.attentionProjection.matureProjection.projected.effectiveEquivalentMinds,0);assert.equal(support.attentionProjection.remainingConstructionFuelKg,640);
+ const cortex=preview(s,a,'planetary-neural-cortex-grow',{theaterId:A,amountKg:30000});assert.equal(cortex.attentionProjection.matureProjection.projected.effectiveEquivalentMinds,0);assert.equal(cortex.attentionProjection.remainingConstructionFuelKg,960);
+ const actual=structuredClone(s);assert.ok(planetaryNeuralSupportAction(actual,'planetary-neural-support-grow',{theaterId:A,amountKg:20000},a).ok);assert.deepEqual(support.attentionProjection.projected,planetaryCognitionProjection(s,{holderId:A,projectedState:actual},a).projected);
+ const both=preview(actual,a,'planetary-neural-cortex-grow',{theaterId:A,amountKg:30000});assert.equal(both.attentionProjection.projected.developingActiveKg,50000);assert.equal(both.attentionProjection.matureProjection.projected.effectiveEquivalentMinds,1);assert.equal(both.attentionProjection.remainingConstructionFuelKg,1600);assert.ok(both.attentionProjection.matureProjection.conditions.some(x=>x.includes('biological')));
+});
+
+test('mature growth forecast does not invent missing construction fuel or current gateway supply',()=>{
+ const s=fixture(),a=api();importBody(s,a);s.planetaryMetabolism.nodes[A].fuelKg=10;assert.ok(planetaryNeuralSupportAction(s,'planetary-neural-support-grow',{theaterId:A,amountKg:20000},a).ok);const q=preview(s,a,'planetary-neural-cortex-grow',{theaterId:A,amountKg:30000});assert.equal(q.attentionProjection.matureProjection.projected.effectiveEquivalentMinds,0);assert.equal(q.attentionProjection.matureProjection.projected.connectedToHome,false);
+ const empty=fixture(),j=empty.hungerDomains.jobs[0];j.remoteFuel=0;const imp=preview(empty,a,'planetary-metabolism-import-front',{theaterId:A,jobId:j.id,fuelKg:0,profile:'balanced'});assert.equal(imp.attentionProjection.suppliedProjection.projected.connectedToHome,false);assert.equal(imp.attentionProjection.suppliedProjection.projected.capacity,0);
+});
+
+test('failed and unrelated quotes pass through unchanged',()=>{
+ const s=fixture(),a=api(),failed={ok:false,reason:'Missing actual body'},unrelated={ok:true,costKg:2};assert.equal(augmentPlanetaryCognitionQuote(s,'planetary-metabolism-harvest',{},failed,a),failed);assert.equal(augmentPlanetaryCognitionQuote(s,'unknown',{},unrelated,a),unrelated);assert.equal(augmentPlanetaryCognitionQuote(s,'unknown',{},null,a),null);
+});

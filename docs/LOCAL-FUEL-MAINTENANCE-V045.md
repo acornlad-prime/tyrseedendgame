@@ -1,0 +1,17 @@
+# Shared local fuel-holder maintenance
+
+The existing explicitly authorized world-harvest order now funds the full recurring bill of each local fuel store instead of field anatomy alone. It still reviews every ten native seconds, refuels below 180 maintenance seconds, aims at 1,200 seconds plus the existing thirty-second processing buffer, and converts only real local reserve at the native one-for-one rate. Its paid-work guards retain 120 full-holder maintenance seconds and its funding margin uses 600 seconds. No new recurring policy, UI control, material grant or identity change is introduced.
+
+`planetaryLocalFuelMaintenance` is the shared pure breakdown used by the standing command, theater readout and continuation driver. Components are field anatomy (the existing canonical field-only helper), enabled mature primary arteries, installed and developing refining organic tissue, dedicated neural support/cortex including broods, physically transferred retained tissue at its destination, and retained meld tissue still at its source. Neural rest mode applies its native one-tenth factor only to the support owner. Moved retained tissue is excluded from its source's native two-times maintenance bill. Paused refining still owes organic maintenance; completed project aliases do not duplicate installed plants.
+
+Dedicated Earth-organ escrow, carried military packs, cargo fuel and other exported owners remain separate. Arteries bill the sender first and fall back to the receiver if needed. The canonical standing budget assigns each artery once to the sender, or to the receiver if no sender exists; conditional receiver exposure is reported separately. The maintenance-only runway explicitly does not guarantee fuel for that fallback or for work, construction or new commitments. Native payment order is unchanged: field/arteries, support, retained melds, refining, dedicated organs, then the standing review. This cannot retroactively rescue starvation before a first review.
+
+Maintenance runs before source selection, including exhausted local sources. World-harvest completion does not disable the authorized order, so ongoing paid anatomy remains maintained until it is explicitly stopped or its existing gates pause it.
+
+The field-only rate and protected field floor keep field-specific labels. The full-holder rate, current maintenance-only runway, refuel trigger and desired fuel target are separate readouts. All standing target amounts come from the same selector used for the real conversion. No save schema is changed.
+
+## Focused checkpoint mapping
+
+See `tests/fixtures/planetary-local-fuel-maintenance-v045-coverage.json`. Its immutable earned 48,472.5-second parent SHA-256 is `b28a8d8a250ff87c141a4b71092a7682a7fb7e9598ae605a524bcd9798ccbfcb`. The tests compare all 28 current totals exactly, preserve the original source bytes and exact restore, exercise one genuine native review and save restoration, and use explicitly authored counterexample branches for low-field/high-neural funding, real reserve conversion, empty-reserve rejection, neural rest/transfers, disabled arteries, paused refining and escrow separation. An isolated ten-second segment uses the actual debit owners and outgoing arteries in their native order.
+
+Run the focused command in that coverage file. This is not full-campaign, browser, deployment or earned-ending evidence. Existing lower-level field-only reserve/quote APIs and manual planning aids remain outside this narrow fix.

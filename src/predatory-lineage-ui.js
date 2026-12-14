@@ -1,0 +1,8 @@
+import {formatMass} from './physical-scale.js';
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/** A recipe is inherited information. Physical effect belongs to paid current anatomy. */
+export function predatoryLineagePanel(lineage,{expressed=false,planetary=false}={}){
+ if(!lineage?.learned)return '';
+ const source=lineage.source||{},place=source.siteName||'the original microscopic body';
+ return `<details class="predatory-lineage" data-key="predatory-lineage-${planetary?'planetary':'regional'}"><summary>Inherited predatory design · ${planetary?'deploy it in real capture tissue':expressed?'expressed in this body':'not yet expressed here'}</summary><p>The gripping-and-sensing pattern was learned by a paid early refit at ${esc(place)}${Number.isFinite(source.completedAt)?` at ${esc(source.completedAt.toLocaleString('en-US',{maximumFractionDigits:1}))} native seconds`:''}. ${Number.isFinite(source.paidKg)?`${esc(formatMass(source.paidKg))} was spent learning that early tissue arrangement. `:''}That payment did not grow this later anatomy.</p><p>${planetary?'Casting meshes uses existing mature continental mantle, real carried fuel and paid guidance. It needs less simultaneous guidance, but commits more anatomy than enveloping capture; losses remain lost.':expressed?'This body paid to regrow a gripping mesh. Stalking allocates it to restraining prey rather than maximum feeding; losing or reclaiming the anatomy removes its effect.':'Grow the inherited gripping mesh from this body’s own reserve and supplied work. The remembered pattern alone adds no feeding, defense or capture capacity.'}</p></details>`;
+}

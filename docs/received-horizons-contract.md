@@ -1,0 +1,11 @@
+# Received Horizons and active work
+
+`getView().presentation` supplies `fleet`, `mobility` (`mobile` alias), `settlements`, `late`, and `work`. Renderers use these replacements during partial coordination, never fall back to raw current owners. A null mobility/late surface means that specific selected body/vessel is unavailable; other current fleet and settlement controls can still render independently.
+
+Current commanded player vessels retain their manifests, orders and native controls. Foreign vessels, banks and construction are excluded. A vessel based in an explicitly separated body is unavailable centrally. Selected-body anatomy controls require actual current command. Settlement choices and programs require a current receiving location. Mother uses the pre-existing received diplomatic surface. Foreign local reserve amounts are null.
+
+Work rows include every existing native wait owner plus paid distributed-body, daughter-plan and player conflict-recovery work. Each has `id`, qualified `ref`, `owner`, `name`, nullable immutable native `cost`, `siteId`, nullable `progress`, authored `duration`, `unit`, `reason`, `information`, `wait`, and optional `cancel`. Wait carries its exact qualified `ref` in both `id` and `ref`; native cancellation payloads are explicit. Current work retains legal native controls; inaccessible known paid work has null progress and blocked controls. Newly created private local work after separation is omitted. Pure view tests use an explicitly prepared reporting boundary where normal voluntary separation correctly refuses unfinished work.
+
+Native wait selection now understands the three added owners, their actual blockers and retained completed/cancelled outcomes. Generic federation progress is labeled progress, not seconds. No render-time command dry run, alternate forecast, saved quote or mutation is introduced. Per-location observation checks are cached within one view only.
+
+Validation: five focused checks cover actual paid awake-work cancellation with another body separated, unchanged state through getView, unavailable progress/controls, foreign fleet exclusion, hidden new local work and exact cancelled-wait outcome. These are bounded integration fixtures, not a fresh campaign replay or broad suite.

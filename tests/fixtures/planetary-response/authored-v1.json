@@ -1,0 +1,466 @@
+{
+  "elapsed": 0,
+  "selectedSite": "coast",
+  "totalGathered": 0,
+  "stats": {
+    "spent": 0,
+    "gathered": 0,
+    "lost": 0
+  },
+  "discoveries": [
+    "language"
+  ],
+  "event": null,
+  "ending": null,
+  "sites": [
+    {
+      "id": "coast",
+      "name": "coast",
+      "owner": "cities",
+      "neighbors": [
+        "garden",
+        "foundry",
+        "plateau"
+      ],
+      "population": 200000,
+      "industry": 100,
+      "biomass": 10000,
+      "health": 1,
+      "owned": true,
+      "discovered": true,
+      "administration": "negotiated",
+      "organs": {},
+      "act": 3,
+      "regen": 0,
+      "feedstock": 10000
+    },
+    {
+      "id": "garden",
+      "name": "garden",
+      "owner": "cities",
+      "neighbors": [
+        "coast",
+        "foundry"
+      ],
+      "population": 200000,
+      "industry": 100,
+      "biomass": 10000,
+      "health": 1,
+      "owned": true,
+      "discovered": true,
+      "administration": "negotiated",
+      "organs": {},
+      "act": 3,
+      "regen": 0,
+      "feedstock": 10000
+    },
+    {
+      "id": "foundry",
+      "name": "Foundry",
+      "owner": "combine",
+      "neighbors": [
+        "coast",
+        "garden",
+        "plateau"
+      ],
+      "population": 200000,
+      "industry": 100,
+      "biomass": 10000,
+      "health": 1,
+      "owned": true,
+      "discovered": true,
+      "administration": "negotiated",
+      "organs": {},
+      "act": 3,
+      "regen": 0,
+      "feedstock": 10000
+    },
+    {
+      "id": "plateau",
+      "name": "Plateau",
+      "owner": "directorate",
+      "neighbors": [
+        "foundry",
+        "coast"
+      ],
+      "population": 200000,
+      "industry": 100,
+      "biomass": 10000,
+      "health": 1,
+      "owned": true,
+      "discovered": true,
+      "administration": "negotiated",
+      "organs": {},
+      "act": 3,
+      "regen": 0,
+      "feedstock": 10000
+    }
+  ],
+  "campaign": {
+    "act": 3,
+    "daughters": [],
+    "policies": {
+      "mind": "central",
+      "feed": "cultivate",
+      "authority": "negotiated"
+    },
+    "city": {
+      "population": 0,
+      "status": "untouched",
+      "arrears": 0
+    },
+    "factions": {
+      "cities": {
+        "biomass": 10000,
+        "spent": 0,
+        "earned": 0,
+        "knownSites": [
+          "coast",
+          "garden",
+          "foundry",
+          "plateau"
+        ],
+        "knownCapabilities": [],
+        "relation": 0,
+        "project": null,
+        "treaty": true
+      },
+      "directorate": {
+        "biomass": 10000,
+        "spent": 0,
+        "earned": 0,
+        "knownSites": [
+          "coast",
+          "garden",
+          "foundry",
+          "plateau"
+        ],
+        "knownCapabilities": [],
+        "relation": 0,
+        "project": null,
+        "treaty": true
+      },
+      "renewal": {
+        "biomass": 10000,
+        "spent": 0,
+        "earned": 0,
+        "knownSites": [
+          "coast",
+          "garden",
+          "foundry",
+          "plateau"
+        ],
+        "knownCapabilities": [],
+        "relation": 0,
+        "project": null
+      },
+      "combine": {
+        "biomass": 10000,
+        "spent": 0,
+        "earned": 0,
+        "knownSites": [
+          "coast",
+          "garden",
+          "foundry",
+          "plateau"
+        ],
+        "knownCapabilities": [],
+        "relation": 0,
+        "project": null,
+        "treaty": true
+      }
+    }
+  },
+  "lifeAccount": {
+    "receipts": [],
+    "domainLosses": []
+  },
+  "hungerIncorporation": {
+    "jobs": [],
+    "batches": []
+  },
+  "hungerMinds": {
+    "people": [],
+    "jobs": []
+  },
+  "hungerResponse": {
+    "reports": [],
+    "convoys": []
+  },
+  "hungerDomains": {
+    "jobs": []
+  },
+  "hungerSwarm": {
+    "jobs": []
+  },
+  "institutions": {
+    "version": 3,
+    "passengerSerial": 0,
+    "passengerManifests": [],
+    "serial": 0,
+    "observationClock": 0,
+    "plans": {
+      "directorate": {
+        "cooldown": 30,
+        "completed": 0,
+        "lastKind": null
+      },
+      "cities": {
+        "cooldown": 30,
+        "completed": 0,
+        "lastKind": null
+      },
+      "combine": {
+        "cooldown": 30,
+        "completed": 0,
+        "lastKind": null
+      },
+      "renewal": {
+        "cooldown": 30,
+        "completed": 0,
+        "lastKind": null
+      }
+    },
+    "projects": [],
+    "observations": []
+  },
+  "forces": {
+    "serial": 0,
+    "groups": [],
+    "operations": [],
+    "occupations": []
+  },
+  "settlements": {
+    "cohorts": [],
+    "programs": []
+  },
+  "evolutionSociety": {
+    "households": []
+  },
+  "livingPlanet": {
+    "regions": {
+      "coast": {
+        "policy": "balanced"
+      },
+      "garden": {
+        "policy": "balanced"
+      }
+    }
+  },
+  "governance": {
+    "version": 1,
+    "serial": 3,
+    "agreements": [
+      {
+        "id": "agreement-1",
+        "kind": "access",
+        "status": "active",
+        "participants": [
+          "player",
+          "cities"
+        ],
+        "siteIds": [
+          "coast",
+          "garden"
+        ],
+        "rights": {
+          "access": true,
+          "transit": true,
+          "continuity": false,
+          "purpose": null
+        },
+        "terms": {
+          "energy": 1,
+          "paymentRate": 0.15,
+          "contributionRate": 0,
+          "compensation": 100,
+          "duration": 0
+        },
+        "contributions": [],
+        "elapsed": 0,
+        "arrears": 0,
+        "breach": "",
+        "project": null,
+        "asset": null,
+        "history": [
+          {
+            "time": 0,
+            "text": "The participants accept these terms."
+          }
+        ]
+      },
+      {
+        "id": "agreement-2",
+        "kind": "access",
+        "status": "active",
+        "participants": [
+          "player",
+          "combine"
+        ],
+        "siteIds": [
+          "foundry"
+        ],
+        "rights": {
+          "access": true,
+          "transit": true,
+          "continuity": false,
+          "purpose": null
+        },
+        "terms": {
+          "energy": 1,
+          "paymentRate": 0.15,
+          "contributionRate": 0,
+          "compensation": 100,
+          "duration": 0
+        },
+        "contributions": [],
+        "elapsed": 0,
+        "arrears": 0,
+        "breach": "",
+        "project": null,
+        "asset": null,
+        "history": [
+          {
+            "time": 0,
+            "text": "The participants accept these terms."
+          }
+        ]
+      },
+      {
+        "id": "agreement-3",
+        "kind": "access",
+        "status": "active",
+        "participants": [
+          "player",
+          "directorate"
+        ],
+        "siteIds": [
+          "plateau"
+        ],
+        "rights": {
+          "access": true,
+          "transit": true,
+          "continuity": false,
+          "purpose": null
+        },
+        "terms": {
+          "energy": 1,
+          "paymentRate": 0.15,
+          "contributionRate": 0,
+          "compensation": 100,
+          "duration": 0
+        },
+        "contributions": [],
+        "elapsed": 0,
+        "arrears": 0,
+        "breach": "",
+        "project": null,
+        "asset": null,
+        "history": [
+          {
+            "time": 0,
+            "text": "The participants accept these terms."
+          }
+        ]
+      }
+    ]
+  },
+  "humanAgendas": {
+    "version": 1,
+    "createdAt": 0,
+    "lastTickAt": 0,
+    "nextDecisionAt": 30,
+    "serial": 0,
+    "cursors": {
+      "story": null,
+      "life": 0,
+      "incorporation": 0,
+      "minds": {},
+      "domains": {},
+      "releases": {},
+      "responses": {}
+    },
+    "evidence": [],
+    "contracts": [],
+    "plans": [],
+    "planArchive": [],
+    "history": []
+  },
+  "contestedPolitics": {
+    "version": 1,
+    "createdAt": 0,
+    "lastTickAt": 0,
+    "nextDecisionAt": 30,
+    "serial": 0,
+    "humanBaselineSerial": 0,
+    "seen": {},
+    "offices": [],
+    "initiatives": [],
+    "events": [],
+    "history": []
+  },
+  "civicPowers": {
+    "charters": [],
+    "institutions": [],
+    "emergencies": []
+  },
+  "humanCoalitions": {
+    "version": 1,
+    "createdAt": 0,
+    "lastTickAt": 0,
+    "nextDecisionAt": 30,
+    "serial": 0,
+    "seen": {},
+    "evidence": [],
+    "coalitions": [],
+    "admissions": [],
+    "contributions": [],
+    "history": []
+  },
+  "planetaryResponseNetwork": {
+    "version": 1,
+    "createdAt": 0,
+    "lastTickAt": 0,
+    "nextReviewAt": 30,
+    "serial": 0,
+    "baseline": [],
+    "reports": [],
+    "commitments": [],
+    "links": [],
+    "actors": [
+      {
+        "actorId": "directorate",
+        "mode": "conserve",
+        "objective": "conserve",
+        "changedAt": 0,
+        "quietSince": null,
+        "failures": 0
+      },
+      {
+        "actorId": "cities",
+        "mode": "conserve",
+        "objective": "conserve",
+        "changedAt": 0,
+        "quietSince": null,
+        "failures": 0
+      },
+      {
+        "actorId": "combine",
+        "mode": "conserve",
+        "objective": "conserve",
+        "changedAt": 0,
+        "quietSince": null,
+        "failures": 0
+      },
+      {
+        "actorId": "renewal",
+        "mode": "conserve",
+        "objective": "conserve",
+        "changedAt": 0,
+        "quietSince": null,
+        "failures": 0
+      }
+    ],
+    "history": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "exactRestore": true,
+  "noRepeatedCommands": true,
+  "verifiedJournal": {
+    "verifiedRecords": 84,
+    "laterRecordsNotReplayed": 0,
+    "headHash": "cebad83eb65ce641689fb8dbd917fbf1faf46eba527522e6f7722253fcb1f097"
+  },
+  "sourceStateSha256": "63b5a665a33f8f3eb20883df4114a2afa339bd990fbbd98f65c58ddd96bf639f",
+  "sourceFingerprint": "4181bcab278f2e34e995c77d06c015e70b3cc00e83501d1d3ca34982fd0deee4",
+  "runnerSha256": "57efb9402032b37b04a0365c72165d7c8f38400c92cd9004d032ed866549da8c",
+  "helperSha256": "adf4d697545e46bb70c41e52a13407526ff5c1fa7ffe15d2237e883ced031fe1",
+  "policySha256": "445a5f7cb9dd0dd0f074ba624f5e49e4b7e68e260e573aad60a360e1da6eee85",
+  "quotes": [
+    {
+      "routeId": "renewal-atlantic-tail",
+      "oldId": "planetary-freight-2436",
+      "amountKg": 3400000000000,
+      "spentFeeKg": 53260047455.36261,
+      "newFeeKg": 52488162709.63272,
+      "arrivalEstimateAt": 42700.05772468785,
+      "unchangedCapAt": 42742.5
+    },
+    {
+      "routeId": "renewal-northern-tail",
+      "oldId": "planetary-freight-2438",
+      "amountKg": 3000000000000,
+      "spentFeeKg": 51551114417.40521,
+      "newFeeKg": 51551114417.40521,
+      "arrivalEstimateAt": 43041.27786043513,
+      "unchangedCapAt": 43112.5
+    }
+  ],
+  "scope": "One exact ancestry, no-repeat, original cap and actual replacement-quote check; no act or step. Pure no-progress alone now preserves cargo instead of recalling it."
+}

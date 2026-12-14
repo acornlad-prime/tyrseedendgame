@@ -1,0 +1,10 @@
+.campaign-legacy{border-color:var(--line,#34433b)}
+.legacy-summary,.legacy-person small{color:var(--muted,#a7b2a9)}
+.legacy-people{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem;margin:1rem 0}
+.legacy-person,.legacy-letter,.legacy-record{padding:1rem;border:1px solid var(--line,#34433b);border-radius:12px;background:rgba(107,146,117,.045)}
+.legacy-person h3,.legacy-record h3{margin-top:0}.legacy-person small{display:block;margin:.5rem 0}
+.legacy-letter{max-width:78ch;margin:1rem auto;border-left:3px solid #a7bf8c;background:rgba(131,161,112,.065)}
+.legacy-letter p{line-height:1.65}.legacy-letter .eyebrow{letter-spacing:.07em;font-size:.8rem;text-transform:uppercase}
+.legacy-choices{display:grid;gap:.75rem;margin:1.2rem 0}.legacy-choice{border-top:1px solid var(--line,#34433b);padding-top:.75rem}.legacy-choice p{font-size:.9rem;margin:.5rem 0}.legacy-choice button{white-space:normal;text-align:left}
+.legacy-ledger{font-size:.88rem;color:var(--muted,#a7b2a9)}.legacy-record{margin:.75rem 0}.legacy-warning{color:#e5bc82}
+@media(max-width:600px){.legacy-letter{padding:.8rem}.legacy-choices button{width:100%}.legacy-people{grid-template-columns:1fr}}

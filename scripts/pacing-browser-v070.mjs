@@ -1,0 +1,28 @@
+/** One new bounded pacing UI checkpoint; successful historical cases never rerun. */
+import assert from 'node:assert/strict';
+import {readFile,writeFile,mkdir,readdir,cp} from 'node:fs/promises';
+import {join,dirname,resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+import {spawn,execFileSync} from 'node:child_process';
+import {captureSession} from './helpers/comprehension-capture-v063.mjs';
+import {BROWSER_CHECKS_V070} from './helpers/pacing-browser-cases-v070.mjs';
+import {INPUTS_V070,sha256} from './prepare-pacing-browser-v070.mjs';
+import {pacingIdentityV070,assertPacingResumeV070,verifyPacingV070,preflightPacingV070} from './verify-pacing-v070.mjs';
+export async function runPacingBrowserV070({output=process.env.PACING_OUTPUT_V070||'browser-results/pacing-v070',resumePath=process.env.PACING_RESUME_V070||null,executablePath=process.env.PACING_CHROMIUM_EXECUTABLE_V070||undefined}={}){
+ if(process.argv.includes('--preflight-only')){const r=await preflightPacingV070();console.log(JSON.stringify(r));return r;}
+ const started=Date.now(),build=await pacingIdentityV070(),inputs=JSON.parse(await readFile(INPUTS_V070)),ci=process.env.GITHUB_ACTIONS==='true',sourceCommit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();if(ci)assert.equal(sourceCommit,process.env.CAMPAIGN_SOURCE_SHA||process.env.GITHUB_SHA);await mkdir(dirname(output),{recursive:true});await mkdir(output);
+ const r={kind:'pacing-browser-v070',passed:false,browserChecksRun:true,campaignAcceptance:false,humanStudy:false,build,execution:{environment:ci?'github-actions':'cloud-local',sourceCommit,runId:ci?process.env.GITHUB_RUN_ID:null,runUrl:ci?`https://github.com/acornlad-prime/tyrseedendgame/actions/runs/${process.env.GITHUB_RUN_ID}`:null},sessions:[],errors:[],artifacts:[],scope:'Only new exact-source staging/cancel/save and paid maturation surge result/save. Historical v069 acceptance is not rerun or relabeled. The short running slice is not pacing measurement.'};let retained=new Set(),prior;
+ if(resumePath){const bytes=await readFile(resumePath);prior=JSON.parse(bytes);retained=assertPacingResumeV070(prior,build);for(const a of prior.artifacts){const p=resolve(dirname(resumePath),a.path);assert(p.startsWith(resolve(dirname(resumePath))+'/'));assert.equal(sha256(await readFile(p)),a.sha256);}await cp(dirname(resumePath),join(output,'retained'),{recursive:true});r.resume={priorResultSha256:sha256(bytes),retainedChecks:[...retained],executedChecks:BROWSER_CHECKS_V070.map(c=>c.id).filter(id=>!retained.has(id)),policy:'Exact identity; failed and unreached only'};}
+ await writeFile(join(output,'build-manifest.json'),await readFile('dist/build-manifest.json'));await writeFile(join(output,'executed-inputs.json'),await readFile(INPUTS_V070));let server,browser,c;const timer=setTimeout(()=>{r.errors.push('230-second bounded acceptance budget');browser?.close().catch(()=>{});server?.kill();},230000);
+ try{
+  server=spawn(process.execPath,['scripts/serve.mjs','--dist'],{env:{...process.env,PORT:'4199'},stdio:['ignore','pipe','pipe']});await new Promise((ok,bad)=>{const t=setTimeout(()=>bad(Error('Server startup budget')),8000);server.once('error',bad);server.stdout.once('data',()=>{clearTimeout(t);ok();});});const {chromium}=await import('playwright');browser=await chromium.launch({headless:true,...(executablePath?{executablePath}:{})});r.browser=browser.version();r.playwrightVersion=createRequire(import.meta.url)('playwright/package.json').version;r.browserExecutable=executablePath||'playwright-managed';
+  for(const check of BROWSER_CHECKS_V070){
+   if(retained.has(check.id)){const s=structuredClone(prior.sessions.find(s=>s.name===check.id));s.retainedFrom=r.resume.priorResultSha256;s.evidenceSource||=prior.execution;s.inputPath='retained/'+s.inputPath;s.terminalPath='retained/'+s.terminalPath;s.screens=s.screens.map(x=>({...x,png:'retained/'+x.png,data:'retained/'+x.data}));s.artifacts=s.artifacts.map(x=>({...x,path:'retained/'+x.path}));r.sessions.push(s);continue;}
+   const f=inputs.fixtures[check.input];c=await captureSession({browser,url:'http://127.0.0.1:4199',out:output,build,name:check.id,path:f.path,provenance:f.provenance});await c.check(check.id,()=>check.run(c,f));r.sessions.push(await c.finish());c=null;await writeFile(join(output,'partial-result.json'),JSON.stringify(r,null,2)+'\n');console.log(JSON.stringify({check:check.id,passed:r.sessions.at(-1).checks[0]?.executed===true}));
+  }
+  r.passed=r.sessions.length===BROWSER_CHECKS_V070.length&&r.sessions.every(s=>!s.errors.length&&s.checks.every(c=>c.executed));
+ }catch(error){r.errors.push(String(error.stack||error));if(c)r.sessions.push(await c.finish().catch(()=>c.report));}finally{clearTimeout(timer);await browser?.close();server?.kill();}
+ const walk=async(dir,prefix='')=>{for(const e of await readdir(dir,{withFileTypes:true})){const p=prefix+e.name;if(e.isDirectory())await walk(join(dir,e.name),p+'/');else if(p!=='result.json')r.artifacts.push({path:p,sha256:sha256(await readFile(join(dir,e.name)))});}};await walk(output);r.elapsedMs=Date.now()-started;r.passed=r.passed&&!r.errors.length&&r.elapsedMs<240000;const evidencePath=join(output,'result.json');await writeFile(evidencePath,JSON.stringify(r,null,2)+'\n');if(r.passed)await verifyPacingV070({evidencePath,acceptanceRun:true});assert(r.passed,JSON.stringify({errors:r.errors,failed:r.sessions.filter(s=>s.checks.some(c=>!c.executed)).map(s=>s.name)}));return r;
+}
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))await runPacingBrowserV070();

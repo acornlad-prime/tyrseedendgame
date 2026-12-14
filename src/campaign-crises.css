@@ -1,0 +1,9 @@
+.campaign-crises{border-top:2px solid color-mix(in srgb,var(--accent,#85bcb1) 55%,transparent)}
+.crisis-card,.crisis-scene{padding:1rem;border:1px solid var(--line,#354642);border-radius:.75rem;background:var(--panel,#172420)}
+.crisis-scene{margin:1rem 0;max-width:76rem}.crisis-scene>p{max-width:80ch;line-height:1.6}
+.crisis-branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem;margin:1rem 0}
+.crisis-branches>div{padding:.85rem;border:1px solid var(--line,#354642);border-radius:.5rem}
+.crisis-branches p,.crisis-next p{font-size:.9rem;line-height:1.5}.crisis-branches small,.crisis-scene>small{display:block;line-height:1.5;color:var(--muted,#b4c1b9)}
+.crisis-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.crisis-receipts{padding-left:1.4rem;font-size:.9rem}.crisis-receipts li{margin:.8rem 0}.crisis-receipts p{margin:.25rem 0}
+.crisis-callback{border-left:3px solid var(--accent,#85bcb1);padding-left:1rem}.crisis-returns{margin-top:1rem}.crisis-scene button{white-space:normal;text-align:left;min-height:2.5rem}
+@media(max-width:640px){.crisis-scene,.crisis-card{padding:.8rem}.crisis-controls{display:grid}.crisis-controls button{width:100%}}

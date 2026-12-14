@@ -1,0 +1,12 @@
+import {ENVIRONMENT_BIOMES,ENVIRONMENT_STAGES} from './environment-stages.js';
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const names={intact:'Intact surroundings',infiltrated:'Concealed presence',overgrown:'Living overgrowth',digesting:'Active digestion',exhausted:'Exhausted source'};
+const details={intact:'The surroundings have no confirmed active feeding in this view.',infiltrated:'Your concealed anatomy occupies this place. This view does not tell you what humans have discovered.',overgrown:'Living tissue occupies part of this place. Remaining settlements and source material stay separate.',digesting:'Feeding surfaces are working on a finite local source.',exhausted:'This source has been spent. Scarred ground is not living tissue, and exhaustion does not itself establish the fate of residents.'};
+export function environmentStagePanel(v,{assets=[],intactMarkup=''}={}){
+ if(!v||!ENVIRONMENT_BIOMES.includes(v.biome)||!ENVIRONMENT_STAGES.includes(v.stage))return '';
+ const plateStage=v.stage==='exhausted'?'exhausted':v.stage==='overgrown'||v.stage==='digesting'?'overgrown':null;
+ const a=plateStage?assets.find(a=>a.status==='ready'&&a.biome===v.biome&&a.stage===plateStage):null;
+ const image=a?`<img src="${esc(a.src)}" alt="${esc(a.alt)}" width="${Number.isInteger(a.width)?a.width:1536}" height="${Number.isInteger(a.height)?a.height:1024}" loading="lazy" decoding="async">`:intactMarkup;
+ const percent=x=>Number.isFinite(x)?`${(x*100).toFixed(1)}%`:null;
+ return `<section class="environment-stage" data-biome="${v.biome}" data-stage="${v.stage}" data-active="${v.active===true}" aria-label="${esc(names[v.stage])}"><div class="environment-stage-scene">${image}<div class="environment-stage-traces" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div><div class="environment-stage-caption"><h4>${esc(names[v.stage])}</h4><p>${esc(details[v.stage])}</p><p class="muted">${esc(v.scope)} · ${esc(v.name)}${percent(v.depletedFraction)?` · source ground spent ${percent(v.depletedFraction)}`:''}${percent(v.maintainedFraction)?` · maintained coverage ${percent(v.maintainedFraction)}`:''}${v.stage==='digesting'?` · ${v.paused?'Time paused; last reported work':'Working now'}`:''}. Illustration of a local patch, not blanket coverage or a surveyed front.</p>${a?`<a href="${esc(a.src)}" target="_blank" rel="noopener">Open full environment illustration</a>`:''}</div></section>`;
+}

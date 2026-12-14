@@ -1,0 +1,2220 @@
+[
+  {
+    "id": "H121",
+    "headline": "The map still has the old street names",
+    "body": "The confirmed loss occupies only part of the map. At the news desk, cartographer Anwar Saleh leaves the street names underneath the shaded area. Erasing them would make a cleaner graphic, he says, but a worse record. The military result establishes that the organism has secured ground. It does not establish what happened to every person who was there, and the paper will not turn an area measurement into a death count. Readers asking whether their old address still exists are therefore receiving two answers to one question. The address remains in the register. Human control of the ground beneath it does not. Saleh describes the shading as a boundary of authority, not a new coastline. He keeps having to make that distinction.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H122",
+    "headline": "Land registry confronts a claimant that cannot sign",
+    "body": "A witnessed territorial defeat has given the land registry a problem its forms cannot describe. Occupation ordinarily means another authority has taken possession. Here, the authority claiming the area is an organism. A legal adviser says ownership records should still be preserved: loss of access does not dissolve a lease, a family claim or a future right of return. Whether return will ever be possible is outside her competence. The distinction matters to people whose entire inheritance can be pointed to inside the newly recorded boundary. They are being asked to preserve receipts for ground no longer under human control. In the registry's working language, the land is inaccessible. In the biological account, it has become something the creature can use. Neither description cancels the other.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H123",
+    "headline": "A school atlas becomes an argument about tense",
+    "body": "The territorial loss has reached the education desk as a question about verbs. Should teaching material say that the affected ground is part of the human world, or was? Geography adviser Celia Marr rejects both an unchanged map and an atlas that treats the organism's control as permanent. A dated overlay is less elegant, but it admits what is known. The recorded victory belongs to the swarm; its duration is not yet a fact. Marr worries about a different confusion too. Coloring the lost ground as one solid shape may suggest that the thing has become a country, with an edge one could negotiate over. It has not offered terms. The classroom problem is how to show a border without teaching children that the border is a promise.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H124",
+    "headline": "Field dispatch: lost ground is not an empty room",
+    "body": "The dispatch confirms a swarm victory and the securing of territory. It does not describe the whole region as gone. That qualification has been difficult to hold in conversation, where people move quickly from a lost position to an imagined empty continent. The field editor asks readers to resist it. There are human accounts still reaching publication, and the line on the map marks the extent of this particular loss, not the limit of every surviving community. Yet the smaller, verified fact is sufficiently disturbing. Something that feeds has acquired more ground on which to persist. Military language calls that a territorial result. An agricultural reader hears a question about acreage. A physician hears an increase in the size of a patient nobody consented to keep alive.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H125",
+    "headline": "Surveyors keep the human scale",
+    "body": "A surveying commentary on the confirmed territorial loss recommends retaining meters, roads and property boundaries in public maps. Describing the whole area as a wound may convey the horror, its author says, but conceals distances people need to understand. The metaphor should not replace the measurement. Neither should the measurement make the loss seem bloodless.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H126",
+    "headline": "The word occupied survives an editorial challenge",
+    "body": "Editors have retained occupied in their account of ground secured by the swarm. One reader objects that occupation implies a government. Another says the alternative, consumed, claims a physical outcome the evidence does not establish. The paper's correction note draws a narrower line: this is confirmed loss of human control, not confirmed disappearance of everything inside it.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H127",
+    "headline": "Insurers face the difference between property and ground",
+    "body": "The witnessed territorial defeat has prompted an insurance-law column on an unfamiliar distinction. A building can be recorded as inaccessible without being certified destroyed. The column advises against treating the swarm's newly secured area as a single settled claim. Its practical recommendation is ordinary: preserve documents. The territory those documents describe is now the extraordinary part.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H128",
+    "headline": "Local history refuses a blank patch",
+    "body": "A local-history contributor argues that maps of the confirmed loss should retain the names used before the organism secured the ground. Otherwise, she writes, the first human response is to help it erase the place. Her proposal makes no claim about surviving landmarks. A remembered name is evidence of a human past, not proof of present access.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H129",
+    "headline": "No surrender document accompanies the changed boundary",
+    "body": "The newly secured swarm territory has no accompanying agreement, ceasefire line or list of protected premises. A diplomatic analyst cautions that those absences cannot reveal the organism's intentions. They do expose the weakness of treating the loss like an ordinary transfer of authority. There is a military result; there is no negotiated meaning for it.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H130",
+    "headline": "Radio explainer separates defeat from extinction",
+    "body": "For listeners joining late: the confirmed report concerns territory secured by the organism after a victory. It does not say that every defender died, that every resident remained, or that the entire region is lost. Those are different claims requiring different evidence. The announcer reads the distinction twice, without softening the fact that ground has been lost.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H131",
+    "headline": "A boundary drawn in pencil is still a boundary",
+    "body": "The news map uses a provisional line around the witnessed territorial loss. Its illustrator stresses that provisional describes the limits of the drawing, not doubt that the swarm won ground. There may be later changes. For now, the pencil line records something hard enough: an area where human plans can no longer assume human control.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H132",
+    "headline": "Planning language acquires an anatomical problem",
+    "body": "After the confirmed loss, an urban planner objects to calling the swarm's secured territory its footprint. A footprint is what something leaves when it goes away, she writes. The evidence here is of control. Her proposed wording is less vivid and more difficult to dismiss: ground presently held by an organism whose requirements are not civic.",
+    "place": "Surviving reporting district, 2040",
+    "category": "territory and civil society",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A surviving human reporter witnessed a swarm victory that secured actual territory.",
+      "The account establishes no additional casualties, destroyed facilities or subsequent movement."
+    ]
+  },
+  {
+    "id": "H133",
+    "headline": "The defenders have earned an unambiguous verb",
+    "body": "They stopped it. The field bulletin gives that short sentence its full weight: the attacking swarm was defeated. Sergeant Imani Vale, interviewed about what such a result means to people holding a position, objects to the habit of attaching hopeless to every description of defense. A local success is local, she says, but it is also success. Someone has to do the work that makes the next decision possible. On the newsroom wall, the confirmed result sits beside maps on which the organism remains a larger problem. Neither cancels the other. Vale's advice to anyone writing the headline is to keep the verb. People who do their jobs against something this unfamiliar should not disappear into a sentence about how frightened everyone else feels.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H134",
+    "headline": "An interview about surviving contact turns to maintenance",
+    "body": "The interview begins with the confirmed defeat of a swarm attack and spends most of its time on maintenance. A retired equipment technician, asked to explain what defense demands, talks about the things heroic accounts usually omit: counting usable stores, checking a connector, admitting a fault before somebody depends on it. These are explanations of the work, not a reconstruction of unreported details from the engagement. He is pleased about the result and refuses the suggestion that pleasure is naive. The thing can be opposed. That matters. Then he asks whether the interviewer has ever had to clean machinery without knowing which stains were biological. He is not making a claim about this position. He is explaining why the future has begun to feel like a maintenance job with no manual.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H135",
+    "headline": "Reinforcements enter the human arithmetic",
+    "body": "The reinforcement event has been confirmed. For the response desk, that changes the immediate account from an appeal for strength to a record that people have been committed to the defense. It does not decide the next engagement. A former quartermaster describes the difference using a chair: before a person arrives, the chair is an intention; afterward, somebody needs to sit in it, eat, rest and get instructions. Reinforcement is not an abstract increase in resolve. It places more human requirements beside the organism's requirements. The commentary is deliberately mundane. Officials can describe the threat as planetary, but the useful work of holding against it still has to fit inside the lives of the people assigned. None of them becomes a symbol instead of a body.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H136",
+    "headline": "A victory without a final photograph",
+    "body": "The swarm's attack has been defeated, but the news desk has no image that can stand for the end of the emergency. That absence makes the victory difficult to package and no less real. A defense lecturer compares the problem to treating a symptom while the disease remains active, then withdraws the comparison. Soldiers are not treating the organism, she says. They are protecting human room to act. The distinction sounds pedantic until she spells it out: medicine usually assumes that the patient should survive. The people defending this ground have no such obligation to the thing attacking them. The result warrants relief. What follows requires continued attention. Between those statements lies a kind of victory the public is learning to recognize without demanding that it resemble an ending.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H137",
+    "headline": "Radio receives the good news in full",
+    "body": "The announcer reads the successful defense bulletin without music underneath it. A swarm attack has been defeated. Afterward, in the station's commentary, a caller says she had forgotten that news could contain a completed good thing. The producer leaves a little silence before the next item. This time the silence is not being used to suggest loss.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H138",
+    "headline": "A veteran objects to inevitable",
+    "body": "A defense columnist has struck inevitable from his account after the witnessed defeat of a swarm attack. He says the word had become a way of sounding serious without describing anything. The local result deserves its own sentence. The organism may be vast; the particular attack was opposed successfully by people who were actually there.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H139",
+    "headline": "Reinforcement is recorded in people, not reassurance",
+    "body": "A confirmed reinforcement event has entered the response record. In a logistics interview, Mara Chen describes why she dislikes the phrase help is coming: it can mean a signed order or a movement that has truly begun. Today's report belongs to an actual defensive commitment. She calls that a fact worth keeping distinct from encouragement.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H140",
+    "headline": "An old drill finds a new purpose",
+    "body": "After the successful defense, a training instructor says the lesson is not that the organism behaves like any familiar enemy. It is that rehearsed human cooperation can still matter against an unfamiliar one. She illustrates her point by laying out a pencil, a folded paper and a watch. None is impressive. Each makes a shared instruction possible.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H141",
+    "headline": "The casualty question is not answered by the victory word",
+    "body": "The paper's defense correspondent has filed the confirmed defeat of the attacking swarm as a success. Beside the bulletin, a veterans' representative asks readers to leave room for the human experience of winning. Celebration need not require a spotless account. The outcome is known; the private cost of having been there is not a headline's possession.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H142",
+    "headline": "A baker reads the defense bulletin twice",
+    "body": "In a reader interview about the confirmed defensive success, a baker says the first reading was for the event and the second was to make herself believe the verb. Defeated. She has no theory about the organism and offers none. She wants the paper to keep printing local successes, even when they cannot fill the whole page.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H143",
+    "headline": "The reinforcement notice has a domestic audience",
+    "body": "The confirmed reinforcement event is military news with a household readership. A family-support adviser says people scanning such notices often look for an ordinary detail that proves a loved one's world still has routines. The public record cannot supply private whereabouts. It can establish that the defense is receiving an actual commitment rather than another expression of concern.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H144",
+    "headline": "A successful stand interrupts the creature’s story",
+    "body": "The witnessed defeat of a swarm attack has given a radio essayist grounds to challenge the language of an unstoppable appetite. That phrase turns every human act into a delay before a foregone conclusion, she says. The record contains resistance that worked. If the creature has a story, people are not obliged to narrate it on its behalf.",
+    "place": "Surviving response district, 2040",
+    "category": "defense",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified defensive event.",
+      "A defeated assault is a local result, not destruction of the organism."
+    ]
+  },
+  {
+    "id": "H145",
+    "headline": "The withdrawal order does not use the word home",
+    "body": "The departure record confirms that the human retreat began. In the public account, the movement had a recorded direction rather than a documented arrival, and the word home appears nowhere. Military historian Tomas Reeve says that is often the most honest feature of a withdrawal notice. People reading from a kitchen table imagine the journey ending at another kitchen table. An order concerns getting a formation out of one situation while it still can. Reeve keeps a small road atlas beside his notes. Asked why, when the map on the screen is more current, he says paper makes distance difficult to dismiss. He can put his finger at the departure point. He cannot put it at safety merely because that is where he would like the story to end.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H146",
+    "headline": "After the swarm draws back, language moves cautiously",
+    "body": "The witnessed swarm withdrawal has produced an immediate argument over whether to call the result a reprieve. The word fits the relief, a field editor says, but implies somebody has granted it. No one in the human account knows that. What they know is that the swarm drew back. A retired fire officer interviewed for the report offers a practical comparison: a door becoming less hot does not tell you what is happening in the room. He does not mean that the withdrawal is worthless. On the contrary, he says, changes that give people room to think are precious. They simply have to remain changes in a situation, rather than become promises from an enemy that has never promised anything at all.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H147",
+    "headline": "A retreat described without shame",
+    "body": "The formation began a retreat, according to the recorded departure. The response bulletin calls it a movement, while some public commentary has already turned it into a moral verdict. A military nurse pushes back in an interview: preserving people able to act is not the same as surrendering the idea of resistance. She will not discuss unreported injuries or identify personnel. Instead she describes the particular cruelty of asking exhausted people to prove courage through immobility. The organism has no medal to win by remaining in one place, she says. Humans should not let their own ceremonies decide their exposure to it. The departure account does not establish the retreat's subsequent outcome. The decision to move is real, and it deserves to be reported before somebody else's shame is attached to the people carrying it out.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H148",
+    "headline": "A radio listener hears permission to move",
+    "body": "A listener responding to the confirmed human retreat says she was relieved to hear the word spoken plainly. Stay had begun to sound like the only honorable verb available. The station's military guest cautions that this movement belongs to a particular formation. The listener answers that she understands. She was talking about what words do to people.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H149",
+    "headline": "The withdrawal record leaves the next movement unanswered",
+    "body": "The swarm withdrew in the witnessed action recorded by this source. A field commentary describes the human temptation to fill the resulting uncertainty with a victory parade in the imagination. The practical fact is smaller and useful: the immediate movement was away. What the organism did afterward is not established by the direction recorded at that moment.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H150",
+    "headline": "Retreat enters the family vocabulary",
+    "body": "The confirmed human withdrawal has prompted a family counselor to discuss the phrase coming back. She advises relatives to distinguish hope from an arrival report. A departure from danger records something important, but cannot establish the rest of a journey. Waiting people deserve language that can hold relief without turning an earlier movement into a fresh claim about whereabouts.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H151",
+    "headline": "An instructor leaves an arrow unfinished",
+    "body": "Explaining the recorded human retreat, a tactics instructor draws an arrow on paper and stops before its tip. That is where the departure account stops, he says. A student asks whether it is pessimistic to leave it unfinished. The instructor shakes his head. Completing a movement on a diagram cannot establish what subsequently happened to the people outside.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H152",
+    "headline": "Swarm withdrawal brings a disputed kind of quiet",
+    "body": "The witnessed withdrawal has prompted a radio meditation on quiet. The speaker is careful to describe a feeling, not a sound measurement from the field: the strange relief of having less immediate news to dread. She calls it borrowed quiet, then questions borrowed. The creature has not lent humans anything. The witnessed event records movement away, not the length of any respite that followed.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H153",
+    "headline": "A command verb replaces a slogan",
+    "body": "The field account records a human retreat rather than repeating the slogan hold at any cost. In an accompanying interview, a former commander says any cost is usually spoken by someone who is not doing the accounting. Personnel who can move may still defend again. This departure record establishes the movement away from the position, not a current location or subsequent assignment.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H154",
+    "headline": "Distance is the subject of the withdrawal bulletin",
+    "body": "With the retreat departure confirmed, the radio desk has returned to a plain account of that recorded movement. It offers no cinematic last stand. An interviewee says that is a relief: he has been trying to imagine that departure, people putting one foot farther from the organism, not posing in front of it. Sometimes the unheroic picture is the one that permits survival.",
+    "place": "Surviving field-news service, 2040",
+    "category": "withdrawal and survival",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving human source witnessed the specified withdrawal.",
+      "Human retreat does not establish arrival; swarm withdrawal does not establish death or permanent clearance.",
+      "The withdrawal is a dated completed event; this source does not establish the formation’s present position or its later arrival."
+    ]
+  },
+  {
+    "id": "H155",
+    "headline": "She packed the key, though nobody told her to",
+    "body": "The evacuation has departed. Among the voices gathered for the departure report is a woman who keeps touching the outside of her coat pocket. The key inside is useless on the journey, but leaving it behind would have felt like agreeing to something. She does not claim her house has been destroyed. That is precisely the difficulty: she can still imagine its rooms with intolerable clarity. The report has no arrival notice to attach to her account. For now, departure is the completed act, and the rest is movement. Asked what she expects to do when she reaches a safe place, she says she expects to put the key somewhere sensible. She laughs once at the idea that there might still be a sensible place for it.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "expanded",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H156",
+    "headline": "Departure list carries names that a population total cannot",
+    "body": "The civilians have begun their evacuation, and the public record now has a departure to describe. At the reporting desk, a registrar explains why names matter even when the headline can accommodate only a group. A total cannot tell you whether two spellings refer to one person or whether somebody is searching for the wrong surname. She speaks slowly, with the patience of someone defending clerical work against the word merely. The organism is discussed in areas, volumes and appetites. People in transit still have names that can be misheard. The registrar considers correct spelling a small, practical refusal to let the creature's scale determine the scale of every human response. The journey is not complete. The obligation to be precise has already started.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "expanded",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H157",
+    "headline": "Leaving has its own sound in an interview",
+    "body": "In the departure interview, a man apologizes for a noise near the microphone. It is the buckle on the bag he keeps adjusting. The evacuation is underway, and he is answering questions about what leaving felt like rather than describing anything ahead. He had thought there would be a single emotion large enough to fit the event. Instead, he says, he was irritated by the strap. The irritation made him feel disloyal to the place he was leaving. The interviewer asks whether he still feels that way. He says the strap still hurts. There is no arrival bulletin yet. The small answer stays in the recording, an ordinary complaint made by someone whose departure has acquired a planetary meaning he did not choose.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "expanded",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H158",
+    "headline": "A departure bulletin makes room for unfinished sentences",
+    "body": "The evacuation departure is confirmed. In the accompanying interviews, speakers repeatedly begin sentences with when we get there and then change the subject. The reporter has left those changes in the transcript. They are not evidence of panic or of a destination in trouble; they are the language of people whose next ordinary day has become difficult to picture. One interviewee can describe exactly how she takes her tea, including the chipped rim she avoids on her usual cup. Asked what she expects at the other end of the journey, she says she has no particular demands. The contrast is not modesty. It is the distance between knowing a life from the inside and trying to imagine being received into one from outside.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "expanded",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H159",
+    "headline": "The departure report ends before the welcome",
+    "body": "The evacuation is moving. A departing resident interviewed for the bulletin says she has prepared a little speech thanking whoever receives her, then worries that it sounds formal. She tries it into the microphone and stops halfway. The correspondent closes the account at departure. There will be time for an arrival story when an arrival is known.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H160",
+    "headline": "A photograph travels as an object",
+    "body": "A departing evacuee describes taking a printed photograph because she wanted something that did not ask to be charged. The evacuation has begun; its completion is not yet reported. She turns the photograph over during the interview and reads an old shopping note on the back. The note makes her smile more suddenly than the picture does.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H161",
+    "headline": "Ordinary luggage becomes difficult to describe",
+    "body": "The confirmed evacuation departure has made packed a consequential word. An interviewee says his bag looks like something for a short visit, which embarrasses him because he does not know how long he will be away. He has not packed badly. He has packed for a duration nobody can give him, using things made for ordinary journeys.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H162",
+    "headline": "Nobody has a useful answer about the plants",
+    "body": "During a departure interview following the confirmed evacuation, a resident returns three times to the plants she left at home. She knows how the subject sounds beside the threat. The reporter lets her finish. Watering was the last routine that assumed she would be there again. She is talking about that assumption, not asking anyone to risk a return.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H163",
+    "headline": "Evacuation radio keeps the verbs separate",
+    "body": "The evacuation has departed and is still in transit. In the station's spoken bulletin, the reader leaves a pause after departed. A passenger's recorded comment follows: she wants people waiting for news to know that she has moved, even though she cannot yet say she is there. The distinction is small enough to speak and large enough to live inside.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H164",
+    "headline": "A coat carries the wrong season",
+    "body": "In an interview about the evacuation now underway, a man explains why he brought a coat too warm for him. It was hanging by the door, and choosing another would have meant going farther into the house. He describes the decision without drama. The coat is an ordinary object carrying the shape of the moment he decided to leave.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H165",
+    "headline": "The departing have questions for their future selves",
+    "body": "The evacuation movement has begun. Asked what she would tell herself tomorrow, one evacuee says she would ask whether she had eaten. Then she asks the reporter to leave that answer in, rather than wait for something profound. She has spent enough time trying to understand the creature. She would like to remember that she has a body too.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H166",
+    "headline": "An address is recited rather than written down",
+    "body": "A departing resident gives her former address in the evacuation interview with the cadence of someone answering a routine form. Then she repeats it more slowly. The departure is confirmed, while the journey remains open. She says she is not worried about forgetting the address. She is worried about the day someone asks why she still knows it.",
+    "place": "Evacuation reporting service, 2040",
+    "category": "civilian evacuation",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "A witnessed civilian evacuation has departed and remains moving.",
+      "Departure is not arrival or proof that everyone has left the threatened area."
+    ]
+  },
+  {
+    "id": "H167",
+    "headline": "Arrival is confirmed; belonging takes longer",
+    "body": "The arrivals have reached the receiving district. That is the important completed fact, and the first line of the reception dispatch. In an interview, a newly arrived woman says she had imagined she would immediately put down her bag. Instead, she keeps it against her leg while talking, as if the journey might resume without warning. A reception worker does not press her to relax. People need something definite before they can stop preparing to move, he says, and a stranger's instruction to feel safe is not definite enough. The woman asks how to pronounce the district's name correctly. The reporter says it for her. She repeats it once, then once more. This is the place she has reached. It will take time to stop sounding like a destination.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "expanded",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H168",
+    "headline": "The receiving district learns a new geography by ear",
+    "body": "Civilians have arrived, bringing place names that are unfamiliar to some of the people receiving them. The arrival feature follows an interpreter through the problem of a word that can mean a district to one speaker and a particular neighborhood to another. Getting it right matters, she says, because people looking for each other do not search in abstractions. The names also carry distinctions the threat's larger maps tend to flatten. A person can be from the inland side of a small place, not just from a shaded portion of the world. No claim about the present condition of those homes follows from the conversation. What has arrived is living memory, in accents that still describe slopes, corners and distances a continent-sized picture cannot hold.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "expanded",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H169",
+    "headline": "A welcome without a demand for gratitude",
+    "body": "The confirmed arrival has brought displaced civilians into the receiving district. In a reception interview, a local volunteer describes the temptation to seek reassurance from the people being helped. You want them to say they are all right, she says, because otherwise you have to remain with the fact that they are not. Her advice is to ask a question with an answer someone can actually give: whether they want to sit, whether their name has been heard correctly, whether they need the question repeated. The arrival itself is a real success. It has carried people to a living destination. That does not make them responsible for turning the event into a satisfying story for those who were fortunate enough to be waiting there.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "expanded",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H170",
+    "headline": "A new arrival cannot yet use the past tense",
+    "body": "He has reached the receiving district, and the arrival is confirmed. In the interview, he describes the place he left in the present tense. The reporter does not correct him. Its current condition is not established by this arrival, and grammar should not be asked to declare a loss that evidence cannot. What interests him is an ordinary uncertainty: he does not know how to describe himself when someone asks where he lives. The old answer sounds geographically wrong. The new answer sounds presumptuous. He settles on arrived today, a phrase that is accurate and cannot last. Around that temporary identity, reception work has to begin. The creature has made displacement a planetary subject; the displaced still have to answer a stranger's opening question one person at a time.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "expanded",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H171",
+    "headline": "The first local question is about directions",
+    "body": "With civilian arrival confirmed, the reception report records an unexpected small milestone: an interviewee asks which way people mean when they say the center. She is not making plans to settle permanently. She is trying to understand an ordinary local phrase. For a moment, the question belongs to finding her way around rather than getting away.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H172",
+    "headline": "A bag finally leaves a shoulder",
+    "body": "An arrival interview begins with the scrape of a bag being set down. The civilians have reached their receiving district, and the correspondent keeps that sound in the recording. Its owner says she had not noticed how tightly she was holding the strap. Nothing in the sound predicts tomorrow. It is enough that the journey has an arrived at today.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H173",
+    "headline": "Reception paperwork meets a name without its usual address",
+    "body": "The confirmed arrivals have prompted a registrar to discuss the discomfort of writing an unfamiliar address beside a familiar name. A newly arrived interviewee says the pairing looks like a mistake even when it is accurate. The registrar says temporary does not mean illegitimate. People should not have to prove they belong somewhere forever before being recorded as present.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H174",
+    "headline": "A displaced cook asks about the local word for flour",
+    "body": "Following the confirmed civilian arrival, a cook interviewed in the receiving district asks about a local ingredient name. She says the question is easier than explaining where she is from. Cooking is not a promise that life has returned to normal. It is a way to imagine an action with a beginning and an end.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H175",
+    "headline": "The welcome story includes an awkward pause",
+    "body": "The receiving district has taken in arriving civilians. In a joint interview, a resident says make yourself at home, then looks embarrassed by the phrase. The new arrival answers that she knows what he means. The correspondent keeps their pause in the account. Hospitality can be real even when the words available for it have become inadequate.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H176",
+    "headline": "Arrival gives a childless household a different kind of quiet",
+    "body": "A newly arrived adult, speaking after the confirmed civilian movement, describes missing the familiar noise of neighbors rather than the shape of a building. The report makes no claim about those neighbors' fate. She says people keep asking what she brought. What troubles her is how much of home consisted of things nobody could put in a bag.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H177",
+    "headline": "The receiving map begins with you are here",
+    "body": "Arrival is confirmed, and the reception desk's interview turns to the simplest kind of map. A wayfinding designer says you are here can sound almost absurdly modest beside a planetary emergency. A displaced interviewee disagrees. After spending a journey as someone going somewhere, she says, being told that she is here feels like useful information.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H178",
+    "headline": "A newly arrived man practices an introduction",
+    "body": "The civilian arrival is complete. In the receiving-district interview, a man tries out an introduction that does not begin with the threat. He gives his name and says what work he knows. Then he waits, almost challengingly. The reporter asks about the work. For several minutes, he is allowed to be someone with knowledge rather than someone who fled.",
+    "place": "Receiving district, 2040",
+    "category": "displacement and reception",
+    "format": "brief",
+    "trigger": "displacement",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A completed convoy or evacuation arrival has brought living civilians into a surviving receiving district.",
+      "The account does not imply permanent resettlement or conditions in the place left behind."
+    ]
+  },
+  {
+    "id": "H179",
+    "headline": "The obituary editor runs out of a familiar scale",
+    "body": "The witnessed mass loss has reached the obituary desk, where editor Sabine Holt describes a problem larger than space. An obituary usually begins with the fact that one particular person is dead. A catastrophe arrives first as an enormity and only gradually acquires the particulars that make mourning possible. Holt refuses to borrow names from unverified lists. She also refuses to describe the dead merely as a reduction in population. Asked what she can publish between those refusals, she says she can keep the distinction visible. There has been catastrophic human loss. There are individual lives within it that the record cannot yet describe. The absence of a paragraph does not make a person anonymous; it means the newspaper has not earned the right to write one.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "expanded",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H180",
+    "headline": "A statistician will not smooth this curve",
+    "body": "The public evidence establishes a catastrophe. In an interview about how to show its scale, statistician Nabil Orr declines to draw a graceful curve. Smooth lines imply continuity between observations, he says, and can make a violent loss look like weather. He prefers a visible break and a note about what remains unknown. The reporter asks whether that makes the graphic more frightening. Orr says the frightening thing already happened; the drawing should not tidy it. He has spent his professional life trying to make large numbers understandable. Today he worries that understandable may be confused with bearable. There is no exact toll in this account. There is a verified scale of loss large enough that ordinary rounding begins to feel like a failure of respect.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "expanded",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H181",
+    "headline": "A radio memorial leaves room for the unnamed",
+    "body": "The station's response to the confirmed mass loss is a spoken memorial without a fabricated roll of names. Its producer says listeners expect solemn music, but she is wary of giving the catastrophe the shape of a finished ceremony. The human record is not finished. A grief counselor interviewed for the program describes the difficulty of mourning when the scale is known before the people are individually accounted for. Listeners may feel something enormous and still be unable to explain whom they are mourning. That does not make the grief borrowed or theatrical. The producer leaves a short interval of ordinary studio quiet at the end. She says it is not intended to represent the affected place. Nobody in the studio has the right to supply that silence.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "expanded",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H182",
+    "headline": "The catastrophe report is not a portrait of everyone who remains",
+    "body": "The witnessed loss is catastrophic. A physician asked to comment on its human meaning begins by rejecting the suggestion that those still living must already be beyond feeling. Catastrophe is an event, she says, not a personality assigned to survivors. People may be furious about something small, hungry, distracted or briefly amused while understanding perfectly well what has occurred. The interview contains no new clinical claims from the affected ground. It is a warning against a familiar reporting failure: making the dead uncountable and the living interchangeable. The physician asks that both groups retain their human scale. The organism's appetite is the reason for the news. It should not become the organizing principle by which the news decides how much individuality people are allowed to keep.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "expanded",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H183",
+    "headline": "An archivist describes the duty to keep blank spaces",
+    "body": "After confirmation of catastrophic human loss, an archivist demonstrates a form with fields left empty. To some readers, she says, an empty field looks like neglect. In a damaged record, it can be the most responsible thing on the page. Filling a gap with a plausible story makes later correction harder and gives false certainty a head start. Her demonstration uses an invented sample, not a claim about a particular victim. The principle is painfully real: the scale of what happened must not become permission to improvise the people inside it. She places the blank form beside a completed one. Both look ordinary. That is the disturbing part of the interview. Paper made for everyday administration is being asked to carry an event that has broken everyday language.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "expanded",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H184",
+    "headline": "The word many is asked to carry too much",
+    "body": "The confirmed catastrophe has left a language columnist staring at the word many. It is accurate and almost useless, she writes: many cups, many trees, many dead. She does not propose a more dramatic substitute. She asks readers to notice the failure. Ordinary words are still doing the reporting, even where their familiar scale has become unbearable.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "brief",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H185",
+    "headline": "A caller asks whether grief needs a name",
+    "body": "After the mass-loss bulletin, a radio caller asks whether it is possible to mourn people whose names she does not know. The counselor's answer is yes, followed by a pause. She says there is no obligation to turn that grief into a claim of personal knowledge. The catastrophe is real without belonging to the listener as an experience.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "brief",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H186",
+    "headline": "An editor keeps the correction above the fold",
+    "body": "The paper's catastrophe coverage carries a correction about certainty: large witnessed loss does not establish the fate of every person in the area. The editor refuses to bury that distinction beneath the horror. A false declaration of universal death would take away possibilities the reporting has not earned the right to close, however terrible the verified facts already are.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "brief",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H187",
+    "headline": "The casualty language reaches the kitchen table",
+    "body": "In an interview responding to the confirmed catastrophe, a reader says he can understand large numbers at work but not over breakfast. He has begun imagining chairs rather than totals, then catches himself inventing a room. The reporter leaves his uncertainty intact. The loss is documented. His attempt to picture it is an attempt, not another piece of evidence.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "brief",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H188",
+    "headline": "A mourner resists the word historic",
+    "body": "The witnessed catastrophe has been called historic in public commentary. A reader interviewed about the phrase says history sounds like somewhere events go once they have stopped happening to people. She accepts that the word may be accurate. She would prefer terrible for now, because it does not make the listener stand so far away from the dead.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "brief",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H189",
+    "headline": "The organism’s scale must not become the human measure",
+    "body": "A philosopher responding to the confirmed mass loss objects to describing people as biomass in human news coverage. The term may describe what the creature takes from a body. It cannot describe what was lost by everyone else. Her argument is not a dispute about biology. It is a dispute about whose language gets to survive the encounter.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "brief",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H190",
+    "headline": "A memorial suggestion begins with ordinary work",
+    "body": "Following the catastrophe report, a reader proposes remembering the dead through the kinds of work people do for each other. Her examples are modest: fixing a hinge, keeping an appointment, knowing when someone takes sugar. She claims no individual biography from the affected area. She is trying to keep a vast loss from becoming a loss without human texture.",
+    "place": "Surviving casualty-reporting district, 2040",
+    "category": "catastrophe and public record",
+    "format": "brief",
+    "trigger": "catastrophe",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human reporting route has evidence of large actual human loss meeting the catastrophe threshold.",
+      "No exact toll, universal death, additional physical disaster or inaccessible human observation is asserted."
+    ]
+  },
+  {
+    "id": "H191",
+    "headline": "The detonation bulletin ends before the victory speech",
+    "body": "A nuclear weapon has detonated against the organism. The confirmation is a record of use, not a victory announcement. At the radio desk, the presenter places the bulletin flat on the table before reading it. In a later interview she says she wanted both hands visible to herself. The gesture had no technical purpose. She had spent years thinking of such a sentence as something broadcasters rehearsed so that it would never need to be spoken. Now its object is not an opposing state but a living threat that has made the planet's surface difficult to describe. The weapon has been used. The organism's fate is another question. Between those facts, the familiar idea that the largest weapon must supply the last word has become untenable.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H192",
+    "headline": "The nuclear historian is asked for an ending",
+    "body": "Confirmation of the detonation has brought a familiar request to nuclear historian Lea Venn: explain whether this means the emergency is over. She cannot. History supplies accounts of human weapons and human decisions, not a guaranteed conclusion about this organism. In the interview, she talks about a public habit learned from stories: the brightest act is placed near the ending, so brightness itself begins to feel conclusive. A confirmed detonation gives no such narrative assurance. Venn does not minimize the importance of what has happened. A threshold has been crossed in the response. She simply refuses to turn that threshold into a door known to lead out. The reporter asks what image she would choose instead. She says she would prefer to wait for another verified fact.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H193",
+    "headline": "A command-region dispatch records a weapon used",
+    "body": "The detonation has entered the public record from a surviving command region. The dispatch contains no eyewitness account from inside the target area, and the editor declines to manufacture one from the familiar images associated with nuclear war. At the desk, a trainee had suggested describing the sky. The editor asks whose sky, seen from where. The trainee crosses out the line. What remains is stark enough: a nuclear weapon was used against the creature. There will be readers who want the sentence enlarged into spectacle and readers who want it softened into a technical phrase. The dispatch does neither. It records the event that can be established and leaves the next page available for what the response actually achieves, rather than what people need it to have achieved.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H194",
+    "headline": "An emergency physician discusses the word decisive",
+    "body": "After the confirmed nuclear detonation, an emergency physician is asked whether the response has finally become decisive. She says decisive can describe a decision without describing a successful outcome. The distinction irritates the interviewer until she offers a medical analogy: performing the most severe intervention does not make the patient's subsequent condition irrelevant. Then she corrects herself. The people are the patients, if anyone is. The organism is the threat. Even her professional language keeps trying to make the new event fit an old relationship. The detonation is confirmed, but its place in the longer emergency remains unsettled. The physician asks that the next public conversation concern observed results. People waiting for relief deserve more than the emotional force of the weapon's name.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H195",
+    "headline": "Radio does not use an explosion sound",
+    "body": "The station has confirmed the nuclear detonation without adding a stock explosion to its bulletin. The producer says an effect would suggest an eyewitness recording that the station does not possess. The plain spoken notice is disturbing enough. A weapon associated with finality has become one event in an account whose next sentence remains unwritten.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H196",
+    "headline": "A reader says the oldest fear has changed address",
+    "body": "Responding to the confirmed detonation, a reader describes a strange recognition: the nuclear fear learned in childhood is still present, but its object has changed. She had imagined a human enemy across a border. She now has to imagine a weapon used against something for which borders may be only arrangements drawn across available flesh.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H197",
+    "headline": "The confirmation has no reassuring adjective",
+    "body": "The news bulletin says the nuclear strike detonated. It does not call the event clean, surgical or conclusive. A copy editor says those adjectives would do work the evidence has not done. Her account of deleting them is less a lesson in style than a record of how strongly ordinary language wants a frightening action to become reassurance.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H198",
+    "headline": "A military ethicist separates explanation from celebration",
+    "body": "A nuclear detonation against the organism is confirmed. In an accompanying interview, an ethicist says people can understand a decision without celebrating the existence of the situation that produced it. He does not claim to know unreported consequences. He describes the discomfort of a moment in which relief and dread can occupy the same sentence without either being dishonest.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H199",
+    "headline": "The largest weapon does not make the map simple",
+    "body": "Following the confirmed detonation, a geography teacher says students of any age tend to expect one enormous act to produce one simple before-and-after picture. The available record does not offer that picture. She uses a blank sheet to explain the problem: knowing what was done is not the same as knowing everything that follows from it.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H200",
+    "headline": "A broadcaster reads detonated rather than ended",
+    "body": "The public confirmation is of a nuclear weapon detonating against the threat. In the spoken bulletin, the presenter emphasizes the completed event and stops there. Later she says ended was the word she wanted to read. It was not the word on the page, and wanting it did not give her permission to substitute it.",
+    "place": "Surviving command-region news service, 2040",
+    "category": "nuclear response",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike has actually detonated and a surviving command-region reporting route exists.",
+      "No yield, local visual observation, fallout result, creature extermination or additional casualty total is inferred."
+    ]
+  },
+  {
+    "id": "H201",
+    "headline": "The supply report concerns the thing doing the eating",
+    "body": "The confirmed interdiction struck the organism's feeding. At the news desk, logistics analyst Farah Sen underlines whose supply is being discussed. Readers accustomed to human emergencies may hear supply disruption and imagine empty shelves. This report is about making the creature's own material use more difficult. That distinction allows a rare practical satisfaction: the appetite is not an abstract force floating above the world. It has processes people can interfere with. Sen resists calling the action starvation, because a strike is not evidence of that outcome. She settles on denied work. Something the organism was doing has been acted against by people who could reach it. The phrase is modest, but in an emergency dominated by the scale of feeding, modest interference can still be consequential.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "expanded",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H202",
+    "headline": "An artery is both a target and an unsettling word",
+    "body": "A witnessed strike against a creature artery is confirmed. The field account has made a biological word part of military reporting, and a vascular specialist interviewed by the paper says the familiarity is deceptive. Calling a structure an artery describes a function; it does not make the whole organism a patient with a human body's limits. Still, the word changes the reader's picture of the ground. What looked like occupied terrain may also carry material between living parts. The strike is a real act of interference with that system. Its longer effect is not established here. The specialist draws a line between two circles on a scrap of paper, then looks unhappy with the drawing. It is useful, she says, and much too easy to look at.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "expanded",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H203",
+    "headline": "A feeding strike gives planners something concrete to discuss",
+    "body": "The observed interdiction has struck the creature's feeding operation. In the response interview, a former logistics planner begins with the usefulness of a verb that names an action rather than a mood. People have spent a great deal of time being alarmed, she says. Interfering with feeding is work of a different kind. It suggests the organism's size does not exempt it from requirements. The report does not say that those requirements have become impossible to meet. It says people acted against them. The planner compares that distinction to putting a hand on a moving belt: contact is not the same as stopping the machine, but it tells you the motion can be reached. She pauses before adding that this machine is alive.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "expanded",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H204",
+    "headline": "The artery strike is not a metaphor",
+    "body": "The confirmed interdiction targeted a creature artery. An anatomical illustrator says the public tends to hear artery as colorful language for a road. In this account, the comparison runs the other way: people are describing a functioning part of a living threat. The strike's reality is useful. The change in what the familiar word denotes is harder to absorb.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H205",
+    "headline": "A farmer hears limits in the feeding report",
+    "body": "After the witnessed strike against creature feeding, a farmer interviewed by the news service says the important implication is dependence. Anything that feeds has something it needs to do. She does not claim the action will starve it. She says it is easier to think about opposing a need than opposing a horror without any requirements at all.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H206",
+    "headline": "An interdiction dispatch earns a place beside the loss reports",
+    "body": "The confirmed strike against a creature artery has been given equal space beside reports of danger. The editor says readers need an account of human actions that actually occur, not just an inventory of what frightens them. This action reached part of the organism's supply system. The fact deserves publication without being inflated into a cure.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H207",
+    "headline": "Feeding becomes a contested activity",
+    "body": "A witnessed human interdiction has struck the creature's feeding. A radio guest describes the change in emphasis: the organism's appetite is no longer the only active subject in the sentence. People can interfere with the act of satisfying it. Whether that pressure lasts is another question. Today's completed action is more concrete than a declaration of resolve.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H208",
+    "headline": "A pulse is not required for the artery to matter",
+    "body": "The artery interdiction is confirmed. Asked to explain the target, a biologist warns against expecting every useful analogy to supply a matching human sensation. The account does not report a pulse or a scream. Material movement can matter without either. An organism spread across ground need not resemble a person to make an anatomical strike meaningful.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H209",
+    "headline": "A successful interference is kept at its actual size",
+    "body": "The feeding interdiction has entered the witnessed record. A field commentator calls it neither a pinprick nor a deathblow. Both expressions substitute scale chosen for effect, he says. What happened was an attack on the creature's ability to feed in this operation. Keeping that result at its real size makes it useful rather than merely comforting.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H210",
+    "headline": "The supply diagram has no flag at its center",
+    "body": "After confirmation of an artery strike, a military illustrator describes the difficulty of diagramming the enemy's logistics. Human supply charts tend to end at units and headquarters. This one describes circulation through a living system. The strike gives the diagram a point of human intervention. It does not give the organism a capital or a place where surrender can be accepted.",
+    "place": "Surviving interdiction-reporting district, 2040",
+    "category": "creature supply interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A surviving human witness confirms the specified strike against creature feeding or an artery.",
+      "The event concerns creature supply, not a fabricated human shortage; no total starvation or permanent severance is asserted."
+    ]
+  },
+  {
+    "id": "H211",
+    "headline": "The creature has been observed failing at a meal",
+    "body": "The finding is limited and extraordinary: repeated observation has established difficulty digesting an affected food source. The organism has not thereby become harmless. But the word everything, so often attached to its appetite, has lost some authority. In an interview, food scientist Rina Dey says people have been imagining a mouth without the inconvenience of a digestive system. The observation returns those inconveniences to the picture. Taking material in and making use of it are different processes. Dey uses an untouched biscuit as an illustration, then puts it aside when the comparison becomes uncomfortable. The discovery is not a recipe for victory. It is evidence that the thing's hunger has a mechanism, and that a mechanism can perform badly even when the hunger around it appears limitless.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "expanded",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H212",
+    "headline": "Two observations carry more weight than a hopeful story",
+    "body": "The food-weakness finding rests on repeated witnessed digestion, not on a single promising impression. A laboratory instructor explaining the result says repetition matters especially when people badly want an answer. She describes the discipline of writing down what would disappoint you before looking again. That discipline does not make the finding emotionally small. The creature has displayed a difficulty in making use of an affected source, and humans have learned something real about it. The instructor smiles when asked whether this qualifies as good news. Of course, she says. Good news does not have to do every job at once. It can be a narrow fact that survives a second look, while larger and more comforting stories collapse around it.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "expanded",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H213",
+    "headline": "Digestion gives the horror an awkward dependence",
+    "body": "The newly earned food finding has changed the discussion among people studying the threat. A digestion researcher says appetite is a dramatic word and efficiency is an undramatic one, but the second may prove more useful. The observed difficulty concerns what the organism can obtain from affected food, not simply what it can engulf. In the interview, she draws two boxes and leaves a gap between them. That gap is where people have been skipping the biological work in their imaginations. The creature still has to do it. Nothing in the finding guarantees that a response can exploit the weakness everywhere. It does, however, make the planet-sized image less supernatural in one crucial respect. There is labor inside the appetite, and not all of it is going well.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "expanded",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H214",
+    "headline": "A food chemist objects to the word poison",
+    "body": "Repeated observations have established a digestive weakness involving an affected food source. A food chemist says poison is a tempting but misleading shorthand for the finding. The evidence concerns impaired use of food, not a universal lethal substance. She calls the distinction encouraging: a practical limit is worth studying even when it does not arrive in a bottle marked cure.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "brief",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H215",
+    "headline": "A grower asks what the finding means for a field",
+    "body": "A grower responding to the earned food-weakness finding says she wants the conversation to stay close to the source. People hear weakness and immediately imagine a world-scale solution. She hears questions about which material, under what conditions, and with what access. The finding is real. Turning it into useful work would require answers as specific as a field.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "brief",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H216",
+    "headline": "The science desk keeps the failed digestion in view",
+    "body": "The repeated feeding observations have established a difficulty the creature cannot conceal from the humans who witnessed it. The science editor says she wants that visible limit in the headline. Not because the threat has become small, but because the language of boundless appetite had begun to make every physical question sound foolish before anyone could ask it.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "brief",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H217",
+    "headline": "An old textbook word returns with new weight",
+    "body": "Digestibility is the word a nutrition lecturer chooses for the newly established finding. She remembers students treating it as dull vocabulary. Now the difference between swallowing material and obtaining nourishment from it has become part of the public emergency. The observations do not promise an ending. They make an ordinary biological distinction newly difficult to stop thinking about.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "brief",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H218",
+    "headline": "A radio guest compares hunger with competence",
+    "body": "The food finding has confirmed repeated difficulty with an affected source. In a radio interview, a scientist says being hungry is not the same as being good at digestion. The presenter laughs, then apologizes for laughing. The scientist says the laugh is reasonable. A limit in the creature's competence is something people are allowed to find briefly satisfying.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "brief",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H219",
+    "headline": "An agricultural columnist refuses the miracle harvest",
+    "body": "The witnessed digestive weakness is real, an agricultural columnist writes, but it should not be sold as a miracle harvest. The observation belongs to an affected source and an earned human finding. Any future use would have material and practical conditions. Her column is hopeful in a workmanlike way: there is something to investigate, rather than only something to fear.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "brief",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H220",
+    "headline": "The organism acquires a difficulty instead of a legend",
+    "body": "Repeated witnessed digestion has yielded a human finding about food weakness. A reporter says the result resists the legend of a thing that can simply turn anything into itself. The difficulty does not define all the organism can eat. It does establish that its relationship with food is a relationship, with conditions, rather than an unlimited entitlement.",
+    "place": "Surviving food-observation district, 2040",
+    "category": "food vulnerability discovery",
+    "format": "brief",
+    "trigger": "food-discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A human institution has earned food-weakness knowledge from two distinct witnessed digestion receipts.",
+      "Repeated digestive difficulty does not establish death, immunity, universal weakness or a completed countermeasure."
+    ]
+  },
+  {
+    "id": "H221",
+    "headline": "The countermeasure has moved from a proposal to completed work",
+    "body": "The food-denial deployment has been completed at a reachable source used by the organism. That makes it a different kind of report from the discovery that preceded it. People have committed supplies and finished work, rather than merely identified a promising weakness. A logistics officer interviewed about the operation's meaning taps the word completed with a capped pen. It is a useful word, she says, and a dangerous place to stop reading. The eventual effect still depends on feeding and the organism's capacity to compensate. She would like the public to respect the practical achievement without asking it to guarantee the future. The work is real. So are the materials it required. A countermeasure has entered the same physical world as the appetite it is intended to obstruct.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "expanded",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H222",
+    "headline": "The field operation comes with an agricultural afterthought",
+    "body": "The completed food-denial deployment has prompted an agricultural adviser to ask what it means to work on land as part of a defense. She is not reporting additional damage from the operation. Her concern is about decisions that might follow: when a source becomes a military opportunity, people can forget that land has human uses before and after that moment. The countermeasure has required actual supplies and reachable ground. It cannot be copied everywhere by repeating its name. The adviser describes her position as supportive and particular. She welcomes work directed at the creature's digestive difficulty. She also wants the practical conditions kept visible. A planet being used by an organism should not become, in the human response, a sheet of blank material without prior lives upon it.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "expanded",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H223",
+    "headline": "A completed deployment still leaves something to watch",
+    "body": "The operation against a creature food source has finished. In the field-news interview, a technical adviser explains why the completion notice and the outcome assessment are not interchangeable. The deployment is an action people have accomplished. Digestion is what the organism subsequently does, and its ability to compensate remains part of the question. Asked whether the distinction will discourage readers, she says people can bear an unfinished experiment better than a promise that later has to be withdrawn. She describes the current position as a rare privilege in the emergency: humans have done something practical and now have a reason to pay close attention. Observation here is not passive helplessness. It is how the response learns whether its completed work is doing the job intended.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "expanded",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H224",
+    "headline": "The stores have become part of an argument with appetite",
+    "body": "The food-denial deployment is complete, with material committed to work on a reachable source. A supply specialist says this is what she means by an actual response: not a diagram with arrows, but resources used in a particular place. The creature's later digestion remains to be judged. The human decision has already acquired a physical cost.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "brief",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H225",
+    "headline": "A grower hears both defense and cultivation in the report",
+    "body": "After confirmation of the food-denial deployment, a grower says it is strange to hear agricultural material discussed as a way of frustrating another organism's nourishment. Farming has always managed appetite, she reflects, but usually with feeding people as its purpose. The completed operation belongs to a more terrible inversion: working with a source so the threat obtains less from eating.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "brief",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H226",
+    "headline": "Deployment is not a product endorsement",
+    "body": "The completed food-denial operation has prompted a consumer adviser to warn against turning a field result into faith in a label. The public record describes a supplied action at a reachable source, not a universal household defense. She would rather readers remember the work involved than buy confidence from anyone who borrows the language of the countermeasure.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "brief",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H227",
+    "headline": "A quartermaster calls the countermeasure tangible",
+    "body": "The food-denial deployment has finished. In an interview, a former quartermaster says tangible is her preferred description: personnel had to reach the work and material had to be committed. That does not settle the effect on the organism. It does distinguish the operation from the many plans that exist only as verbs in the future tense.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "brief",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H228",
+    "headline": "Food defense introduces an uneasy gardening analogy",
+    "body": "A horticulturist responding to the completed deployment says people keep comparing it to treating a troublesome patch in a garden. She understands why, but dislikes the comfort of the scale. The operation is real and limited. The organism it addresses makes the idea of a boundary around the garden feel less like an assumption and more like a contested hope.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "brief",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H229",
+    "headline": "The field notice includes a completed task",
+    "body": "The food-denial work has been completed at a reachable source. A responder interviewed about the notice says completion matters psychologically even before the longer effect is known. The emergency has supplied too many tasks without visible ends. This one had an action people could finish. That finite achievement belongs to them, whatever the next observation may show.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "brief",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H230",
+    "headline": "A scientist gives the deployment a patient kind of praise",
+    "body": "The completed countermeasure has moved food-weakness knowledge into supplied field work. A digestion researcher welcomes the action without calling it a cure. She says the organism must now meet a changed condition at the affected source. How it responds remains the important question. The praise is precise: people have created a condition worth observing rather than only describing the threat.",
+    "place": "Surviving food-response district, 2040",
+    "category": "food-denial field work",
+    "format": "brief",
+    "trigger": "food-deployment",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A supplied human deployment job against a reachable creature food source has actually completed with deployed result.",
+      "Completion spends real material but does not guarantee lasting digestive damage, starvation or later access."
+    ]
+  },
+  {
+    "id": "H231",
+    "headline": "The report has reached someone who was not there",
+    "body": "A report of the organism's digestive difficulty has reached another human command through the warning network. The receiving account matters for a reason easily lost in the drama of the finding: someone who did not witness the event can now make a better-informed decision. Communications tutor Alina Vos says that is what a working network accomplishes before it accomplishes anything grander. It moves a usable account between separate people. The recipient has not thereby carried out a countermeasure, and the local conditions may differ. Vos describes the received report as a tool still wrapped in its instructions. It is not less valuable for requiring careful use. In a world where the organism's parts can belong to one body, humans remain separate bodies learning how to share what one of them has seen.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "expanded",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H232",
+    "headline": "A warning arrives without making every place the same",
+    "body": "The food-weakness report has been delivered to a receiving command. Its technical value is joined by a practical difficulty: the source conditions described elsewhere are not automatically the conditions here. A receiving-desk specialist says she reads the report twice, once for what it establishes and once for what would need to be checked before acting locally. She likens the task to receiving a useful key without yet knowing which doors are present. The comparison is homely, but the discipline is serious. Shared knowledge can make the response less isolated without turning the whole planet into a single identical test site. The message has arrived. What humans do with it will still require local people, material, access and a decision that belongs to them.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "expanded",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H233",
+    "headline": "The receiving officer reads the source line first",
+    "body": "The delivered report concerns a witnessed difficulty in the organism's digestion. A communications officer interviewed about receiving such information says she begins with the source line rather than the most hopeful sentence. That habit is not distrust of the finding. It is how she keeps the finding attached to the people and conditions that made it possible. Once detached, she says, good news travels faster and becomes less useful. The warning network has accomplished an actual transfer here. A command that was not the original witness has received the account. The officer calls that a form of resistance too: maintaining the difference between knowledge and rumor when everyone has reasons to want the rumor. She then asks the interviewer to spell her name back to her.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "expanded",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H234",
+    "headline": "A useful message is smaller than a global announcement",
+    "body": "The food-weakness report has reached another command through the human network. A radio explainer calls it a delivered message, not something everyone now knows. The distinction honors the work communication still requires. People elsewhere do not become informed merely because the audience has heard a bulletin. This receipt marks one real connection in a world that needs many.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "brief",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H235",
+    "headline": "The warning arrives before any local countermeasure",
+    "body": "A receiving command has obtained the report of a digestive weakness. The news account records knowledge arriving, rather than treatment being deployed. A logistics adviser says that interval is where practical questions live: reach, stores and suitable conditions. The report has given those questions a subject. It has not answered them by crossing a communications link.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "brief",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H236",
+    "headline": "A translator keeps the uncertainty in the message",
+    "body": "The delivered food-weakness report has prompted an interview about technical translation. A translator says the tempting mistake is to make cautious findings sound more decisive in a second language. She gives a simple rule: carry the uncertainty with the useful information. A warning that arrives more confident than it left may be easier to hear and harder to use.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "brief",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H237",
+    "headline": "The network carries an observation, not courage by decree",
+    "body": "A command has received the food-weakness finding through the warning network. A communications analyst says its value is not that it orders the recipient to feel hopeful. It supplies something specific to think with. The source encountered a digestive difficulty; the recipient now knows about it. Hope may follow, but it is not the packet's required contents.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "brief",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H238",
+    "headline": "A receiving desk gains a question it could not ask before",
+    "body": "The delivered food report has introduced a concrete question for another command: could the observed weakness be relevant under local conditions? A scientific adviser calls that an advance without pretending it is an answer. Before the message, the question lacked its evidence. After arrival, people can decide what work would be needed to pursue it responsibly.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "brief",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H239",
+    "headline": "The creature’s digestion becomes shared human knowledge",
+    "body": "The warning network has carried a food-weakness report to another command. An essayist notes the asymmetry: the organism's appetite belongs to it automatically, while human knowledge has to travel between people. This message has completed that journey. The account offers no new local deployment, but records a small success in making separate human observers less alone with what they know.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "brief",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  },
+  {
+    "id": "H240",
+    "headline": "A receipt is an event worth reporting",
+    "body": "The food-weakness message has been delivered. The receiving news desk gives that fact a headline even though it has no new field action to announce. A communications specialist explains why: sent and received are different achievements. In this case the second has happened. Somebody beyond the original witness now holds a useful account of the creature's limits.",
+    "place": "Receiving human command region, 2040",
+    "category": "food-weakness warning network",
+    "format": "brief",
+    "trigger": "food-report",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "food-vulnerability"
+    ],
+    "prerequisites": [
+      "A food-weakness report has actually been delivered through the human warning network to this receiving institution.",
+      "Received knowledge is not local observation, local deployment, universal broadcast or evidence of organism-wide weakness."
+    ]
+  }
+]

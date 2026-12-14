@@ -1,0 +1,41 @@
+/** A durable orientation survives individual projects, refusals, and later objectives. */
+export const AMBITION_ORIENTATIONS = Object.freeze([
+  {id:'refuge-builder',name:'Refuge-builder',research:'ecology',organ:'feeder',laterOrgan:'shell',
+   project:"A feeding refuge for those who choose to stay",later:'Defend the refuge while keeping its doors open',
+   boundary:"She refuses to clear an inhabited shelter for a launch site.",fallback:"Keep a smaller feeding body on the ground she retains",
+   opening:"On her map, inhabited places crowd out the empty acreage. You ask about the scale. “I need to see who is there.” First she wants tissue that can feed a refuge. Once that grows, she intends to protect the people who stay without shutting them in.",
+   funded:"Beside each sheltered place she enters the material committed to it. The unbuilt rooms remain blank. “That is as far as the supplies go.” Any contribution you make belongs in this account; it gives you no title to the rooms.",
+   success:"She lets you listen to the new feeding tissue. Its hunger has quietened enough for her to consider the next work: protection. She will pay for that anatomy from her own reserve, and she wants to know how to defend the refuge while keeping its doors open.",
+   setback:"She runs through the missing tissue by the names of the people it was to shelter. The revised refuge is smaller. She will not enter the same material against two promises, nor remove residents to make the smaller plan fit.",
+   callback:"People can now stay in the refuge. In talking about how it grew, she recalls your contribution, refusal or request to wait. She still asks after the residents individually; none became cargo through your answer."},
+  {id:'horizon-seeker',name:'Horizon-seeker',research:'propagation',organ:null,laterOrgan:'cortex',
+   project:"Grow a second living heart that she governs herself",later:"Maintain thought and correspondence between her separate homes",
+   boundary:"She will accept passage only while her body and vessel remain outside central command.",fallback:"Rebuild a smaller feeding base before attempting another departure",
+   opening:"She traces the last familiar root and stops at the blank paper. “We still have to find out who lives beyond it.” She wants lawful empty ground for a second heart, followed by enough thinking tissue to speak between the two homes.",
+   funded:"She checks the departure plan against its source and payment. When you call the journey an escape, she asks you to change the word. She wants another home she can choose to leave, too, if she wishes to return.",
+   success:"You hear her through the second heart, a familiar voice arriving from elsewhere. She wants thinking tissue next so the two homes can stay in conversation. There is much about living there she has not yet worked out.",
+   setback:"She rolls up the route. No home was made at its end. Her next work will restore a smaller feeding base; another departure must wait for paid transport, lawful ground and her own renewed assent.",
+   callback:"Her answers now reach you from places where she need not ask you for space. Sometimes she mentions the crossing you could not share at the same time. You both leave longer intervals for an answer to arrive."},
+  {id:'witness',name:'Witness',research:'coordination',organ:'cortex',laterOrgan:'senses',
+   project:"Grow a living archive with room for conflicting accounts",later:'Seek witnesses the archive has not yet heard',
+   boundary:"She refuses to alter a corrected public account in exchange for access or supplies.",fallback:"Sustain a smaller living archive before bringing in new witnesses",
+   opening:"Mother’s account and the municipal account lie side by side. She moves them back when you try to put one beneath the other. “Which one did you want me to keep?” She begins with paid thinking tissue. Later she wants to hear from people who cannot yet reach her.",
+   funded:"She enters the archive’s actual donors in its accounts. You suggest putting them in the dedication as well. “We have not agreed on the dedication.” She returns to that discussion after accepting the gift.",
+   success:"The archive has room for conflicting recollections of the same day. Now she asks for listening tissue. There are people missing from every account she holds, and she wants a way to hear them.",
+   setback:"Where the promised memory has lost its living body, she leaves a gap. The next archive will be smaller. She keeps the failed commitment in the record, with no completed room entered to cover the absence.",
+   callback:"She reads your earlier exchange aloud, stopping where something was left unsaid. Your answer sits among the paid work and the disagreements in her family record. You may correct your part. She keeps authority over the archive."},
+  {id:'willing-unifier',name:'Willing unifier',research:'coordination',organ:'conduit',laterOrgan:'cortex',
+   project:"Build a shared interface while each party retains consent",later:'Grow local thought capable of reconsidering the agreement',
+   boundary:"Her wish for unity grants no recall, seizure or vessel title; any connection still requires consent.",fallback:"Restore a smaller local feeding base before rebuilding the interface",
+   opening:"When she asks to be closer, you begin describing a single body. She interrupts. “Can we start with a connection?” After connective anatomy, she wants enough local thought to reconsider its terms without losing her home.",
+   funded:"Payment for the interface is entered. She turns to a separate account for the terms under which it may be used. Your contribution can help build the connection; she must still agree to connect.",
+   success:"The interface holds, and she tests the control at her end with evident pleasure. She asks you to notice that each end still has an owner. More thinking tissue of her own comes next, so she can consider the agreement with greater care.",
+   setback:"Neither of you could rely on the connection before it failed. She returns to a smaller living base. When you discuss what comes next, she still speaks of kinship, but grants no rights that were absent from the failed agreement.",
+   callback:"With the interface complete, a closer life is something you can discuss in practical terms. She is willing to negotiate it, not obliged to accept it. Any later integration still requires the usual consent and payment and carries its ordinary consequences."}
+]);
+export const ambitionOrientation = id => AMBITION_ORIENTATIONS.find(d=>d.id===id);
+export const AMBITION_CONFLICTS = Object.freeze({
+ priorities:{name:'Two purposes, one contribution',body:"Both requests lie against a gifting reserve too small to meet them together. Neither daughter can start her next undertaking from her own local reserve. The account names their different aims and keeps their material separate. Decide which discretionary work waits; neither decision changes ownership.",delay:"She offers to hold off new discretionary research, expansion and growth until the other undertaking has an outcome. Work already paid for and urgently needed survival anatomy will continue. Her body and unrelated rights remain hers."},
+ reserve:{name:'One reserve, two futures',body:"Each daughter asks you to transfer 120 biomass into her own reserve for a specified undertaking. Funding one does not fund the other. If the central reserve can afford both, the gifts total 240. They wait for actual material before entering either contribution.",delay:"One daughter will defer her request until the other’s current objective resolves. She continues ordinary survival work and retains unrelated rights. The agreement orders the requests; it adds no capacity."},
+ route:{name:'The same crossing on both maps',body:"Their routes end on the same reachable empty ground. Once a lawful heart is founded there, the other daughter must choose elsewhere. A gift cannot create a second crossing or transfer the first heart. They may stagger their attempts, or pay ordinary project and transport costs along a different lawful route.",delay:"While she waits, the daughter keeps her body and continues everyday work. After her sister’s objective resolves, she will inspect the routes still available. A destination already taken cannot be granted again."}
+});

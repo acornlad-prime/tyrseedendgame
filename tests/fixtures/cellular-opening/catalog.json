@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "scope": "Bounded opening only; no full campaign and no resource assistance.",
+  "test": "tests/cellular-opening-depth.test.js",
+  "runner": "scripts/cellular-opening-playthrough.mjs",
+  "checkpoints": [
+    {
+      "id": "earned-v2-cell",
+      "path": "tests/fixtures/cellular-opening/earned-v2-cell.json",
+      "sha256": "65abee7efeb9d9ffe6ac287f428da53f99588d21ca6757683b57fb04fc8a62f8",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 12,
+      "provenancePath": "tests/fixtures/cellular-opening/earned-v2-cell.provenance.json",
+      "scenario": "Old v2 exact ecological state migration and native sensing continuation."
+    },
+    {
+      "id": "earned-v3-cell-20261022",
+      "path": "tests/fixtures/cellular-opening/earned-v3-cell-20261022.json",
+      "sha256": "aa56ecf51edc38ceb20e53baf530a0828eb1b8d8954898873779cf7d123cbab8",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 12,
+      "provenancePath": "tests/fixtures/cellular-opening/earned-v3-cell-20261022.provenance.json",
+      "provenanceSha256": "56eca34aa5433e5eb15c07fa1c266472868d03ef6aee86bc6b888b29d964d9bc",
+      "sourceCheckpoint": "artifacts/cellular-opening/v3-surface-03/cell.json",
+      "scenario": "New v3 cell before public ecological decisions, native restore and available action contracts."
+    },
+    {
+      "id": "earned-v3-exploratory-feeder-20261022",
+      "path": "tests/fixtures/cellular-opening/earned-v3-exploratory-feeder-20261022.json",
+      "sha256": "710051bc61170ae70b2755241fefe59c563e6236f6c06e66e44aec95f55bcf48",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 361,
+      "provenancePath": "tests/fixtures/cellular-opening/earned-v3-exploratory-feeder-20261022.provenance.json",
+      "provenanceSha256": "3fd952dbc0188adf640162a422bc40873b8acea08b9c97a2fe62b1c0e6834087",
+      "sourceCheckpoint": "artifacts/cellular-opening/v3-explore-02/first-feeder.json",
+      "scenario": "Retained structure after three per-patch incorporations, paid growth, first feeder and restore; public continuation to senses/cortex/encounter is recorded in source run summary."
+    }
+  ]
+}

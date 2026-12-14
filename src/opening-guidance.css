@@ -1,0 +1,24 @@
+/* Compact contextual teaching, not another full-screen system. */
+.detection-strip{background:#182018;border-top:1px solid #46523b;padding:8px 24px;font-size:13px;color:#d8dfc4}
+.detection-strip summary{display:flex;justify-content:space-between;gap:16px;cursor:pointer;list-style:revert}
+.detection-strip summary span{font-variant-numeric:tabular-nums;color:#c9d58e}
+.detection-strip p{max-width:80ch;line-height:1.5;margin:10px 0}
+.opening-account{border:1px solid #46523b;border-radius:6px;padding:10px 14px;margin:0 0 12px;color:#c5cdb6;font-size:13px;background:#151b12}
+.opening-account summary{cursor:pointer;color:#dce6c7;font-weight:600}
+.opening-account p{line-height:1.6;max-width:90ch;margin:8px 0}
+.encounter-receipt{border-color:#806143}
+.opening-lesson-steps{padding-left:22px;line-height:1.65;color:#d4dbc9}
+.opening-lesson-steps li{margin:12px 0}
+.goal-planner{border-left:3px solid #a8bc7d}
+.goal-planner summary>span{font-size:11px;letter-spacing:.04em}
+.goal-planner summary{flex-wrap:wrap}
+.organ-list button:focus-visible,.microbial-actions button:focus-visible{outline:3px solid #d6ec96;outline-offset:4px}
+@media(max-width:700px){.detection-strip{padding:8px 12px}.detection-strip summary{display:block}.detection-strip summary span{display:block;margin-top:4px}.opening-account{font-size:12px}.resource-label{font-size:10px}}
+.micro-viewport{max-height:280px;overflow:hidden}.micro-viewport svg{max-height:280px}.micro-priorities{padding:12px;border:1px solid #506143;border-radius:6px;margin:12px 0}.micro-priorities h3{margin:6px 0}.micro-priorities p{font-size:13px;line-height:1.5}.micro-account{font-variant-numeric:tabular-nums}
+.opening-feeding-controls{padding:10px 0;margin-bottom:12px;border-bottom:1px solid #46523b}.opening-feeding-controls>summary{cursor:pointer;font-size:13px;color:#c9d58e}.goal-planner>.planning-link{margin:8px 16px 12px}
+.detection-strip[open]{max-height:36vh;overflow-y:auto}
+/* Keep the entire measured silhouette visible; never crop it on narrow screens. */
+.micro-viewport{max-height:none}.micro-viewport svg{max-height:none}
+.opening-lesson-steps{overflow-wrap:anywhere}.settings-buttons{flex-wrap:wrap}.settings-buttons button{min-height:44px;white-space:normal}.opening-account summary:focus-visible,.detection-strip summary:focus-visible{outline:3px solid #e1edb2;outline-offset:3px}
+
+.first-contact-warning{background:#282718;border-left:3px solid #c9ad63;padding:8px 24px;color:#ece3ba;font-size:13px}.first-contact-warning p{margin:3px 0 6px;max-width:85ch;line-height:1.4}.first-contact-warning>div{display:flex;gap:8px;flex-wrap:wrap}.first-contact-warning button{min-height:44px;white-space:normal}.first-contact-warning button:disabled{opacity:.75}@media(max-width:700px){.first-contact-warning{padding:8px 12px}.first-contact-warning>div{display:grid;grid-template-columns:1.5fr 1fr}.first-contact-warning button{font-size:12px;padding:6px 8px}}

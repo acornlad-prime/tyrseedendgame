@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { playEarnedRivalCompromise } from './helpers/rival-campaign-player.js';
+
+// LONG_HUNGER_RIVAL=1 node --test tests/rival-campaign.test.js
+const near=(a,b,label)=>assert.ok(Math.abs(a-b)<1e-7,`${label}: ${a} vs ${b}`);
+const at=(s,id)=>s.sites.find(t=>t.id===id);
+const capital=t=>Object.values(t.organCosts).flat().reduce((a,b)=>a+b,0);
+test('earned rival compromise pays, reserves, resumes, and transfers the actual old body', {skip:process.env.LONG_HUNGER_RIVAL!=='1',timeout:180000}, t=>{
+  const r=playEarnedRivalCompromise(),s=r.state,p=s.sibling.rivalry.plan;
+  const initial=r.funded.sibling.rivalry.plan,source=at(r.funded,p.sourceId),target=at(r.funded,p.targetId);
+  assert.deepEqual(r.before.sibling.holdings,[p.sourceId],'The measured source is the sole earning sibling holding');
+  assert.equal(r.before.sibling.rivalry.plan,null);
+  assert.equal(initial.status,'travel'); assert.equal(initial.response,'pending'); assert.equal(initial.cost,240);
+  const envoy=r.funded.forces.groups.find(g=>g.id===p.envoyId),oldEnvoy=r.before.groups.find(g=>g.id===p.envoyId);
+  assert.ok(oldEnvoy,'The envoy predates the funded plan');
+  assert.deepEqual(envoy.capital,oldEnvoy.capital); assert.equal(envoy.actorId,'sibling');
+  assert.equal(envoy.location.from,p.sourceId);assert.equal(envoy.location.to,p.targetId);
+  assert.equal(envoy.adaptation,null);
+  const travelSpend=.04*envoy.capital.length*envoy.location.progress;
+  const gathered=r.funded.sibling.earned-r.before.sibling.earned;
+  const passageSupply=envoy.biomass-oldEnvoy.biomass+travelSpend;
+  near(r.before.sites[0].biomass+gathered-source.biomass-passageSupply,240,'Actual named reserve debit, net of gathered material and passage supply');
+  near(r.funded.sibling.spent-r.before.sibling.spent,240+travelSpend,'Paid plan and observed passage upkeep');
+  assert.equal(target.owner,null);assert.equal(target.owned,false);assert.equal(capital(target),0);
+  assert.equal(at(r.accepted,p.sourceId).owner,'sibling'); assert.equal(at(r.accepted,p.sourceId).owned,false);
+  assert.equal(at(r.accepted,p.targetId).owner,null,'Acceptance does not prematurely convey title');
+  assert.equal(r.accepted.sibling.rivalry.plan.response,'compromise');
+  assert.equal(p.response,'compromise');assert.equal(p.progress,p.duration);assert.equal(p.refunded,0);
+  assert.equal(at(s,p.targetId).owner,'sibling');assert.equal(at(s,p.targetId).owned,false);
+  assert.equal(at(s,p.targetId).organs.heart,1);
+  near(capital(at(s,p.targetId))+p.lost,240,'Paid target capital plus material loss');
+  assert.equal(at(s,p.sourceId).owner,null);assert.equal(at(s,p.sourceId).owned,true);
+  assert.equal(r.beforeCompletion.owner,'sibling');assert.equal(r.beforeCompletion.owned,false);
+  assert.deepEqual(at(s,p.sourceId).organCosts,r.beforeCompletion.organCosts,'Surviving exact anatomy transfers intact');
+  near(p.cededCapital,capital(at(s,p.sourceId)),'Ceded capital'); assert.ok(p.cededStock>0);
+  assert.deepEqual(s.sibling.holdings,[p.targetId]);
+  assert.equal(s.forces.groups.find(g=>g.id===p.envoyId).actorId,'sibling');
+  assert.equal(s.forces.groups.find(g=>g.id===p.envoyId).location.siteId,p.targetId);
+  assert.ok(!s.forces.reservations.some(q=>q.id===p.reservationId));
+  assert.ok(s.elapsed<4500);assert.equal(s.late.ark.built,false);assert.equal(s.ending,null);
+  t.diagnostic(JSON.stringify({plan:p.id,source:p.sourceId,target:p.targetId,envoy:p.envoyId,started:p.startedAt,completed:p.endedAt,cost:p.cost,passageSupply,travelSpend,cededStock:p.cededStock,cededCapital:p.cededCapital,targetCapital:capital(at(s,p.targetId)),lost:p.lost,blocked:r.blocked.message,snapshots:r.snapshots}));
+});

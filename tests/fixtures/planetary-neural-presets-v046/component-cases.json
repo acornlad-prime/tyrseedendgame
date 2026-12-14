@@ -1,0 +1,9 @@
+{
+  "classification": "authored-view-projection",
+  "purpose": "Read-only preset boundary cases, not a restorable campaign or pacing proof. Values reproduce a large supported component with a fractional leftover and deliberately bounded work targets.",
+  "cases": [
+    {"id":"enough-late-game","neural":247900000,"support":247900000.06593,"effective":247900000,"demand":400000000,"capacity":495800000,"expectedNeeded":0},
+    {"id":"fractional-spare-real-shortfall","neural":247900000,"support":247900000.06593,"effective":247900000,"demand":495800200,"capacity":495800000,"expectedNeeded":100},
+    {"id":"rounding-noise","neural":247900000,"support":247900000,"effective":247900000,"demand":495800000.000001,"capacity":495800000,"expectedNeeded":0}
+  ]
+}

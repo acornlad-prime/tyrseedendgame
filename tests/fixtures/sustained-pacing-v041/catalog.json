@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "scope": "Bounded unassisted predatory pacing and decision-quality continuations. Not a full campaign or broad compatibility gate.",
+  "runner": "scripts/sustained-predatory-pacing.mjs",
+  "report": "docs/SUSTAINED-PACING-v041.md",
+  "evidence": "docs/qa/sustained-pacing-v041/evidence.json",
+  "checkpoint": {
+    "id": "earned-fouled-gut",
+    "path": "tests/fixtures/sustained-pacing-v041/earned-fouled-gut.json.gz.b64",
+    "provenance": "tests/fixtures/sustained-pacing-v041/provenance.json",
+    "kind": "earned-derived",
+    "assistance": [],
+    "nativeSeconds": 1758.25,
+    "purpose": "Actual two-catch backlog before cleanup. Expose severe outlet fouling, the 1 kg flush/evidence tradeoff and cleaner-route alternatives."
+  },
+  "contentToScenario": [
+    {
+      "content": ["local-habitat/gut-headroom", "local-habitat/outlet-waste", "predatory-growth/bottleneck"],
+      "tests": ["tests/local-habitat.test.js", "tests/predatory-growth.test.js"],
+      "scenarios": ["opening", "opening-prioritize-hunt", "repeated", "earned-fouled-gut"],
+      "claim": "Native earned continuations plus focused module counterfactuals. No food-rate or price changes."
+    },
+    {
+      "content": ["community-hunting/preparation", "community-hunting/funded-search", "community-hunting/funded-traps", "coordination/project-priority"],
+      "scenarios": ["repeated"],
+      "claim": "Explicit changes of plan, actual paid anatomy/survey/research, and ordinary native investigation. Declined or failed preparation is not a completed catch."
+    },
+    {
+      "content": ["hunger-swarm/foothold", "feeding-fronts/infrastructure", "organ/collector"],
+      "scenarios": ["regional"],
+      "claim": "Earned-derived regional source-to-delivery-to-conduit segment, with a paid concurrent power comparison."
+    },
+    {
+      "content": ["predatory-finale/construction", "predatory-finale/provisions", "predatory-finale/pace"],
+      "scenarios": ["continental", "continental-surge"],
+      "claim": "Authored starting network, then paid native construction and maturation. Not earned late-game affordability."
+    }
+  ],
+  "coverageGaps": [
+    "No direct human play or continuous fresh campaign.",
+    "No new-scaling continental acquisition affordability claim from the authored old-history network.",
+    "No global guarantee that every screen always offers a meaningful action.",
+    "Long-term routine cleaning frequency is not certified.",
+    "Browser evidence belongs to the bounded release scenario, not this native runner."
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "source": "Canonical earned v0.23 stellar opening, migrated through readEarnedStellarOpening()",
+  "preparedState": false,
+  "publicStateWritesOnly": true,
+  "initialElapsed": 10850,
+  "finalElapsed": 11030,
+  "simulatedSeconds": 180,
+  "complete": true,
+  "blocker": null,
+  "actions": [
+    {
+      "at": 10850,
+      "action": "life-society-household",
+      "payload": {
+        "id": "water-house",
+        "choice": "meet"
+      },
+      "ok": true,
+      "message": "The household book keeps what actually happened."
+    },
+    {
+      "at": 10850,
+      "action": "life-world-mind-preserve",
+      "payload": {
+        "householdId": "water-house",
+        "mode": "voluntary"
+      },
+      "ok": false,
+      "message": "Keep 300 local biomass for a distinct physical support chamber."
+    },
+    {
+      "at": 10850,
+      "action": "reserve",
+      "payload": {
+        "siteId": "city",
+        "value": 500
+      },
+      "ok": true,
+      "message": ""
+    },
+    {
+      "at": 10850,
+      "action": "institution-sponsor",
+      "payload": {
+        "siteId": "city",
+        "id": "civic_utilities"
+      },
+      "ok": false,
+      "message": "Metropolitan Adaptation Assembly needs 72 biomass in its own bank for its share."
+    },
+    {
+      "at": 10850,
+      "action": "institution-pledge",
+      "payload": {
+        "siteId": "city",
+        "id": "civic_utilities"
+      },
+      "ok": true,
+      "message": "The institution earmarks 0.1 of 72 biomass. New income fills this contribution before discretionary spending."
+    },
+    {
+      "at": 10850,
+      "action": "diplomatic-gift",
+      "payload": {
+        "id": "cities"
+      },
+      "ok": true
+    },
+    {
+      "at": 10880,
+      "action": "diplomatic-gift",
+      "payload": {
+        "id": "cities"
+      },
+      "ok": true
+    },
+    {
+      "at": 10888,
+      "action": "institution-sponsor",
+      "payload": {
+        "siteId": "city",
+        "id": "civic_utilities"
+      },
+      "ok": true,
+      "message": "",
+      "projectId": "institution-12"
+    },
+    {
+      "at": 10888,
+      "action": "build",
+      "payload": {
+        "siteId": "city",
+        "id": "conduit"
+      },
+      "ok": true,
+      "message": ""
+    },
+    {
+      "at": 10913,
+      "action": "life-world-mind-preserve",
+      "payload": {
+        "householdId": "water-house",
+        "mode": "voluntary"
+      },
+      "ok": true
+    },
+    {
+      "at": 10974,
+      "action": "life-world-mind-use",
+      "payload": {
+        "id": "mind-water-house"
+      },
+      "ok": false,
+      "message": "Fund and complete their private family contact before asking for operating permission."
+    },
+    {
+      "at": 10974,
+      "action": "life-world-mind-contact",
+      "payload": {
+        "id": "mind-water-house"
+      },
+      "ok": true
+    },
+    {
+      "at": 10982,
+      "action": "life-world-mind-memory",
+      "payload": {
+        "id": "mind-water-house"
+      },
+      "ok": true
+    },
+    {
+      "at": 10982,
+      "action": "life-world-mind-use",
+      "payload": {
+        "id": "mind-water-house"
+      },
+      "ok": true
+    },
+    {
+      "at": 11008,
+      "action": "life-world-mind-operate",
+      "payload": {
+        "id": "mind-water-house",
+        "projectId": "institution-12"
+      },
+      "ok": true
+    }
+  ],
+  "milestones": [
+    {
+      "label": "Met Rhea and Miri through their household action",
+      "at": 10850,
+      "cityBiomass": 126.3045830176585,
+      "mind": null
+    },
+    {
+      "label": "First paid civic delivery cooldown completed",
+      "at": 10880,
+      "cityBiomass": 365.0320451366785,
+      "mind": null
+    },
+    {
+      "label": "Network reserve and civic earmark funded",
+      "at": 10888,
+      "cityBiomass": 429.8827017017517,
+      "mind": null
+    },
+    {
+      "label": "Paid own share of a real shared civic grid",
+      "at": 10888,
+      "cityBiomass": 381.8827017017517,
+      "mind": null
+    },
+    {
+      "label": "Network funded local support reserve",
+      "at": 10888,
+      "cityBiomass": 381.8827017017517,
+      "mind": null
+    },
+    {
+      "label": "Paid conduit made room for the chamber",
+      "at": 10913,
+      "cityBiomass": 486.7910034676033,
+      "mind": null
+    },
+    {
+      "label": "Local reserve replenished after building conduit",
+      "at": 10913,
+      "cityBiomass": 486.7910034676033,
+      "mind": null
+    },
+    {
+      "label": "Paid300kg for Rhea’s physical chamber",
+      "at": 10913,
+      "cityBiomass": 186.79100346760328,
+      "mind": "building"
+    },
+    {
+      "label": "Rhea maintains active continuity",
+      "at": 10974,
+      "cityBiomass": 500.3045830176585,
+      "mind": "active"
+    },
+    {
+      "label": "Paid family contact completed",
+      "at": 10982,
+      "cityBiomass": 500.11125,
+      "mind": "active"
+    },
+    {
+      "label": "Rhea gave scoped consent after family contact",
+      "at": 10982,
+      "cityBiomass": 500.11125,
+      "mind": "active"
+    },
+    {
+      "label": "Shared grid is maintained",
+      "at": 11008,
+      "cityBiomass": 500.3045830176585,
+      "mind": "active"
+    },
+    {
+      "label": "Paid emergency allocation operating",
+      "at": 11020,
+      "cityBiomass": 500.3045830176585,
+      "mind": "active"
+    },
+    {
+      "label": "Actual civic power/output tradeoff verified",
+      "at": 11020,
+      "cityBiomass": 500.3045830176585,
+      "mind": "active"
+    },
+    {
+      "label": "Operating allocation sustained by actual upkeep",
+      "at": 11030,
+      "cityBiomass": 500.3045830176585,
+      "mind": "active"
+    }
+  ],
+  "exactReload": true,
+  "initialPopulation": 180,
+  "finalPopulation": 180,
+  "allocation": {
+    "projectId": "institution-12",
+    "before": {
+      "supply": 3,
+      "defense": 0,
+      "regen": 0,
+      "industryMultiplier": 1.08
+    },
+    "after": {
+      "supply": 4,
+      "defense": 0,
+      "regen": 0,
+      "industryMultiplier": 1
+    }
+  },
+  "person": {
+    "id": "mind-water-house",
+    "householdId": "water-house",
+    "siteId": "city",
+    "originId": "city",
+    "mode": "voluntary",
+    "status": "active",
+    "startedAt": 10913,
+    "completedAt": 10973,
+    "lostAt": null,
+    "capital": 300,
+    "paidUpkeep": 4.559999999999991,
+    "supportedSeconds": 57,
+    "unsupportedSeconds": 0,
+    "scope": null,
+    "contact": true,
+    "operatingId": "institution-12",
+    "companionSurvived": false,
+    "entries": [
+      {
+        "id": "prospective",
+        "time": 10913,
+        "text": "Rhea Sen asks whether the chamber can leave a silence unfilled. Miri has brought the blue cup, but Rhea insists that her daughter is a witness, not the person who can sign for her.",
+        "evidenceId": null
+      },
+      {
+        "id": "terms",
+        "time": 10913,
+        "text": "The living adult accepts this specific continuing-life support. This is not standing permission to use memories or labor.",
+        "evidenceId": null
+      },
+      {
+        "id": "supported",
+        "time": 10973,
+        "text": "The paid physical chamber is complete. The living person remains one member of the existing local census; this is not a copied backup.",
+        "evidenceId": null
+      },
+      {
+        "id": "contact",
+        "time": 10982,
+        "text": "Rhea asks to speak with Miri without you supplying either half of the conversation. Their first topic is the cup; their second is who can close the channel.",
+        "evidenceId": "hunger-mind-job-2"
+      },
+      {
+        "id": "memory",
+        "time": 10982,
+        "text": "Rhea remembers the first repaired handle as blue. Miri remembers it white. The discrepancy is small enough to tempt you to correct it. Rhea asks you to keep both accounts, including who said each.",
+        "evidenceId": null
+      },
+      {
+        "id": "use",
+        "time": 10982,
+        "text": "Rhea agrees to one emergency valve configuration, with permission to divert her council grid’s industrial contribution into local power. She will not become its permanent operator. Miri asks that the end of the shift remain visible.",
+        "evidenceId": null
+      },
+      {
+        "id": "institution",
+        "time": 11008,
+        "text": "The local civic-utilities project is actually active. Rhea asks to compare its service record with the old leak book. A repaired system is evidence; a promise of endless work is not.",
+        "evidenceId": "institution-12"
+      },
+      {
+        "id": "operation-commitment",
+        "time": 11008,
+        "text": "Rhea Sen and the installation’s civic owners agree to one paid operating allocation. Its specific tradeoff is recorded; the installation’s owners retain their authority.",
+        "evidenceId": "institution-12"
+      },
+      {
+        "id": "operation",
+        "time": 11020,
+        "text": "Rhea Sen now directs the agreed allocation. Its paid structures remain; upkeep continues. The ordinary allocation returns if the task ends or the supported operator can no longer maintain it.",
+        "evidenceId": "hunger-mind-job-3"
+      }
+    ]
+  }
+}

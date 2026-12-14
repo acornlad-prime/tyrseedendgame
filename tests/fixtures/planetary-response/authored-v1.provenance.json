@@ -1,0 +1,10 @@
+{
+  "classification": "authored",
+  "sourceCommit": "e4cff1f27f76ae910113f253a50a981de25fa161",
+  "nativeStep": 0.25,
+  "assistance": [],
+  "purpose": "Bounded paid actor response and neighbor-cascade segments; not a full campaign or pacing result.",
+  "sha256": "743c40d93beab24f31f85732e753e918e061875c07c9f549e028933f2ee8b8ca",
+  "stateFile": "authored-v1.json",
+  "coverage": "Test helper loads immutable authored-v1 state; native mutation proceeds in separate clones. Destructive front anatomy is an explicit authored branch; feeding, outcome receipt, investigation, communication, evacuation and military payments are native."
+}

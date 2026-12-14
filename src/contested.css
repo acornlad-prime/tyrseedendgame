@@ -1,0 +1,29 @@
+/* Earned v0.29 choices fit the existing tabs and measured sticky shell. */
+.contested-panel{padding:18px;min-width:0;overflow-wrap:anywhere}
+.contested-panel h3{font:25px/1.25 var(--serif);margin:0 0 10px}
+.contested-panel h4{font:18px/1.35 var(--serif);margin:0 0 7px}
+.contested-panel p{font-size:12px;line-height:1.7;margin:8px 0;color:var(--muted)}
+.contested-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.contested-panel .contested-summary{color:var(--text)}
+.contested-next,.contested-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.contested-action{padding:12px;border:1px solid var(--line);border-radius:4px;min-width:0}
+.contested-panel .small-button{min-height:40px;white-space:normal;line-height:1.5;text-align:left;max-width:100%}
+.contested-panel details{margin:14px 0;border-top:1px solid var(--line);padding-top:12px}
+.contested-panel summary{font:12px/1.6 var(--sans);color:var(--green);cursor:pointer;min-height:28px}
+.contested-action-facts,.contested-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;margin:12px 0}
+.contested-action-facts dt,.contested-facts dt{font-size:11px;color:var(--muted);line-height:1.6}
+.contested-action-facts dd,.contested-facts dd{font:11px/1.7 var(--mono);margin:3px 0 0;color:var(--text)}
+.contested-action-facts dd{color:var(--green)}
+.contested-exceptions{border-left:2px solid var(--orange);padding:12px 14px;margin:14px 0;background:var(--surface,#1b2318)}
+.contested-work-item+.contested-work-item,.contested-account-item+.contested-account-item,.contested-record+.contested-record,.contested-account-group+.contested-account-group{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.contested-panel .blocked-reason,.contested-panel .contested-consequence{color:var(--orange)}
+.contested-panel .contested-recovery{color:var(--text)}
+.contested-panel .contested-requirement{color:var(--text)}
+.contested-panel .contested-funding-warning{color:var(--orange);border-left:2px solid var(--orange);padding-left:9px}
+.contested-action .contested-action-details{margin-bottom:0;padding-top:8px}
+.contested-action-details>p{font-size:12px}
+.contested-place-links,.contested-recovery-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.contested-scene>p{font-size:14px;line-height:1.8;max-width:76ch;color:var(--text)}
+[id*="-contested-"]{scroll-margin-top:calc(var(--sticky-ui-height,110px) + 16px)}
+@media(max-width:760px){.contested-next,.contested-choices{grid-template-columns:1fr}.contested-panel{padding:16px}.contested-panel .small-button{min-height:44px}.contested-place-links .small-button{flex:1 1 160px}}
+@media(max-width:400px){.contested-action-facts,.contested-facts{grid-template-columns:1fr}}

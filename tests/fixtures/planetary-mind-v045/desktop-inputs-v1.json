@@ -1,0 +1,22 @@
+{
+  "kind": "planetary-mind-desktop-inputs",
+  "version": 1,
+  "assistance": [],
+  "snapshots": {
+    "supported": {
+      "path": "tests/fixtures/planetary-mind-v045/earned-supported-half-billion-v1.json.gz.b64",
+      "manifestPath": "tests/fixtures/planetary-mind-v045/earned-supported-half-billion-v1-manifest.json",
+      "stateSha256": "360c869d82a56b5c9330f17a2e3bbd58d49547179e49972e7637bfd50841fdb5"
+    },
+    "earth": {
+      "path": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-launch-ready-v1.json.gz.b64",
+      "manifestPath": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-launch-ready-v1-manifest.json",
+      "stateSha256": "63e85ab14aaf5768dcaf5254dd47185685464f91021083593eb801c9864f7885"
+    },
+    "terminal": {
+      "path": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-ending-v1.json.gz.b64",
+      "manifestPath": "tests/fixtures/planetary-mind-v045/earned-predatory-earth-ending-v1-manifest.json",
+      "stateSha256": "85fa77113ec21ba77606f448a016826ed108ccb153a10ace4533bba2ec75e8d9"
+    }
+  }
+}

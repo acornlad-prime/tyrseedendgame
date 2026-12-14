@@ -1,0 +1,6 @@
+.hunger-panel{padding:20px;line-height:1.6;font:16px/1.6 var(--font-body,system-ui,sans-serif)}
+.hunger-panel h2{font-size:23px;line-height:1.3}.hunger-panel h3{font-size:19px;line-height:1.35}
+.hunger-panel article{padding:16px 0;border-bottom:1px solid var(--border,#34434a)}
+.hunger-panel button{min-height:44px;white-space:normal}.hunger-panel details{margin:12px 0}.hunger-panel summary{cursor:pointer;padding:10px 0}.hunger-panel .disabled-reason{font-size:15px;color:var(--muted,#b8c5c5)}
+.physical-scale-panel{padding:24px;margin:20px 0;line-height:1.7}.physical-scale-panel h3{font:28px/1.2 var(--serif);margin:8px 0 12px}.physical-scale-panel .stat-line{gap:18px;align-items:baseline}.physical-scale-panel [data-mass]{white-space:nowrap;font:20px/1.5 var(--mono)}.physical-scale-explanation{max-width:850px}.physical-scale-explanation p{margin:10px 0}.physical-scale-explanation summary{cursor:pointer;padding:8px 0}
+@media(max-width:600px){.physical-scale-panel{padding:20px}.microbial-origin-panel .micro-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}.microbial-origin-panel .micro-stages li{min-width:0}}

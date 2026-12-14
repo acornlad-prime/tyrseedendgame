@@ -1,0 +1,13 @@
+.body-flow{border:1px solid #63535a;border-radius:10px;padding:12px;background:#181d22;margin:12px 0}.body-flow header{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.body-flow h3{margin:0;color:#e0ccc0}.body-flow header span,.body-flow small{color:#bdc4c3}.body-flow-anatomy{position:relative;max-width:840px;margin:auto;height:210px}.body-flow-anatomy svg{width:100%;height:100%;max-height:230px}.body-flow-tabs{position:absolute;inset:0}.body-flow-tabs button{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);padding:5px 8px;font-size:12px;min-height:30px;background:#152225e8;color:#f0e9d7;border:1px solid #a78787;border-radius:5px;white-space:nowrap}.body-flow-tabs button[aria-selected=true]{border:2px solid #e5cf93;background:#35443c}.body-flow-tabs button:focus-visible{outline:3px solid #9cddd1;outline-offset:3px}.body-flow-limiter{padding:7px 10px;background:#302a2d;border-left:3px solid #bd9185}.body-flow [role=tabpanel] p{margin:7px 0}.body-flow dl{display:flex;flex-wrap:wrap;gap:8px 24px;margin:8px 0}.body-flow dt{font-size:12px;color:#b9c2c3}.body-flow dd{margin:2px 0;color:#e4e3d2;font-variant-numeric:tabular-nums}.body-flow-organs,.body-flow-actions{display:flex;gap:6px;flex-wrap:wrap}.body-flow small{display:block;font-size:11px;margin-top:8px}.body-flow-stream[data-flow-active=true]{animation:body-flow-stream 2.8s linear infinite}@keyframes body-flow-stream{to{stroke-dashoffset:-34}}@media(prefers-reduced-motion:reduce){.body-flow-stream{animation:none!important}}@media(max-width:600px){.body-flow-anatomy{height:190px}.body-flow-tabs button{font-size:10px;padding:4px}.body-flow header{display:block}.body-flow dl{gap:8px 14px}}
+
+[data-motion=reduce] .body-flow-stream{animation:none!important}
+
+/* Narrow planetary cards keep each function a distinct, readable target. */
+.body-flow{container-type:inline-size}
+.body-flow-tabs button{width:18%;max-width:18%;white-space:normal;overflow-wrap:normal;line-height:1.2}
+@container(max-width:540px){
+ .body-flow-anatomy{height:auto;max-height:none}
+ .body-flow-anatomy svg{display:block;height:150px}
+ .body-flow-tabs{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .body-flow-tabs button{position:static;transform:none;max-width:none;width:100%;min-height:38px;font-size:12px;padding:5px;overflow-wrap:normal}
+}

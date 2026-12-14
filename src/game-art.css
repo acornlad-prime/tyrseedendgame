@@ -1,0 +1,40 @@
+/* Selected concept paintings complement, never replace, measured native diagrams. */
+.game-artwork{margin:12px 0;overflow:hidden;border:1px solid var(--border,#3e4c43);border-radius:10px;background:#101915;contain:layout paint}
+.game-artwork img{display:block;width:100%;height:auto;aspect-ratio:auto;max-height:300px;object-fit:contain;background:#111914}
+.game-artwork figcaption{display:grid;gap:3px;padding:9px 12px;color:var(--muted,#b9c6b8);font-size:.76rem;line-height:1.45}
+.game-artwork figcaption strong{color:var(--text,#e0e7d9);font-size:.85rem;font-weight:600}
+.game-artwork.is-preview,.game-artwork.is-historical{border-style:dashed}
+.micro-main>.game-artwork{margin-top:0}
+.biological-process-aside.has-game-art{display:grid;grid-template-columns:100px minmax(0,1fr)}
+.biological-process-aside .game-artwork{grid-column:1/-1;max-width:520px;width:100%;margin:0 auto 8px}
+.biological-process-aside .game-artwork img{max-height:270px}
+.hive-mutation-node>summary{display:list-item}
+.hive-mutation-node>summary>.game-art-icon{margin-right:8px}
+.game-art-icon{display:inline-block;flex:none;vertical-align:middle;color:inherit}
+button>.game-art-icon{margin-right:6px}
+@media(max-width:600px){.game-artwork figcaption{padding:8px 10px}.biological-process-aside .game-artwork img{max-height:210px}}
+/* Keep art subordinate to controls in wide desktop record panels. */
+.hidden-body-record>.game-artwork{max-width:500px;margin:12px auto}
+.hive-mutation-node>.game-artwork{max-width:480px}
+.planetary-substrate>.game-artwork,.planetary-awakening>.game-artwork{max-width:660px;margin:12px auto}
+.awakening-hunt-account>.game-artwork{max-width:520px;margin:12px auto}
+#world-news-reader .game-artwork{max-width:620px;margin:14px auto}
+
+.game-action-symbols{margin:12px 0;padding:8px 12px;border:1px solid var(--border,#3e4c43);border-radius:6px;font-size:.8rem}
+.game-action-symbols summary{cursor:pointer}
+.game-action-symbols ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;list-style:none;padding:0}
+.game-action-symbols li{display:flex;gap:9px;align-items:center;line-height:1.4}
+.force-card>.game-artwork{margin:10px 0}
+/* Artwork must not bury the paid action beneath a viewport-sized poster. */
+.organ-card>.game-artwork{max-width:560px;margin:12px auto}
+.organ-card>.game-artwork img{max-height:300px}
+.body-inspection-content>.game-artwork,#body-inspection-content>.game-artwork{max-width:720px;margin:12px auto}
+#body-inspection-content>.game-artwork img{max-height:280px}
+.invasion-local-summary>.game-artwork{max-width:620px;margin:12px auto}
+.invasion-local-summary>.game-artwork img{max-height:280px}
+.ending-planetary-account>.game-artwork{max-width:760px;margin:12px auto}
+.ending-planetary-account>.game-artwork img{max-height:300px}
+.project-row>.game-artwork{max-width:360px;margin:10px auto}
+.project-row>.game-artwork img{max-height:220px}
+
+.game-art-full{justify-self:start;color:var(--accent,#c3d995);text-underline-offset:3px;font-size:.75rem}

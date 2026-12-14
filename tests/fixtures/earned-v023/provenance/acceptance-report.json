@@ -1,0 +1,245 @@
+{
+  "verified": true,
+  "engineCommit": "f2cec30",
+  "driverCommit": "e25c78b",
+  "formalCommand": "node --test tests/hunger-campaign.test.js: 1 pass, 1 opt-in skipped; long release wrapper not rerun",
+  "method": "One genuinely earned microscopic-to-stellar history, native exported alternatives, public actions and elapsed time only. Saved continuations resumed during integration and driver corrections. All final route assertions executed against current engine after public restore migration. Domain receipts were earned under the prior v1 inaugural quote and preserved by v2 migration; root separately audits v2 scaling.",
+  "routes": [
+    {
+      "branch": "cooperative",
+      "filename": "/workspace/shared/v023-earned/cooperative-final-current.json",
+      "totalSimulatedSeconds": 14570,
+      "configurations": [
+        "partnership"
+      ],
+      "nativeExact": true,
+      "resourceInvariants": true,
+      "microscopicAdultAt": 254,
+      "physicalFoundings": 6,
+      "government": "partnership",
+      "strategy": "cultivation",
+      "inheritance": {
+        "priority": "cultivate",
+        "natives": "partner",
+        "autonomy": "free"
+      },
+      "serviceSeconds": 7426,
+      "waterProcessedKg": 37130,
+      "activeStellarSettlements": 1
+    },
+    {
+      "branch": "dominion",
+      "filename": "/workspace/shared/v023-earned/dominion-final-current.json",
+      "totalSimulatedSeconds": 16700,
+      "configurations": [
+        "host",
+        "dominion"
+      ],
+      "nativeExact": true,
+      "resourceInvariants": true,
+      "microscopicAdultAt": 254,
+      "physicalFoundings": 6,
+      "government": "dominion",
+      "strategy": "conversion",
+      "inheritance": {
+        "priority": "consume",
+        "natives": "rule",
+        "autonomy": "bound"
+      },
+      "domain": {
+        "mode": "tribute",
+        "areaKm2": 0.1,
+        "costKg": 330.010035,
+        "actualForceCapitalKg": 450,
+        "completedAt": 12205.75,
+        "materialConsumedKg": 0,
+        "tributeTakenKg": 0.2826899482027038,
+        "cargoDeliveredKg": 0.1413449741013519,
+        "residentsLost": 0
+      },
+      "swarm": {
+        "qualified": true,
+        "convertedKg": 5400,
+        "convertedSites": [
+          "coast",
+          "floodplain",
+          "granary"
+        ],
+        "nurseries": [
+          "coast",
+          "floodplain",
+          "granary"
+        ],
+        "residentsLost": 0
+      },
+      "tributes": [
+        {
+          "site": "coast",
+          "paidKg": 11.975672479297963,
+          "cycles": 11,
+          "arrearsKg": 538.0243275207021,
+          "administrationAndEnforcementKg": 70,
+          "population": 380000,
+          "industry": 13.58
+        },
+        {
+          "site": "floodplain",
+          "paidKg": 5.7320210699632455,
+          "cycles": 11,
+          "arrearsKg": 544.2679789300367,
+          "administrationAndEnforcementKg": 70,
+          "population": 240000,
+          "industry": 5.82
+        },
+        {
+          "site": "granary",
+          "paidKg": 1.1181275181000732,
+          "cycles": 11,
+          "arrearsKg": 548.8818724818999,
+          "administrationAndEnforcementKg": 70,
+          "population": 750549,
+          "industry": 11.64
+        }
+      ]
+    },
+    {
+      "branch": "unified",
+      "filename": "/workspace/shared/v023-earned/unified-final-current.json",
+      "totalSimulatedSeconds": 15020,
+      "configurations": [
+        "host"
+      ],
+      "nativeExact": true,
+      "resourceInvariants": true,
+      "microscopicAdultAt": 254,
+      "physicalFoundings": 6,
+      "government": "unified",
+      "strategy": "conversion",
+      "inheritance": {
+        "priority": "consume",
+        "natives": "rule",
+        "autonomy": "bound"
+      },
+      "domain": {
+        "mode": "convert",
+        "areaKm2": 0.1,
+        "costKg": 330.000335,
+        "actualForceCapitalKg": 450,
+        "completedAt": 12160.5,
+        "materialConsumedKg": 87.99999999999741,
+        "tributeTakenKg": 0,
+        "cargoDeliveredKg": 0,
+        "residentsLost": 2
+      },
+      "swarm": {
+        "qualified": true,
+        "convertedKg": 5400,
+        "convertedSites": [
+          "coast",
+          "floodplain",
+          "granary"
+        ],
+        "nurseries": [
+          "coast",
+          "floodplain",
+          "granary"
+        ],
+        "residentsLost": 380000
+      },
+      "cooperativeSettlements": 0
+    }
+  ],
+  "integratedBranchHead": "5de5a84",
+  "commonMilestones": [
+    {
+      "label": "microscopic origin",
+      "elapsed": 0,
+      "livingMassKg": 1e-14,
+      "foodKg": 1.2e-11
+    },
+    {
+      "label": "paid adult emergence",
+      "elapsed": 254,
+      "livingMassKg": 2
+    },
+    {
+      "label": "regional Partnership",
+      "elapsed": 924
+    },
+    {
+      "label": "first physical marine arrival",
+      "elapsed": 1526
+    },
+    {
+      "label": "first paid overseas founding",
+      "elapsed": 1571
+    },
+    {
+      "label": "paid cultivation + Partnership operating mode",
+      "elapsed": 2839
+    },
+    {
+      "label": "maintained public water first observed",
+      "elapsed": 7264
+    },
+    {
+      "label": "stellar arrival",
+      "elapsed": 10545
+    },
+    {
+      "label": "transplanted stellar anatomy",
+      "elapsed": 10611
+    },
+    {
+      "label": "shared earned stellar opening",
+      "elapsed": 10850
+    }
+  ],
+  "measurements": [
+    {
+      "branch": "cooperative",
+      "measuredSegmentSimulatedSeconds": 3720,
+      "cpuSeconds": 480.580763,
+      "wallSeconds": 481.457591626,
+      "scope": "complete late continuation from shared stellar opening"
+    },
+    {
+      "branch": "dominion",
+      "measuredSegmentSimulatedSeconds": 1020,
+      "cpuSeconds": 193.700898,
+      "wallSeconds": 181.053742262,
+      "scope": "last resumed terminal segment only; earlier earned regime/research segments are excluded"
+    },
+    {
+      "branch": "unified",
+      "measuredSegmentSimulatedSeconds": 1020,
+      "cpuSeconds": 143.080909,
+      "wallSeconds": 128.226795981,
+      "scope": "last resumed terminal segment only; earlier earned regime/research segments are excluded"
+    }
+  ],
+  "measurementCaveat": "CPU/wall figures are instrumented active-player test segments, not end-to-end human pacing. Early integration pilots were resumed, so no complete fresh-run CPU total is claimed. Final journeys used earlier redundant manual feed attempts; latest driver only rescues low Earth reserves. Passive checkpoint evidence confirms no clicks were needed over the sampled 60 seconds.",
+  "regimeMilestones": {
+    "dominion": {
+      "occupations": 11425,
+      "paidConversion": 11665,
+      "qualifiedSwarm": 12170,
+      "completedDomainTribute": 12205.75,
+      "actualInvoicedTributeCollection": 13850
+    },
+    "unified": {
+      "occupations": 11425,
+      "paidConversion": 11620,
+      "qualifiedSwarm": 12140,
+      "completedDomainConversion": 12160.5,
+      "explicitAssimilation": 12180
+    }
+  },
+  "remainingBlockers": [],
+  "scopeLimits": [
+    "Planetary 80% scaling is covered separately by the root audit, not this inaugural .1 km² earned expedition.",
+    "Dominion proves real collected invoiced tribute through paid enforcement; it does not claim the subjects can sustainably meet 50 kg weekly quotas. Large unpaid arrears remain visible.",
+    "Domain-v1 receipts are preserved through the public v2 migration. The newer initial fuel rule was not retroactively added to historical jobs.",
+    "The opt-in release wrapper was implemented, but not rerun from zero after integration; equivalent final contracts were asserted on the earned continuations."
+  ]
+}

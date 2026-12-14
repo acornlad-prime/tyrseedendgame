@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {sourceAmendment,readPartialBase,BASE_RESULT_SHA,PRESENTATION_PATHS} from '../scripts/verify-comprehension-amendment-v062.mjs';
+const row=(path,sha256='old')=>({path,sha256,bytes:3});
+test('explicit presentation path changes retain exact attribution',()=>{const before=[row('src/engine.js'),row('src/fleet-ui.js')],after=[row('src/engine.js'),row('src/fleet-ui.js','new')];assert.deepEqual(sourceAmendment(before,after),[{path:'src/fleet-ui.js',beforeSha256:'old',afterSha256:'new'}]);});
+test('engine/worker changes, additions and falsely unchanged amendments fail closed',()=>{for(const [before,after] of [[[row('src/engine.js')],[row('src/engine.js','new')]],[[row('src/app.js')],[row('src/app.js'),row('src/extra.js')]],[[row('src/app.js')],[row('src/app.js')]]])assert.throws(()=>sourceAmendment(before,after));assert(!PRESENTATION_PATHS.some(p=>/worker|engine|save/.test(p)));});
+test('immutable base remains failed with exact excluded functional and performance observations',async()=>{const base=await readPartialBase();assert.equal(base.report.passed,false);assert.equal(base.identity.resultSha256,BASE_RESULT_SHA);assert.equal(base.identity.excludedFailures.length,2);assert.equal(base.identity.excludedFailures[1].fullReportConvergenceMs,240.79999999998836);assert.equal(base.report.arrival.demonstrated,true);assert.equal(base.report.metrics.passed,true);});

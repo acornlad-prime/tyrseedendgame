@@ -1,0 +1,15 @@
+/** Representation of existing communities, never another census or treasury. */
+export const EARTH_POLITICS_RULES = Object.freeze({ version: 1, decisionInterval: 30, demandLimit: 384, responseLimit: 512, historyLimit: 96, evidenceLimit: 4096 });
+const role = (name, priority, demand, kinds, plans, industryMultiplier = 1) => Object.freeze({ name, priority, demand, kinds: Object.freeze(kinds), plans: Object.freeze(plans), industryMultiplier });
+export const EARTH_CONSTITUENCIES = Object.freeze({
+  farmers: role('Growers and watershed cooperatives', 'Keep productive soil, water and the next harvest alive.', 'Leave productive ground standing and maintain an inspected native reserve.', ['ecological', 'support-broken', 'support-withdrawn'], ['alternative', 'inspect', 'protect'], .85),
+  ports: role('Port and freight operators', 'Keep a usable route, independent freight and a way out.', 'Protect the departure route before asking us to open new commercial access.', ['death', 'devouring', 'custody', 'displacement', 'military-threat', 'support-broken', 'support-withdrawn'], ['evacuate', 'protect', 'alternative'], .85),
+  labor: role('Works councils and service crews', 'Keep workers alive and able to refuse alien control.', 'End compulsory custody and earn inspection before asking crews to resume full output.', ['death', 'devouring', 'custody', 'military-threat', 'support-broken', 'support-withdrawn'], ['alternative', 'protect', 'inspect'], .7),
+  civic: role('Municipal service assemblies', 'Keep water, shelter and independent services operating.', 'Fund a real alternative and a publicly inspected local safeguard.', ['death', 'devouring', 'custody', 'ecological', 'military-threat', 'support-broken', 'support-withdrawn'], ['alternative', 'evacuate', 'protect'], 1),
+  survivors: role('Survivor and departure associations', 'Keep the missing named and protect those who can still leave.', 'Maintain a real exit. Later services cannot cancel death or compulsory custody.', ['death', 'devouring', 'custody', 'displacement', 'military-threat'], ['evacuate', 'protect', 'inspect'], 1),
+  science: role('Independent research and inspection teams', 'Keep observation independent and limit claims to what was witnessed.', 'Fund independent inspection; an interface is not permission to command people.', ['death', 'devouring', 'custody', 'conversion', 'ecological', 'military-threat', 'support-broken', 'support-withdrawn'], ['inspect', 'alternative', 'protect'], 1),
+});
+export const EARTH_POLITICS_STANCES = Object.freeze({ organized: 'Organizing refusal', conditional: 'Limited cooperation', dissenting: 'Safeguard accepted; this demand remains', suppressed: 'Refusal under occupation', absent: 'No continuing local mandate' });
+// These names refer to the existing atlas; the geography owner is unchanged.
+export const EARTH_POLITICS_FARMS = Object.freeze(['granary', 'floodplain', 'forest', 'southern']);
+export const EARTH_POLITICS_PORTS = Object.freeze(['coast', 'meridian', 'saltfront', 'orbital', 'archipelago', 'abyss']);

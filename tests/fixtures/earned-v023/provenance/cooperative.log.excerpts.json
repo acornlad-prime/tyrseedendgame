@@ -1,0 +1,50 @@
+{
+  "originalFile": "cooperative.log",
+  "originalSha256": "652b6c96f4c89cffaa463b4b4a36067f683e2ba55ffdf34bc3be3faac9164114",
+  "excerpts": [
+    {
+      "line": 1,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"paid cooperative government\",\"elapsed\":10850,\"wallSeconds\":0.17415816299999995}"
+    },
+    {
+      "line": 2,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"maintained public water\",\"elapsed\":10850,\"wallSeconds\":0.18485174800000004}"
+    },
+    {
+      "line": 3,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"regime-ready\",\"elapsed\":10850,\"wallSeconds\":0.43513650700000006}"
+    },
+    {
+      "line": 5,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"inheritance-latest\",\"elapsed\":11450,\"wallSeconds\":60.402322349}"
+    },
+    {
+      "line": 7,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"inheritance-latest\",\"elapsed\":12050,\"wallSeconds\":109.86314104499999}"
+    },
+    {
+      "line": 9,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"inheritance-latest\",\"elapsed\":12650,\"wallSeconds\":180.999286472}"
+    },
+    {
+      "line": 11,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"inheritance-latest\",\"elapsed\":13250,\"wallSeconds\":286.383201292}"
+    },
+    {
+      "line": 13,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"inheritance-latest\",\"elapsed\":13850,\"wallSeconds\":372.00598519}"
+    },
+    {
+      "line": 15,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"inheritance-latest\",\"elapsed\":14450,\"wallSeconds\":454.418099888}"
+    },
+    {
+      "line": 16,
+      "text": "{\"branch\":\"cooperative\",\"label\":\"final\",\"elapsed\":14570,\"wallSeconds\":481.36031575299995}"
+    },
+    {
+      "line": 17,
+      "text": "BRANCH_SUCCESS {\"branch\":\"cooperative\",\"completed\":true,\"simulatedSeconds\":3720,\"totalSimulatedSeconds\":14570,\"wallSeconds\":481.457591626,\"cpuSeconds\":480.580763,\"configurations\":[\"partnership\"],\"spent\":54707.266050131206,\"milestones\":[{\"label\":\"paid cooperative government\",\"elapsed\":10850},{\"label\":\"maintained public water\",\"elapsed\":10850},{\"label\":\"regime-ready\",\"elapsed\":10850},{\"label\":\"inheritance-latest\",\"elapsed\":11450},{\"label\":\"inheritance-latest\",\"elapsed\":12050},{\"label\":\"inheritance-latest\",\"elapsed\":12650},{\"label\":\"inheritance-latest\",\"elapsed\":13250},{\"label\":\"inheritance-latest\",\"elapsed\":13850},{\"label\":\"inheritance-latest\",\"elapsed\":14450},{\"label\":\"final\",\"elapsed\":14570}]}"
+    }
+  ]
+}

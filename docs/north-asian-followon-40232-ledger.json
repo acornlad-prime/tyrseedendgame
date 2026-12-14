@@ -1,0 +1,169 @@
+{
+  "source": {
+    "at": 40232.5,
+    "sha": "24be7a13565cefd48483599de7d6e1d50c15bb4dfa752810760e1f57e4239fea"
+  },
+  "deadlineAt": 42732.5,
+  "remainingStageSeconds": 2500,
+  "frontDeadlineSeconds": 1800,
+  "commands": [
+    {
+      "action": "planetary-metabolism-hold",
+      "payload": {
+        "theaterId": "as_west"
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "as_west",
+        "costKg": 0
+      }
+    },
+    {
+      "action": "planetary-metabolism-hold",
+      "payload": {
+        "theaterId": "as_north"
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "as_north",
+        "costKg": 0
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "as_west",
+        "amountKg": 200000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "as_west",
+        "amountKg": 200000000000,
+        "costKg": 200000000000
+      }
+    },
+    {
+      "action": "planetary-assault",
+      "payload": {
+        "sourceTheaterId": "as_west",
+        "targetTheaterId": "as_north",
+        "objective": "territory",
+        "assaultKg": 250000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 150000000000,
+        "fuelKg": 120000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "kind": "assault",
+        "sourceTheaterId": "as_west",
+        "targetTheaterId": "as_north",
+        "assaultKg": 250000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 150000000000,
+        "fuelKg": 120000000000,
+        "areaKm2": 16745862.796110447,
+        "objective": "territory",
+        "strongholdSiteId": null,
+        "strongholdRequiredMassKg": 0,
+        "minimumFuel": 23003955075.94573,
+        "duration": 152.7886985694705,
+        "minimumSeconds": 152.7886985694705,
+        "coordinationFactor": 1,
+        "stealthFactor": 1,
+        "route": {
+          "ok": true,
+          "reason": "",
+          "message": "",
+          "distanceKm": 4013.274432237606,
+          "travelSeconds": 334.4395360198005,
+          "marine": false,
+          "movementFuelPerKg": 0.018059734945069225
+        }
+      }
+    }
+  ],
+  "west": {
+    "currentReserveKg": 363627409658.1777,
+    "currentFuelKg": 321062200638.92365,
+    "currentFullActiveBillKgPerSecond": 40982684.29569051,
+    "reserveAfterRefuelKg": 163627409658.17767,
+    "reserveFloorKg": 4912787427.8064,
+    "fuelAfterRefuelAndAttackKg": 401062200638.92365,
+    "conservativeFuelAfterFullRemainingStageKg": 297605489899.6974,
+    "protected120SecondFuelKg": 4917922115.482861,
+    "rolesAfter": {
+      "assault": 378506878875.8978,
+      "infiltration": 227.94196900367098,
+      "feeding": 68417825336.403755,
+      "freight": 39117020061.7846,
+      "defense": 227091644581.78027,
+      "synapse": 19558510030.8923
+    },
+    "furtherFoodCreditedKg": 0
+  },
+  "mobile": {
+    "tissueKg": 400000000000,
+    "carriedFuelKg": 120000000000,
+    "maximumMaintenanceKgPerSecond": 14400000,
+    "maximum2500SecondMaintenanceKg": 36000000000,
+    "minimumFuelKg": 23003955075.94573,
+    "remainingAfterBothKg": 60996044924.054276
+  },
+  "pendingShipments": [
+    {
+      "id": "planetary-freight-2418",
+      "from": "ocn_n_pacific",
+      "to": "as_southeast",
+      "kind": "fuel",
+      "amountKg": 1000000000000,
+      "loadedKg": 1000000000000,
+      "travelRemainingSeconds": 358.98770024173916,
+      "startedAt": 39732.5
+    },
+    {
+      "id": "planetary-freight-2419",
+      "from": "ocn_n_atlantic",
+      "to": "ocn_s_atlantic",
+      "kind": "fuel",
+      "amountKg": 2400000000000,
+      "loadedKg": 2400000000000,
+      "travelRemainingSeconds": 329.7372881082441,
+      "startedAt": 39732.5
+    },
+    {
+      "id": "planetary-freight-2420",
+      "from": "ocn_southern",
+      "to": "sa_southern",
+      "kind": "fuel",
+      "amountKg": 200000000000,
+      "loadedKg": 200000000000,
+      "travelRemainingSeconds": 8.285511790002658,
+      "startedAt": 39732.5
+    },
+    {
+      "id": "planetary-freight-2423",
+      "from": "ocn_n_pacific",
+      "to": "as_southeast",
+      "kind": "fuel",
+      "amountKg": 3000000000000,
+      "loadedKg": 2444176065327.883,
+      "travelRemainingSeconds": 715.9877002417392,
+      "startedAt": 39882.5
+    }
+  ],
+  "attention": {
+    "homeCapacity": 4070654291.6211863,
+    "homeDemand": 3895501962.7211328,
+    "incrementalFrontDemand": 8000001
+  },
+  "readOnlyUnchanged": true
+}

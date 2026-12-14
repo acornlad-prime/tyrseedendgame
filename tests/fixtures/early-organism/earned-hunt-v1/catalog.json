@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "scenario": "earned-first-direct-hunt",
+  "checkpoints": [
+    {
+      "id": "consumed",
+      "path": "consumed.json",
+      "sha256": "9d7b8af62bed0e51d6f97e5d32c3f59d135a80c47a609a974d8de73b93d2ea5e",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 717.5,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    },
+    {
+      "id": "funded-search",
+      "path": "funded-search.json",
+      "sha256": "7b05113105e9adac88c20b69ecad59b30cae5deb03c6b011941dd44f626d3b99",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 747.5,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    },
+    {
+      "id": "aftermath",
+      "path": "aftermath.json",
+      "sha256": "85931e6d456a6f92cfe56f4cfce592dd56744861cab2b79091a596d1c07ad2e6",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 987.25,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    }
+  ],
+  "expectedTerminal": {
+    "consumedPeople": 1,
+    "rawMealKg": 45,
+    "fundedSearchSupplies": 40,
+    "phase": "evaded"
+  },
+  "failures": []
+}

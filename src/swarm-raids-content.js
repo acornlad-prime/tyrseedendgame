@@ -1,0 +1,2 @@
+// Fictional game calibration, not a biological conversion claim.
+export const SWARM_RAID_TERMS = Object.freeze({ fieldKitCost: 180, fieldSecondsPerPerson: 2, fieldBurnPerSecond: .4, carrierPlaces: 40, gathererPlaces: 10, wardenPlaces: 1, activeLimit: 24, historyLimit: 64, processingCost: 60, processingEnergy: 4, processingAttention: 2, peoplePerUnit: 100, secondsPerPerson: 1, yieldPerPerson: 25 });

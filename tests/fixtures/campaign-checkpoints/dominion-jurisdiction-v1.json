@@ -1,0 +1,267 @@
+{
+  "earthCensusProfile": "earth-v029",
+  "elapsed": 0,
+  "ending": null,
+  "event": null,
+  "selectedSite": "granary",
+  "sites": [
+    {
+      "id": "granary",
+      "name": "granary",
+      "owned": true,
+      "discovered": true,
+      "owner": "cities",
+      "population": 100000,
+      "industry": 10,
+      "feedstock": 500,
+      "biomass": 5000,
+      "health": 1,
+      "baseEnergy": 100,
+      "organs": {},
+      "organCosts": {},
+      "structures": [],
+      "neighbors": [
+        "metropolis",
+        "meridian"
+      ],
+      "act": 3
+    },
+    {
+      "id": "metropolis",
+      "name": "metropolis",
+      "owned": true,
+      "discovered": true,
+      "owner": "cities",
+      "population": 100000,
+      "industry": 10,
+      "feedstock": 500,
+      "biomass": 5000,
+      "health": 1,
+      "baseEnergy": 100,
+      "organs": {},
+      "organCosts": {},
+      "structures": [],
+      "neighbors": [
+        "granary",
+        "meridian"
+      ],
+      "act": 3
+    },
+    {
+      "id": "meridian",
+      "name": "meridian",
+      "owned": false,
+      "discovered": true,
+      "owner": "cities",
+      "population": 100000,
+      "industry": 10,
+      "feedstock": 500,
+      "biomass": 5000,
+      "health": 1,
+      "baseEnergy": 100,
+      "organs": {},
+      "organCosts": {},
+      "structures": [],
+      "neighbors": [
+        "granary",
+        "metropolis"
+      ],
+      "act": 3
+    }
+  ],
+  "projects": [],
+  "discoveries": [
+    "sovereignty"
+  ],
+  "stats": {
+    "spent": 0,
+    "lost": 0,
+    "gathered": 0,
+    "recovered": 0,
+    "assaultsSurvived": 0
+  },
+  "totalGathered": 0,
+  "lifeAccount": {
+    "version": 2,
+    "recordingStartedAt": 0,
+    "legacyCoverage": "new-life",
+    "receipts": [],
+    "domainLosses": []
+  },
+  "campaign": {
+    "act": 3,
+    "city": {
+      "status": "independent"
+    },
+    "policies": {
+      "authority": "rule"
+    },
+    "daughters": [],
+    "factions": {
+      "cities": {
+        "biomass": 1000,
+        "spent": 0,
+        "earned": 0,
+        "relation": 50,
+        "treaty": true,
+        "knownSites": [
+          "granary",
+          "metropolis",
+          "meridian"
+        ]
+      },
+      "directorate": {
+        "biomass": 1000,
+        "spent": 0,
+        "earned": 0,
+        "relation": 50,
+        "treaty": true,
+        "knownSites": [
+          "granary",
+          "metropolis",
+          "meridian"
+        ]
+      },
+      "combine": {
+        "biomass": 1000,
+        "spent": 0,
+        "earned": 0,
+        "relation": 50,
+        "treaty": true,
+        "knownSites": [
+          "granary",
+          "metropolis",
+          "meridian"
+        ]
+      },
+      "renewal": {
+        "biomass": 1000,
+        "spent": 0,
+        "earned": 0,
+        "relation": 50,
+        "treaty": true,
+        "knownSites": [
+          "granary",
+          "metropolis",
+          "meridian"
+        ]
+      }
+    }
+  },
+  "governance": {
+    "agreements": [
+      {
+        "id": "access",
+        "kind": "access",
+        "status": "active",
+        "participants": [
+          "player",
+          "cities"
+        ],
+        "siteIds": [
+          "granary",
+          "metropolis",
+          "meridian"
+        ],
+        "history": []
+      }
+    ]
+  },
+  "forces": {
+    "version": 3,
+    "groups": [
+      {
+        "id": "g1",
+        "actorId": "player",
+        "formId": "colossus",
+        "capital": [
+          100
+        ],
+        "readiness": 1,
+        "biomass": 200,
+        "location": {
+          "kind": "site",
+          "siteId": "granary"
+        },
+        "operationId": null,
+        "adaptation": null
+      },
+      {
+        "id": "g2",
+        "actorId": "player",
+        "formId": "colossus",
+        "capital": [
+          100
+        ],
+        "readiness": 1,
+        "biomass": 200,
+        "location": {
+          "kind": "site",
+          "siteId": "metropolis"
+        },
+        "operationId": null,
+        "adaptation": null
+      }
+    ],
+    "operations": [],
+    "occupations": [],
+    "refits": [],
+    "reservations": [],
+    "serial": 2,
+    "aiClock": 0
+  },
+  "settlements": {
+    "programs": [],
+    "cohorts": []
+  },
+  "hungerIncorporation": {
+    "jobs": [],
+    "batches": []
+  },
+  "regionalDevelopment": {
+    "regions": {
+      "granary": {
+        "infrastructure": 0.5,
+        "ecology": 0.6,
+        "housing": 200000
+      },
+      "metropolis": {
+        "infrastructure": 0.5,
+        "ecology": 0.6,
+        "housing": 200000
+      },
+      "meridian": {
+        "infrastructure": 0.5,
+        "ecology": 0.6,
+        "housing": 200000
+      }
+    },
+    "projects": []
+  },
+  "late": {
+    "ark": {
+      "launched": false
+    }
+  },
+  "dominion": {
+    "version": 2,
+    "serial": 0,
+    "jobs": [],
+    "regions": {},
+    "offers": []
+  },
+  "dominionCampaigns": {
+    "version": 1,
+    "serial": 0,
+    "createdAt": 0,
+    "lastTickAt": 0,
+    "campaigns": []
+  },
+  "coexistenceOccupation": {
+    "version": 1,
+    "serial": 0,
+    "createdAt": 0,
+    "lastTickAt": 0,
+    "sites": []
+  }
+}

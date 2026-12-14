@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "kind": "reviewed-presentation-only-receiving-runtime",
+  "catalogPath": "tests/fixtures/first-contact-v037/catalog.json",
+  "catalogSha256": "f8e48b3a562cace79a88554fd8a8704e2e9f39e8747098532b035c199096f9b8",
+  "earningRuntimeSha256": "0d335022fe024c8d39de883545bddde38f791aeadd358da2db4b9a926a0772c8",
+  "receivingRuntimeSha256": "bb4debf737f08d6b873866dcab1085059a8e4213a58a5b04a6500a3106efa890",
+  "sourceFingerprint": "309784f6e618ab80befa22726d1c74e7103a703eab10ecd6e9619df26f86d30c",
+  "currentSourceFingerprint": "fd10ac20d9bba7f620486e61195fb188d0161804a31d7a5e47a5af86bbf0e1e7",
+  "simulationSourceFingerprint": "7a6fbab16ac1d25d590a99f30ee47ec9212f849c78a35a12ec2b6f0c4d70e3bb",
+  "simulationDependencyCount": 240,
+  "baselineManifestPath": "docs/qa/first-contact-v037/earning-runtime-build-manifest-20261022.json",
+  "baselineManifestSha256": "a77f1826f806ec8d6e676d3a7aa82ea70be805fa69ebde8ebef09ee9b3d99e9f",
+  "allowedChanges": [
+    {
+      "path": "src/app.js",
+      "earningSha256": "415dc11bf682e8920e80f78bb9d0c4cf941529fc7cb7297d93b7f6879e43fb45",
+      "receivingSha256": "8d53f76dd446500e84ee00272597580c8c2f73ebb486da5aa22e54e0e6c736c1"
+    },
+    {
+      "path": "src/microbial-origin-ui.js",
+      "earningSha256": "d6e93faa63d4dbe77d4e20c2b5a37618999bf97c6e6a593289ceca962e189edd",
+      "receivingSha256": "77ce643f70d2f45ddb9565c54555c5f14d207e25ed1d45f34e61503e7dcbc12f"
+    },
+    {
+      "path": "src/microbial-origin.css",
+      "earningSha256": "03833fcd9f74cf5fbccfc8d670c97638e7db6de0419791dffc969897c15ca398",
+      "receivingSha256": "6c9590532ce835a1aa668ad38502d811be7ff95c8bfbafcb82dbe32432d3b85a"
+    }
+  ],
+  "review": "Reviewed the exact three-file diff against the frozen earning runtime. app.js only adds a conditional workspace CSS class. microbial-origin-ui.js keeps the same action construction and payloads, puts immediate food choices before pressure explanation, and folds origin/stage reference context and generic index explanations; live warnings, current readings and job progress remain rendered. microbial-origin.css raises the actual button specificity to enforce 44px targets and suppresses the duplicate mobile heading. No public action handler, save schema, state transition, resource quote or simulation dependency changed. The 240-module simulation closure is byte-identical. This receipt only admits exact full native imports on the receiving presentation runtime, not newly earned gameplay or a browser pass.",
+  "checkpoints": [
+    {
+      "id": "trail-warning",
+      "sha256": "7ea21827b08bd05c582b8f871cdb71f6d9d1f50daedff4b992e55d4f142f3a3c"
+    },
+    {
+      "id": "encounter",
+      "sha256": "56c81eef6f75d7d90fe9170b848fe30562009a1f9cf26789a618cda6e9ccb2d7"
+    },
+    {
+      "id": "consumed-report",
+      "sha256": "2ecf32b4b8e88469e22a526949d854680fa01a89330e4fd5f641a136fbf71dac"
+    },
+    {
+      "id": "paid-search",
+      "sha256": "6050231e58db2527dedfac62b3a155db13649009b53e41f472e010996219beb8"
+    },
+    {
+      "id": "mid-search",
+      "sha256": "9172378a754d4fafe3912ea399a322ef7b06d89eb0b9b96adce50c2975aae5f6"
+    },
+    {
+      "id": "evaded-search",
+      "sha256": "4a79faabbf028d5be6e18cd4e2ed7889feec587f6ec27838ae0175187c9eebbf"
+    },
+    {
+      "id": "lost-approach",
+      "sha256": "15b3acf6528d9e36d444891dfeff3e32cb6a9d1841cc5423428571b2ff4f94ae"
+    },
+    {
+      "id": "sensed-encounter",
+      "sha256": "e5b1a37a8ac4f41ef44ea49016b12e30668965f1b6f386ca1b116175ca10f773"
+    },
+    {
+      "id": "witnessed-location",
+      "sha256": "87a4e0bc1824b957464c74a070c2c6f5ffd971c2b4423c410fc964c6f646269c"
+    },
+    {
+      "id": "witnessed-located",
+      "sha256": "1af92053426138cbe1e0e3570cf4e46a4efc3c874e41e7a252feeface4592d38"
+    },
+    {
+      "id": "located-body",
+      "sha256": "a16d97c829fd3bf7dd8cf302ed0a8a28e5441dcf22e9b78837445ea24dd48444"
+    },
+    {
+      "id": "assault-prepared",
+      "sha256": "f20f1ba5491c573982b484b4f5ded370be85391b4e6972608094872f33ba71a0"
+    },
+    {
+      "id": "survived-assault",
+      "sha256": "188c81f351e8e0ee5221bc703b88c59fede3bfeecffe05ec0ca034d58ac0f139"
+    },
+    {
+      "id": "active-next-objective",
+      "sha256": "7564dd320d2097aaa87221d2a40511491761adefd20d0a58b61748f408ad90d9"
+    },
+    {
+      "id": "active-prepared",
+      "sha256": "9a6cd3d32446a77a02ceeabd20c330baa1b4c953efb548c41863a4b2e474553f"
+    }
+  ],
+  "assistance": [],
+  "nativeSteps": 0,
+  "freshEarning": false
+}

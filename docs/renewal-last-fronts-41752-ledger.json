@@ -1,0 +1,1893 @@
+{
+  "source": {
+    "path": "artifacts/planetary-mind-v045/two-worker-fronts-02/final.json",
+    "at": 41752.5,
+    "sha256": "6f392529f2b8ec56679590e42213d7f0d0ee1b8e516c5aeef81f556e227dbb6e"
+  },
+  "endAt": 45732.5,
+  "remainingSeconds": 3980,
+  "oldWindowEndAt": 42732.5,
+  "oldWindowRemainingSeconds": 980,
+  "preservedPendingCargo": [
+    {
+      "id": "planetary-freight-2432",
+      "linkId": "planetary-artery-328",
+      "fromId": "ocn_indian",
+      "toId": "as_south",
+      "kind": "fuel",
+      "amountKg": 300000000000,
+      "initialKg": 300000000000,
+      "roles": null,
+      "carriedFuelKg": 0,
+      "carriedReserveKg": 0,
+      "fuelConsumedKg": 0,
+      "paidFuelKg": 2614990464.6268673,
+      "loadedKg": 300000000000,
+      "travelRemainingSeconds": 241.19312008706493,
+      "status": "travelling",
+      "startedAt": 41602.5,
+      "endedAt": null,
+      "lostKg": 0
+    }
+  ],
+  "oldCargo2432DeadlineAt": 42091.734,
+  "method": "Algebra and pure native quotes only. No state action, tick, restoration or test. Future receipts remain conditional. Full old holder upkeep is retained; no reclaimed/exported tissue upkeep saving or future food is credited. All existing tactics charged as active for whole interval plus fresh30-second preparation. Each new mobile pack charged full3980-second armored upkeep independently.",
+  "immediateRefuels": [
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "ocn_n_atlantic",
+        "amountKg": 5000000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "ocn_n_atlantic",
+        "amountKg": 5000000000000,
+        "costKg": 5000000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "ocn_southern",
+        "amountKg": 300000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "ocn_southern",
+        "amountKg": 300000000000,
+        "costKg": 300000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "ocn_s_atlantic",
+        "amountKg": 150000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "ocn_s_atlantic",
+        "amountKg": 150000000000,
+        "costKg": 150000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "ocn_s_pacific",
+        "amountKg": 1300000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "ocn_s_pacific",
+        "amountKg": 1300000000000,
+        "costKg": 1300000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "af_west",
+        "amountKg": 300000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "af_west",
+        "amountKg": 300000000000,
+        "costKg": 300000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "af_east_south",
+        "amountKg": 104000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "af_east_south",
+        "amountKg": 104000000000,
+        "costKg": 104000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "as_south",
+        "amountKg": 94000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "as_south",
+        "amountKg": 94000000000,
+        "costKg": 94000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "sa_southern",
+        "amountKg": 84000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "sa_southern",
+        "amountKg": 84000000000,
+        "costKg": 84000000000
+      }
+    },
+    {
+      "action": "planetary-metabolism-refuel",
+      "payload": {
+        "theaterId": "na_us",
+        "amountKg": 200000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "theaterId": "na_us",
+        "amountKg": 200000000000,
+        "costKg": 200000000000
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "atlantic-lead",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-272",
+        "fromId": "ocn_n_atlantic",
+        "kind": "fuel",
+        "amountKg": 500000000000
+      },
+      "toId": "ocn_s_atlantic",
+      "requires": null,
+      "receiptCapAt": 42462.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 7718847457.298929,
+        "loadingCapacityKgPerSecond": 12863174879.69197,
+        "queueSeconds": 0,
+        "loadingSeconds": 38.87065243817732,
+        "travelSeconds": 643.2372881082441,
+        "duration": 682.1079405464214
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 15437694.91459786,
+        "loadingCapacityKgPerSecond": 12863174879.69197,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.07774130487635465,
+        "travelSeconds": 643.2372881082441,
+        "duration": 643.3150294131204
+      },
+      "conditionalGeometry": {
+        "feeKg": 7718847457.298929,
+        "loadingSeconds": 38.87065243817732,
+        "travelSeconds": 643.2372881082441,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "atlantic-tail",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-272",
+        "fromId": "ocn_n_atlantic",
+        "kind": "fuel",
+        "amountKg": 3450000000000
+      },
+      "toId": "ocn_s_atlantic",
+      "requires": null,
+      "receiptCapAt": 42742.5,
+      "currentNativeQuote": {
+        "ok": false,
+        "reason": "This shipment would spend tissue or cargo not physically available at the sending body."
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 15437694.91459786,
+        "loadingCapacityKgPerSecond": 12863174879.69197,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.07774130487635465,
+        "travelSeconds": 643.2372881082441,
+        "duration": 643.3150294131204
+      },
+      "conditionalGeometry": {
+        "feeKg": 53260047455.36262,
+        "loadingSeconds": 268.2075018234235,
+        "travelSeconds": 643.2372881082441,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "africa-lead",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-267",
+        "fromId": "ocn_s_atlantic",
+        "kind": "fuel",
+        "amountKg": 500000000000
+      },
+      "toId": "af_east_south",
+      "requires": "atlantic-lead",
+      "receiptCapAt": 42992.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 5528120122.798953,
+        "loadingCapacityKgPerSecond": 9787216860.505362,
+        "queueSeconds": 0,
+        "loadingSeconds": 51.08704620796382,
+        "travelSeconds": 460.67667689991276,
+        "duration": 511.76372310787656
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 11056240.245597906,
+        "loadingCapacityKgPerSecond": 9787216860.505362,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.10217409241592765,
+        "travelSeconds": 460.67667689991276,
+        "duration": 460.77885099232867
+      },
+      "conditionalGeometry": {
+        "feeKg": 5528120122.798953,
+        "loadingSeconds": 51.08704620796382,
+        "travelSeconds": 460.67667689991276,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "africa-tail",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-267",
+        "fromId": "ocn_s_atlantic",
+        "kind": "fuel",
+        "amountKg": 1200000000000
+      },
+      "toId": "af_east_south",
+      "requires": "atlantic-tail",
+      "receiptCapAt": 43372.5,
+      "currentNativeQuote": {
+        "ok": false,
+        "reason": "This shipment would spend tissue or cargo not physically available at the sending body."
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 11056240.245597906,
+        "loadingCapacityKgPerSecond": 9787216860.505362,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.10217409241592765,
+        "travelSeconds": 460.67667689991276,
+        "duration": 460.77885099232867
+      },
+      "conditionalGeometry": {
+        "feeKg": 13267488294.717487,
+        "loadingSeconds": 122.60891089911317,
+        "travelSeconds": 460.67667689991276,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "southern-atlantic",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-159",
+        "fromId": "ocn_s_atlantic",
+        "kind": "fuel",
+        "amountKg": 1350000000000
+      },
+      "toId": "ocn_southern",
+      "requires": "atlantic-tail",
+      "receiptCapAt": 43242.5,
+      "currentNativeQuote": {
+        "ok": false,
+        "reason": "This shipment would spend tissue or cargo not physically available at the sending body."
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 8990088.525194392,
+        "loadingCapacityKgPerSecond": 13764303753.466696,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.07265169513191967,
+        "travelSeconds": 374.5870218830997,
+        "duration": 374.6596735782316
+      },
+      "conditionalGeometry": {
+        "feeKg": 12136619509.012428,
+        "loadingSeconds": 98.07978842809156,
+        "travelSeconds": 374.5870218830997,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "northern-lead",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-2358",
+        "fromId": "ocn_n_pacific",
+        "kind": "fuel",
+        "amountKg": 1000000000000
+      },
+      "toId": "as_southeast",
+      "requires": null,
+      "receiptCapAt": 42642.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 17183704805.80174,
+        "loadingCapacityKgPerSecond": 6983360186.65104,
+        "queueSeconds": 0,
+        "loadingSeconds": 143.1975400483478,
+        "travelSeconds": 715.9877002417392,
+        "duration": 859.185240290087
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 17183704.805801738,
+        "loadingCapacityKgPerSecond": 6983360186.65104,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.1431975400483478,
+        "travelSeconds": 715.9877002417392,
+        "duration": 716.1308977817876
+      },
+      "conditionalGeometry": {
+        "feeKg": 17183704805.80174,
+        "loadingSeconds": 143.1975400483478,
+        "travelSeconds": 715.9877002417392,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "northern-tail",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-2358",
+        "fromId": "ocn_n_pacific",
+        "kind": "fuel",
+        "amountKg": 3000000000000
+      },
+      "toId": "as_southeast",
+      "requires": null,
+      "receiptCapAt": 43112.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 51551114417.40521,
+        "loadingCapacityKgPerSecond": 6983360186.65104,
+        "queueSeconds": 0,
+        "loadingSeconds": 429.59262014504344,
+        "travelSeconds": 715.9877002417392,
+        "duration": 1145.5803203867827
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 17183704.805801738,
+        "loadingCapacityKgPerSecond": 6983360186.65104,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.1431975400483478,
+        "travelSeconds": 715.9877002417392,
+        "duration": 716.1308977817876
+      },
+      "conditionalGeometry": {
+        "feeKg": 51551114417.40522,
+        "loadingSeconds": 429.59262014504344,
+        "travelSeconds": 715.9877002417392,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "indian-lead",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-341",
+        "fromId": "as_southeast",
+        "kind": "fuel",
+        "amountKg": 1400000000000
+      },
+      "toId": "ocn_indian",
+      "requires": "northern-lead",
+      "receiptCapAt": 43202.5,
+      "currentNativeQuote": {
+        "ok": false,
+        "reason": "This shipment would spend tissue or cargo not physically available at the sending body."
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 9256769.609918304,
+        "loadingCapacityKgPerSecond": 9092169029.960222,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.10998475685007969,
+        "travelSeconds": 385.698733746596,
+        "duration": 385.8087185034461
+      },
+      "conditionalGeometry": {
+        "feeKg": 12959477453.885624,
+        "loadingSeconds": 153.97865959011156,
+        "travelSeconds": 385.698733746596,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "indian-tail",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-341",
+        "fromId": "as_southeast",
+        "kind": "fuel",
+        "amountKg": 1200000000000
+      },
+      "toId": "ocn_indian",
+      "requires": "northern-tail",
+      "receiptCapAt": 43652.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 11108123531.901966,
+        "loadingCapacityKgPerSecond": 9092169029.960222,
+        "queueSeconds": 0,
+        "loadingSeconds": 131.98170822009564,
+        "travelSeconds": 385.698733746596,
+        "duration": 517.6804419666917
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 9256769.609918304,
+        "loadingCapacityKgPerSecond": 9092169029.960222,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.10998475685007969,
+        "travelSeconds": 385.698733746596,
+        "duration": 385.8087185034461
+      },
+      "conditionalGeometry": {
+        "feeKg": 11108123531.901964,
+        "loadingSeconds": 131.98170822009564,
+        "travelSeconds": 385.698733746596,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "south-asian-renewal",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-328",
+        "fromId": "ocn_indian",
+        "kind": "fuel",
+        "amountKg": 700000000000
+      },
+      "toId": "as_south",
+      "requires": "indian-lead and actual paid indian-tail identity",
+      "receiptCapAt": 43652.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 6101644417.46269,
+        "loadingCapacityKgPerSecond": 10640439882.250721,
+        "queueSeconds": 0,
+        "loadingSeconds": 65.78675390738944,
+        "travelSeconds": 363.1931200870649,
+        "duration": 428.97987399445435
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 8716634.882089559,
+        "loadingCapacityKgPerSecond": 10640439882.250721,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.09398107701055633,
+        "travelSeconds": 363.1931200870649,
+        "duration": 363.28710116407547
+      },
+      "conditionalGeometry": {
+        "feeKg": 6101644417.462691,
+        "loadingSeconds": 65.78675390738944,
+        "travelSeconds": 363.1931200870649,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "southern-sa",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-152",
+        "fromId": "ocn_southern",
+        "kind": "fuel",
+        "amountKg": 600000000000
+      },
+      "toId": "sa_southern",
+      "requires": "accepted southern-feeding-reclaim",
+      "receiptCapAt": 42352.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 7258111369.776039,
+        "loadingCapacityKgPerSecond": 45876779731.822556,
+        "queueSeconds": 0,
+        "loadingSeconds": 13.078511689516175,
+        "travelSeconds": 504.03551179000266,
+        "duration": 517.1140234795188
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 12096852.282960065,
+        "loadingCapacityKgPerSecond": 45876779731.822556,
+        "queueSeconds": 0,
+        "loadingSeconds": 0.021797519482526957,
+        "travelSeconds": 504.03551179000266,
+        "duration": 504.05730930948516
+      },
+      "conditionalGeometry": {
+        "feeKg": 7258111369.776039,
+        "loadingSeconds": 13.078511689516175,
+        "travelSeconds": 504.03551179000266,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "antarctic",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-181",
+        "fromId": "ocn_southern",
+        "kind": "fuel",
+        "amountKg": 50000000000
+      },
+      "toId": "an_refuges",
+      "requires": "accepted southern-feeding-reclaim",
+      "receiptCapAt": 42032.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 196377260.41425714,
+        "loadingCapacityKgPerSecond": 840978437.8403366,
+        "queueSeconds": 0,
+        "loadingSeconds": 59.45455644309006,
+        "travelSeconds": 163.64771701188096,
+        "duration": 223.10227345497103
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 3927545.2082851427,
+        "loadingCapacityKgPerSecond": 840978437.8403366,
+        "queueSeconds": 0,
+        "loadingSeconds": 1.1890911288618013,
+        "travelSeconds": 163.64771701188096,
+        "duration": 164.83680814074276
+      },
+      "conditionalGeometry": {
+        "feeKg": 196377260.41425714,
+        "loadingSeconds": 59.45455644309006,
+        "travelSeconds": 163.64771701188096,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "andes",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-262",
+        "fromId": "sa_southern",
+        "kind": "fuel",
+        "amountKg": 220000000000
+      },
+      "toId": "sa_andes",
+      "requires": null,
+      "receiptCapAt": 42432.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 1357311678.8934786,
+        "loadingCapacityKgPerSecond": 627384837.1660922,
+        "queueSeconds": 0,
+        "loadingSeconds": 350.6619652998687,
+        "travelSeconds": 257.06660585103765,
+        "duration": 607.7285711509064
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 6169598.540424903,
+        "loadingCapacityKgPerSecond": 627384837.1660922,
+        "queueSeconds": 0,
+        "loadingSeconds": 1.5939180240903124,
+        "travelSeconds": 257.06660585103765,
+        "duration": 258.660523875128
+      },
+      "conditionalGeometry": {
+        "feeKg": 1357311678.8934786,
+        "loadingSeconds": 350.6619652998687,
+        "travelSeconds": 257.06660585103765,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    },
+    {
+      "key": "eastern-bridge",
+      "action": "planetary-metabolism-ship",
+      "payload": {
+        "linkId": "planetary-artery-730",
+        "fromId": "as_west",
+        "kind": "fuel",
+        "amountKg": 1000000000
+      },
+      "toId": "eu_eastern",
+      "requires": null,
+      "receiptCapAt": 42232.5,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 5547791.11068177,
+        "loadingCapacityKgPerSecond": 5648841.025569155,
+        "queueSeconds": 0,
+        "loadingSeconds": 177.0274637706314,
+        "travelSeconds": 231.15796294507376,
+        "duration": 408.18542671570515
+      },
+      "geometryProbeAmountKg": 1000000000,
+      "geometryProbeQuote": {
+        "ok": true,
+        "reason": "",
+        "fuelKg": 5547791.11068177,
+        "loadingCapacityKgPerSecond": 5648841.025569155,
+        "queueSeconds": 0,
+        "loadingSeconds": 177.0274637706314,
+        "travelSeconds": 231.15796294507376,
+        "duration": 408.18542671570515
+      },
+      "conditionalGeometry": {
+        "feeKg": 5547791.11068177,
+        "loadingSeconds": 177.0274637706314,
+        "travelSeconds": 231.15796294507376,
+        "queueSeconds": 0
+      },
+      "status": "Proposed, not paid. Full current native rejection before refuel/receipt is preserved; geometry extrapolation does not grant fuel."
+    }
+  ],
+  "fronts": [
+    {
+      "action": "planetary-assault",
+      "payload": {
+        "sourceTheaterId": "eu_central",
+        "targetTheaterId": "eu_eastern",
+        "objective": "territory",
+        "areaKm2": 5236308.799815001,
+        "assaultKg": 150000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 80000000000,
+        "fuelKg": 80000000000,
+        "confirm": true
+      },
+      "requires": null,
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "minimumFuel": 6730645407.26195,
+        "minimumSeconds": 70.60191640200001,
+        "coordinationFactor": 1,
+        "route": {
+          "ok": true,
+          "reason": "",
+          "message": "",
+          "distanceKm": 1584.852853749734,
+          "travelSeconds": 132.07107114581117,
+          "marine": false,
+          "movementFuelPerKg": 0.0071318378418738036
+        }
+      },
+      "mobileMaxUpkeepKg": 32954399999.999996,
+      "mobileFuelMarginKg": 40314954592.73805
+    },
+    {
+      "action": "planetary-assault",
+      "payload": {
+        "sourceTheaterId": "na_us",
+        "targetTheaterId": "na_mexico",
+        "objective": "territory",
+        "areaKm2": 4160475.960000001,
+        "assaultKg": 120000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 80000000000,
+        "fuelKg": 100000000000,
+        "confirm": true
+      },
+      "requires": "actual US 0.20 T refuel",
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "minimumFuel": 20374921709.306797,
+        "minimumSeconds": 539.7374218378379,
+        "coordinationFactor": 0.15,
+        "route": {
+          "ok": true,
+          "reason": "",
+          "message": "",
+          "distanceKm": 2323.7772523175877,
+          "travelSeconds": 193.64810435979896,
+          "marine": false,
+          "movementFuelPerKg": 0.010456997635429146
+        }
+      },
+      "mobileMaxUpkeepKg": 28656000000,
+      "mobileFuelMarginKg": 50969078290.69321
+    },
+    {
+      "action": "planetary-assault",
+      "payload": {
+        "sourceTheaterId": "sa_southern",
+        "targetTheaterId": "sa_amazon",
+        "objective": "territory",
+        "areaKm2": 8800513.395788804,
+        "assaultKg": 200000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 100000000000,
+        "fuelKg": 100000000000,
+        "confirm": true
+      },
+      "requires": "actual southern-sa receipt, and hold Amazon harvest",
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "minimumFuel": 15880045017.881744,
+        "minimumSeconds": 98.86534197822317,
+        "coordinationFactor": 1,
+        "route": {
+          "ok": true,
+          "reason": "",
+          "message": "",
+          "distanceKm": 3381.4981547710167,
+          "travelSeconds": 281.7915128975847,
+          "marine": false,
+          "movementFuelPerKg": 0.015216741696469574
+        }
+      },
+      "mobileMaxUpkeepKg": 42984000000.00001,
+      "mobileFuelMarginKg": 41135954982.11825
+    },
+    {
+      "action": "planetary-assault",
+      "payload": {
+        "sourceTheaterId": "ocn_southern",
+        "targetTheaterId": "oc_australia",
+        "objective": "territory",
+        "areaKm2": 7460625.791198283,
+        "assaultKg": 150000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 80000000000,
+        "fuelKg": 100000000000,
+        "confirm": true
+      },
+      "requires": "actual full southern-feeding-reclaim receipt plus 0.85 T local refuel",
+      "currentNativeQuote": {
+        "ok": true,
+        "reason": "",
+        "minimumFuel": 23816691557.014687,
+        "minimumSeconds": 100.5927072970555,
+        "coordinationFactor": 1,
+        "route": {
+          "ok": true,
+          "reason": "",
+          "message": "",
+          "distanceKm": 9005.648095176177,
+          "travelSeconds": 750.4706745980147,
+          "marine": true,
+          "movementFuelPerKg": 0.0405254164282928
+        }
+      },
+      "mobileMaxUpkeepKg": 32954399999.999996,
+      "mobileFuelMarginKg": 43228908442.98532
+    }
+  ],
+  "reclaim": {
+    "action": "planetary-metabolism-reclaim",
+    "payload": {
+      "theaterId": "ocn_southern",
+      "role": "feeding",
+      "amountKg": 1500000000000,
+      "confirm": true
+    },
+    "quote": {
+      "ok": true,
+      "reason": "",
+      "message": "",
+      "theaterId": "ocn_southern",
+      "role": "feeding",
+      "amountKg": 1500000000000,
+      "remainingRoles": {
+        "assault": 1189251461461.9688,
+        "infiltration": 1000,
+        "feeding": 1103389774990.3867,
+        "freight": 11773365714169.705,
+        "defense": 7382583842965.764,
+        "synapse": 5886682857084.853
+      },
+      "zeroFunctionalRoles": [],
+      "tissueKgAfter": 27335273651672.676,
+      "thinCoverageKm2After": 39704726.482232444,
+      "coverageLostKm2": 0,
+      "workKg": 30000000000000,
+      "processingCapacityKgPerSecond": 66203386499.4232,
+      "estimatedDuration": 453.14902433671386,
+      "duration": 453.14902433671386,
+      "upkeepFuelKgPerSecondDuring": 519034925.73010814,
+      "netFuelProductionKgPerSecond": 794440637.9930785,
+      "selfSustaining": true,
+      "estimatedMaintenanceFuelKg": 229082658362.7316,
+      "estimatedFuelAfterKg": 953217395852.8959,
+      "reserveYieldKg": 825000000000.0001,
+      "netFuelYieldKg": 360000000000,
+      "fuelBurnKg": 240000000000,
+      "wasteKg": 75000000000,
+      "costKg": 1500000000000,
+      "upkeepFuelKgPerSecondAfter": 492034925.73010814,
+      "launchWorkCapacityKgPerSecondAfter": 1766004857125.4558,
+      "workFactor": 1,
+      "nuclearWorkFactor": 1,
+      "attentionWorkFactor": 1,
+      "protectionWorkFactor": 1,
+      "workReason": "",
+      "warning": "Selected mature tissue stops working and supporting coverage immediately. Reclamation uses the retained feeding, freight and synapse first; fleet construction and other work share what remains. Only processed tissue becomes reserve/fuel, and consumed tissue cannot be restored."
+    },
+    "deadlineAt": 42272.5,
+    "coverageBeforeKm2": 39704726.482232444,
+    "rawFootprintBeforeKm2": 57670547.30334535,
+    "rawFootprintAfterKm2": 54670547.30334535,
+    "geographicCapKm2": 39704726.482232444
+  },
+  "deferredRefuel": {
+    "action": "planetary-metabolism-refuel",
+    "payload": {
+      "theaterId": "ocn_southern",
+      "amountKg": 850000000000
+    },
+    "currentQuote": {
+      "ok": false,
+      "reason": "Convert only actual local reserve into field fuel.",
+      "message": "Convert only actual local reserve into field fuel."
+    },
+    "requires": "Actual complete1.5 T Southern feeding receipt; do not credit0.825 T reserve before processing."
+  },
+  "prefixes": [
+    {
+      "label": "Southern before full reclaim receipt",
+      "id": "ocn_southern",
+      "capAt": 42272.5,
+      "elapsedFromCurrent": 520,
+      "currentFuelKg": 822300054215.6274,
+      "refuelKg": 300000000000,
+      "previousActualReceiptRequiredKg": 0,
+      "outgoingKg": 650000000000,
+      "feesKg": 7454488630.190296,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 274511828.9639239,
+      "fuelBeforeNextReceiptKg": 100984857937.21991,
+      "floor120Kg": 83904506727.51999,
+      "marginAbove120FloorKg": 17080351209.69992,
+      "note": "Actual accepted southern-feeding-reclaim order; no reclaim output credited. Australia not yet dispatched."
+    },
+    {
+      "label": "Southern before Atlantic receipt",
+      "id": "ocn_southern",
+      "capAt": 43242.5,
+      "elapsedFromCurrent": 1490,
+      "currentFuelKg": 822300054215.6274,
+      "refuelKg": 1150000000000,
+      "previousActualReceiptRequiredKg": 360000000000,
+      "outgoingKg": 650000000000,
+      "feesKg": 7454488630.190296,
+      "wholeBattlePackKg": 100000000000,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 722035314.8378838,
+      "fuelBeforeNextReceiptKg": 532309238403.8928,
+      "floor120Kg": 83904506727.51999,
+      "marginAbove120FloorKg": 448404731676.3728,
+      "note": "Requires actual reclaim output and0.85 T refuel before this second prefix; Atlantic1.35 not credited."
+    },
+    {
+      "label": "Africa before first new receipt",
+      "id": "af_east_south",
+      "capAt": 42992.5,
+      "elapsedFromCurrent": 1240,
+      "currentFuelKg": 860803489300.3661,
+      "refuelKg": 104000000000,
+      "previousActualReceiptRequiredKg": 0,
+      "outgoingKg": 0,
+      "feesKg": 0,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 128000000000,
+      "tacticalUpperBoundKg": 583999777.9623514,
+      "fuelBeforeNextReceiptKg": 81080323047.15776,
+      "floor120Kg": 73077983852.44316,
+      "marginAbove120FloorKg": 8002339194.7146,
+      "note": "No proposed Africa cargo is credited."
+    },
+    {
+      "label": "South Atlantic before tail receipt",
+      "id": "ocn_s_atlantic",
+      "capAt": 42742.5,
+      "elapsedFromCurrent": 990,
+      "currentFuelKg": 586197175086.835,
+      "refuelKg": 150000000000,
+      "previousActualReceiptRequiredKg": 500000000000,
+      "outgoingKg": 500000000000,
+      "feesKg": 5528120122.798953,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 282334303.3653103,
+      "fuelBeforeNextReceiptKg": 359140924887.8373,
+      "floor120Kg": 44999490396.707085,
+      "marginAbove120FloorKg": 314141434491.1302,
+      "note": "Lead0.5 actual received; actual paid Atlantic3.45 tail is the next owner, not cash."
+    },
+    {
+      "label": "Southeast Asia before northern tail",
+      "id": "as_southeast",
+      "capAt": 43112.5,
+      "elapsedFromCurrent": 1360,
+      "currentFuelKg": 1361073130128.4211,
+      "refuelKg": 0,
+      "previousActualReceiptRequiredKg": 1000000000000,
+      "outgoingKg": 1400000000000,
+      "feesKg": 12959477453.885624,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 188296725.0125442,
+      "fuelBeforeNextReceiptKg": 173398427420.71756,
+      "floor120Kg": 68340611340.776924,
+      "marginAbove120FloorKg": 105057816079.94064,
+      "note": "Lead1 T actual received; actual paid northern3 T tail not credited."
+    },
+    {
+      "label": "Indian before new tail",
+      "id": "ocn_indian",
+      "capAt": 43652.5,
+      "elapsedFromCurrent": 1900,
+      "currentFuelKg": 1521050342440.4233,
+      "refuelKg": 0,
+      "previousActualReceiptRequiredKg": 1400000000000,
+      "outgoingKg": 700000000000,
+      "feesKg": 6101644417.462691,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 1266700910.977351,
+      "fuelBeforeNextReceiptKg": 758506614251.855,
+      "floor120Kg": 91905813654.32388,
+      "marginAbove120FloorKg": 666600800597.5311,
+      "note": "New1.4 T actual received; actual paid new1.2 T tail not credited. Existing old payments remain in checkpoint."
+    },
+    {
+      "label": "South Asia before new0.7 receipt",
+      "id": "as_south",
+      "capAt": 43652.5,
+      "elapsedFromCurrent": 1900,
+      "currentFuelKg": 378951197118.5084,
+      "refuelKg": 94000000000,
+      "previousActualReceiptRequiredKg": 300000000000,
+      "outgoingKg": 0,
+      "feesKg": 0,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 128000000000,
+      "tacticalUpperBoundKg": 948329684.5046403,
+      "fuelBeforeNextReceiptKg": 51112994037.56006,
+      "floor120Kg": 37445676214.51224,
+      "marginAbove120FloorKg": 13667317823.047821,
+      "note": "Only existing paid2432 counts conditionally after its unchanged original cap42091.734; new0.7 not credited."
+    },
+    {
+      "label": "Southern SA before Southern receipt",
+      "id": "sa_southern",
+      "capAt": 42352.5,
+      "elapsedFromCurrent": 600,
+      "currentFuelKg": 403315230052.8205,
+      "refuelKg": 84000000000,
+      "previousActualReceiptRequiredKg": 0,
+      "outgoingKg": 220000000000,
+      "feesKg": 1357311678.8934786,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 128000000000,
+      "tacticalUpperBoundKg": 86069610.9224389,
+      "fuelBeforeNextReceiptKg": 48309056667.749176,
+      "floor120Kg": 17912558419.051075,
+      "marginAbove120FloorKg": 30396498248.698105,
+      "note": "Amazon pack not yet paid; Andes whole packet paid."
+    },
+    {
+      "label": "Andes before0.22 receipt",
+      "id": "sa_andes",
+      "capAt": 42432.5,
+      "elapsedFromCurrent": 680,
+      "currentFuelKg": 126802092792.39154,
+      "refuelKg": 0,
+      "previousActualReceiptRequiredKg": 0,
+      "outgoingKg": 0,
+      "feesKg": 0,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 0,
+      "fuelBeforeNextReceiptKg": 73821738674.98196,
+      "floor120Kg": 9349474256.013454,
+      "marginAbove120FloorKg": 64472264418.968506,
+      "note": "No new receipt credited."
+    },
+    {
+      "label": "Antarctica before0.05 receipt",
+      "id": "an_refuges",
+      "capAt": 42032.5,
+      "elapsedFromCurrent": 280,
+      "currentFuelKg": 27479589698.331696,
+      "refuelKg": 0,
+      "previousActualReceiptRequiredKg": 0,
+      "outgoingKg": 0,
+      "feesKg": 0,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 4825346.360863474,
+      "fuelBeforeNextReceiptKg": 23193131589.51451,
+      "floor120Kg": 1834985469.6241379,
+      "marginAbove120FloorKg": 21358146119.890373,
+      "note": "No new receipt credited."
+    },
+    {
+      "label": "Eastern Europe before1 B bridge",
+      "id": "eu_eastern",
+      "capAt": 42232.5,
+      "elapsedFromCurrent": 480,
+      "currentFuelKg": 122041260.80028862,
+      "refuelKg": 0,
+      "previousActualReceiptRequiredKg": 0,
+      "outgoingKg": 0,
+      "feesKg": 0,
+      "wholeBattlePackKg": 0,
+      "protectedWorkKg": 0,
+      "tacticalUpperBoundKg": 153102.38639982807,
+      "fuelBeforeNextReceiptKg": 82354296.93200704,
+      "floor120Kg": 9883465.370470433,
+      "marginAbove120FloorKg": 72470831.56153661,
+      "note": "Separate new mobile army pack funds its own full-window upkeep."
+    }
+  ],
+  "ledger": [
+    {
+      "id": "sa_southern",
+      "currentReserveKg": 8567340590479.0625,
+      "currentFuelKg": 403315230052.8205,
+      "fullCurrentUpkeepKgPerSecond": 149271320.15875897,
+      "tacticalUpperBoundKg": 517055218.208133,
+      "currentReserveFloorKg": 18035147820.987213,
+      "protectedAnatomyReserveKg": 8464240000000,
+      "protectedFuturePredationWorkFuelKg": 128000000000,
+      "localRefuelKg": 84000000000,
+      "conditionalNewReceivedFuelKg": 600000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 220000000000,
+      "newTransitFeeKg": 1357311678.8934786,
+      "wholeBattlePackKg": 100000000000,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 8483340590479.0625,
+      "conditionalEndingFuelKg": 43341008923.85828,
+      "maintenanceFloor120Kg": 17912558419.051075,
+      "marginAbove120FloorKg": 25428450504.807205,
+      "requiredReserveKg": 8482275147820.987,
+      "reserveMarginAboveRequiredKg": 1065442658.0751953
+    },
+    {
+      "id": "ocn_southern",
+      "currentReserveKg": 400075708806.3164,
+      "currentFuelKg": 822300054215.6274,
+      "fullCurrentUpkeepKgPerSecond": 699204222.7293333,
+      "tacticalUpperBoundKg": 1870832716.720523,
+      "currentReserveFloorKg": 68170873944.69783,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 1150000000000,
+      "conditionalNewReceivedFuelKg": 1350000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 650000000000,
+      "newTransitFeeKg": 7454488630.190296,
+      "wholeBattlePackKg": 100000000000,
+      "conditionalReclaimReserveKg": 825000000000.0001,
+      "conditionalReclaimNetFuelKg": 360000000000,
+      "conditionalEndingReserveKg": 75075708806.31653,
+      "conditionalEndingFuelKg": 140141926405.9699,
+      "maintenanceFloor120Kg": 83904506727.51999,
+      "marginAbove120FloorKg": 56237419678.44992,
+      "requiredReserveKg": 68170873944.69783,
+      "reserveMarginAboveRequiredKg": 6904834861.618698
+    },
+    {
+      "id": "oc_australia",
+      "currentReserveKg": 1000028297.8452469,
+      "currentFuelKg": 928447394.4424367,
+      "fullCurrentUpkeepKgPerSecond": 180000.03576928118,
+      "tacticalUpperBoundKg": 0,
+      "currentReserveFloorKg": 22600004.292313743,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 1000028297.8452469,
+      "conditionalEndingFuelKg": 212047252.08069754,
+      "maintenanceFloor120Kg": 21600004.292313743,
+      "marginAbove120FloorKg": 190447247.78838378,
+      "requiredReserveKg": 22600004.292313743,
+      "reserveMarginAboveRequiredKg": 977428293.5529332
+    },
+    {
+      "id": "sa_amazon",
+      "currentReserveKg": 778219024920.7197,
+      "currentFuelKg": 311381652564.2625,
+      "fullCurrentUpkeepKgPerSecond": 308834.9881014484,
+      "tacticalUpperBoundKg": 556751.4785561659,
+      "currentReserveFloorKg": 37998444.32763652,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 778219024920.7197,
+      "conditionalEndingFuelKg": 310151932560.1402,
+      "maintenanceFloor120Kg": 37060198.572173804,
+      "marginAbove120FloorKg": 310114872361.56805,
+      "requiredReserveKg": 37998444.32763652,
+      "reserveMarginAboveRequiredKg": 778181026476.3921
+    },
+    {
+      "id": "an_refuges",
+      "currentReserveKg": 15707906873.161713,
+      "currentFuelKg": 27479589698.331696,
+      "fullCurrentUpkeepKgPerSecond": 15291545.580201149,
+      "tacticalUpperBoundKg": 55117688.713525034,
+      "currentReserveFloorKg": 1924100230.5350995,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 50000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 15707906873.161713,
+      "conditionalEndingFuelKg": 16564120600.417593,
+      "maintenanceFloor120Kg": 1834985469.6241379,
+      "marginAbove120FloorKg": 14729135130.793455,
+      "requiredReserveKg": 1924100230.5350995,
+      "reserveMarginAboveRequiredKg": 13783806642.626614
+    },
+    {
+      "id": "ocn_s_atlantic",
+      "currentReserveKg": 194007137770.89062,
+      "currentFuelKg": 586197175086.835,
+      "fullCurrentUpkeepKgPerSecond": 374995753.30589235,
+      "tacticalUpperBoundKg": 1074991173.8463223,
+      "currentReserveFloorKg": 38735596635.28435,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 150000000000,
+      "conditionalNewReceivedFuelKg": 3950000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 3050000000000,
+      "newTransitFeeKg": 30932227926.52887,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 44007137770.890625,
+      "conditionalEndingFuelKg": 111706857829.00816,
+      "maintenanceFloor120Kg": 44999490396.707085,
+      "marginAbove120FloorKg": 66707367432.30108,
+      "requiredReserveKg": 38735596635.28435,
+      "reserveMarginAboveRequiredKg": 5271541135.606277
+    },
+    {
+      "id": "ocn_indian",
+      "currentReserveKg": 103846542091.96289,
+      "currentFuelKg": 1521050342440.4233,
+      "fullCurrentUpkeepKgPerSecond": 765881780.4526991,
+      "tacticalUpperBoundKg": 2600745414.6902065,
+      "currentReserveFloorKg": 93768181647.32318,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 2600000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 700000000000,
+      "newTransitFeeKg": 6101644417.462691,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 103846542091.96289,
+      "conditionalEndingFuelKg": 364138466406.5281,
+      "maintenanceFloor120Kg": 91905813654.32388,
+      "marginAbove120FloorKg": 272232652752.2042,
+      "requiredReserveKg": 93768181647.32318,
+      "reserveMarginAboveRequiredKg": 10078360444.63971
+    },
+    {
+      "id": "ocn_s_pacific",
+      "currentReserveKg": 2226238332055.455,
+      "currentFuelKg": 530873943377.07056,
+      "fullCurrentUpkeepKgPerSecond": 410606305.9461173,
+      "tacticalUpperBoundKg": 0,
+      "currentReserveFloorKg": 44681591317.90867,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 1300000000000,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 926238332055.4551,
+      "conditionalEndingFuelKg": 196660845711.52368,
+      "maintenanceFloor120Kg": 49272756713.53407,
+      "marginAbove120FloorKg": 147388088997.98962,
+      "requiredReserveKg": 44681591317.90867,
+      "reserveMarginAboveRequiredKg": 881556740737.5464
+    },
+    {
+      "id": "af_west",
+      "currentReserveKg": 1345718632469.3735,
+      "currentFuelKg": 113991478034.14609,
+      "fullCurrentUpkeepKgPerSecond": 83791377.89505383,
+      "tacticalUpperBoundKg": 298128495.64188474,
+      "currentReserveFloorKg": 10611643751.140425,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 300000000000,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 1045718632469.3735,
+      "conditionalEndingFuelKg": 80203665516.18996,
+      "maintenanceFloor120Kg": 10054965347.40646,
+      "marginAbove120FloorKg": 70148700168.7835,
+      "requiredReserveKg": 10611643751.140425,
+      "reserveMarginAboveRequiredKg": 1035106988718.2332
+    },
+    {
+      "id": "sa_andes",
+      "currentReserveKg": 20981299555.73889,
+      "currentFuelKg": 126802092792.39154,
+      "fullCurrentUpkeepKgPerSecond": 77912285.46677878,
+      "tacticalUpperBoundKg": 0,
+      "currentReserveFloorKg": 6008463889.019211,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 220000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 20981299555.73889,
+      "conditionalEndingFuelKg": 36711196634.612,
+      "maintenanceFloor120Kg": 9349474256.013454,
+      "marginAbove120FloorKg": 27361722378.598545,
+      "requiredReserveKg": 6008463889.019211,
+      "reserveMarginAboveRequiredKg": 14972835666.71968
+    },
+    {
+      "id": "af_east_south",
+      "currentReserveKg": 8585452975244.215,
+      "currentFuelKg": 860803489300.3661,
+      "fullCurrentUpkeepKgPerSecond": 608983198.7703596,
+      "tacticalUpperBoundKg": 1800851026.340179,
+      "currentReserveFloorKg": 15694347132.35187,
+      "protectedAnatomyReserveKg": 8464240000000,
+      "protectedFuturePredationWorkFuelKg": 128000000000,
+      "localRefuelKg": 104000000000,
+      "conditionalNewReceivedFuelKg": 1700000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 8481452975244.215,
+      "conditionalEndingFuelKg": 111249507167.99478,
+      "maintenanceFloor120Kg": 73077983852.44316,
+      "marginAbove120FloorKg": 38171523315.55162,
+      "requiredReserveKg": 8479934347132.352,
+      "reserveMarginAboveRequiredKg": 1518628111.8632812
+    },
+    {
+      "id": "as_southeast",
+      "currentReserveKg": 142638030963.81836,
+      "currentFuelKg": 1361073130128.4211,
+      "fullCurrentUpkeepKgPerSecond": 569505094.5064744,
+      "tacticalUpperBoundKg": 532085867.5441581,
+      "currentReserveFloorKg": 18567771587.53136,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 4000000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 2600000000000,
+      "newTransitFeeKg": 24067600985.78759,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 142638030963.81836,
+      "conditionalEndingFuelKg": 469843167139.3211,
+      "maintenanceFloor120Kg": 68340611340.776924,
+      "marginAbove120FloorKg": 401502555798.5442,
+      "requiredReserveKg": 18567771587.53136,
+      "reserveMarginAboveRequiredKg": 124070259376.287
+    },
+    {
+      "id": "ocn_n_atlantic",
+      "currentReserveKg": 5058965511581.078,
+      "currentFuelKg": 946708815434.9342,
+      "fullCurrentUpkeepKgPerSecond": 464045573.65200514,
+      "tacticalUpperBoundKg": 212794899.64306128,
+      "currentReserveFloorKg": 7286036410.129549,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 5000000000000,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 3950000000000,
+      "newTransitFeeKg": 60978894912.661545,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 58965511581.078125,
+      "conditionalEndingFuelKg": 88615742487.64941,
+      "maintenanceFloor120Kg": 55685468838.240616,
+      "marginAbove120FloorKg": 32930273649.4088,
+      "requiredReserveKg": 7286036410.129549,
+      "reserveMarginAboveRequiredKg": 51679475170.94858
+    },
+    {
+      "id": "as_south",
+      "currentReserveKg": 8579973704560.021,
+      "currentFuelKg": 378951197118.5084,
+      "fullCurrentUpkeepKgPerSecond": 312047301.78760195,
+      "tacticalUpperBoundKg": 1947076896.5399072,
+      "currentReserveFloorKg": 21007603827.667656,
+      "protectedAnatomyReserveKg": 8464240000000,
+      "protectedFuturePredationWorkFuelKg": 128000000000,
+      "localRefuelKg": 94000000000,
+      "conditionalNewReceivedFuelKg": 700000000000,
+      "conditionalActualExistingCargoReceivedKg": 300000000000,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 8485973704560.021,
+      "conditionalEndingFuelKg": 101055859107.31262,
+      "maintenanceFloor120Kg": 37445676214.51224,
+      "marginAbove120FloorKg": 63610182892.800385,
+      "requiredReserveKg": 8485247603827.668,
+      "reserveMarginAboveRequiredKg": 726100732.3535156
+    },
+    {
+      "id": "as_west",
+      "currentReserveKg": 163627409658.17767,
+      "currentFuelKg": 380680116213.4886,
+      "fullCurrentUpkeepKgPerSecond": 13394223.378615147,
+      "tacticalUpperBoundKg": 190148744.3785293,
+      "currentReserveFloorKg": 1602172118.8336024,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 1000000000,
+      "newTransitFeeKg": 5547791.11068177,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 163627409658.17767,
+      "conditionalEndingFuelKg": 326175410631.1111,
+      "maintenanceFloor120Kg": 1607306805.4338176,
+      "marginAbove120FloorKg": 324568103825.67725,
+      "requiredReserveKg": 1602172118.8336024,
+      "reserveMarginAboveRequiredKg": 162025237539.3441
+    },
+    {
+      "id": "oc_pacific",
+      "currentReserveKg": 8743716493079.648,
+      "currentFuelKg": 1391142642066.3032,
+      "fullCurrentUpkeepKgPerSecond": 196052467.85282508,
+      "tacticalUpperBoundKg": 696149878.2453033,
+      "currentReserveFloorKg": 24253498558.235863,
+      "protectedAnatomyReserveKg": 8464240000000,
+      "protectedFuturePredationWorkFuelKg": 128000000000,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 8743716493079.648,
+      "conditionalEndingFuelKg": 482157670133.8141,
+      "maintenanceFloor120Kg": 23526296142.33901,
+      "marginAbove120FloorKg": 458631373991.4751,
+      "requiredReserveKg": 8488493498558.236,
+      "reserveMarginAboveRequiredKg": 255222994521.4121
+    },
+    {
+      "id": "af_central",
+      "currentReserveKg": 210354667211.26407,
+      "currentFuelKg": 75015233405.22238,
+      "fullCurrentUpkeepKgPerSecond": 651711.5350677338,
+      "tacticalUpperBoundKg": 1174691.210977627,
+      "currentReserveFloorKg": 80251827.26617005,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 210354667211.26407,
+      "conditionalEndingFuelKg": 72420246804.44182,
+      "maintenanceFloor120Kg": 78205384.20812806,
+      "marginAbove120FloorKg": 72342041420.23369,
+      "requiredReserveKg": 80251827.26617005,
+      "reserveMarginAboveRequiredKg": 210274415383.9979
+    },
+    {
+      "id": "na_mexico",
+      "currentReserveKg": 10439843.74559751,
+      "currentFuelKg": 10084606.134204729,
+      "fullCurrentUpkeepKgPerSecond": 1741.952568880903,
+      "tacticalUpperBoundKg": 6440.9712593885,
+      "currentReserveFloorKg": 220366.4182736317,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 10439843.74559751,
+      "conditionalEndingFuelKg": 3145193.9387993454,
+      "maintenanceFloor120Kg": 209034.30826570836,
+      "marginAbove120FloorKg": 2936159.630533637,
+      "requiredReserveKg": 220366.4182736317,
+      "reserveMarginAboveRequiredKg": 10219477.327323878
+    },
+    {
+      "id": "ocn_n_pacific",
+      "currentReserveKg": 94574663462472.62,
+      "currentFuelKg": 9035565908041.969,
+      "fullCurrentUpkeepKgPerSecond": 267320691.38520184,
+      "tacticalUpperBoundKg": 768902743.1484386,
+      "currentReserveFloorKg": 26633080070.52963,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 4000000000000,
+      "newTransitFeeKg": 68734819223.20695,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 94574663462472.62,
+      "conditionalEndingFuelKg": 3902125834362.51,
+      "maintenanceFloor120Kg": 32078482966.22422,
+      "marginAbove120FloorKg": 3870047351396.2856,
+      "requiredReserveKg": 26633080070.52963,
+      "reserveMarginAboveRequiredKg": 94548030382402.1
+    },
+    {
+      "id": "eu_eastern",
+      "currentReserveKg": 147585171.7963463,
+      "currentFuelKg": 122041260.80028862,
+      "fullCurrentUpkeepKgPerSecond": 82362.21142058694,
+      "tacticalUpperBoundKg": 1118612.9312636086,
+      "currentReserveFloorKg": 9818643.555682018,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 1000000000,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 147585171.7963463,
+      "conditionalEndingFuelKg": 793121046.415089,
+      "maintenanceFloor120Kg": 9883465.370470433,
+      "marginAbove120FloorKg": 783237581.0446186,
+      "requiredReserveKg": 9818643.555682018,
+      "reserveMarginAboveRequiredKg": 137766528.2406643
+    },
+    {
+      "id": "eu_atlantic",
+      "currentReserveKg": 8927947772683.814,
+      "currentFuelKg": 1550886544255.8853,
+      "fullCurrentUpkeepKgPerSecond": 174603209.07568112,
+      "tacticalUpperBoundKg": 1549012289.5041933,
+      "currentReserveFloorKg": 21628026561.076534,
+      "protectedAnatomyReserveKg": 8464240000000,
+      "protectedFuturePredationWorkFuelKg": 128000000000,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 8927947772683.814,
+      "conditionalEndingFuelKg": 726416759845.1703,
+      "maintenanceFloor120Kg": 20952385089.081734,
+      "marginAbove120FloorKg": 705464374756.0885,
+      "requiredReserveKg": 8485868026561.076,
+      "reserveMarginAboveRequiredKg": 442079746122.7383
+    },
+    {
+      "id": "af_north",
+      "currentReserveKg": 710106412876.3983,
+      "currentFuelKg": 283367062986.3123,
+      "fullCurrentUpkeepKgPerSecond": 334101.2751185716,
+      "tacticalUpperBoundKg": 602286.9424914703,
+      "currentReserveFloorKg": 41122700.60129651,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 710106412876.3983,
+      "conditionalEndingFuelKg": 282036737624.3979,
+      "maintenanceFloor120Kg": 40092153.01422859,
+      "marginAbove120FloorKg": 281996645471.38367,
+      "requiredReserveKg": 41122700.60129651,
+      "reserveMarginAboveRequiredKg": 710065290175.797
+    },
+    {
+      "id": "as_north",
+      "currentReserveKg": 11896966184.120016,
+      "currentFuelKg": 101411803708.15785,
+      "fullCurrentUpkeepKgPerSecond": 7270002.905349824,
+      "tacticalUpperBoundKg": 26204483.78328314,
+      "currentReserveFloorKg": 872842158.2072374,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 11896966184.120016,
+      "conditionalEndingFuelKg": 72450987661.08228,
+      "maintenanceFloor120Kg": 872400348.6419789,
+      "marginAbove120FloorKg": 71578587312.44029,
+      "requiredReserveKg": 872842158.2072374,
+      "reserveMarginAboveRequiredKg": 11024124025.912779
+    },
+    {
+      "id": "na_us",
+      "currentReserveKg": 10880642743483.074,
+      "currentFuelKg": 863337004731.2498,
+      "fullCurrentUpkeepKgPerSecond": 177305038.73757425,
+      "tacticalUpperBoundKg": 629343510.7163233,
+      "currentReserveFloorKg": 21952270510.91528,
+      "protectedAnatomyReserveKg": 8464240000000,
+      "protectedFuturePredationWorkFuelKg": 128000000000,
+      "localRefuelKg": 200000000000,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 100000000000,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 10680642743483.074,
+      "conditionalEndingFuelKg": 129033607044.98792,
+      "maintenanceFloor120Kg": 21276604648.50891,
+      "marginAbove120FloorKg": 107757002396.479,
+      "requiredReserveKg": 8486192270510.915,
+      "reserveMarginAboveRequiredKg": 2194450472972.1592
+    },
+    {
+      "id": "na_northern",
+      "currentReserveKg": 7356169060.191213,
+      "currentFuelKg": 77721891149.39606,
+      "fullCurrentUpkeepKgPerSecond": 5419195.434195768,
+      "tacticalUpperBoundKg": 19533351.076145634,
+      "currentReserveFloorKg": 650453134.6388286,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 7356169060.191213,
+      "conditionalEndingFuelKg": 56133959970.22076,
+      "maintenanceFloor120Kg": 650303452.1034921,
+      "marginAbove120FloorKg": 55483656518.11726,
+      "requiredReserveKg": 650453134.6388286,
+      "reserveMarginAboveRequiredKg": 6705715925.552384
+    },
+    {
+      "id": "as_china",
+      "currentReserveKg": 650582006695.1993,
+      "currentFuelKg": 278293410513.60236,
+      "fullCurrentUpkeepKgPerSecond": 5414910.588060428,
+      "tacticalUpperBoundKg": 19517906.58629781,
+      "currentReserveFloorKg": 679872107.1675872,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 650582006695.1993,
+      "conditionalEndingFuelKg": 256722548466.53555,
+      "maintenanceFloor120Kg": 649789270.5672514,
+      "marginAbove120FloorKg": 256072759195.9683,
+      "requiredReserveKg": 679872107.1675872,
+      "reserveMarginAboveRequiredKg": 649902134588.0317
+    },
+    {
+      "id": "eu_central",
+      "currentReserveKg": 2076436.64616187,
+      "currentFuelKg": 139327894922.02377,
+      "fullCurrentUpkeepKgPerSecond": 8101645.21481014,
+      "tacticalUpperBoundKg": 29202092.28538233,
+      "currentReserveFloorKg": 972208142.6651922,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 80000000000,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 2076436.64616187,
+      "conditionalEndingFuelKg": 27054144874.794033,
+      "maintenanceFloor120Kg": 972197425.7772169,
+      "marginAbove120FloorKg": 26081947449.016815,
+      "requiredReserveKg": 972208142.6651922,
+      "reserveMarginAboveRequiredKg": -970131706.0190303,
+      "inheritedReserveFloorGapNote": "Existing970,131,706.019 kg gap is preserved. No reserve debit occurs here; the current native fuel-funded assault quote succeeds."
+    },
+    {
+      "id": "as_northeast",
+      "currentReserveKg": 625204728106.9465,
+      "currentFuelKg": 277037093896.7749,
+      "fullCurrentUpkeepKgPerSecond": 2700301.367595852,
+      "tacticalUpperBoundKg": 9733248.462756606,
+      "currentReserveFloorKg": 339037838.37592363,
+      "protectedAnatomyReserveKg": 0,
+      "protectedFuturePredationWorkFuelKg": 0,
+      "localRefuelKg": 0,
+      "conditionalNewReceivedFuelKg": 0,
+      "conditionalActualExistingCargoReceivedKg": 0,
+      "newOutgoingFuelKg": 0,
+      "newTransitFeeKg": 0,
+      "wholeBattlePackKg": 0,
+      "conditionalReclaimReserveKg": 0,
+      "conditionalReclaimNetFuelKg": 0,
+      "conditionalEndingReserveKg": 625204728106.9465,
+      "conditionalEndingFuelKg": 266280161205.28064,
+      "maintenanceFloor120Kg": 324036164.11150223,
+      "marginAbove120FloorKg": 265956125041.16913,
+      "requiredReserveKg": 339037838.37592363,
+      "reserveMarginAboveRequiredKg": 624865690268.5706
+    }
+  ],
+  "attention": {
+    "currentHomeCapacity": 4070654160.2243586,
+    "currentHomeDemand": 3863386868.873629,
+    "newFrontDemand": 19200004,
+    "conservativeAllNewCargoDemand": 15171003.5,
+    "note": "Actual home headroom covers these fronts and all new cargo even before superseded shipments end. Preserve routine focus and transport priorities. Predation construction is deferred until renewal receipts and the actual four-front review. This upper bound also activates every existing tactical plan, rather than assuming only currently active plans.",
+    "allExistingPlansPotentialDemand": 116836371.93549584,
+    "currentActivePlanDemand": 22876037.579349957,
+    "additionalAllPlansDemand": 93960334.35614589,
+    "conservativeUpperHomeDemand": 3991718210.729775,
+    "conservativeHeadroom": 78935949.4945836
+  },
+  "predation": {
+    "activeOrder": false,
+    "protectedWorkFuelPerSourceKg": 128000000000,
+    "maximumReservePerSourceNeededThroughFixedEndKg": 8254720000000.001,
+    "reserveRingPerSourceKg": 8464240000000,
+    "existingOrganRenewalNeededBeforeEnd": false,
+    "note": "The maximum8.25472 T/source pays8 T structure plus3980 seconds of new ridge upkeep, including its starter pack once. Existing sense/cortex/circulation pools cover this fixed end independently. This is not a new7200-second supply promise."
+  },
+  "snapshotUnchanged": true,
+  "revision": "Final: preserve protected anatomy ring PLUS native reserve floor. Local conversions reduced by16 B at Africa/Southern SA and6 B at South Asia; all caps unchanged.",
+  "namedPrefixExceptions": [
+    {
+      "outgoing": [
+        "southern-sa",
+        "antarctic"
+      ],
+      "nextActualOwner": "accepted southern-feeding-reclaim order",
+      "capAt": 42272.5,
+      "requires": "Exact paid1.5 T feeding order exists and progresses. Reserve the other still-unpaid early packet. Zero reclaim output credited before actual processing; Australia unpaid."
+    },
+    {
+      "outgoing": [
+        "andes"
+      ],
+      "nextActualOwner": "actual paid southern-sa0.60 T shipment",
+      "capAt": 42352.5,
+      "requires": "Issue Southern0.60 T first. Amazon unpaid. Protect0.128 T future work."
+    },
+    {
+      "outgoing": [
+        "africa-lead"
+      ],
+      "nextActualOwner": "actual paid atlantic-tail3.45 T shipment",
+      "capAt": 42742.5,
+      "requires": "Atlantic lead actually received; do not count tail as cash."
+    },
+    {
+      "outgoing": [
+        "indian-lead"
+      ],
+      "nextActualOwner": "actual paid northern-tail3 T shipment",
+      "capAt": 43112.5,
+      "requires": "Northern lead actually received; do not count tail as cash."
+    },
+    {
+      "outgoing": [
+        "south-asian-renewal"
+      ],
+      "nextActualOwner": "actual paid indian-tail1.2 T shipment",
+      "capAt": 43652.5,
+      "requires": "Indian lead actually received AND secondSEArelay actual shipment already exists. Issue within15 s once prerequisites met and before cap minus remaining quoted journey. No unissued policy promise qualifies."
+    }
+  ],
+  "existingOrganPoolRunways": [
+    {
+      "theaters": [
+        "ocn_n_atlantic",
+        "ocn_n_pacific",
+        "ocn_indian"
+      ],
+      "seconds": 4940
+    },
+    {
+      "theaters": [
+        "oc_pacific"
+      ],
+      "seconds": 4958.462318494548
+    },
+    {
+      "theaters": [
+        "af_east_south",
+        "as_south",
+        "eu_atlantic",
+        "na_us",
+        "sa_southern"
+      ],
+      "seconds": 5180
+    }
+  ]
+}

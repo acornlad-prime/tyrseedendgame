@@ -1,0 +1,42 @@
+{
+  "originalFile": "dominion-terminal.log",
+  "originalSha256": "2c66ea136fe07432c9e150081e713b43fd42fd9564ec2dde8cb51f7415f50141",
+  "excerpts": [
+    {
+      "line": 1,
+      "text": "{\"branch\":\"dominion\",\"label\":\"three actual occupations\",\"elapsed\":15680,\"wallSeconds\":0.9171694830000001}"
+    },
+    {
+      "line": 2,
+      "text": "{\"branch\":\"dominion\",\"label\":\"paid conversion dominion\",\"elapsed\":15680,\"wallSeconds\":1.005613791}"
+    },
+    {
+      "line": 3,
+      "text": "{\"branch\":\"dominion\",\"label\":\"completed inaugural tribute expedition\",\"elapsed\":15680,\"wallSeconds\":1.0798562409999999}"
+    },
+    {
+      "line": 4,
+      "text": "{\"branch\":\"dominion\",\"label\":\"maintained invasive swarm\",\"elapsed\":15680,\"wallSeconds\":1.579147759}"
+    },
+    {
+      "line": 5,
+      "text": "{\"branch\":\"dominion\",\"label\":\"real invoiced tribute collected\",\"elapsed\":15680,\"wallSeconds\":1.624581479}"
+    },
+    {
+      "line": 6,
+      "text": "{\"branch\":\"dominion\",\"label\":\"regime-ready\",\"elapsed\":15680,\"wallSeconds\":1.63267965}"
+    },
+    {
+      "line": 8,
+      "text": "{\"branch\":\"dominion\",\"label\":\"inheritance-latest\",\"elapsed\":16280,\"wallSeconds\":106.04535467}"
+    },
+    {
+      "line": 9,
+      "text": "{\"branch\":\"dominion\",\"label\":\"final\",\"elapsed\":16700,\"wallSeconds\":180.94939573699997}"
+    },
+    {
+      "line": 10,
+      "text": "BRANCH_SUCCESS {\"branch\":\"dominion\",\"completed\":true,\"simulatedSeconds\":1020,\"totalSimulatedSeconds\":16700,\"wallSeconds\":181.053742262,\"cpuSeconds\":193.700898,\"configurations\":[\"host\",\"dominion\"],\"spent\":68564.5277271851,\"milestones\":[{\"label\":\"three actual occupations\",\"elapsed\":15680},{\"label\":\"paid conversion dominion\",\"elapsed\":15680},{\"label\":\"completed inaugural tribute expedition\",\"elapsed\":15680},{\"label\":\"maintained invasive swarm\",\"elapsed\":15680},{\"label\":\"real invoiced tribute collected\",\"elapsed\":15680},{\"label\":\"regime-ready\",\"elapsed\":15680},{\"label\":\"inheritance-latest\",\"elapsed\":16280},{\"label\":\"final\",\"elapsed\":16700}]}"
+    }
+  ]
+}

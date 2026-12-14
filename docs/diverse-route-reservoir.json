@@ -1,0 +1,2104 @@
+{
+  "scenario": {
+    "origin": "reservoir",
+    "feeds": 3,
+    "strategy": "commonwealth",
+    "resolution": "separate",
+    "commonwealth": true
+  },
+  "completed": true,
+  "stage": "inheritance",
+  "elapsed": 14056,
+  "ending": {
+    "kind": "inheritance",
+    "title": "Begin beyond her reach",
+    "body": "At The Cinder Belt, a prepared nursery receives an inheritance you chose.\n\nFirst priority: cultivate. Relationship to native civilizations: partner. Future minds are promised the right to become independent. Their actual births still require paid bodies and provision.\n\nYour separate settlement with Mother rests on the homes, reserves, and relationships that survived to support it. The people and minds in those places have histories of their own."
+  },
+  "counts": {
+    "stance": 1,
+    "feed": 3,
+    "build": 119,
+    "choice": 50,
+    "creature": 4,
+    "explore": 7,
+    "group-supply": 3,
+    "group-move": 26,
+    "research": 33,
+    "colonize": 10,
+    "trade": 3,
+    "resolve": 1,
+    "reserve": 15,
+    "treaty": 3,
+    "supply": 4,
+    "land-permission": 2,
+    "megaproject": 1,
+    "ark-mobilize": 1,
+    "mobility-pack": 4,
+    "ark-load": 14,
+    "voyage": 1,
+    "mobility-unpack": 4,
+    "diplomatic-gift": 6,
+    "policy-mind": 1,
+    "settlement-start": 1,
+    "descendant-create": 3,
+    "finale": 1
+  },
+  "manualIncome": 9,
+  "automatedIncome": 165891.353,
+  "expenditures": 56204.163,
+  "maxDecisionGap": 432,
+  "maxStructuralGap": 431,
+  "finalDecisionGap": 180,
+  "configurations": [
+    "host",
+    "partnership",
+    "commonwealth"
+  ],
+  "discoveries": [
+    "language",
+    "rooting",
+    "defense",
+    "symbiosis",
+    "sovereignty",
+    "cartography",
+    "radiant_lattices",
+    "canopy",
+    "cultivated_ecology",
+    "delegation",
+    "deep_cognition",
+    "continental",
+    "alien_digest",
+    "planetary_metabolism",
+    "worldmind",
+    "mobility",
+    "modular_bodies",
+    "living_transit",
+    "loadbearing_memory",
+    "mineral_metabolism",
+    "heavy_frames",
+    "closed_ecologies",
+    "ark_design",
+    "thermal_symbiosis",
+    "void_adaptation",
+    "stellar_navigation",
+    "independent_broods",
+    "treaty_architecture",
+    "lineage_memory",
+    "reciprocal_inheritance",
+    "memory_continuity",
+    "chosen_hunger",
+    "seedcraft"
+  ],
+  "projects": [],
+  "sites": [
+    {
+      "id": "marsh",
+      "biomass": 2343.216,
+      "feedstock": 4000,
+      "organs": {
+        "feeder": 6,
+        "collector": 1,
+        "senses": 0,
+        "cortex": 1,
+        "shell": 2,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 5,
+        "furnace": 0,
+        "solar": 1,
+        "reef": 2,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 1,
+        "bulwark": 0,
+        "carrier_gate": 1,
+        "mobile_nursery": 1,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 2343.2159600001146,
+        "gather": 5.44,
+        "refineryRate": 0,
+        "biomassRate": 5.44,
+        "capacity": 5.44,
+        "supply": 35,
+        "demand": 30.84,
+        "used": 30.84,
+        "maintenance": 25.4,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 8.16,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "quarry",
+      "biomass": 2343.216,
+      "feedstock": 1800,
+      "organs": {
+        "feeder": 6,
+        "collector": 1,
+        "senses": 0,
+        "cortex": 1,
+        "shell": 2,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 3,
+        "furnace": 0,
+        "solar": 1,
+        "reef": 2,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 1,
+        "bulwark": 0,
+        "carrier_gate": 1,
+        "mobile_nursery": 1,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 2343.2159600001146,
+        "gather": 5.44,
+        "refineryRate": 0,
+        "biomassRate": 5.44,
+        "capacity": 5.44,
+        "supply": 35,
+        "demand": 29.64,
+        "used": 29.64,
+        "maintenance": 24.2,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 7.800000000000001,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "reservoir",
+      "biomass": 83548.322,
+      "feedstock": 1400,
+      "organs": {
+        "feeder": 4,
+        "collector": 4,
+        "senses": 1,
+        "cortex": 2,
+        "shell": 1,
+        "nursery": 1,
+        "heart": 0,
+        "conduit": 12,
+        "furnace": 0,
+        "solar": 3,
+        "reef": 3,
+        "extractor": 1,
+        "deepcortex": 3,
+        "relay": 1,
+        "bulwark": 0,
+        "carrier_gate": 1,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 83548.32215005954,
+        "gather": 6.2744,
+        "refineryRate": 0,
+        "biomassRate": 6.2744,
+        "capacity": 6.2744,
+        "supply": 98,
+        "demand": 62.074400000000004,
+        "used": 62.074400000000004,
+        "maintenance": 53.800000000000004,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 10.979999999999999,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "city",
+      "biomass": 120.385,
+      "feedstock": 2200,
+      "organs": {
+        "feeder": 2,
+        "collector": 2,
+        "senses": 0,
+        "cortex": 0,
+        "shell": 1,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 1,
+        "furnace": 0,
+        "solar": 0,
+        "reef": 1,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 120.38502,
+        "gather": 1.5400800000000001,
+        "refineryRate": 0,
+        "biomassRate": 1.5400800000000001,
+        "capacity": 1.5400800000000001,
+        "supply": 17,
+        "demand": 7.640080000000001,
+        "used": 7.640080000000001,
+        "maintenance": 6.1000000000000005,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 3.9000000000000004,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 1.540079999999989,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "ridge",
+      "biomass": 2762.069,
+      "feedstock": 1600,
+      "organs": {
+        "feeder": 2,
+        "collector": 0,
+        "senses": 0,
+        "cortex": 1,
+        "shell": 2,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 0,
+        "furnace": 0,
+        "solar": 1,
+        "reef": 2,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 1,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 2762.069100000155,
+        "gather": 3.6800000000000006,
+        "refineryRate": 0,
+        "biomassRate": 3.6800000000000006,
+        "capacity": 3.6800000000000006,
+        "supply": 32,
+        "demand": 16.28,
+        "used": 16.28,
+        "maintenance": 12.6,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 7.86,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "coast",
+      "biomass": 120.228,
+      "feedstock": 11000,
+      "organs": {
+        "feeder": 0,
+        "collector": 2,
+        "senses": 0,
+        "cortex": 0,
+        "shell": 0,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 1,
+        "furnace": 0,
+        "solar": 0,
+        "reef": 1,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 120.22816,
+        "gather": 0.9126399999999999,
+        "refineryRate": 0,
+        "biomassRate": 0.9126399999999999,
+        "capacity": 0.9126399999999999,
+        "supply": 25,
+        "demand": 5.41264,
+        "used": 5.41264,
+        "maintenance": 3.5,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 4.800000000000001,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0.9126400000000103,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "floodplain",
+      "biomass": 120.228,
+      "feedstock": 17000,
+      "organs": {
+        "feeder": 0,
+        "collector": 2,
+        "senses": 0,
+        "cortex": 0,
+        "shell": 0,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 1,
+        "furnace": 0,
+        "solar": 0,
+        "reef": 1,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 120.22816,
+        "gather": 0.9126399999999999,
+        "refineryRate": 0,
+        "biomassRate": 0.9126399999999999,
+        "capacity": 0.9126399999999999,
+        "supply": 23,
+        "demand": 5.41264,
+        "used": 5.41264,
+        "maintenance": 3.5,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 7.199999999999999,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0.9126400000000103,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "granary",
+      "biomass": 120.228,
+      "feedstock": 24000,
+      "organs": {
+        "feeder": 0,
+        "collector": 2,
+        "senses": 0,
+        "cortex": 0,
+        "shell": 0,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 1,
+        "furnace": 0,
+        "solar": 0,
+        "reef": 1,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 120.22816,
+        "gather": 0.9126399999999999,
+        "refineryRate": 0,
+        "biomassRate": 0.9126399999999999,
+        "capacity": 0.9126399999999999,
+        "supply": 29,
+        "demand": 5.41264,
+        "used": 5.41264,
+        "maintenance": 3.5,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 9,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0.9126400000000103,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "metropolis",
+      "biomass": 433.525,
+      "feedstock": 16000,
+      "organs": {
+        "feeder": 0,
+        "collector": 2,
+        "senses": 0,
+        "cortex": 0,
+        "shell": 0,
+        "nursery": 0,
+        "heart": 0,
+        "conduit": 1,
+        "furnace": 0,
+        "solar": 0,
+        "reef": 0,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 433.52508999991136,
+        "gather": 0,
+        "refineryRate": 0,
+        "biomassRate": 0,
+        "capacity": 0,
+        "supply": 31,
+        "demand": 6.1,
+        "used": 6.1,
+        "maintenance": 1.1,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 1.0499999999999998,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "meridian",
+      "biomass": 1747.949,
+      "feedstock": 30000,
+      "organs": {
+        "feeder": 0,
+        "collector": 2,
+        "senses": 0,
+        "cortex": 0,
+        "shell": 0,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 1,
+        "furnace": 0,
+        "solar": 0,
+        "reef": 1,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 1747.9488399979234,
+        "gather": 0.9126399999999999,
+        "refineryRate": 0,
+        "biomassRate": 0.9126399999999999,
+        "capacity": 0.9126399999999999,
+        "supply": 47,
+        "demand": 5.41264,
+        "used": 5.41264,
+        "maintenance": 3.5,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 4.5,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 2.062079999999969,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0
+      }
+    },
+    {
+      "id": "orbital",
+      "biomass": 6589.913,
+      "feedstock": 36000,
+      "organs": {
+        "feeder": 0,
+        "collector": 2,
+        "senses": 0,
+        "cortex": 0,
+        "shell": 0,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 1,
+        "furnace": 0,
+        "solar": 1,
+        "reef": 0,
+        "extractor": 0,
+        "deepcortex": 0,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 0,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 0,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 6589.912500005723,
+        "gather": 0,
+        "refineryRate": 0,
+        "biomassRate": 0,
+        "capacity": 0,
+        "supply": 83,
+        "demand": 11,
+        "used": 11,
+        "maintenance": 10,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 0.6000000000000001,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0,
+        "importRate": 0,
+        "connected": true,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0,
+        "supplyRoute": [
+          "reservoir",
+          "city",
+          "coast",
+          "floodplain",
+          "granary",
+          "metropolis",
+          "meridian",
+          "orbital"
+        ],
+        "supplyTarget": 6000,
+        "supplyPurpose": "reserve",
+        "supplyPurposeReason": "Fill and protect the chosen local reserve.",
+        "supplyReason": "The local reserve target is already met.",
+        "limitingConnection": {
+          "ids": [
+            "city",
+            "coast"
+          ],
+          "available": 4.8
+        }
+      }
+    },
+    {
+      "id": "cinderbelt",
+      "biomass": 8370.299,
+      "feedstock": 180000,
+      "organs": {
+        "feeder": 1,
+        "collector": 1,
+        "senses": 0,
+        "cortex": 1,
+        "shell": 0,
+        "nursery": 0,
+        "heart": 1,
+        "conduit": 0,
+        "furnace": 0,
+        "solar": 2,
+        "reef": 4,
+        "extractor": 0,
+        "deepcortex": 1,
+        "relay": 0,
+        "bulwark": 0,
+        "carrier_gate": 0,
+        "mobile_nursery": 1,
+        "refinery": 0,
+        "canopy_organ": 0,
+        "worldroot": 0,
+        "ark": 0,
+        "void_nursery": 1,
+        "stellar_heart": 0,
+        "archive": 0
+      },
+      "rate": {
+        "openingBiomass": 8370.299244999507,
+        "gather": 4.5917200000000005,
+        "refineryRate": 0,
+        "biomassRate": 4.471720000000001,
+        "capacity": 4.5917200000000005,
+        "supply": 78,
+        "demand": 35.39172,
+        "used": 35.39172,
+        "maintenance": 28.8,
+        "maintenanceDeficit": 0,
+        "maintenanceFactor": 1,
+        "deficitFraction": 0,
+        "survivalWindow": null,
+        "fuel": 0,
+        "fuelCapacity": 0,
+        "fuelFactor": 1,
+        "arkSupply": 0.02,
+        "healing": 0,
+        "dominionUpkeep": 0,
+        "healingRate": 0,
+        "regen": 14.399999999999999,
+        "powerFactor": 1,
+        "service": 1,
+        "daughterFactor": 0,
+        "transfer": 0,
+        "importRate": 0,
+        "connected": false,
+        "limitation": "",
+        "governanceFactor": 0,
+        "settlementFactor": 0,
+        "settlementUpkeep": 0.1
+      }
+    }
+  ],
+  "mostRepeated": [
+    [
+      "build:conduit",
+      27
+    ],
+    [
+      "build:collector",
+      20
+    ],
+    [
+      "build:reef",
+      18
+    ],
+    [
+      "ark-load:biomass",
+      13
+    ],
+    [
+      "build:feeder",
+      10
+    ],
+    [
+      "choice:wait",
+      10
+    ],
+    [
+      "build:heart",
+      9
+    ],
+    [
+      "build:solar",
+      9
+    ],
+    [
+      "group-move:foundry",
+      6
+    ],
+    [
+      "diplomatic-gift:directorate",
+      6
+    ],
+    [
+      "build:shell",
+      4
+    ],
+    [
+      "group-move:plateau",
+      4
+    ],
+    [
+      "build:deepcortex",
+      4
+    ],
+    [
+      "build:mobile_nursery",
+      4
+    ],
+    [
+      "mobility-pack:orbital",
+      4
+    ]
+  ],
+  "failedPrerequisites": [
+    [
+      "build:conduit: Needs 60 biomass at The City of Leth (48 stored).",
+      5574
+    ],
+    [
+      "build:shell: Discover The shape of danger first.",
+      1862
+    ],
+    [
+      "research:language: Already part of you.",
+      1275
+    ],
+    [
+      "build:conduit: Needs 60 biomass at The City of Leth (18 stored).",
+      1234
+    ],
+    [
+      "resolve:partnership: Establish roots in at least three locations.",
+      1209
+    ],
+    [
+      "research:rooting: Already part of you.",
+      1139
+    ],
+    [
+      "creature:warden: Grow brood nursery first.",
+      942
+    ],
+    [
+      "creature:envoy: Grow brood nursery first.",
+      942
+    ],
+    [
+      "build:nursery: Discover More than one body first.",
+      821
+    ],
+    [
+      "build:conduit: Discover More than one body first.",
+      821
+    ],
+    [
+      "research:symbiosis: Discover Understand the visitors first.",
+      685
+    ],
+    [
+      "research:rooting: Grow nerve chamber first.",
+      591
+    ],
+    [
+      "research:language: Grow nerve chamber first.",
+      591
+    ],
+    [
+      "research:defense: Grow nerve chamber first.",
+      591
+    ],
+    [
+      "research:defense: Already part of you.",
+      588
+    ],
+    [
+      "build:cortex: Grow listening tissue first.",
+      518
+    ],
+    [
+      "research:symbiosis: Already part of you.",
+      510
+    ],
+    [
+      "colonize:marsh: Discover More than one body first.",
+      472
+    ],
+    [
+      "creature:warden: Discover The shape of danger first.",
+      430
+    ],
+    [
+      "resolve:partnership: Grow a reserve heart at another site.",
+      400
+    ]
+  ],
+  "finales": [
+    {
+      "id": "join",
+      "name": "Join the greater organism",
+      "description": "Offer a supported continuation to the lineage, carrying the priorities you have deliberately chosen.",
+      "disabledReason": "Ratify a paid belonging compact at a lineage port after delivering 1,000 biomass. Existing independent minds retain their own rights."
+    },
+    {
+      "id": "resist",
+      "name": "Hold an independent boundary",
+      "description": "Defend multiple viable homes and preserve a lineage Mother cannot simply reclaim.",
+      "disabledReason": "Openly oppose Mother, withstand an intervention, and maintain two viable stellar homes under your direction."
+    },
+    {
+      "id": "bargain",
+      "name": "Agree on a different inheritance",
+      "description": "Use a shared settlement and sustained human agreements to negotiate terms of belonging.",
+      "disabledReason": "Ratify an autonomy compact through paid, sustained negotiations at a lineage port after delivering 500 biomass."
+    },
+    {
+      "id": "replace",
+      "name": "Take responsibility for the old nursery",
+      "description": "Take or destroy Mother’s productive and intervention capacity, secure her stronghold, and accept responsibility for what grows there next.",
+      "disabledReason": "Declare opposition before attempting to replace Mother."
+    },
+    {
+      "id": "separate",
+      "name": "Begin beyond her reach",
+      "description": "Establish a viable new home and provision an independent future for your own descendants.",
+      "disabledReason": "This life has ended."
+    }
+  ],
+  "inheritanceReport": {
+    "elapsed": 14056,
+    "elapsedSinceOpening": 3940,
+    "resolution": "separate",
+    "ending": {
+      "kind": "inheritance",
+      "title": "Begin beyond her reach",
+      "body": "At The Cinder Belt, a prepared nursery receives an inheritance you chose.\n\nFirst priority: cultivate. Relationship to native civilizations: partner. Future minds are promised the right to become independent. Their actual births still require paid bodies and provision.\n\nYour separate settlement with Mother rests on the homes, reserves, and relationships that survived to support it. The people and minds in those places have histories of their own."
+    },
+    "discoveries": [
+      "language",
+      "rooting",
+      "defense",
+      "symbiosis",
+      "sovereignty",
+      "cartography",
+      "radiant_lattices",
+      "canopy",
+      "cultivated_ecology",
+      "delegation",
+      "deep_cognition",
+      "continental",
+      "alien_digest",
+      "planetary_metabolism",
+      "worldmind",
+      "mobility",
+      "modular_bodies",
+      "living_transit",
+      "loadbearing_memory",
+      "mineral_metabolism",
+      "heavy_frames",
+      "closed_ecologies",
+      "ark_design",
+      "thermal_symbiosis",
+      "void_adaptation",
+      "stellar_navigation",
+      "independent_broods",
+      "treaty_architecture",
+      "lineage_memory",
+      "reciprocal_inheritance",
+      "memory_continuity",
+      "chosen_hunger",
+      "seedcraft"
+    ],
+    "projects": [],
+    "configurations": [
+      "host",
+      "partnership",
+      "commonwealth"
+    ],
+    "mother": {
+      "opposed": false,
+      "repelled": 0,
+      "capability": {
+        "productiveSites": [
+          "rendezvous",
+          "cradle"
+        ],
+        "supportSites": [
+          "rendezvous",
+          "cradle"
+        ],
+        "groups": 0,
+        "projects": 0,
+        "strongholdControlled": false,
+        "defeated": false
+      }
+    },
+    "operations": [],
+    "finales": [
+      {
+        "id": "join",
+        "name": "Join the greater organism",
+        "description": "Offer a supported continuation to the lineage, carrying the priorities you have deliberately chosen.",
+        "disabledReason": "Ratify a paid belonging compact at a lineage port after delivering 1,000 biomass. Existing independent minds retain their own rights."
+      },
+      {
+        "id": "resist",
+        "name": "Hold an independent boundary",
+        "description": "Defend multiple viable homes and preserve a lineage Mother cannot simply reclaim.",
+        "disabledReason": "Openly oppose Mother, withstand an intervention, and maintain two viable stellar homes under your direction."
+      },
+      {
+        "id": "bargain",
+        "name": "Agree on a different inheritance",
+        "description": "Use a shared settlement and sustained human agreements to negotiate terms of belonging.",
+        "disabledReason": "Ratify an autonomy compact through paid, sustained negotiations at a lineage port after delivering 500 biomass."
+      },
+      {
+        "id": "replace",
+        "name": "Take responsibility for the old nursery",
+        "description": "Take or destroy Mother’s productive and intervention capacity, secure her stronghold, and accept responsibility for what grows there next.",
+        "disabledReason": "Declare opposition before attempting to replace Mother."
+      },
+      {
+        "id": "separate",
+        "name": "Begin beyond her reach",
+        "description": "Establish a viable new home and provision an independent future for your own descendants.",
+        "disabledReason": "This life has ended."
+      }
+    ],
+    "ark": {
+      "built": true,
+      "capital": 2200,
+      "siteId": "orbital",
+      "location": "cinderbelt",
+      "biomass": 1909.7924749999956,
+      "passengers": 0,
+      "capacity": 6000,
+      "passengerCapacity": 3000000,
+      "launched": true,
+      "voyage": null
+    },
+    "negotiation": null,
+    "compact": null,
+    "sites": [
+      {
+        "id": "marsh",
+        "biomass": 2343.2159600001146,
+        "health": 1,
+        "organs": {
+          "feeder": 6,
+          "collector": 1,
+          "senses": 0,
+          "cortex": 1,
+          "shell": 2,
+          "nursery": 0,
+          "heart": 1,
+          "conduit": 5,
+          "furnace": 0,
+          "solar": 1,
+          "reef": 2,
+          "extractor": 0,
+          "deepcortex": 0,
+          "relay": 1,
+          "bulwark": 0,
+          "carrier_gate": 1,
+          "mobile_nursery": 1,
+          "refinery": 0,
+          "canopy_organ": 0,
+          "worldroot": 0,
+          "ark": 0,
+          "void_nursery": 0,
+          "stellar_heart": 0,
+          "archive": 0
+        },
+        "rate": {
+          "openingBiomass": 2343.2159600001146,
+          "gather": 5.44,
+          "refineryRate": 0,
+          "biomassRate": 5.44,
+          "capacity": 5.44,
+          "supply": 35,
+          "demand": 30.84,
+          "used": 30.84,
+          "maintenance": 25.4,
+          "maintenanceDeficit": 0,
+          "maintenanceFactor": 1,
+          "deficitFraction": 0,
+          "survivalWindow": null,
+          "fuel": 0,
+          "fuelCapacity": 0,
+          "fuelFactor": 1,
+          "arkSupply": 0,
+          "healing": 0,
+          "dominionUpkeep": 0,
+          "healingRate": 0,
+          "regen": 8.16,
+          "powerFactor": 1,
+          "service": 1,
+          "daughterFactor": 0,
+          "transfer": 0,
+          "importRate": 0,
+          "connected": true,
+          "limitation": "",
+          "governanceFactor": 0,
+          "settlementFactor": 0,
+          "settlementUpkeep": 0
+        }
+      },
+      {
+        "id": "quarry",
+        "biomass": 2343.2159600001146,
+        "health": 1,
+        "organs": {
+          "feeder": 6,
+          "collector": 1,
+          "senses": 0,
+          "cortex": 1,
+          "shell": 2,
+          "nursery": 0,
+          "heart": 1,
+          "conduit": 3,
+          "furnace": 0,
+          "solar": 1,
+          "reef": 2,
+          "extractor": 0,
+          "deepcortex": 0,
+          "relay": 1,
+          "bulwark": 0,
+          "carrier_gate": 1,
+          "mobile_nursery": 1,
+          "refinery": 0,
+          "canopy_organ": 0,
+          "worldroot": 0,
+          "ark": 0,
+          "void_nursery": 0,
+          "stellar_heart": 0,
+          "archive": 0
+        },
+        "rate": {
+          "openingBiomass": 2343.2159600001146,
+          "gather": 5.44,
+          "refineryRate": 0,
+          "biomassRate": 5.44,
+          "capacity": 5.44,
+          "supply": 35,
+          "demand": 29.64,
+          "used": 29.64,
+          "maintenance": 24.2,
+          "maintenanceDeficit": 0,
+          "maintenanceFactor": 1,
+          "deficitFraction": 0,
+          "survivalWindow": null,
+          "fuel": 0,
+          "fuelCapacity": 0,
+          "fuelFactor": 1,
+          "arkSupply": 0,
+          "healing": 0,
+          "dominionUpkeep": 0,
+          "healingRate": 0,
+          "regen": 7.800000000000001,
+          "powerFactor": 1,
+          "service": 1,
+          "daughterFactor": 0,
+          "transfer": 0,
+          "importRate": 0,
+          "connected": true,
+          "limitation": "",
+          "governanceFactor": 0,
+          "settlementFactor": 0,
+          "settlementUpkeep": 0
+        }
+      },
+      {
+        "id": "reservoir",
+        "biomass": 83548.32215005954,
+        "health": 1,
+        "organs": {
+          "feeder": 4,
+          "collector": 4,
+          "senses": 1,
+          "cortex": 2,
+          "shell": 1,
+          "nursery": 1,
+          "heart": 0,
+          "conduit": 12,
+          "furnace": 0,
+          "solar": 3,
+          "reef": 3,
+          "extractor": 1,
+          "deepcortex": 3,
+          "relay": 1,
+          "bulwark": 0,
+          "carrier_gate": 1,
+          "mobile_nursery": 0,
+          "refinery": 0,
+          "canopy_organ": 0,
+          "worldroot": 0,
+          "ark": 0,
+          "void_nursery": 0,
+          "stellar_heart": 0,
+          "archive": 0
+        },
+        "rate": {
+          "openingBiomass": 83548.32215005954,
+          "gather": 6.2744,
+          "refineryRate": 0,
+          "biomassRate": 6.2744,
+          "capacity": 6.2744,
+          "supply": 98,
+          "demand": 62.074400000000004,
+          "used": 62.074400000000004,
+          "maintenance": 53.800000000000004,
+          "maintenanceDeficit": 0,
+          "maintenanceFactor": 1,
+          "deficitFraction": 0,
+          "survivalWindow": null,
+          "fuel": 0,
+          "fuelCapacity": 0,
+          "fuelFactor": 1,
+          "arkSupply": 0,
+          "healing": 0,
+          "dominionUpkeep": 0,
+          "healingRate": 0,
+          "regen": 10.979999999999999,
+          "powerFactor": 1,
+          "service": 1,
+          "daughterFactor": 0,
+          "transfer": 0,
+          "importRate": 0,
+          "connected": true,
+          "limitation": "",
+          "governanceFactor": 0,
+          "settlementFactor": 0,
+          "settlementUpkeep": 0
+        }
+      },
+      {
+        "id": "ridge",
+        "biomass": 2762.069100000155,
+        "health": 1,
+        "organs": {
+          "feeder": 2,
+          "collector": 0,
+          "senses": 0,
+          "cortex": 1,
+          "shell": 2,
+          "nursery": 0,
+          "heart": 1,
+          "conduit": 0,
+          "furnace": 0,
+          "solar": 1,
+          "reef": 2,
+          "extractor": 0,
+          "deepcortex": 0,
+          "relay": 0,
+          "bulwark": 0,
+          "carrier_gate": 0,
+          "mobile_nursery": 1,
+          "refinery": 0,
+          "canopy_organ": 0,
+          "worldroot": 0,
+          "ark": 0,
+          "void_nursery": 0,
+          "stellar_heart": 0,
+          "archive": 0
+        },
+        "rate": {
+          "openingBiomass": 2762.069100000155,
+          "gather": 3.6800000000000006,
+          "refineryRate": 0,
+          "biomassRate": 3.6800000000000006,
+          "capacity": 3.6800000000000006,
+          "supply": 32,
+          "demand": 16.28,
+          "used": 16.28,
+          "maintenance": 12.6,
+          "maintenanceDeficit": 0,
+          "maintenanceFactor": 1,
+          "deficitFraction": 0,
+          "survivalWindow": null,
+          "fuel": 0,
+          "fuelCapacity": 0,
+          "fuelFactor": 1,
+          "arkSupply": 0,
+          "healing": 0,
+          "dominionUpkeep": 0,
+          "healingRate": 0,
+          "regen": 7.86,
+          "powerFactor": 1,
+          "service": 1,
+          "daughterFactor": 0,
+          "transfer": 0,
+          "importRate": 0,
+          "connected": true,
+          "limitation": "",
+          "governanceFactor": 0,
+          "settlementFactor": 0,
+          "settlementUpkeep": 0
+        }
+      },
+      {
+        "id": "cinderbelt",
+        "biomass": 8370.299244999507,
+        "health": 1,
+        "organs": {
+          "feeder": 1,
+          "collector": 1,
+          "senses": 0,
+          "cortex": 1,
+          "shell": 0,
+          "nursery": 0,
+          "heart": 1,
+          "conduit": 0,
+          "furnace": 0,
+          "solar": 2,
+          "reef": 4,
+          "extractor": 0,
+          "deepcortex": 1,
+          "relay": 0,
+          "bulwark": 0,
+          "carrier_gate": 0,
+          "mobile_nursery": 1,
+          "refinery": 0,
+          "canopy_organ": 0,
+          "worldroot": 0,
+          "ark": 0,
+          "void_nursery": 1,
+          "stellar_heart": 0,
+          "archive": 0
+        },
+        "rate": {
+          "openingBiomass": 8370.299244999507,
+          "gather": 4.5917200000000005,
+          "refineryRate": 0,
+          "biomassRate": 4.471720000000001,
+          "capacity": 4.5917200000000005,
+          "supply": 78,
+          "demand": 35.39172,
+          "used": 35.39172,
+          "maintenance": 28.8,
+          "maintenanceDeficit": 0,
+          "maintenanceFactor": 1,
+          "deficitFraction": 0,
+          "survivalWindow": null,
+          "fuel": 0,
+          "fuelCapacity": 0,
+          "fuelFactor": 1,
+          "arkSupply": 0.02,
+          "healing": 0,
+          "dominionUpkeep": 0,
+          "healingRate": 0,
+          "regen": 14.399999999999999,
+          "powerFactor": 1,
+          "service": 1,
+          "daughterFactor": 0,
+          "transfer": 0,
+          "importRate": 0,
+          "connected": false,
+          "limitation": "",
+          "governanceFactor": 0,
+          "settlementFactor": 0,
+          "settlementUpkeep": 0.1
+        }
+      },
+      {
+        "id": "pelagos",
+        "biomass": 0,
+        "health": 1,
+        "organs": {
+          "feeder": 0,
+          "collector": 0,
+          "senses": 0,
+          "cortex": 0,
+          "shell": 0,
+          "nursery": 0,
+          "heart": 0,
+          "conduit": 0,
+          "furnace": 0,
+          "solar": 0,
+          "reef": 0,
+          "extractor": 0,
+          "deepcortex": 0,
+          "relay": 0,
+          "bulwark": 0,
+          "carrier_gate": 0,
+          "mobile_nursery": 0,
+          "refinery": 0,
+          "canopy_organ": 0,
+          "worldroot": 0,
+          "ark": 0,
+          "void_nursery": 0,
+          "stellar_heart": 0,
+          "archive": 0
+        }
+      }
+    ],
+    "descendants": {
+      "create": {
+        "siteId": "cinderbelt",
+        "siteName": "The Cinder Belt",
+        "fee": 180,
+        "provision": 180,
+        "capital": 69,
+        "cost": 429,
+        "duration": 180,
+        "energy": 4,
+        "attention": 3,
+        "inheritance": {
+          "priority": "cultivate",
+          "natives": "partner",
+          "autonomy": "free"
+        },
+        "description": "Allocate this existing uninhabited heart-and-nursery body, its reserves, and stationed groups to a new mind. Fund her new nerve chamber and starting reserve here; retain another commanded heart.",
+        "disabledReason": "This life has ended."
+      },
+      "jobs": [],
+      "records": [
+        {
+          "id": "descendant-1",
+          "daughterId": "daughter-brood-1",
+          "parentId": "player",
+          "siteId": "ridge",
+          "startedAt": 13314,
+          "bornAt": 13494,
+          "inheritance": {
+            "priority": "cultivate",
+            "natives": "partner",
+            "autonomy": "free"
+          },
+          "fee": 180,
+          "capital": 55,
+          "provision": 180,
+          "cost": 415,
+          "bodyCapital": 1485,
+          "infrastructureCapital": 0,
+          "allocatedAnatomy": {
+            "cortex": [
+              55
+            ],
+            "heart": [
+              100
+            ],
+            "solar": [
+              360
+            ],
+            "reef": [
+              280,
+              350
+            ],
+            "mobile_nursery": [
+              340
+            ]
+          },
+          "reserveAtBirth": 1180.4991,
+          "proof": {
+            "siteId": "ridge",
+            "siteName": "The listening ridge",
+            "progress": 240,
+            "duration": 240,
+            "produced": 120,
+            "productionRequired": 120,
+            "qualified": true,
+            "qualifiedAt": 13734,
+            "reason": "",
+            "requirements": [
+              {
+                "id": "authority",
+                "label": "Her own surviving territory and heart",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "independence",
+                "label": "Recognized independent decision rights",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "health",
+                "label": "Healthy living anatomy",
+                "value": 1,
+                "required": 0.9,
+                "unit": "fraction",
+                "met": true
+              },
+              {
+                "id": "cognition",
+                "label": "Her own local cognition",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "nursery",
+                "label": "Her own local nursery",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "reserve",
+                "label": "Her opening local reserve",
+                "value": 2762.069100000155,
+                "required": 120,
+                "unit": "biomass",
+                "met": true
+              },
+              {
+                "id": "maintenance",
+                "label": "Maintenance, fuel, and obligations supplied",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "yield",
+                "label": "Net local production after contributions",
+                "value": 3.6800000000000006,
+                "required": 0.25,
+                "unit": "biomass/s",
+                "met": true
+              },
+              {
+                "id": "imports",
+                "label": "Operating without outside material or civic payments",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              }
+            ],
+            "rates": {
+              "biomassRate": 3.6800000000000006,
+              "imports": 0,
+              "gather": 3.6800000000000006,
+              "energySupply": 32,
+              "energyDemand": 16.28
+            }
+          },
+          "name": "Aster",
+          "parentName": "The unnamed",
+          "siteName": "The listening ridge",
+          "status": "independent",
+          "holdings": [
+            {
+              "id": "ridge",
+              "name": "The listening ridge",
+              "biomass": 2762.069100000155
+            }
+          ]
+        },
+        {
+          "id": "descendant-2",
+          "daughterId": "daughter-brood-2",
+          "parentId": "player",
+          "siteId": "marsh",
+          "startedAt": 13455,
+          "bornAt": 13635,
+          "inheritance": {
+            "priority": "cultivate",
+            "natives": "partner",
+            "autonomy": "free"
+          },
+          "fee": 180,
+          "capital": 55,
+          "provision": 180,
+          "cost": 415,
+          "bodyCapital": 3093,
+          "infrastructureCapital": 0,
+          "allocatedAnatomy": {
+            "feeder": [
+              18,
+              23
+            ],
+            "collector": [
+              28
+            ],
+            "cortex": [
+              55
+            ],
+            "shell": [
+              45
+            ],
+            "heart": [
+              100
+            ],
+            "conduit": [
+              60,
+              75,
+              94,
+              118,
+              147
+            ],
+            "solar": [
+              360
+            ],
+            "reef": [
+              280,
+              350
+            ],
+            "relay": [
+              520
+            ],
+            "carrier_gate": [
+              480
+            ],
+            "mobile_nursery": [
+              340
+            ]
+          },
+          "reserveAtBirth": 1180.65596,
+          "proof": {
+            "siteId": "marsh",
+            "siteName": "Glasswater marsh",
+            "progress": 240,
+            "duration": 240,
+            "produced": 120,
+            "productionRequired": 120,
+            "qualified": true,
+            "qualifiedAt": 13875,
+            "reason": "",
+            "requirements": [
+              {
+                "id": "authority",
+                "label": "Her own surviving territory and heart",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "independence",
+                "label": "Recognized independent decision rights",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "health",
+                "label": "Healthy living anatomy",
+                "value": 1,
+                "required": 0.9,
+                "unit": "fraction",
+                "met": true
+              },
+              {
+                "id": "cognition",
+                "label": "Her own local cognition",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "nursery",
+                "label": "Her own local nursery",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "reserve",
+                "label": "Her opening local reserve",
+                "value": 2343.2159600001146,
+                "required": 120,
+                "unit": "biomass",
+                "met": true
+              },
+              {
+                "id": "maintenance",
+                "label": "Maintenance, fuel, and obligations supplied",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "yield",
+                "label": "Net local production after contributions",
+                "value": 5.44,
+                "required": 0.25,
+                "unit": "biomass/s",
+                "met": true
+              },
+              {
+                "id": "imports",
+                "label": "Operating without outside material or civic payments",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              }
+            ],
+            "rates": {
+              "biomassRate": 5.44,
+              "imports": 0,
+              "gather": 5.44,
+              "energySupply": 35,
+              "energyDemand": 30.84
+            }
+          },
+          "name": "Serein",
+          "parentName": "The unnamed",
+          "siteName": "Glasswater marsh",
+          "status": "independent",
+          "holdings": [
+            {
+              "id": "marsh",
+              "name": "Glasswater marsh",
+              "biomass": 2343.2159600001146
+            }
+          ]
+        },
+        {
+          "id": "descendant-3",
+          "daughterId": "daughter-brood-3",
+          "parentId": "player",
+          "siteId": "quarry",
+          "startedAt": 13455,
+          "bornAt": 13635,
+          "inheritance": {
+            "priority": "cultivate",
+            "natives": "partner",
+            "autonomy": "free"
+          },
+          "fee": 180,
+          "capital": 55,
+          "provision": 180,
+          "cost": 415,
+          "bodyCapital": 2828,
+          "infrastructureCapital": 0,
+          "allocatedAnatomy": {
+            "feeder": [
+              18,
+              23
+            ],
+            "collector": [
+              28
+            ],
+            "cortex": [
+              55
+            ],
+            "shell": [
+              45
+            ],
+            "heart": [
+              100
+            ],
+            "conduit": [
+              60,
+              75,
+              94
+            ],
+            "solar": [
+              360
+            ],
+            "reef": [
+              280,
+              350
+            ],
+            "relay": [
+              520
+            ],
+            "carrier_gate": [
+              480
+            ],
+            "mobile_nursery": [
+              340
+            ]
+          },
+          "reserveAtBirth": 1180.65596,
+          "proof": {
+            "siteId": "quarry",
+            "siteName": "The white quarry",
+            "progress": 240,
+            "duration": 240,
+            "produced": 120,
+            "productionRequired": 120,
+            "qualified": true,
+            "qualifiedAt": 13875,
+            "reason": "",
+            "requirements": [
+              {
+                "id": "authority",
+                "label": "Her own surviving territory and heart",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "independence",
+                "label": "Recognized independent decision rights",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "health",
+                "label": "Healthy living anatomy",
+                "value": 1,
+                "required": 0.9,
+                "unit": "fraction",
+                "met": true
+              },
+              {
+                "id": "cognition",
+                "label": "Her own local cognition",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "nursery",
+                "label": "Her own local nursery",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "reserve",
+                "label": "Her opening local reserve",
+                "value": 2343.2159600001146,
+                "required": 120,
+                "unit": "biomass",
+                "met": true
+              },
+              {
+                "id": "maintenance",
+                "label": "Maintenance, fuel, and obligations supplied",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              },
+              {
+                "id": "yield",
+                "label": "Net local production after contributions",
+                "value": 5.44,
+                "required": 0.25,
+                "unit": "biomass/s",
+                "met": true
+              },
+              {
+                "id": "imports",
+                "label": "Operating without outside material or civic payments",
+                "value": 1,
+                "required": 1,
+                "unit": "",
+                "met": true
+              }
+            ],
+            "rates": {
+              "biomassRate": 5.44,
+              "imports": 0,
+              "gather": 5.44,
+              "energySupply": 35,
+              "energyDemand": 29.64
+            }
+          },
+          "name": "Morrow",
+          "parentName": "The unnamed",
+          "siteName": "The white quarry",
+          "status": "independent",
+          "holdings": [
+            {
+              "id": "quarry",
+              "name": "The white quarry",
+              "biomass": 2343.2159600001146
+            }
+          ]
+        }
+      ],
+      "qualified": true,
+      "qualifiedCount": 3,
+      "requiredCount": 3,
+      "reason": "",
+      "commonwealthQualified": true
+    },
+    "blockers": [
+      [
+        "build:worldroot:marsh",
+        "Needs 1600 biomass at Glasswater marsh (1000 stored)."
+      ],
+      [
+        "build:worldroot:quarry",
+        "Needs 1600 biomass at The white quarry (341 stored)."
+      ]
+    ],
+    "actions": [
+      {
+        "time": 13314,
+        "action": "descendant-create",
+        "siteId": "ridge"
+      },
+      {
+        "time": 13315,
+        "action": "build",
+        "id": "relay",
+        "siteId": "marsh"
+      },
+      {
+        "time": 13315,
+        "action": "build",
+        "id": "relay",
+        "siteId": "quarry"
+      },
+      {
+        "time": 13317,
+        "action": "build",
+        "id": "carrier_gate",
+        "siteId": "marsh"
+      },
+      {
+        "time": 13322,
+        "action": "build",
+        "id": "carrier_gate",
+        "siteId": "quarry"
+      },
+      {
+        "time": 13339,
+        "action": "build",
+        "id": "conduit",
+        "siteId": "marsh"
+      },
+      {
+        "time": 13339,
+        "action": "build",
+        "id": "conduit",
+        "siteId": "quarry"
+      },
+      {
+        "time": 13364,
+        "action": "build",
+        "id": "conduit",
+        "siteId": "marsh"
+      },
+      {
+        "time": 13389,
+        "action": "build",
+        "id": "conduit",
+        "siteId": "marsh"
+      },
+      {
+        "time": 13455,
+        "action": "descendant-create",
+        "siteId": "marsh"
+      },
+      {
+        "time": 13455,
+        "action": "descendant-create",
+        "siteId": "quarry"
+      },
+      {
+        "time": 13876,
+        "action": "finale",
+        "id": "separate"
+      }
+    ]
+  }
+}

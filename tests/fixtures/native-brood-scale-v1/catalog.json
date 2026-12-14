@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "scope": "Authored bounded native brood scale and partial-deployment scenarios. Not earned campaign pacing, browser or planetary army-scale evidence.",
+  "runner": "timeout 55s node --test tests/native-brood-scale.test.js tests/hive-mutations-engine.test.js tests/campaign-outcome-ui.test.js",
+  "scenarios": [
+    {
+      "id": "paid-thirteenth-body",
+      "test": "tests/native-brood-scale.test.js",
+      "name": "native paid thirteenth creature completes and current save preserves the larger brood exactly",
+      "checkpoint": {
+        "kind": "authored",
+        "constructor": "authored() plus twelve existing wardens with exact 840 kg capital deducted from the authored reserve",
+        "sourceSha256": "aca24a05ca165c07ab98f7ff44169e0057b12122a4f8f889aad1ec266885cf58",
+        "notes": "Existing nursery, operating anatomy, discoveries, 2000 kg opening reserve and twelve prior bodies are authored. No earned progression or population grant is claimed."
+      },
+      "continuation": {
+        "timeStep": 0.25,
+        "maxNativeSeconds": 100,
+        "commands": [
+          "creature warden at the actual nursery"
+        ],
+        "stopAt": [
+          "native decision",
+          "personal decision",
+          "paid creature completes",
+          "native budget exhausted"
+        ],
+        "assistanceDuringContinuation": []
+      },
+      "expected": [
+        "The thirteenth body debits exactly 70 kg before growth.",
+        "Native project work completes under the shared attention and local power allocation.",
+        "Compatible paid body capital coheres into one located formation.",
+        "Per-body maintenance grows; absent nursery still blocks later creation.",
+        "Current saves above twelve, including a 1001-body two-chunk unit boundary, restore exactly."
+      ]
+    },
+    {
+      "id": "partial-deployment-preserves-guards",
+      "test": "tests/native-brood-scale.test.js",
+      "name": "exact quantity separation preserves paid adapted members and permits deployment while leaving guards",
+      "checkpoint": {
+        "kind": "authored",
+        "constructor": "authored() plus an adjacent owned root and four explicitly authored armored wardens at 80% readiness with 31 kg supply",
+        "sourceSha256": "aca24a05ca165c07ab98f7ff44169e0057b12122a4f8f889aad1ec266885cf58"
+      },
+      "continuation": {
+        "commands": [
+          "group-split count 2",
+          "operation defend with only the separated formation"
+        ],
+        "assistanceDuringContinuation": []
+      },
+      "expected": [
+        "Exact paid capital entries divide into 2+2; no duplicate body is made.",
+        "Readiness, location, carried supply and paid adaptation investment are conserved.",
+        "The separated pair enters an actual public operation; the original pair remains locally effective.",
+        "Both split and deployed states restore exactly.",
+        "The native formation card exposes an arbitrary integer quantity and selected body counts."
+      ]
+    },
+    {
+      "id": "structural-storage-and-support",
+      "test": "tests/native-brood-scale.test.js",
+      "checkpoint": {
+        "kind": "authored-unit",
+        "sourceSha256": "aca24a05ca165c07ab98f7ff44169e0057b12122a4f8f889aad1ec266885cf58"
+      },
+      "expected": [
+        "1000 capital entries per chunk and 2000 formation records remain explicit save-size safeguards, not a replacement balance cap.",
+        "Pending nursery bodies are packed in storage quotes before spending.",
+        "Assignments, refits, adaptations, readiness differences and location differences prevent accidental merging.",
+        "Invalid/reserved splits are atomic failures.",
+        "Separate formations add more shared attention demand than a coherent brood of equal size.",
+        "All bodies retain real native upkeep and reduced readiness/defense during power shortage."
+      ]
+    }
+  ],
+  "contentToTest": {
+    "src/forces.js": [
+      "paid body aggregation",
+      "exact split ownership",
+      "shared formation attention demand",
+      "structural storage quoting",
+      "per-body upkeep"
+    ],
+    "src/engine.js": [
+      "native creature admission",
+      "paid nursery completion",
+      "current-save creature counts",
+      "physical nursery guard"
+    ],
+    "src/forces-ui.js": [
+      "arbitrary quantity separation control",
+      "actual selected-body count"
+    ],
+    "src/app.js": [
+      "group-split dispatch from the exact quantity input"
+    ]
+  },
+  "coverageGaps": [
+    "No fresh or earned full-campaign run is asserted by these authored scenarios.",
+    "The parent release owns browser interaction and deployment acceptance; this worker ran no browser.",
+    "This is bounded local native formation representation. Continental armies remain the existing aggregate planetary-anatomy owner, not millions of independent native entities.",
+    "The final save-size boundary is a technical safety guard; no lifetime unlimited formation claim is made."
+  ]
+}

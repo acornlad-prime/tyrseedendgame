@@ -1,0 +1,4 @@
+/** Emergence is the only constructor. This is not a nursery recipe. */
+export const HIDDEN_COMPOSITE_FORM=Object.freeze({id:'hidden_composite',name:'Unfolded composite',subtitle:'A concealed body turned inside out',description:'Surviving parasite tissue and repurposed host anatomy form one exposed mobile body. It carries its own food, pays normal upkeep and movement, and gains no territory merely by appearing.',cost:60,energy:1.2,attention:1,rate:.3,defense:4,transport:0,emergenceOnly:true,requires:[],icon:'warden'});
+/** Native group modifiers scale actual remaining capital, not a free unit count. */
+export function hiddenCompositeScale(group){if(group?.formId!==HIDDEN_COMPOSITE_FORM.id)return 1;const capital=(group.capital||[]).reduce((a,x)=>a+(Number.isFinite(x)&&x>0?x:0),0);return capital/(HIDDEN_COMPOSITE_FORM.cost*Math.max(1,group.capital?.length||0));}

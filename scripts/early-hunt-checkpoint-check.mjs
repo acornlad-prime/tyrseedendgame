@@ -1,0 +1,8 @@
+#!/usr/bin/env node
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {restoreGame} from '../src/engine.js';
+const root=process.argv[2]||'tests/fixtures/early-organism/earned-hunt-v1',read=p=>readFileSync(`${root}/${p}`),hash=b=>createHash('sha256').update(b).digest('hex'),catalog=JSON.parse(read('catalog.json')),proof=JSON.parse(read('provenance.json'));
+assert.equal(proof.kind,'earned-derived');assert.deepEqual(proof.assistance,[]);assert.ok(proof.finalRuntimeEligible);assert.equal(hash(read('runner.mjs')),proof.runnerSha256);assert.equal(hash(readFileSync(proof.parent.path)),proof.parent.sha256);assert.equal(hash(JSON.stringify(proof.sourceFiles)),proof.sourceFingerprint);
+for(const c of catalog.checkpoints){const bytes=read(c.path);assert.equal(hash(bytes),c.sha256);assert.equal(c.sourceFingerprint,proof.sourceFingerprint);const raw=JSON.parse(bytes),s=restoreGame(raw);assert.deepEqual(s,raw,`${c.id}: exact import`);assert.equal(s.localHabitat.externalInputKg,45);assert.equal(s.encounterConsumption.deaths,1);assert.equal(s.encounterConsumption.people,1);assert.equal(s.firstContact.hunt.evidence.missing,1);assert.equal(s.lifeAccount.receipts.filter(r=>r.sourceSystem==='encounter'&&r.sourceId==='first-visitor'&&r.eventId==='consumed').length,1);if(c.id==='consumed')assert.equal(s.firstContact.phase,'report');else {assert.equal(s.firstContact.suppliesCommitted,40);assert.equal(s.firstContact.phase,c.id==='funded-search'?'search':catalog.expectedTerminal.phase);}console.log(`Verified ${c.id}: ${s.elapsed}s; one death, 45kg held-meal ledger, exact import`);}

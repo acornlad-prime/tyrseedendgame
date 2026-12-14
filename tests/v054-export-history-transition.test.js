@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {continuousHash,verifyContinuousJournal,validateNativeExportHistoryRepairTransition} from '../scripts/helpers/continuous-campaign-v054.mjs';
+const read=p=>JSON.parse(fs.readFileSync(p));
+test('export-history source repair accepts exact reviewed186 boundary without advancing or rewriting its life',()=>{
+ const life=read('artifacts/v054-continuous/186-actual-indian-construction-support/checkpoint.json'),receipt=read('artifacts/v054-native-export-history-repair-186.json'),proof=verifyContinuousJournal(life.records),before=JSON.stringify(life);
+ assert.equal(proof.stateSha256,continuousHash(life.state));assert.equal(life.state.elapsed,62791.25);assert.equal(validateNativeExportHistoryRepairTransition(receipt,proof.sourceFingerprint,receipt.toFingerprint,proof.stateSha256),true);assert.equal(JSON.stringify(life),before);
+ for(const change of [p=>p.kind='reviewed-presentation-transition',p=>p.historicalStateRewritten=true,p=>p.appliedBy='rewrite old sightings',p=>p.stateChangesAtBoundary.push('mass'),p=>p.stateSha256='f'.repeat(64),p=>p.sourceReview.files[0].afterSha256='f'.repeat(64),p=>p.afterManifest.find(r=>r.path==='src/engine.js').sha256='f'.repeat(64),p=>p.afterManifest.push({path:'src/unreviewed-owner.js',sha256:'f'.repeat(64)}),p=>p.afterManifest=p.afterManifest.filter(r=>r.path!=='src/planetary-export-history.js'),p=>p.beforeManifest.find(r=>r.path==='src/planetary-metabolism.js').sha256='f'.repeat(64)]){const altered=structuredClone(receipt);change(altered);assert.throws(()=>validateNativeExportHistoryRepairTransition(altered,proof.sourceFingerprint,receipt.toFingerprint,proof.stateSha256));}
+});

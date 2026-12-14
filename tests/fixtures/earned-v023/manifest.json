@@ -1,0 +1,120 @@
+{
+  "description": "Original uncompleted v0.23 earned near-end checkpoints, byte-preserved before public migration. No injected state or cleared endings.",
+  "sourceDirectory": "/workspace/shared/v023-earned",
+  "provenanceCaveat": "Existing verification records engine f2cec30 and driver e25c78b for final verification, not an exact source revision for each exported checkpoint. Prior v1 domain receipts are preserved by v2 migration. Do not claim these are freshly earned under current runtime.",
+  "fixtures": [
+    {
+      "branch": "cooperative",
+      "file": "cooperative-inheritance-latest.json.gz.b64",
+      "originalFile": "cooperative-inheritance-latest.json",
+      "sha256": "1f6f7ed0778f79966001d158d74286dacffd5c26fa3f2ecada8997018b9a395e",
+      "originalBytes": 257106,
+      "gzipBytes": 37962,
+      "version": 22,
+      "elapsed": 14450,
+      "ending": null,
+      "government": "partnership",
+      "microbialLegacy": false,
+      "completedMicroscopicJobs": 5,
+      "hungerDomainsVersion": 1,
+      "outcome": null,
+      "usedMarinePassages": 6
+    },
+    {
+      "branch": "dominion",
+      "file": "dominion-inheritance-latest.json.gz.b64",
+      "originalFile": "dominion-inheritance-latest.json",
+      "sha256": "98fbad0508a23e2086d23dce4cef1474c1bde3abb21f309497fdd2393b3cc5f5",
+      "originalBytes": 288978,
+      "gzipBytes": 42878,
+      "version": 22,
+      "elapsed": 16280,
+      "ending": null,
+      "government": "dominion",
+      "microbialLegacy": false,
+      "completedMicroscopicJobs": 5,
+      "hungerDomainsVersion": 1,
+      "outcome": null,
+      "usedMarinePassages": 6
+    },
+    {
+      "branch": "unified",
+      "file": "unified-inheritance-latest.json.gz.b64",
+      "originalFile": "unified-inheritance-latest.json",
+      "sha256": "f80d904a7e2daec72fdc4b8d92a4d8f6485f095c3a135dabf79a0d8de52eae08",
+      "originalBytes": 289462,
+      "gzipBytes": 43300,
+      "version": 22,
+      "elapsed": 14600,
+      "ending": null,
+      "government": "unified",
+      "microbialLegacy": false,
+      "completedMicroscopicJobs": 5,
+      "hungerDomainsVersion": 1,
+      "outcome": null,
+      "usedMarinePassages": 6
+    }
+  ],
+  "provenance": [
+    {
+      "file": "run-connected.mjs",
+      "sha256": "e8c68a1114d17bea080395673d55c8d23652d38aecf70934ff08a0be68d87aa6",
+      "purpose": "Historical evidence only; original absolute paths retained, do not execute."
+    },
+    {
+      "file": "resume-connected.mjs",
+      "sha256": "75abf7634cef09fb27102da69757eda5129cfb95332e276a2f494f9c2553423c",
+      "purpose": "Historical evidence only; original absolute paths retained, do not execute."
+    },
+    {
+      "file": "resume-latest.mjs",
+      "sha256": "9aab7f25d665db2e8b1ccf707629aa58d9d09d867923c9b32eefb03218899205",
+      "purpose": "Historical evidence only; original absolute paths retained, do not execute."
+    },
+    {
+      "file": "run-branch.mjs",
+      "sha256": "942a5bf332050467a5ab31205c0312b89af52c95fd7837ec507176b4b96e1861",
+      "purpose": "Historical evidence only; original absolute paths retained, do not execute."
+    },
+    {
+      "file": "verify-acceptance.mjs",
+      "sha256": "2a1e4c27d04922caed43fcb82ce5a71d4e71ce7868b8058f4516f9a5044a91df",
+      "purpose": "Historical evidence only; original absolute paths retained, do not execute."
+    },
+    {
+      "file": "acceptance-report.json",
+      "sha256": "5b9798b4e51251faf776b062fe5f62e5b56288b46d613c865d41d1efb7b53d18",
+      "purpose": "Historical evidence only; original absolute paths retained, do not execute."
+    },
+    {
+      "file": "run-connected.log",
+      "sha256": "b12cc45be74834d79e03896b670692bd1ff8c66c93ce11aa67d0480a1b427206",
+      "preserved": "Selected concise lines with original line numbers, not full log"
+    },
+    {
+      "file": "resume-connected.log",
+      "sha256": "a1b15deaf83eb830a94e0c79fcf94ea485152b0d444ef49bdb0523cf3160ca58",
+      "preserved": "Selected concise lines with original line numbers, not full log"
+    },
+    {
+      "file": "resume-latest.log",
+      "sha256": "08d14f757989595886678505f20c25556231c640626399363b1d7e6630d43628",
+      "preserved": "Selected concise lines with original line numbers, not full log"
+    },
+    {
+      "file": "cooperative.log",
+      "sha256": "652b6c96f4c89cffaa463b4b4a36067f683e2ba55ffdf34bc3be3faac9164114",
+      "preserved": "Selected concise lines with original line numbers, not full log"
+    },
+    {
+      "file": "dominion-terminal.log",
+      "sha256": "2c66ea136fe07432c9e150081e713b43fd42fd9564ec2dde8cb51f7415f50141",
+      "preserved": "Selected concise lines with original line numbers, not full log"
+    },
+    {
+      "file": "unified-terminal.log",
+      "sha256": "93014b2ca35d3c67b12bc71c13e5326720c16c9bb944c52b03a6e19d198d3193",
+      "preserved": "Selected concise lines with original line numbers, not full log"
+    }
+  ]
+}

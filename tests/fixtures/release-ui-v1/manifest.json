@@ -1,0 +1,573 @@
+{
+  "format": 1,
+  "kind": "prepared-native-ui",
+  "saveVersion": 32,
+  "bundleSha256": "651ccfe59844d645adad544a4c2edb1eaba73026206c654e90e5c30a1d5c3716",
+  "archiveSha256": "d4b3ebeb188841a70daeec3883b32702b85fd31b46db284477404dd811deb3cf",
+  "provenance": {
+    "release": "0.32.1",
+    "sourceCommit": null,
+    "sourceSha256": "bedc6e20b05a559d1cfb67708bd148ec572e3c6dbf9df666ea25bb076bf2f618",
+    "construction": "No prerequisites replayed for adoption. Existing CI states preserve their native receipts. This is not campaign or browser acceptance.",
+    "canonicalInputs": {
+      "regional": {
+        "path": "docs/qa/fresh-cooperation/completed-checkpoint.json.gz.b64",
+        "sha256": "fde09230f295fde8b1de138907ab4cdeb9a01b1217535afeb7f65b02954f0a04",
+        "kind": "derived-from-existing-canonical-regression-checkpoint"
+      }
+    },
+    "fixtureOrigins": {
+      "coexistenceBody": "authored-native-prepared",
+      "coexistenceCity": "authored-native-prepared",
+      "coexistenceLives": "authored-native-prepared",
+      "coexistenceOccupation": "authored-native-prepared",
+      "contestedBody": "authored-native-prepared",
+      "contestedFreight": "authored-native-prepared",
+      "contestedPolitics": "authored-native-prepared",
+      "contestedStrategy": "authored-native-prepared",
+      "continuity": "authored-native-prepared",
+      "cooperationSafeguard": "authored-native-prepared",
+      "cooperationSeaArrived": "authored-native-prepared",
+      "cooperationSeaInTransit": "authored-native-prepared",
+      "depleted": "authored-native-prepared",
+      "feeding": "authored-native-prepared",
+      "government": "authored-native-prepared",
+      "landed": "authored-native-prepared",
+      "marine": "authored-native-prepared",
+      "mode": "authored-native-prepared",
+      "nativeFed": "authored-native-prepared",
+      "nativeFeeding": "authored-native-prepared",
+      "nativeIncorporation": "authored-native-prepared",
+      "nativePath": "authored-native-prepared",
+      "nativePetition": "authored-native-prepared",
+      "nativeSupported": "authored-native-prepared",
+      "planetaryGrowth": "authored-native-prepared",
+      "planetaryMature": "authored-native-prepared",
+      "planetaryMigrationArrival": "authored-native-prepared",
+      "planetaryMigrationOrder": "authored-native-prepared",
+      "planetaryMigrationTransit": "authored-native-prepared",
+      "planetaryRecovered": "authored-native-prepared",
+      "planetarySeed": "authored-native-prepared",
+      "planetaryStarved": "authored-native-prepared",
+      "pressureCampaign": "authored-native-prepared",
+      "pressureInterior": "authored-native-prepared",
+      "pressurePolitics": "authored-native-prepared",
+      "pressureRegional": "authored-native-prepared",
+      "regional": "existing-canonical-regression-derived",
+      "repairBulk": "authored-native-prepared",
+      "repairHabitat": "authored-native-prepared",
+      "repairHoused": "authored-native-prepared",
+      "repairLanding": "authored-native-prepared",
+      "repairSupply": "authored-native-prepared",
+      "service": "authored-native-prepared",
+      "stellarBerth": "authored-native-prepared",
+      "stellarEntry": "authored-native-prepared",
+      "stellarExtension": "authored-native-prepared",
+      "stellarInspected": "authored-native-prepared",
+      "stellarProbation": "authored-native-prepared",
+      "stellarRoot": "authored-native-prepared",
+      "stellarSafeguard": "authored-native-prepared",
+      "swarm": "authored-native-prepared",
+      "warnings": "authored-native-prepared"
+    },
+    "kind": "adopted-existing-ci-prepared-states",
+    "ciRun": "39643694363",
+    "stateByteSha256": {
+      "coexistenceBody": "c473a76c59bd365ba26de0a26d758641509cbb82abc5437d094fb11ea8094dde",
+      "coexistenceCity": "7a433c12994be956aa98ac13dcbf74b617a559d30a96308c135eef548c466e0a",
+      "coexistenceLives": "5bdf913b50b5826cdb659af715b1cd1b0c5a5a866891351a2f3dd3840c354296",
+      "coexistenceOccupation": "6d07902763257c48614697c1f34f8b25106ac483640d0585649f5d8c41aea731",
+      "contestedBody": "5078541bc50ec5c09a2fcf5089883fe5f29603296f4586a73738527b8f19a3a8",
+      "contestedFreight": "c7e7f6303b403b65df7b7efd2a1ee8e96c4794de12842333e55c38624744d678",
+      "contestedPolitics": "85d3ca9b82187255c02429771f578b65eca6e2229d7c6139c47ac1fa9e2741a5",
+      "contestedStrategy": "bf5f86921f3b66cb224d85bedae55e3b35140ee5a5aadb2768837534ea2abd39",
+      "continuity": "2f0f932e3ef527d1aa3745530d8dabeedb68b7b2ecb8b3e6b91e4fef5b9a59b1",
+      "cooperationSafeguard": "0613ec0cdf1e95316a2368218d70315f19e5f6d74b96fb2c9428a3c6a6c0c927",
+      "cooperationSeaArrived": "59596a085704c514638b233af5043f807281d53b6ebace4d4644d9b93814e4e1",
+      "cooperationSeaInTransit": "1367a3b1d8162e106fda2819915d9bfc675376d38a5323dd9d9beaffc05d63ef",
+      "depleted": "afaa310bd68483606759d20059f46793dd5fa31616267e5a7d55d40f43b4f1fb",
+      "feeding": "65d59febe711638ce0cb895593c5612ca69ddf296625f0aa1b095a1c82cb1321",
+      "government": "e75ecc89a29d6c12eb04abbab52caa352f4f79ea16a0f16dbe556aebdcc45d0c",
+      "landed": "f4e1473660fb2d131f1c631981f82402babf9de65b57d84bccc8361638c91c4f",
+      "marine": "0417cb3ce3735870c3d2c7385ffd1d3fd8f51ac2dae8b65ddfdbdd2840b2b785",
+      "mode": "8a450a5449b8f85132c04d50fd90e2c5590d9588908d5402896b9e4941cc0e93",
+      "nativeFed": "4e6ca21b5ebb84a92fc793171f1e1724dde85d5e001d44b11b7db5c2b8fd98a3",
+      "nativeFeeding": "54e290748bb4038f77e7e3e04f129be397a215e53769991dd98f60ddeb842089",
+      "nativeIncorporation": "3ff6f078696d8c1ae41b69f4d43dc1c706c02121b78a69815b35c13aba68812b",
+      "nativePath": "f7fb3330cc8f4e765a47da60a674f15e4084968032d8585f84a80fa7ccc96006",
+      "nativePetition": "82c036544f2ac7ca1f11122a86adae8f0c4907eb6d1c65426332c4678f713579",
+      "nativeSupported": "2bc5e210a5049bc4b989b4c2190c42fe639789bba01a84d6b50d9b73135aaceb",
+      "planetaryGrowth": "ce4673143b926e2510dd3565571a4c29f31444ad4c02c8f7d9e4161e1e7f9815",
+      "planetaryMature": "ad1274b75ddf360604d898b55846f094207e9fdc97ad02e3f2a85063f1ce22ae",
+      "planetaryMigrationArrival": "a14027cd1f115d5cec4a7f7c8fc01811d02a0092933fec25e4b7dd6d29e6d92a",
+      "planetaryMigrationOrder": "8b6546aad7092e19ec58cb79070e6c38b133410efc42c33e0c269661d1fd3f28",
+      "planetaryMigrationTransit": "529160f63e6f2bc4cfd7851c5c5450da0453405eed56f9afeec1abb279663f04",
+      "planetaryRecovered": "8a0cead57f059092d2b3046db72e88e5898656f98d047016a5a991359839b3b5",
+      "planetarySeed": "c85477e49c92f94c3b84e4034ae909cba96dd0dc7a4349ea909911a0d8281511",
+      "planetaryStarved": "b455ae5c9dc8122eef6eb292a705b5483264a9c077a174d7cc587acf14c92f58",
+      "pressureCampaign": "f80e0725dd6d40c317b56687256c60f1520ad39ea1798d6af4c6325e3010db79",
+      "pressureInterior": "551622b46d84b3f310b59b543b58e1361d3f45cc20c7a1ba1e9430f1f995f909",
+      "pressurePolitics": "c0af91e6866c563d8b59bf39fb060258abc4bb1ed70cb8db5e929ff75e3fd06a",
+      "pressureRegional": "2bef82b4aafc59cd542e83ce0162deae8ccc02ccbb943d328b0f66a7a8a63dcd",
+      "regional": "6fc4ffa0aa5d1d699c836d187a45e2f3fbfb3017c6072e5ad97245899ed4f788",
+      "repairBulk": "f76276788a6423e105d965a8b0623840c057a009699a3125f721a2cb1d459f33",
+      "repairHabitat": "28af26a878fa5bdf05dc615a17b4baf11ca1432e0982a9f7a96409a1b2b90561",
+      "repairHoused": "567cca00353f14fae5a2ccef07bdaa2af288e377a3fc47b12db067a0a5b15337",
+      "repairLanding": "f425be51814a74fb18ece0eb3ade2f42bea53c79d46b10f2fbf95d4a97a2ed00",
+      "repairSupply": "3c97194495eb1282f640ea86ad64a5a8e0ce2cbce8c773c0cd2b3aaff60c1242",
+      "service": "8a450a5449b8f85132c04d50fd90e2c5590d9588908d5402896b9e4941cc0e93",
+      "stellarBerth": "045586bf51f0e4b7f916b4f927e88238c4921101852d3599e663effc8b066007",
+      "stellarEntry": "3b8650e154ff8de9b78344eb576baf65821878d8f16d875095e42b2c259f1406",
+      "stellarExtension": "f2e61055ea0e965a211b3ff00136b7c941d635363db73865e5f3d40d9743fd38",
+      "stellarInspected": "ec3b43c41c30ac6265724e6e69a757e829881df6a1e2a14a6cc3e982a88fe5a1",
+      "stellarProbation": "cebdf2da11d50a84d6c5cb34dbbff40054136b438d2ec95c613796c3484addee",
+      "stellarRoot": "34fa3f6274906d5cc1880d3755cfb7dc454a77d35bc91ee5c5e3457af3f47d0b",
+      "stellarSafeguard": "9886b7b8099f1a16aacff3f75416aacde9397ad835954471b17bb5aad95a0b6a",
+      "swarm": "4de820f615b9e247e804326ba70539a879866ffbfdc2994d89a943b03ca2e7ec",
+      "warnings": "a418ea4ff5b4ab2fd540e028c448d42a7e53915b5e52d5ebf22b5a88917a0a2a"
+    },
+    "metadata": "Authored from the existing fixture definitions and validated current public projections; original CI artifacts contained states only, not complete metadata.",
+    "migrations": [
+      {
+        "fromBundleSha256": "e67b12068faade694d741c070f16f603f6b75f4104f78944b1f6d531e45b4e93",
+        "fromSaveVersion": 32,
+        "toSaveVersion": 32,
+        "sourceSha256": "aae50ef33899b4f6374885afb06cb21081d84039d7523b0ae162f5475ac61a56",
+        "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+        "changes": {
+          "coexistenceBody": {
+            "before": "c473a76c59bd365ba26de0a26d758641509cbb82abc5437d094fb11ea8094dde",
+            "after": "a10c4f7da59945e07e966685a8c071a698aefdb12c3f69e2b89fb68063c0750d"
+          },
+          "coexistenceCity": {
+            "before": "7a433c12994be956aa98ac13dcbf74b617a559d30a96308c135eef548c466e0a",
+            "after": "95555c445b2f51cf28094fa628f5c629c572d564c7cb5022971f23beb100cc25"
+          },
+          "coexistenceLives": {
+            "before": "5bdf913b50b5826cdb659af715b1cd1b0c5a5a866891351a2f3dd3840c354296",
+            "after": "07bf6323f2c5bc7051a6f4e278cf7103114f22aeb257dc322a30647314823ece"
+          },
+          "coexistenceOccupation": {
+            "before": "6d07902763257c48614697c1f34f8b25106ac483640d0585649f5d8c41aea731",
+            "after": "58133935319e7b66389474df9056d00e2681d871d927f534799ac655cbef9aa6"
+          },
+          "contestedBody": {
+            "before": "5078541bc50ec5c09a2fcf5089883fe5f29603296f4586a73738527b8f19a3a8",
+            "after": "ba3cd411e7be546150a4e5d69e8fdb960682d650822c6cde1a7cd9b3bb9244da"
+          },
+          "contestedFreight": {
+            "before": "c7e7f6303b403b65df7b7efd2a1ee8e96c4794de12842333e55c38624744d678",
+            "after": "456a7b2c30c28af856382d04d39cd61221f998e151f79b46775fabde6881b639"
+          },
+          "contestedPolitics": {
+            "before": "85d3ca9b82187255c02429771f578b65eca6e2229d7c6139c47ac1fa9e2741a5",
+            "after": "ed10b1af75a33daa9f2cfb70c49763c8849cd080f2544400c21d55f861df277a"
+          },
+          "contestedStrategy": {
+            "before": "bf5f86921f3b66cb224d85bedae55e3b35140ee5a5aadb2768837534ea2abd39",
+            "after": "314a542685462465e8bb550e1b2ec1d5a7b9596901c8bbbc56f096c89b970d1c"
+          },
+          "continuity": {
+            "before": "2f0f932e3ef527d1aa3745530d8dabeedb68b7b2ecb8b3e6b91e4fef5b9a59b1",
+            "after": "efc7401be52a935ac709b59d790a088e0aa41f30b289c88daa39faa03734fccc"
+          },
+          "cooperationSafeguard": {
+            "before": "0613ec0cdf1e95316a2368218d70315f19e5f6d74b96fb2c9428a3c6a6c0c927",
+            "after": "92cc3731e87f82c594ce16711b98f459a59e99872b50d56959685d87ce68e5e0"
+          },
+          "cooperationSeaArrived": {
+            "before": "59596a085704c514638b233af5043f807281d53b6ebace4d4644d9b93814e4e1",
+            "after": "0cc81e91494db518e491de318069c972ff36fa1342faafb0d7a2cd6a0dc8f44b"
+          },
+          "cooperationSeaInTransit": {
+            "before": "1367a3b1d8162e106fda2819915d9bfc675376d38a5323dd9d9beaffc05d63ef",
+            "after": "359ca3fe5a995301c7272c5fc366d23827d661e049a5c7eeb57f9af90949f6af"
+          },
+          "depleted": {
+            "before": "afaa310bd68483606759d20059f46793dd5fa31616267e5a7d55d40f43b4f1fb",
+            "after": "9e22e2ce67c7d6f9944e9e14905d4fb8a0e4e47c45a3f4bd506e736f9601a0b5"
+          },
+          "feeding": {
+            "before": "65d59febe711638ce0cb895593c5612ca69ddf296625f0aa1b095a1c82cb1321",
+            "after": "8ec51042cc80a1975fc1f2f587129c863cc7a3eb8127a491e24f9c602b7dc997"
+          },
+          "government": {
+            "before": "e75ecc89a29d6c12eb04abbab52caa352f4f79ea16a0f16dbe556aebdcc45d0c",
+            "after": "a4d31483e71417ba1c5b7c454b07dc016c3ff0194fb5f39c3b7cbaccc85b0408"
+          },
+          "landed": {
+            "before": "f4e1473660fb2d131f1c631981f82402babf9de65b57d84bccc8361638c91c4f",
+            "after": "6abb1b318bd64d3f9c3974cea50331d337860a1b7b6837c5ccc200f5ef8877b1"
+          },
+          "marine": {
+            "before": "0417cb3ce3735870c3d2c7385ffd1d3fd8f51ac2dae8b65ddfdbdd2840b2b785",
+            "after": "5fda81cf585b33e734a8b7548622bc6ddc205f6d55ca88e3a2ac984fb8153fe1"
+          },
+          "mode": {
+            "before": "8a450a5449b8f85132c04d50fd90e2c5590d9588908d5402896b9e4941cc0e93",
+            "after": "afdd192e47d54715137e78e43f37595d7ffc75df26e24802131873b0439a1500"
+          },
+          "nativeFed": {
+            "before": "4e6ca21b5ebb84a92fc793171f1e1724dde85d5e001d44b11b7db5c2b8fd98a3",
+            "after": "4df3f67d11b97b9642bb24f9039c027f9169b99c6bf821537a3c7ca6d19cf263"
+          },
+          "nativeFeeding": {
+            "before": "54e290748bb4038f77e7e3e04f129be397a215e53769991dd98f60ddeb842089",
+            "after": "2068fc1430e145c9f42763426e41a3f07b3c7d8504200aa33c9916d3c0c3a14c"
+          },
+          "nativeIncorporation": {
+            "before": "3ff6f078696d8c1ae41b69f4d43dc1c706c02121b78a69815b35c13aba68812b",
+            "after": "797a146ee18f283faceec3c98b17f122153188edc1eb3e3ef5c19bdede89fbf1"
+          },
+          "nativePath": {
+            "before": "f7fb3330cc8f4e765a47da60a674f15e4084968032d8585f84a80fa7ccc96006",
+            "after": "ca5a6dbeeedb2784f06695b191518b906b1829d78d21da2f6377f3422ac7e9e9"
+          },
+          "nativePetition": {
+            "before": "82c036544f2ac7ca1f11122a86adae8f0c4907eb6d1c65426332c4678f713579",
+            "after": "1addbce1c52f933ccec77bd30b0023bae8931d984e52f83e5fe5bbe95d9ffe20"
+          },
+          "nativeSupported": {
+            "before": "2bc5e210a5049bc4b989b4c2190c42fe639789bba01a84d6b50d9b73135aaceb",
+            "after": "62ecbae380183671e47eeb1f348853420d17db5299cb9573ba55be5786144447"
+          },
+          "pressureCampaign": {
+            "before": "f80e0725dd6d40c317b56687256c60f1520ad39ea1798d6af4c6325e3010db79",
+            "after": "2becce1298440d630a785c01ecd514ce819353a0b6f307e46c41a327d23b6e65"
+          },
+          "pressureInterior": {
+            "before": "551622b46d84b3f310b59b543b58e1361d3f45cc20c7a1ba1e9430f1f995f909",
+            "after": "37f47848a2eb97e879e1fbf559d8f227cb8e2aea1d542f59d4ac849ec8b2e4f9"
+          },
+          "pressurePolitics": {
+            "before": "c0af91e6866c563d8b59bf39fb060258abc4bb1ed70cb8db5e929ff75e3fd06a",
+            "after": "3e4fa76e06881d49dcb410ff01fe480610e227023af07e5ecd7e62bb385f1590"
+          },
+          "pressureRegional": {
+            "before": "2bef82b4aafc59cd542e83ce0162deae8ccc02ccbb943d328b0f66a7a8a63dcd",
+            "after": "1b77e6b0f01ea03759eae4292a08e365ea575347133af9f5289a039bc90dd43a"
+          },
+          "regional": {
+            "before": "6fc4ffa0aa5d1d699c836d187a45e2f3fbfb3017c6072e5ad97245899ed4f788",
+            "after": "955878b645efccbcf0d9df800b36f93b231cc57fde9c308c82b5fccef486ea05"
+          },
+          "repairBulk": {
+            "before": "f76276788a6423e105d965a8b0623840c057a009699a3125f721a2cb1d459f33",
+            "after": "2fa39d9c59abb665d3f495ed7ea58f956c40a46f1a6598eb8b8a87a50d93f830"
+          },
+          "repairHoused": {
+            "before": "567cca00353f14fae5a2ccef07bdaa2af288e377a3fc47b12db067a0a5b15337",
+            "after": "ea94ce6ea6ee9539e6c633aa28dab7beb2510323e62e2e3ab2233607c7e74b01"
+          },
+          "repairSupply": {
+            "before": "3c97194495eb1282f640ea86ad64a5a8e0ce2cbce8c773c0cd2b3aaff60c1242",
+            "after": "fdb727bab1f6cbff3e8e9c62176bc0403fe31f5a20ade03ca69a28bfdd691b5c"
+          },
+          "service": {
+            "before": "8a450a5449b8f85132c04d50fd90e2c5590d9588908d5402896b9e4941cc0e93",
+            "after": "afdd192e47d54715137e78e43f37595d7ffc75df26e24802131873b0439a1500"
+          },
+          "stellarExtension": {
+            "before": "f2e61055ea0e965a211b3ff00136b7c941d635363db73865e5f3d40d9743fd38",
+            "after": "c80a98bacb84857c7edd5c32401a2f5aebe6cf568a9a93566221ab7678af4abd"
+          },
+          "stellarInspected": {
+            "before": "ec3b43c41c30ac6265724e6e69a757e829881df6a1e2a14a6cc3e982a88fe5a1",
+            "after": "605674c605baccc163627b949b5bcc7bf0e1076b2be07776b3403c2ad2a1e8ab"
+          },
+          "stellarProbation": {
+            "before": "cebdf2da11d50a84d6c5cb34dbbff40054136b438d2ec95c613796c3484addee",
+            "after": "62bf1705419051eb835a98a2b31d82f9ef7aa331800ddebcd9d2ad1addf7fdbf"
+          },
+          "stellarRoot": {
+            "before": "34fa3f6274906d5cc1880d3755cfb7dc454a77d35bc91ee5c5e3457af3f47d0b",
+            "after": "daa465c532412348f3bd5e007a1fb69cc55b5d44f89e9fdcb7fe2a0a9db03b31"
+          },
+          "stellarSafeguard": {
+            "before": "9886b7b8099f1a16aacff3f75416aacde9397ad835954471b17bb5aad95a0b6a",
+            "after": "3f420af7b7a748791e538710ff774eede398ca30505a81a40410f2da3533912f"
+          },
+          "swarm": {
+            "before": "4de820f615b9e247e804326ba70539a879866ffbfdc2994d89a943b03ca2e7ec",
+            "after": "2cc157e5f2200cfda43ea67c8aa8bd6521889d042cf887057ae4426154dbab09"
+          },
+          "warnings": {
+            "before": "a418ea4ff5b4ab2fd540e028c448d42a7e53915b5e52d5ebf22b5a88917a0a2a",
+            "after": "04f712249ab9fc89cb518dceba9e745772534ea45553933832dd74da2b3ccd4a"
+          }
+        }
+      },
+      {
+        "fromBundleSha256": "84a13ba5f3f056fa04600dfc5aae137a2dca2f2ddc5d6c38c5cc77b3ec80cb5a",
+        "fromSaveVersion": 32,
+        "toSaveVersion": 32,
+        "sourceSha256": "9254d2b5ed73b10717ef4f48ed40e4ed300149cc98acb595fef6edbaa6b95588",
+        "method": "Native restoreGame normalization followed by full fixture invariants; no prerequisite construction",
+        "changes": {
+          "coexistenceBody": {
+            "before": "a10c4f7da59945e07e966685a8c071a698aefdb12c3f69e2b89fb68063c0750d",
+            "after": "938ad302fa5bc1e8391251d9a6116106e38118ba663b18a07adf37614560623a"
+          },
+          "coexistenceCity": {
+            "before": "95555c445b2f51cf28094fa628f5c629c572d564c7cb5022971f23beb100cc25",
+            "after": "2724c785a21626262e437f0721e7edd38baeeff12944b020c2b64b7c188e25b1"
+          },
+          "coexistenceLives": {
+            "before": "07bf6323f2c5bc7051a6f4e278cf7103114f22aeb257dc322a30647314823ece",
+            "after": "8d4f67ca0dccb84eb08500edcea076038bf36c61effe652e9a9334e5ff97db3a"
+          },
+          "coexistenceOccupation": {
+            "before": "58133935319e7b66389474df9056d00e2681d871d927f534799ac655cbef9aa6",
+            "after": "7b40a963902369c0f40ef2badad5f9633d1cd1e6b4a3ea71bd80424f88d1f804"
+          },
+          "contestedBody": {
+            "before": "ba3cd411e7be546150a4e5d69e8fdb960682d650822c6cde1a7cd9b3bb9244da",
+            "after": "498b51c0fe97c34629fb879999526a66e133de7e484c08a5e16b808cad1c9683"
+          },
+          "contestedFreight": {
+            "before": "456a7b2c30c28af856382d04d39cd61221f998e151f79b46775fabde6881b639",
+            "after": "2ea57e90db5f15505b27328f7314ea6651bc8cfaad369eed68a39192d97ec84e"
+          },
+          "contestedPolitics": {
+            "before": "ed10b1af75a33daa9f2cfb70c49763c8849cd080f2544400c21d55f861df277a",
+            "after": "0e21eee64083702649e73c844bb5ed423d486915b7360cb8bbc333664d0e2d06"
+          },
+          "contestedStrategy": {
+            "before": "314a542685462465e8bb550e1b2ec1d5a7b9596901c8bbbc56f096c89b970d1c",
+            "after": "24f280d4d5a6b7403cba4f68a36aca3f9f742f8ad125ab79cef1a291e57717f8"
+          },
+          "continuity": {
+            "before": "efc7401be52a935ac709b59d790a088e0aa41f30b289c88daa39faa03734fccc",
+            "after": "00c29a8354db75a03ccf989b1d03892c2353d6b2b4651161183e032c47ba3115"
+          },
+          "cooperationSafeguard": {
+            "before": "92cc3731e87f82c594ce16711b98f459a59e99872b50d56959685d87ce68e5e0",
+            "after": "77454846c9a2153d0a2d1a296ee7e25eef53c9e3ee6a67a4505925a6f2f174ec"
+          },
+          "cooperationSeaArrived": {
+            "before": "0cc81e91494db518e491de318069c972ff36fa1342faafb0d7a2cd6a0dc8f44b",
+            "after": "248fef76ebc3b4034dee4e62fa4664502f3b95f2ae739c2c446e7d111231be19"
+          },
+          "cooperationSeaInTransit": {
+            "before": "359ca3fe5a995301c7272c5fc366d23827d661e049a5c7eeb57f9af90949f6af",
+            "after": "8312f2752c05183da65791a4633068551298886eacea2863e044f703382bd3dc"
+          },
+          "depleted": {
+            "before": "9e22e2ce67c7d6f9944e9e14905d4fb8a0e4e47c45a3f4bd506e736f9601a0b5",
+            "after": "2988010da4ab67d4713e8e6699c000b6f7fa497666b292725086bb973e5a2292"
+          },
+          "feeding": {
+            "before": "8ec51042cc80a1975fc1f2f587129c863cc7a3eb8127a491e24f9c602b7dc997",
+            "after": "1a3b1124b71cb9a18ed4bc0e8a3ef17e20f8339d63e82a3f48530f101f071f29"
+          },
+          "government": {
+            "before": "a4d31483e71417ba1c5b7c454b07dc016c3ff0194fb5f39c3b7cbaccc85b0408",
+            "after": "e9a2d9d0b125fe1ec6f914110ecf15de2c8bef9ecb4411d70b3154c252bcf4cd"
+          },
+          "landed": {
+            "before": "6abb1b318bd64d3f9c3974cea50331d337860a1b7b6837c5ccc200f5ef8877b1",
+            "after": "91f96e53aaddd2508f1e58b5c72864f81457baaa0c194a5332ddf134d166291b"
+          },
+          "marine": {
+            "before": "5fda81cf585b33e734a8b7548622bc6ddc205f6d55ca88e3a2ac984fb8153fe1",
+            "after": "7bbd45e499d5064622027c63a06ae32565567c653ac9564565aa1af2a1f0358f"
+          },
+          "mode": {
+            "before": "afdd192e47d54715137e78e43f37595d7ffc75df26e24802131873b0439a1500",
+            "after": "ac5c51ceccc4a5ae6af76473899906e4eb9f66d2b5bc0b29cbb8f0f2ea9620ca"
+          },
+          "nativeFed": {
+            "before": "4df3f67d11b97b9642bb24f9039c027f9169b99c6bf821537a3c7ca6d19cf263",
+            "after": "2dae76e5140cca327be1ab3405600e65697b49fe9ea154dedc1c8cd1c7892612"
+          },
+          "nativeFeeding": {
+            "before": "2068fc1430e145c9f42763426e41a3f07b3c7d8504200aa33c9916d3c0c3a14c",
+            "after": "9194fd4f0b4ed76876435f344c13898b71bf3dc38eeedd1e8db54f85b5579c4e"
+          },
+          "nativeIncorporation": {
+            "before": "797a146ee18f283faceec3c98b17f122153188edc1eb3e3ef5c19bdede89fbf1",
+            "after": "0d7be74a024603a03bcf869770059f5d4ffdda2fcb9ed60c823dad77d6e44f86"
+          },
+          "nativePath": {
+            "before": "ca5a6dbeeedb2784f06695b191518b906b1829d78d21da2f6377f3422ac7e9e9",
+            "after": "cd1aa362252d6356f2572c3367ca129a2d1c1b44afc44c5f4a89ac72ec0049f8"
+          },
+          "nativePetition": {
+            "before": "1addbce1c52f933ccec77bd30b0023bae8931d984e52f83e5fe5bbe95d9ffe20",
+            "after": "cedc05a42fa0497875181f25cf7969548fe5694026304ef6a05ad84a36339ba1"
+          },
+          "nativeSupported": {
+            "before": "62ecbae380183671e47eeb1f348853420d17db5299cb9573ba55be5786144447",
+            "after": "95ff069a7ee90b41717639dab52ee9bf3ef3fca26e338fc580734ee5b7c7cb94"
+          },
+          "planetaryGrowth": {
+            "before": "ce4673143b926e2510dd3565571a4c29f31444ad4c02c8f7d9e4161e1e7f9815",
+            "after": "b97e0d2a39a39737fcf5d5530158bd773db08760d0cd9452e78fd2c389a78bfd"
+          },
+          "planetaryMature": {
+            "before": "ad1274b75ddf360604d898b55846f094207e9fdc97ad02e3f2a85063f1ce22ae",
+            "after": "8498ea2f00c16d423cb5a9df1852ede2f4b89c2a8caac7a9e1ddbba34bee847f"
+          },
+          "planetaryMigrationArrival": {
+            "before": "a14027cd1f115d5cec4a7f7c8fc01811d02a0092933fec25e4b7dd6d29e6d92a",
+            "after": "89d91f79cb5ef7eebbdb7a0a974b203570632d02d75b3b683a9b9251a62ff889"
+          },
+          "planetaryMigrationOrder": {
+            "before": "8b6546aad7092e19ec58cb79070e6c38b133410efc42c33e0c269661d1fd3f28",
+            "after": "5e0e0c3f554b22325d0fbafe5606c05e1dc53200a93d35968e2983525ddc6e08"
+          },
+          "planetaryMigrationTransit": {
+            "before": "529160f63e6f2bc4cfd7851c5c5450da0453405eed56f9afeec1abb279663f04",
+            "after": "16b8c1310d1f89df77ebeb5a64a48c07f3745f8814d9ddf8e80182155fee6ce9"
+          },
+          "planetaryRecovered": {
+            "before": "8a0cead57f059092d2b3046db72e88e5898656f98d047016a5a991359839b3b5",
+            "after": "ee1b76ed4f10a4a151da34bfed2f8086823bf2dfc05728c5d57020978f023968"
+          },
+          "planetarySeed": {
+            "before": "c85477e49c92f94c3b84e4034ae909cba96dd0dc7a4349ea909911a0d8281511",
+            "after": "f9bb4fc262af8ee86e96fa28947124a4386b82b534cbb3a38caa71d1277176f5"
+          },
+          "planetaryStarved": {
+            "before": "b455ae5c9dc8122eef6eb292a705b5483264a9c077a174d7cc587acf14c92f58",
+            "after": "a4072efbe07d94ed3272c9e750537c1c074c85dc8c43042befcf4c85474821b4"
+          },
+          "pressureCampaign": {
+            "before": "2becce1298440d630a785c01ecd514ce819353a0b6f307e46c41a327d23b6e65",
+            "after": "c338426a7ea11d361dc1e84903d5f37e7d08865b8cca91cf323c50461b6d3901"
+          },
+          "pressureInterior": {
+            "before": "37f47848a2eb97e879e1fbf559d8f227cb8e2aea1d542f59d4ac849ec8b2e4f9",
+            "after": "095ad21659c0bc2739417e0ea60424ba1b78aac8d88e8fbb179ecbac6acbaa07"
+          },
+          "pressurePolitics": {
+            "before": "3e4fa76e06881d49dcb410ff01fe480610e227023af07e5ecd7e62bb385f1590",
+            "after": "357cfba6ab5d3f75d6b9333ffd89ffe0918da5742ff0f6e56cfff78453e60780"
+          },
+          "pressureRegional": {
+            "before": "1b77e6b0f01ea03759eae4292a08e365ea575347133af9f5289a039bc90dd43a",
+            "after": "e6dcd5376ce1a13c337a500447ae0f0a35091a235bf33d87f12cc169c41e2934"
+          },
+          "regional": {
+            "before": "955878b645efccbcf0d9df800b36f93b231cc57fde9c308c82b5fccef486ea05",
+            "after": "dce7baaf9ef6f5a219e1b59ef4cb156f8312bb78cb8387b98e77f76d6442fc0f"
+          },
+          "repairBulk": {
+            "before": "2fa39d9c59abb665d3f495ed7ea58f956c40a46f1a6598eb8b8a87a50d93f830",
+            "after": "ced4d3d93d8690801d5175eea834c13d640d931f777b9c19f357b64675a4cc36"
+          },
+          "repairHabitat": {
+            "before": "28af26a878fa5bdf05dc615a17b4baf11ca1432e0982a9f7a96409a1b2b90561",
+            "after": "37208234ede0a3740ce33d106bce87ff022cf71e6a4202ee588226d3f986f1ce"
+          },
+          "repairHoused": {
+            "before": "ea94ce6ea6ee9539e6c633aa28dab7beb2510323e62e2e3ab2233607c7e74b01",
+            "after": "b8d33122f0dfac732475b82f8705877660943c91c1acb0b5361e891eb5c8720f"
+          },
+          "repairLanding": {
+            "before": "f425be51814a74fb18ece0eb3ade2f42bea53c79d46b10f2fbf95d4a97a2ed00",
+            "after": "4b81375ea2ee32a9556a7a95324718863f1909660cdd4f5031766d93fb4dc266"
+          },
+          "repairSupply": {
+            "before": "fdb727bab1f6cbff3e8e9c62176bc0403fe31f5a20ade03ca69a28bfdd691b5c",
+            "after": "8f509c761283cf9f1cdcf987d13b8b5652242c48f1698710e9c9973f44536558"
+          },
+          "service": {
+            "before": "afdd192e47d54715137e78e43f37595d7ffc75df26e24802131873b0439a1500",
+            "after": "ac5c51ceccc4a5ae6af76473899906e4eb9f66d2b5bc0b29cbb8f0f2ea9620ca"
+          },
+          "stellarBerth": {
+            "before": "045586bf51f0e4b7f916b4f927e88238c4921101852d3599e663effc8b066007",
+            "after": "c1cd64e0d3d2f4d8dad8237b9fd8b92a7b9ffe59061f6e75c04593b2518d2d3a"
+          },
+          "stellarEntry": {
+            "before": "3b8650e154ff8de9b78344eb576baf65821878d8f16d875095e42b2c259f1406",
+            "after": "284393fae9ac3de1f2d10e4d572032d5b7c3ab09205df05ea45ee6aafe9f7c3a"
+          },
+          "stellarExtension": {
+            "before": "c80a98bacb84857c7edd5c32401a2f5aebe6cf568a9a93566221ab7678af4abd",
+            "after": "c2ec9bc8e4518a409f2acf20190eadbdfe106a5cd3aabbe360dcd8c346b6c721"
+          },
+          "stellarInspected": {
+            "before": "605674c605baccc163627b949b5bcc7bf0e1076b2be07776b3403c2ad2a1e8ab",
+            "after": "ea39a868e0f02d55abc7e0f49df396c15663c9bc909b9c45f88e4e4f49cacae3"
+          },
+          "stellarProbation": {
+            "before": "62bf1705419051eb835a98a2b31d82f9ef7aa331800ddebcd9d2ad1addf7fdbf",
+            "after": "2469d74342838990a6d9796f9cc0b5fa1bfc634653e22ae8dc5a4008b1f9f8f0"
+          },
+          "stellarRoot": {
+            "before": "daa465c532412348f3bd5e007a1fb69cc55b5d44f89e9fdcb7fe2a0a9db03b31",
+            "after": "c978bdfe5997bb40715ca154597f6d0a3fe700d75721a813006bdb1fc5ea69af"
+          },
+          "stellarSafeguard": {
+            "before": "3f420af7b7a748791e538710ff774eede398ca30505a81a40410f2da3533912f",
+            "after": "2ee4600ac7e27d8221624a7470e48c85c0cfd0c2f4c0703acc85281ffb0190db"
+          },
+          "swarm": {
+            "before": "2cc157e5f2200cfda43ea67c8aa8bd6521889d042cf887057ae4426154dbab09",
+            "after": "6e3fc4ee10eb9701b24157005f92a34f672c8d51fa71e21a1d833cc6bdb52958"
+          },
+          "warnings": {
+            "before": "04f712249ab9fc89cb518dceba9e745772534ea45553933832dd74da2b3ccd4a",
+            "after": "f4301bc288d78c5fcd14699044e37ed828ed91e5a7c30ced2c3ec782746f3317"
+          }
+        }
+      }
+    ]
+  },
+  "fixtures": {
+    "coexistenceBody": "9573148c4af40aea97d59300b941cced52e825b67b714cba933b0b3efacf426c",
+    "coexistenceCity": "fc1555c21b5d492e175d28bf17eeaf9535d315618743ce498b9e1b2a7344983d",
+    "coexistenceLives": "ba282819f967a2d26b569275e8a9076c11d542f5deb97a7e5422fb7a11b28006",
+    "coexistenceOccupation": "771cbf26b767d869126bbd9ddba84a57b6a6d6fc17699a89f166800bb67526ca",
+    "contestedBody": "273ca49f86066f66a30713084f99f970538b635bfc8abed912c5190b81fca24a",
+    "contestedFreight": "20bff680954588c9570bdfe0c4478f081da7bf452d93a8bb2fbc07915ad159f1",
+    "contestedPolitics": "841fd5946fb74f28f1071a06c333c62b02e0674ab8e52e7e9ada599a0adf6847",
+    "contestedStrategy": "e3390b0584c4112bf294ca2ea8c774712c9cbe28cf7e7c05356a8af98fa650c6",
+    "continuity": "951cf268a122f608154fd06125eebfb6ce6275d8b3e50410abc370cfd86b3e76",
+    "cooperationSafeguard": "48bb90b8487f46503b23580a18feb3ca5dadf901dbaa7dc0540a4ccdb8ff657b",
+    "cooperationSeaArrived": "58359e71ce7cdcf61b62689068f6677c175563c28f05b91772a19e6dfba85ed2",
+    "cooperationSeaInTransit": "e0cfbb703d23562c2d23ef4e5b522f22e91e1c559a85b7f02a76376a49cf422e",
+    "depleted": "2207fe11cb8ec49643f38dc49a11f7aea48c9075e6b28c7ebf5ec9aa2324901a",
+    "feeding": "55e3caf1f9553713dd078669322f1f43be448087127076ca8f9fc17f11763d5f",
+    "government": "0c63398f284a9d1f4ad62f0a386413d5e2d847378caf75b3d6882d658b23f31a",
+    "landed": "55262f36efd316c6d13558c2f93ba0c038da440a0c162145280c8ea6df110cd6",
+    "marine": "aeb0d5e4bf7aca1cf383b7fcea1068165a6d71e7f339c0f9331276a3d47ec2f5",
+    "mode": "0a57bac4d5843b664fcd45806abe6d06d2faa795648f457f6bc2421dead6d759",
+    "nativeFed": "e5f0f83252fd45002b02514cd38c08d3ac2d6121032d9c6b494ee74d9aeb8d62",
+    "nativeFeeding": "a97d6693acc5b688f63d312ad1ac9924d7ed8bd2019cd60c1c428cb5ae5b94d0",
+    "nativeIncorporation": "224e66caa8ac504e938d907dca8ba44b70b682f35b76cdb90febc7a8c6c12f0a",
+    "nativePath": "d7c00e3a4b66401d549ec896f4301bb1b7db1047ccb54bbc2da853c2d4251b1e",
+    "nativePetition": "a6f38a850bfccda43fe01fb42e22c4d9eadc9ca8d9bc54b0ab4f865175e15b5f",
+    "nativeSupported": "26f491a4486ea8203a4b7ab83cc4e99f8b2b5d8f1022e1329fd51d93222ee812",
+    "planetaryGrowth": "20ffd0266c82bfb7185cca61c546e77f2f9067bec5d79ba381ed45ba3eacf38e",
+    "planetaryMature": "017c61b0d3cbccf81ea7079db9e0001e58dce8f1fe4812e0124690f94280c2f1",
+    "planetaryMigrationArrival": "f80322c9289d47e600837b91189ca60005dc672abf49baafba9ab0186ca3c1ad",
+    "planetaryMigrationOrder": "c70889bc9896311da42fb3942891ddcf2ee0413b9fd5c709778cd7eb01459b83",
+    "planetaryMigrationTransit": "bf7bd8abc9af522f8cbe76ac473510f8cfc87e70d9ee810d4aaccb13780c31be",
+    "planetaryRecovered": "f6cc2a0b74915a06b39dfa6522eb47e26f5eff99f6d5219739551b011ff69f4b",
+    "planetarySeed": "ccbe3bd2ed9185245a093f0f69bfc1b301d358eb3fc169bfa74a6b9750f404f8",
+    "planetaryStarved": "c62da9a4eead3e9c872eeb085cdf3cf07a6c3e0fd0191ad5471816e6a3b56b76",
+    "pressureCampaign": "021fa566687495ffb966c150c4070ca52053079a738ea9ce8ab8af71a4b89289",
+    "pressureInterior": "a0204eb223250eb31d7f86e1251cbabfa7b9c5fc29f20953073eb447a28b0577",
+    "pressurePolitics": "2c252d28935a54e5fda02a8d188153e535635be366cd772c1737c9fdd4dd9bc0",
+    "pressureRegional": "bd34d188d5f793a958caf50f0c4344de2602c537bf3dcff8b12250d189acbdf3",
+    "regional": "d754abb6e5afbf575e0089d0a0ae8412683152ffeb7fb7d82b826520b7b29e44",
+    "repairBulk": "6e54c699a1a8f2efdb3e741e6ab34928107eb7962f93fa2b453e26a17bd561ab",
+    "repairHabitat": "0515c0b47ebafad16ab2f70453d3489becdb9b2dbd2f4009145a331b648349ca",
+    "repairHoused": "51d24f1b01259c2522e9c2642b3280f8405536e369a7e278a221fc0f8ecdfcbb",
+    "repairLanding": "2f66471b12477271071348a3c42f6bb29d9587b70b41e7abcd9cc0a6d65cbcae",
+    "repairSupply": "7181d3631515ab9c43c50845a5977780f3c6b0936138029aeab774207930f9c6",
+    "service": "232172eec11d858975a0a6ef06d801ea57bb5e4052ca2ffe6b059380775912c1",
+    "stellarBerth": "9b465ce8df589b91e500b09bf590c961600893d335153845187a2816a6081bc1",
+    "stellarEntry": "776d238f485beac68810fabc20ae10d8e2bb001401c4a358208e8d18ee1c3fdc",
+    "stellarExtension": "5697eb6bccd72d01e0ef45e361dabd5148f18104f27ac2c2cadf7eadb180e907",
+    "stellarInspected": "e8cabd4042ee4bb92afe4a453084533c1f53aff170fe493060b4c39e72ee78ce",
+    "stellarProbation": "0118efbf9d40b43ad13f419bae0bfb4a32bed89f98ebd93cba50348c4f8ee5b4",
+    "stellarRoot": "a8d933531002c00d6ef48b41586bba52aa38604a66a0659cb6fc5d9c69d44c68",
+    "stellarSafeguard": "36db6b743613777a25127c7f443ff3e40513399280f0f0a96a871d5907313d45",
+    "swarm": "1910ea72477cf08d9ddf9b3fae652c31310c84d6ff80357c6bfb3a904667a985",
+    "warnings": "e04cc0625e282cb201dcc74205b6a0c76159cd65ba4f9fd8ffa85a821a5b6839"
+  }
+}

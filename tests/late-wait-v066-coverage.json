@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "kind": "central-maintenance-mapping-recommendation",
+  "modules": [
+    "src/late-wait.js",
+    "src/advance-until.js",
+    "src/engine.js",
+    "src/late-wait-finale.js",
+    "src/planetary-cognition.js"
+  ],
+  "focusedTests": [
+    "tests/late-wait-v066.test.js",
+    "tests/late-wait-checkpoint-v066.test.js",
+    "tests/advance-until-v059.test.js",
+    "tests/bounded-advance-worker.test.js",
+    "tests/bounded-wait-clock-clarity.test.js",
+    "tests/late-wait-finale-v066.test.js",
+    "tests/late-wait-finale-checkpoint-v066.test.js"
+  ],
+  "exemption": {
+    "test": "tests/late-wait-v066.test.js",
+    "reason": "Reusable authored quarter-step organ/neural/capture owner scenarios plus exact immutable current checkpoint branch in tests/late-wait-checkpoint-v066.test.js. Covers paid development and biological age, preparation, exact operation outcomes, explicit custody disposition, current knowledge, supply, loss, decision, stall and inert full-save restore. Neural brood/standalone order completion identity and browser acceptance remain documented gaps in docs/LATE-WAIT-TARGETS-v066.md. No live campaign or earned endpoint is fabricated. Finale follow-up adds native current-coherence proof, modern sortie phase receipts, decision/loss precedence and paid cradle work-plus-age through the two finale tests. Exact returning-hunt and 127.486-coherence current exports run only 0.5 seconds in separate full-engine regression copies. See docs/LATE-WAIT-FINALE-v066.md; no ending is selected. Recovery follow-up uses the native existing-plan support probe, fresh awakening proof and current attention for read-only admission. Five authored regressions cover stale survey/interception factors, restored organ construction, paused/idle neural preparation and refusal when the exact original neural source is absent. Native zero-progress, loss, decision and quarter-step limits are unchanged."
+  },
+  "immutableInput": {
+    "path": "artifacts/browser-checkpoints/sha256/095c90b11b28bb51091a09881e7585dc4d33eaf0ef352b255123e3a37d13fbd3/save.json",
+    "sha256": "095c90b11b28bb51091a09881e7585dc4d33eaf0ef352b255123e3a37d13fbd3"
+  },
+  "additionalImmutableInputs": [
+    {
+      "path": "artifacts/browser-checkpoints/sha256/cf0c208747a301619a0d10eb78b1407ff91face4a7fb570b1e471a602753a934/save.json",
+      "sha256": "cf0c208747a301619a0d10eb78b1407ff91face4a7fb570b1e471a602753a934",
+      "bytes": 4859580
+    },
+    {
+      "path": "artifacts/browser-checkpoints/sha256/34dfb39cc92597f326b46859be9b1e82fd274cb1c14bbf40134ef9ccf47f4e6c/save.json",
+      "sha256": "34dfb39cc92597f326b46859be9b1e82fd274cb1c14bbf40134ef9ccf47f4e6c",
+      "bytes": 4865924
+    }
+  ]
+}

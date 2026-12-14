@@ -1,0 +1,10 @@
+{
+  "exactUnchangedReload": true,
+  "forgedOneKm2Rejected": true,
+  "isolatedAreaWriterUpdates": 10000,
+  "frozenOffsets": {
+    "consumedArea": -0.0000013299286365509033,
+    "convertedArea": 0
+  },
+  "scope": "One saved-state reload, rejection and isolated mirrored-area arithmetic proof; synthetic arithmetic clone not earned gameplay."
+}

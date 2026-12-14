@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "kind": "reviewed-browser-presentation-continuation",
+  "reviewedAt": "2026-10-22T22:28:49.779Z",
+  "priorRunId": "39864365129",
+  "priorResultPath": "docs/qa/reactive-browser-passed-result.json",
+  "priorResultSha256": "e792a20d7bbe71c1f389fe385284e63e7eb042de63513841e431925790e7543e",
+  "priorManifestPath": "docs/qa/reactive-browser-build-manifest.json",
+  "priorManifestSha256": "75c6cf8d970feb4a6f9181288f09f28d9441194fb5c217f293e53699576bee7e",
+  "priorRuntimeSha256": "31c9d148e9c956f4998d89436b87ff4c19355385d819190e744b9e018c51d1bb",
+  "priorAssetSha256": "a56387c8e11c438a50b81dba1f1f22e26561c8e394f418f7f91b9ca62b69d0df",
+  "currentRuntimeSha256": "f710e02b9aa7bc59a384425455a4da14efddba4fe5c2f8f2a614807a2d1b091e",
+  "allowedChanges": [
+    {
+      "path": "src/app.js",
+      "priorSha256": "a38a52c96164610fa2f94b05a108896cf6287dd2954091edcd92b320103107a6",
+      "currentSha256": "75c8f6fac934e98828596125d76665d016e8f4142508a4aa6da54cea39096e91"
+    },
+    {
+      "path": "src/microbial-origin-ui.js",
+      "priorSha256": "32ac56d75603f0ddcf059203b1eda958c93b25295b02d59f50120af6e2d81a78",
+      "currentSha256": "162bb4590736abe1f1e69a3aa277e1bf0239160009e97494467b601884079aac"
+    },
+    {
+      "path": "src/microbial-origin.css",
+      "priorSha256": "5ef4fa67b4cbf70b33b117a85157e2c6f186a8d9c8a112798d68d03c6cedab87",
+      "currentSha256": "70d005417218567db20d957268b4a634c7f0e470e650f3ff358652c5760648ad"
+    }
+  ],
+  "rerunScenarios": [
+    "1440:early-emerged",
+    "390:early-emerged"
+  ],
+  "inheritedScenarios": [
+    "1440:early-first-feeder",
+    "1440:earned-remodel",
+    "1440:first-human-public-observe",
+    "1440:fresh-custom-rest-sensing",
+    "390:early-first-feeder",
+    "390:earned-remodel",
+    "390:first-human-public-observe",
+    "390:fresh-custom-rest-sensing"
+  ],
+  "reviewPatchPath": "docs/qa/reactive-adult-layout-only-20261022.patch",
+  "reviewPatchSha256": "97c2a2c726bf36829e2f360e8a93c744fcef4a3d6bb8c83d9112fb7f9dd77209",
+  "simulationDependencyCount": 239,
+  "simulationDependencyFingerprint": "96a2b6120aecd4d1386a49559f67ae72ec1d929828f66c3277c76a850a570bea",
+  "review": "Reviewed exact prior-to-current patch: app markup moves retained effects and feeding choices to a dedicated full-width panel only for originalFilm && version4, before a feeder. Non-early body markup remains identical. Adult quote values/actions are unchanged; only extra explanations collapse. Default retained-template rendering is unchanged. Every new CSS selector is scoped to .early-film-body. Microscopic, first-feeder and first-human scenario DOM branches and all simulation dependencies are unaffected. Only early-emerged desktop/mobile require new browser execution; eight other scenarios retain explicitly inherited evidence."
+}

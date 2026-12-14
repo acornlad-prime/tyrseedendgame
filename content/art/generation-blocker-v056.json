@@ -1,0 +1,26 @@
+{
+  "batch": [
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09"
+  ],
+  "recovered": [
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07"
+  ],
+  "unresolved": [
+    "A08",
+    "A09"
+  ],
+  "requestId": "b4f51b82-d7f8-477a-91f4-1ee3aa274478",
+  "reason": "Output moderation sexual/violence; exact rejected asset not returned by concurrent tool error. No retry of unresolved subjects."
+}

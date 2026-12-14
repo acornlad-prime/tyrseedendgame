@@ -1,0 +1,8 @@
+/** Authored coarse environmental cycles, not a climate simulation or surveyed front. */
+export const PLANETARY_ROUTE_WINDOWS=Object.freeze([
+ {id:'southern-shelf',name:'Southern Atlantic shelf',fromId:'sa_southern',toId:'ocn_s_atlantic',kind:'current',offsetSeconds:0,phases:[{id:'slack',name:'Slack current',seconds:100,speed:1,loading:1},{id:'cross',name:'Cross-current',seconds:100,speed:.65,loading:.8},{id:'surge',name:'Opposing surge',seconds:100,speed:.3,loading:.5}]},
+ {id:'indian-shelf',name:'Indian shelf',fromId:'as_south',toId:'ocn_indian',kind:'tide',offsetSeconds:120,phases:[{id:'rising',name:'Rising passage',seconds:120,speed:1,loading:1},{id:'turn',name:'Tide turning',seconds:90,speed:.7,loading:.75},{id:'ebb',name:'Adverse ebb',seconds:150,speed:.35,loading:.55}]},
+ {id:'west-asian-pass',name:'West Asian exposed pass',fromId:'as_south',toId:'as_west',kind:'freeze',offsetSeconds:80,phases:[{id:'thawed',name:'Open thaw',seconds:140,speed:1,loading:1},{id:'soft',name:'Soft ground',seconds:140,speed:.6,loading:.75},{id:'frozen',name:'Surface freeze',seconds:140,speed:.4,loading:.65}]},
+ {id:'antarctic-strait',name:'Antarctic strait',fromId:'an_refuges',toId:'ocn_southern',kind:'ice',offsetSeconds:240,phases:[{id:'open',name:'Open lead',seconds:160,speed:1,loading:1},{id:'drift',name:'Drifting ice',seconds:160,speed:.6,loading:.7},{id:'packed',name:'Packed surface ice',seconds:160,speed:.25,loading:.4}]},
+]);
+export const WINDOW_PROTECTED_PASSAGES=Object.freeze({burrow:{travelFloor:.85,loadingFloor:.9},submerged:{travelFloor:.85,loadingFloor:.9},permeable:{travelFloor:.75,loadingFloor:.8}});

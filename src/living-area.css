@@ -1,0 +1,35 @@
+/* Quiet mineral colours, perspective, and grounded structures. */
+.living-area-panel{overflow:hidden}
+.living-area-panel h2{margin:10px 0 14px}
+.living-scene-label{font-size:11px;color:var(--muted,#9aada9)}
+.living-area-scene{display:block;width:100%;height:auto;border:1px solid #718c873b;border-radius:12px;background:#213e47;isolation:isolate}
+.living-settlement,.living-ruins,.living-organ,.living-foothold,.living-service{stroke:none}
+.living-windows{stroke:#f1d4a0;stroke-width:2;opacity:.85}
+.living-ruins .living-windows{stroke:none}
+.living-vein{stroke:#c5a08f;stroke-width:1.4;fill:none}
+.living-land-veins{stroke:#bb8b9d;stroke-width:2.5}
+.living-nursery{fill:#bd9a99;stroke:#65455b;stroke-width:1.5}
+.living-flow{stroke:#c0e0cd;stroke-width:1.5;fill:none}
+.living-suspended{opacity:.42}
+.living-growth{fill:#ceb98a15;stroke:#dfc59a;stroke-width:1.5;stroke-dasharray:5 4}
+.living-garrison{fill:#bdbfb1;stroke:#39494e;stroke-width:1.4}
+.living-daughter{fill:#787ac3;stroke:#d9d1ff;stroke-width:2}
+.living-occupation{stroke-width:1.8;fill:#b2916b;stroke:#ddd0aa}
+.living-operating .living-flow{animation:living-service-pulse 4s ease-in-out infinite}
+.living-tissue .living-vein{animation:living-service-pulse 7s ease-in-out infinite}
+.living-mist{animation:living-service-pulse 9s ease-in-out infinite}
+.living-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 8px;font-size:11px}
+.living-key{display:inline-flex;align-items:center;gap:6px}
+.living-key i{width:12px;height:12px;border:1px solid #ccc7;display:inline-block;border-radius:2px}
+.living-key-native i{background:#527361}
+.living-key-alien i{background:#986c86}
+.living-key-depleted i{background:repeating-linear-gradient(45deg,#342e2c 0 3px,#a67d60 3px 4px)}
+.living-key-bare i{background:#87968c}
+.living-area-details{font-size:12px}
+.living-area-details summary{cursor:pointer;color:var(--muted,#a4b3aa)}
+.living-extent{font-size:12px;line-height:1.6}
+.living-area-panel[data-paused=true] *{animation-play-state:paused!important}
+[data-motion=reduce] .living-area-panel *{animation:none!important}
+@media(prefers-reduced-motion:reduce){.living-area-panel *{animation:none!important}}
+@media(max-width:600px){.living-area-scene{min-height:170px;object-fit:cover}.living-legend{gap:8px 12px;font-size:10px}}
+@keyframes living-service-pulse{0%,100%{opacity:.55}50%{opacity:1}}

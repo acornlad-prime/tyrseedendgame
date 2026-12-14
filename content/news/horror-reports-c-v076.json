@@ -1,0 +1,2777 @@
+[
+  {
+    "id": "N076241",
+    "headline": "He had kept the spoon",
+    "body": "When the attacking operation was confirmed defeated, a soldier in the recorded field interview held up a spoon. He had carried it through the alarm because his meal was still warm when the order came. Asked what the result felt like, he looked at the spoon before answering. 'I thought we would know how to celebrate.' At the surviving regional service, the interview plays without music. The spoon makes a faint click against his teeth.",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076242",
+    "headline": "A cheer with nowhere to go",
+    "body": "The confirmed defeat reached the surviving depot while mechanic Ves Anik was tightening a lamp bracket. Someone cheered. Anik turned with the wrench still raised, ready to join in, but the room had already gone quiet. The failed attacking operation was real. So was the engine waiting for its repaired lamp. She finished the bracket and tested the switch. 'I wanted something to stay fixed when I let go,' she said.",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076243",
+    "headline": "The hand stayed on the receiver",
+    "body": "Field audio log, retained after the attacking operation's confirmed defeat. Operator: 'Received.' A click follows, then a second voice asking for the channel back. The operator does not answer until asked again. In the accompanying account, his free hand is pressed flat on the tabletop, fingers spread. He says he was checking whether the table was shaking. It was his hand. During the later interview, he demonstrates the movement with his palm held above the wood.",
+    "place": "Surviving regional service, 2040",
+    "category": "field log",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076244",
+    "headline": "One shoulder stayed raised",
+    "body": "After the attacking operation was confirmed defeated, the field spotter lowered her binoculars and tried to stretch. One shoulder stayed raised. Her colleague asked whether it hurt. She said no, then lifted the glasses again without finishing the movement. The account records no new attack during that exchange. What unsettled the colleague was the shape of the interrupted relief: a body preparing to relax, then finding it did not yet know how much of itself to release.",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076245",
+    "headline": "The glass was never raised",
+    "body": "A recorded conversation after the attacking operation's defeat begins with a cup being set down very carefully. The speaker, a field technician, had been asked whether the news made him optimistic. 'It made me thirsty,' he answered. He drank, checked the lid of his equipment case, and asked the interviewer to repeat the question. At the surviving signal station, the account has become popular for the pause before he finally says, 'Ask me tomorrow.'",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076246",
+    "headline": "Repair shift after the failed attack",
+    "body": "At the surviving maintenance shop, the confirmed defeat prompted an argument about whether to stop work early. The youngest fitter had already put his gloves away. Supervisor Kala Dren asked him to bring them back, then admitted she had wanted to do the same. On her bench lay a repaired coupling, smooth and comprehensible. 'This enemy failed at something,' she said. 'That doesn't tell me what it will need next.' The fitter opened his locker.",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076247",
+    "headline": "His laugh outlasted the sentence",
+    "body": "The interview was recorded after confirmation that the swarm operation had ended defeated. A soldier laughed when asked what he had done first. He said he had tried to remember the tune stuck in his head before the alarm. The laugh continued after the answer and became embarrassing to listen to. 'It was something stupid,' he said. 'I wanted it back.' The surviving regional service retains the pause rather than cutting to another question.",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076248",
+    "headline": "Laundry receives the news late",
+    "body": "At the surviving support depot, the laundry workers learned of the failed swarm operation when a driver brought the bulletin with a basket of uniforms. Dryer drums kept turning through the reading. Bren Set, folding sleeves, said the warm cloth made the announcement harder to understand. 'All that happened, and this still wants doing.' He matched a loose button to the garment it belonged to, then asked the driver to read the result again.",
+    "place": "Surviving regional service, 2040",
+    "category": "local feature",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076249",
+    "headline": "A check mark smaller than a fingernail",
+    "body": "Field clerk Ena Voss marked the recorded swarm defeat with the same pencil she used for equipment returns. Her mark was barely visible beside the operation entry. Asked whether it deserved a larger symbol, she said large symbols were difficult to erase when a map changed. She went back over this one until it was dark enough to see. In the surviving service's interview, the pencil scratching is louder than her answer.",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076250",
+    "headline": "The watch changed anyway",
+    "body": "Retained watch log: the attacking operation was confirmed defeated during handover. The incoming sentry asked whether he could put his pack down. The outgoing sentry looked at the pack, then toward the sky outside the shelter. 'You can put it there,' he said, pointing beside the door. No one shortened the handover. The incoming sentry set the pack down with its straps facing him and listened while the remaining instructions were read aloud.",
+    "place": "Surviving regional archive, 2040",
+    "category": "watch log",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076251",
+    "headline": "The contour line still crosses it",
+    "body": "Surveyor Arda Bell placed the new control boundary over an old walking map after the confirmed territorial loss. The contour lines continued through the shaded ground. So did the printed footpath she used to recommend to visitors. 'Nothing on this sheet knows to stop,' she said. At the surviving district mapping office, she folded the map so the lost ground lay inside. The hill remained a hill. Reaching it had become a different question.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076252",
+    "headline": "An address without a route",
+    "body": "At the surviving dispatch depot, courier Jessa Tor read the territorial-loss notice and took a delivery card out of her pocket. She knew the destination by its road signs, not its coordinates. Now she held the card beside the revised boundary and moved it slowly closer to the lamp. 'I can still picture every turning,' she said. She placed it in the route-review tray, keeping the address visible beneath the clip.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076253",
+    "headline": "The map was not large enough",
+    "body": "The reported territorial loss reached a surviving volunteer office whose wall map had been bought for school lessons. Coordinator Olan Sef tried to mark the changed boundary, but the pen was thicker than the ground he needed to show. He stopped and laid a sheet beside the map. 'A thick line makes it look finished,' he said. People waiting for travel advice leaned in until their heads cast shadows over the legend.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076254",
+    "headline": "The key kept its shape",
+    "body": "At a surviving regional interview room, a survey worker turned a gate key in his fingers while discussing the newly confirmed loss of ground. He declined to say whether the gate itself lay inside the boundary. 'I'm not going there to settle an argument,' he said. The key was ordinary brass, bright along the teeth. He put it back on his ring with the others and closed his hand around all of them.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076255",
+    "headline": "A border enters the weather talk",
+    "body": "Listeners to the surviving regional farm service heard the territorial-loss bulletin between a discussion of roof repairs and the weather. Caller Mir Dalen had rung to ask about a damaged gutter. When her turn came, she asked instead where the new boundary lay relative to the road she used. The host asked her to hold for route advice. On the open line, rain could be heard striking something hollow beside her.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076256",
+    "headline": "The pin went into the table",
+    "body": "The control map was updated after the confirmed swarm gain. At the surviving survey office, Lio Renn removed a pin and pushed it into the soft wooden edge of his desk. Asked why he had not placed it elsewhere, he said he was tired of moving things across paper before knowing whether people could move across ground. The pin remained upright. He kept catching his sleeve on it while reaching for the telephone.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076257",
+    "headline": "A road name spoken softly",
+    "body": "The confirmed loss of territory changed the conversation at a surviving transport office before it changed the printed timetable. Drivers stood around the new boundary notice, testing familiar road names against it. One pronounced a junction as though it were someone's surname. 'My father taught me that route,' she said. Nobody answered. They began reviewing the journeys still on the board, leaving the difficult junction until there was more information about access.",
+    "place": "Surviving regional service, 2040",
+    "category": "local feature",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076258",
+    "headline": "The climbing club keeps the photograph",
+    "body": "At a surviving district clubhouse, members laid a hiking photograph beside the map showing the swarm's confirmed territorial gain. Their faces in the photograph were small and cheerful against the slope. Club secretary Yara Neve left the picture on the wall but suspended the corresponding route notice pending review. 'Taking down the photograph would make it feel as if it had always belonged to that thing,' she said. The empty notice hook swung when she passed.",
+    "place": "Surviving regional service, 2040",
+    "category": "local feature",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076259",
+    "headline": "He measured it with string",
+    "body": "Retired road worker Dan Iven used a length of string to follow the updated territorial boundary on a map at the surviving civic hall. He straightened it along the table, then wound it around his fingers. 'I used to measure a day by how far the crew got,' he said. This measure told him something else. He gave the string back to the volunteer and stood aside for the next person to look.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076260",
+    "headline": "Changed ground, unchanged handwriting",
+    "body": "After the confirmed territorial loss, a clerk at the surviving regional depot opened a route notebook annotated by successive drivers. The new boundary cut across advice about steep approaches and awkward turns. She did not cross out the handwritten entries. Instead she placed the notebook in a transparent cover beside the current notice. 'They learned all this the slow way,' she said. 'I don't want a line on a screen to be all that's left.'",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "brief",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076261",
+    "headline": "The strap was too long",
+    "body": "The departure recording shows a soldier shortening a loose pack strap before the human formation began its confirmed retreat. He pulled the webbing through, tested it, and pulled again while others waited. In the account preserved by the surviving regional service, he says it was the only problem he could solve completely at that moment. The recorded column then moved out. The loose end of the strap stayed tucked under his hand.",
+    "place": "Surviving regional archive, 2040",
+    "category": "archival dispatch",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076262",
+    "headline": "They left facing different directions",
+    "body": "A witness account of the confirmed human retreat describes the departure rather than its outcome. Driver Ferin Hal watched troops looking back while their vehicles faced the neighboring route. He had expected everyone to look forward once the movement began. 'You can travel one way and keep paying attention to another,' he said in the recording. The surviving field service holds the account alongside the dated departure notice, without a destination arrival attached.",
+    "place": "Surviving field service, 2040",
+    "category": "military withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076263",
+    "headline": "The order fit on a wet page",
+    "body": "In the retained departure log, the human retreat order occupies less space than the equipment check beneath it. Quartermaster Sera Dall remembers keeping her palm over the paper while rain fell from the edge of the shelter. 'Everything important was getting the same weather,' she said. The formation's departure was confirmed. Her last note before it moved was about securing a rattling container, written in a small dry patch near the fold.",
+    "place": "Surviving regional archive, 2040",
+    "category": "archival dispatch",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076264",
+    "headline": "A mechanic walks the length of the line",
+    "body": "Before the recorded human withdrawal began, mechanic Tovin Es walked along the waiting vehicles and listened to their engines. He did not look toward the threatened ground. 'If I found a noise I understood, I could do something,' he told the surviving service. The departure log confirms that the formation moved out on its neighboring route. In Es's account, the sound he remembers best is a door that would not latch until someone lifted it.",
+    "place": "Surviving regional service, 2040",
+    "category": "military withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076265",
+    "headline": "The last instruction was mundane",
+    "body": "A retained audio log from the confirmed human retreat ends its departure instructions with a warning to fasten loose equipment. The operator repeating it sounds irritated rather than frightened. Interviewed by the surviving regional service, she said she remembered being angry at a bag sliding across the floor. 'It kept doing that, even then.' The recording follows the departure only. Its final clear sound is the bag being wedged into a corner.",
+    "place": "Surviving regional archive, 2040",
+    "category": "archival dispatch",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076266",
+    "headline": "No one wanted the window seat",
+    "body": "During the departure preserved in a field witness account, troops beginning the confirmed human retreat left the window seat unclaimed until the vehicle had to move. It was not an argument. People simply adjusted their packs and looked occupied. The soldier who finally sat there told the surviving service he watched his reflection rather than the ground outside. 'The glass gave me a face I recognized,' he said. His account stops with the departure.",
+    "place": "Surviving regional service, 2040",
+    "category": "military withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076267",
+    "headline": "The sign stayed behind",
+    "body": "A wooden sign appears at the edge of the retained photograph of the human retreat departure. It points toward a route the formation was leaving. In a recorded interview, the photographer said the sign had bothered him because it looked so helpful. He could not bring himself to crop it out. The surviving service publishes the dated image as a departure record: people and equipment moving away while the painted arrow continues offering its old advice.",
+    "place": "Surviving regional archive, 2040",
+    "category": "archival dispatch",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076268",
+    "headline": "She put the clock in her pocket",
+    "body": "Signal orderly Ista Mor removed the small clock from her field table as the confirmed human retreat began. The movement is preserved in her departure account. She had used it to time equipment checks, and its tick sounded abnormally loud inside her jacket. 'I kept thinking somebody was knocking,' she said. The surviving regional service received the dated account with the movement notice. It contains no claim about where that clock or formation is now.",
+    "place": "Surviving regional service, 2040",
+    "category": "military withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076269",
+    "headline": "Nobody opened the gate for the news",
+    "body": "The completed withdrawal of the swarm operation was confirmed while a gate attendant at the surviving supply compound was oiling a hinge. Someone called the result across the yard. The attendant nodded, worked the oil into the pin, and kept the gate on its usual latch. Asked later why he had not celebrated, he said he had been waiting for a different instruction. 'A thing going away isn't the same as knowing what can come through.'",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076270",
+    "headline": "The binoculars stayed on the hook",
+    "body": "After confirmation that the swarm operation had withdrawn, the surviving observation service recorded an interview with a watch officer who kept reaching toward the binoculars beside her chair. Each time, she stopped before touching them. 'I wanted to see the meaning of it,' she said. The return was complete in the operation report. Through the interview-room window she could see only the ordinary yard, where somebody was struggling to fold a tarpaulin.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076271",
+    "headline": "An old alarm acquires an ending",
+    "body": "At the surviving support office, the completed swarm withdrawal was entered beneath the original alarm. A volunteer read both entries aloud before putting the sheet away. Her voice was quick on the first and careful on the second. 'The alarm had been living in my head without an end,' she said. Filing it helped, though she kept the folder on the desk rather than returning it to the shelf behind her.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076272",
+    "headline": "The shoes were still beside the bed",
+    "body": "Radio confirmation of the completed swarm withdrawal reached a surviving district boardinghouse during breakfast. Caretaker Hema Vor asked her lodgers whether they wanted the hallway light left on again. The answer came before she finished the question. Later, showing the service a pair of shoes placed neatly beside a bed, she said everybody had become unusually tidy. 'Nobody wants to spend time finding anything.' The withdrawal had changed the bulletin before it changed those habits.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076273",
+    "headline": "A hand lowered halfway",
+    "body": "In the surviving regional service's interview, a reserve driver described hearing that the swarm operation had completed its withdrawal. She started to raise her hand for a question, then lowered it. Asked now what she had wanted to know, she said, 'Whether it had learned anything.' Nobody in the room had an answer. She pulled a loose thread from her cuff and rolled it between her palms until it became impossible to find.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076274",
+    "headline": "They left the spare bed made",
+    "body": "At the surviving support hostel, the confirmed end of the swarm withdrawal prompted a discussion about putting spare bedding away. Volunteer Amel Din left a bed made while the others checked the latest guidance. 'It takes no effort to leave it ready,' she said. The sheet had a blue repair stitched across one corner. She smoothed that corner twice, then moved on to the next room with the unused pillowcases under her arm.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076275",
+    "headline": "The word returned sounded wrong",
+    "body": "The completed return of the withdrawn swarm force reached the surviving signal office as a plain operational fact. Listener Rovan Tel repeated the word returned and then stopped. 'That's what I say about someone coming home,' he explained. He did not dispute the report. What troubled him was the suggestion of a place where the living force belonged. Outside the interview room, a delivery worker knocked until somebody remembered to answer the door.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076276",
+    "headline": "A notice taken down very slowly",
+    "body": "With the swarm operation's withdrawal confirmed complete, the surviving depot removed its notice about that particular operation. The tape resisted. Storekeeper Eva Norr worked a fingernail under each corner, preserving the paper instead of tearing it. She folded it with the date showing and put it beside the other records. 'I don't trust myself to remember how close it felt,' she said. A pale rectangle remained on the wall after the notice came away.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "brief",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076277",
+    "headline": "The sight had to stay on flesh",
+    "body": "In the retained account of the successful feeding-contact strike, the observer described trying to keep the sight on something that would not hold a familiar outline. The formation's fire caused recorded tissue loss. 'I kept wanting a corner,' the observer said. 'A roof edge. Anything I knew how to follow.' After the shot, he rubbed the viewing glass with his sleeve although it was already clean. The recorder caught the cloth squeaking against it.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue loss during a strike on an actually observed feeding contact. No person processing, permanent feeding shutdown, or casualty total is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076278",
+    "headline": "A cook recognized the motion",
+    "body": "The field interview followed a confirmed strike that damaged tissue at an observed feeding contact. A military cook serving with the formation described the contact without using the word battle. 'It looked like work,' she said. 'Something getting through a job.' She would not expand on the comparison. When asked what she had done after the firing, she said she washed her hands. The recording pauses while the interviewer waits for a different answer.",
+    "place": "Surviving field service, 2040",
+    "category": "feeding interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue loss during a strike on an actually observed feeding contact. No person processing, permanent feeding shutdown, or casualty total is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076279",
+    "headline": "The ammunition box was solid",
+    "body": "Retained witness record after the formation's damaging feeding-contact strike: 'I sat on an empty ammunition box. I put both boots against its sides because I wanted something with straight edges. Everything of ours looked assembled. Everything through the sight looked grown. That was what got to me. Not whether our equipment was good. How temporary it looked. When they needed the box, I stood up and helped carry it. I was glad they asked.'",
+    "place": "Surviving field archive, 2040",
+    "category": "witness record",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue loss during a strike on an actually observed feeding contact. No person processing, permanent feeding shutdown, or casualty total is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076280",
+    "headline": "The observer stopped saying mouth",
+    "body": "In the recorded account of a damaging strike on a feeding contact, a field observer began describing the target as a mouth, then abandoned the word. 'A mouth belongs to a head,' she said. 'That was the problem with the word.' The confirmed result was tissue loss at the observed contact. She illustrated the scale with her hands, brought them back together, and asked the interviewer not to make her attempt a drawing.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue loss during a strike on an actually observed feeding contact. No person processing, permanent feeding shutdown, or casualty total is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076281",
+    "headline": "A second look through the sight",
+    "body": "After the formation's confirmed damaging strike on the feeding contact, the observer in the retained field account asked another crew member to look through the sight. He had not lost confidence in the instrument. He wanted somebody else to remember what it showed. 'Otherwise you start negotiating with yourself,' he said. 'Maybe it was machinery. Maybe I misunderstood.' The second observer looked, stepped back, and handed him the sight without suggesting another explanation.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue loss during a strike on an actually observed feeding contact. No person processing, permanent feeding shutdown, or casualty total is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076282",
+    "headline": "The road was part of the animal",
+    "body": "The confirmed interdiction damaged an observed living artery. In the formation's recorded field interview, driver Malo Kez described his first mistake: he had thought of the target as a road used by the organism. 'Then I understood the road was part of it.' He tapped the steering wheel while speaking, comparing a vehicle and the ground beneath it. The interviewer asked him to stop tapping so his words could be heard. He seemed relieved to have an instruction.",
+    "place": "Surviving field service, 2040",
+    "category": "artery interdiction",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue or cargo loss at an observed living artery. No total severance, cargo composition, distant starvation, or permanent closure is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076283",
+    "headline": "The eraser stops at the living route",
+    "body": "After the damaging artery strike, a field cartographer reaches for an eraser. The route on her sketch needs a note about the loss, not removal. She rubs out the arrow she had used for an ordinary supply road and draws it again with a different mark. A colleague asks what the distinction means. She puts the eraser down. The road was living tissue. Damage to it has made her old way of drawing transport feel indecent.",
+    "place": "Surviving regional service, 2040",
+    "category": "field dispatch",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue or cargo loss at an observed living artery. No total severance, cargo composition, distant starvation, or permanent closure is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076284",
+    "headline": "Fire at the connection",
+    "body": "In the archived command log from the successful artery interdiction, the instruction to fire at the observed connection was repeated in an ordinary voice. The operator later told this service she had expected somebody to sound astonished. The target was living transport tissue; the strike caused recorded tissue or cargo loss. 'Everyone sounded as if we'd practiced this,' she said. On the tape, her acknowledgement arrives promptly. Her hand is shaking too much to turn the playback off.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue or cargo loss at an observed living artery. No total severance, cargo composition, distant starvation, or permanent closure is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076285",
+    "headline": "A freight worker watched the strike",
+    "body": "Former freight worker Leda Sen, now serving with a human formation, described the confirmed artery interdiction in a retained witness account. She recognized the problem of moving supplies before she could accept what was moving them. 'I used to worry about a blockage at a junction,' she said. 'Now I was hoping for one.' The actual strike caused local loss. She folded her hands, then unfolded them to mime the old motion of sorting consignment slips.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue or cargo loss at an observed living artery. No total severance, cargo composition, distant starvation, or permanent closure is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076286",
+    "headline": "The route had no road surface",
+    "body": "The photograph discussed in the surviving service's field interview shows the targeting crew rather than the living artery they struck. One crew member is looking away from his instrument with his mouth open. Asked about that moment, he said he had been trying to imagine travelling on the thing. The confirmed interdiction caused loss at the observed route. 'I wasn't afraid of getting lost,' he said. 'I was afraid it might know where I was.'",
+    "place": "Surviving regional service, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue or cargo loss at an observed living artery. No total severance, cargo composition, distant starvation, or permanent closure is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076287",
+    "headline": "The lunch queue did not move",
+    "body": "At a surviving command-region canteen, the nuclear detonation announcement interrupted the lunch queue. A tray remained held beneath the serving hatch until the cook asked its owner to put it down. Nobody had heard the question the first time. Dena Ul, waiting with an empty bowl, said she had expected the announcement to be longer. 'You can't put something that size into a sentence and then ask about potatoes.' The cook lowered the ladle.",
+    "place": "Surviving regional service, 2040",
+    "category": "nuclear aftermath",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076288",
+    "headline": "A child asked about the noise",
+    "body": "When the confirmed nuclear detonation was announced on a radio in the surviving command region, a child asked whether they would hear it. His father turned the volume down instead of answering. In the family interview, he says he had caught himself listening for a sound the broadcast had not promised. The child began tapping a pencil against the table. After a while his father asked him to stop, then could not explain why.",
+    "place": "Surviving regional service, 2040",
+    "category": "nuclear aftermath",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076289",
+    "headline": "The portrait behind the speaker",
+    "body": "The nuclear detonation announcement was replayed at a surviving public waiting room. Cleaner Aris Jell remembers the framed landscape behind the official more clearly than the official's face. 'There was a little house in it,' she said. 'Somebody painted the windows yellow.' She kept looking at those windows while the statement confirmed the weapon had detonated. When the screen returned to routine notices, she asked the receptionist whether that painting had always been there.",
+    "place": "Surviving regional service, 2040",
+    "category": "nuclear aftermath",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076290",
+    "headline": "The order book remained open",
+    "body": "At a surviving machine shop in the command region, the owner left his order book open when the confirmed detonation bulletin came on. A customer waited with a broken handle wrapped in cloth. Neither spoke until the bulletin ended. Then the customer unwrapped the handle and asked whether it could still be repaired. 'I knew he meant the handle,' owner Toren Vey said. He put it under the lamp and gave it a serious inspection.",
+    "place": "Surviving regional service, 2040",
+    "category": "nuclear aftermath",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076291",
+    "headline": "Nobody wanted the window opened",
+    "body": "Public-service notice following the confirmed nuclear detonation: if a household argument has become a contest over who is brave enough to open a window, stop the contest and seek the current local advisory. A surviving command-region office reports doing exactly that after its staff disagreed in a stuffy room. They wrote their questions down before calling. While one person waited on the line, another brought a chair closer so nobody had to listen alone.",
+    "place": "Surviving regional service, 2040",
+    "category": "public advisory",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076292",
+    "headline": "The driver missed the kettle whistle",
+    "body": "At a surviving command-region rest stop, driver Pera Sol listened to confirmation of a nuclear detonation with her hands resting on the table. The proprietor let the kettle whistle longer than usual. 'I heard it,' Sol said later. 'I just couldn't decide which sound mattered.' When the broadcast ended, she took her keys out, placed them beside the cup, and waited for the next bulletin before deciding anything about her journey.",
+    "place": "Surviving regional service, 2040",
+    "category": "nuclear aftermath",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076293",
+    "headline": "A birthday candle stayed in its packet",
+    "body": "The confirmed nuclear detonation announcement reached a surviving command-region bakery while a customer was choosing a birthday candle. Baker Imre Nall turned the radio up with flour on his fingers. The customer kept holding the unopened packet. After the statement, she asked whether the candle came in blue. Nall found a blue one and put it on the counter. 'We both behaved as though that was a very difficult question,' he said.",
+    "place": "Surviving regional service, 2040",
+    "category": "nuclear aftermath",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076294",
+    "headline": "The volunteer kept counting chairs",
+    "body": "In a surviving command-region public hall, volunteers heard the confirmed nuclear detonation announcement while arranging chairs. Hara Den continued counting after everyone else stopped. She reached the end of a row and started again. 'If I stopped, someone would ask what I thought,' she explained. No target outcome was established by the broadcast. Hara moved a chair to clear the aisle, then sat in it until another volunteer brought her some water.",
+    "place": "Surviving regional service, 2040",
+    "category": "nuclear aftermath",
+    "format": "brief",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076295",
+    "headline": "A sleeve visible through the boundary",
+    "body": "The retained custody observation describes a person using a sleeve to wipe their face behind the organism's living guard. Captivity is confirmed and living people remain held. The observer remembers the sleeve more clearly than the surrounding tissue. 'It was such a normal way to do it,' she told the surviving field service. 'You could be waiting for a bus.' She stopped there, folding her own cuffs under her wrists until the interviewer changed the question.",
+    "place": "Surviving field service, 2040",
+    "category": "custody witness",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076296",
+    "headline": "There was no guard to ask",
+    "body": "In a recorded observation of the confirmed living custody, a field watcher described the absence of any human figure accepting questions at the boundary. The guarding tissue did not resemble a sentry post. 'I kept looking for the person who was in charge,' he said. The people being held remained people in his account, shifting their weight and adjusting their clothes. He found the familiar movements harder to describe than the thing containing them.",
+    "place": "Surviving field archive, 2040",
+    "category": "custody witness",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076297",
+    "headline": "The watcher remembered a bent knee",
+    "body": "A recorded witness to the confirmed custody recalls someone lowering themselves carefully to sit. The observer mimed the movement during an interview at the surviving field service, touching a hand to the floor before bending a knee. 'They still had to think about where to put their weight,' she said. Living captives are still held. At the recording table, she repeats the gesture once more, unable to leave the ordinary effort of sitting down out of her account.",
+    "place": "Surviving regional service, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076298",
+    "headline": "The coat became a pillow",
+    "body": "The field account accompanying the confirmed custody describes a held person folding a coat into a pillow. The watcher could not hear any speech. At the surviving service's interview table, he repeated the small motion with his own jacket, carefully tucking the sleeves inside. 'That's what I saw,' he said. 'Someone trying to make the ground bearable.' The living custody continues to be recorded; the observation supplies no later fate for the person who lay down.",
+    "place": "Surviving field service, 2040",
+    "category": "custody witness",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076299",
+    "headline": "The boundary did not need a fence",
+    "body": "The confirmed custody observation left survey assistant Yven Salk struggling to describe the enclosure. His previous work had involved fences: posts, joins, gaps, things that could be measured separately. Here the guarding structure was living tissue. In the retained interview, he drew a line and then pressed the pencil sideways until it became a broad dark band. 'I knew where people couldn't go,' he said. 'I didn't know what to call the wall.'",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076300",
+    "headline": "A hand disappeared into a pocket",
+    "body": "During the retained observation of confirmed living captivity, a watcher saw someone reach into a pocket and leave their hand there. At the surviving service, she could not say what the person had touched. 'I keep thinking of keys,' she said. 'That is me thinking, not something I could see.' Her own keys lay on the interview table. She moved them out of sight before continuing the account of the people behind the living guard.",
+    "place": "Surviving regional service, 2040",
+    "category": "custody witness",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076301",
+    "headline": "The watcher could not count by faces",
+    "body": "A field watcher describing confirmed custody said she lost confidence in her tally when a held person turned toward her position. The difficulty was not only distance. 'A face makes you stop counting,' she said. At the surviving observation service, she asked for the uncertain tally to be left out. Her retained description follows that single figure adjusting a sleeve, looking away, and returning to the private effort of waiting behind the living guard.",
+    "place": "Surviving field service, 2040",
+    "category": "custody witness",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076302",
+    "headline": "Someone straightened a collar",
+    "body": "The confirmed custody account includes a small action its witness almost omitted: a held person straightening a collar. It took a moment and had no visible effect on the living guard. The watcher, interviewed by the surviving regional service, reached toward his own neck to show how it was done, then stopped. 'I don't know why that part stayed with me,' he said. He asked for the recording to continue after a pause.",
+    "place": "Surviving regional service, 2040",
+    "category": "custody witness",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076303",
+    "headline": "The first request was to slow down",
+    "body": "Recorded interview after the confirmed living escape. Question: 'What happened first?' Survivor: 'Slower, please.' The interviewer repeats the question. Survivor: 'You are asking as if there was a moment for each thing.' A long silence follows. The interviewer has been trying to put the escape in order. The speaker lays a palm flat on the table. Survivor: 'Can I tell you about the ground? I keep remembering where I put my feet.' The interviewer turns to a fresh page.",
+    "place": "Surviving field service, 2040",
+    "category": "short interview",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076304",
+    "headline": "A shoe was tied twice",
+    "body": "The account recorded after the confirmed escape begins with a survivor tying a shoe, undoing the knot, and tying it again. Asked why, the survivor said the first knot had looked too easy to pull loose. 'I wanted it to be my decision if I stopped.' The surviving field service has the voice recording, not a verified destination arrival. The speaker finishes the knot before describing the opening through which living captives got out.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076305",
+    "headline": "They did not call it a door",
+    "body": "An escaped captive's recorded testimony describes the former living boundary without comparing its opening to a door. 'A door is something you expect to open,' the speaker said. A fingertip follows the table's edge, stops at a corner, then passes it. In the recording received by the surviving service, the interviewer begins a question about safety, but the survivor interrupts to describe the first unrestricted step instead. The answer concerns that step, not a promised destination.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076306",
+    "headline": "The voice kept returning to gravel",
+    "body": "The recorded witness to the confirmed escape repeatedly mentions gravel. It was ordinary loose ground, the survivor says, but being able to choose where to put a foot made its shape memorable. Asked about the organism, the speaker returns to the sound beneath the shoes. 'That was outside,' they say. The surviving service retains the testimony as an escape account. It does not place the speaker at a home, refuge, or final destination.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076307",
+    "headline": "The hand would not let go of the strap",
+    "body": "In testimony recorded after the actual escape from custody, a survivor described gripping a bag strap until their fingers cramped. The bag had no remarkable contents. 'It was something that came when I pulled it,' the speaker said. The surviving field service's recording contains a pause while the strap is loosened. Living escape is confirmed; who might be waiting elsewhere is not part of this account. The speaker asks to keep the bag nearby.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076308",
+    "headline": "Outside was a direction first",
+    "body": "Survivor record received after the confirmed living escape: 'Outside wasn't a place yet. It was a direction. I didn't have a picture of where I was going. I just had away. I could choose it, and I didn't know what choosing would cost me. I don't want you to put a happy ending on that. This is what I can tell you now.' The recording closes with the speaker asking whether their breathing is audible.",
+    "place": "Surviving regional service, 2040",
+    "category": "witness record",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076309",
+    "headline": "An escaped captive asks about the time",
+    "body": "In the recorded account following the confirmed release from living custody, the survivor asks the time before answering the first question. Told it, they ask again, then apologize for asking. 'I know what the numbers mean,' the speaker says. 'I wanted to hear somebody say them.' The interviewer moves the clock where the speaker can see it, then waits with the pen resting across the page. The next question waits while the survivor repeats the time quietly.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076310",
+    "headline": "The account ends before the road does",
+    "body": "A recorded survivor of the confirmed escape describes making a choice at an ordinary fork in the ground. Nothing in the testimony establishes where either direction ultimately led. 'Having to decide was the frightening part after it,' the speaker says. The surviving service received the recording as an account of living escape, not a completed evacuation. Its last audible words are a question about which route has actually been checked, followed by the recorder being handled.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "brief",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076311",
+    "headline": "The map was passed to the back",
+    "body": "Departure dispatch, retained by the surviving field service: the human reinforcement formation began its actual neighboring journey with personnel and equipment. Before movement, the navigator passed the route map backward and asked for the initial heading to be checked. Nobody made the expected joke. The map came forward folded around the route, with a finger holding the relevant edge. The navigator placed it beside the controls and checked once more that she could read it from her seat.",
+    "place": "Surviving field archive, 2040",
+    "category": "departure dispatch",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076312",
+    "headline": "A letter stayed unfinished",
+    "body": "The confirmed reinforcement departure interrupted a soldier's letter in the retained field account. He had written about the food and the weather, then stopped because neither sentence explained why he was leaving. He folded the page anyway. 'I thought I could finish it when I knew what to say,' he told the surviving service. The departure record establishes the formation moving toward a neighboring front. It says nothing about whether that letter was ever finished.",
+    "place": "Surviving field archive, 2040",
+    "category": "military reinforcement",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076313",
+    "headline": "The engine check became a prayer",
+    "body": "In the preserved log of a reinforcement departure, the mechanic reads the engine checks twice. Asked later whether he had suspected a fault, he said no. 'It was a list that still had answers.' The human formation had actually begun its paid journey toward the neighboring front. At the surviving regional service, the recording lets each mundane reply follow its question. The second reading ends when somebody tells the mechanic they have to move.",
+    "place": "Surviving regional archive, 2040",
+    "category": "military reinforcement",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076314",
+    "headline": "Nobody asked for a better seat",
+    "body": "The departure account records the human reinforcement formation loading equipment before people settled around it. A soldier says his assigned place left his knees against a hard case. He considered asking to move, then decided he wanted the case where he could touch it. 'It was part of what we had to work with,' he said. The surviving service holds the dated departure testimony. The neighboring front was their destination, not an arrival this recording certifies.",
+    "place": "Surviving regional service, 2040",
+    "category": "military reinforcement",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076315",
+    "headline": "The farewell stayed practical",
+    "body": "Reinforcement departure log: the formation's movement began over the neighboring route. A depot worker called after a driver about an awkward latch. She raised a thumb without turning around. The latch warning is the last intelligible sentence on the retained recording before engine noise takes over. The worker later said he had wanted to say something larger and found nothing useful. He was pleased that the small mechanical warning had been heard.",
+    "place": "Surviving regional archive, 2040",
+    "category": "departure log",
+    "format": "brief",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076316",
+    "headline": "Keep the cup, said the volunteer",
+    "body": "At the departure recorded for the moving evacuation, a volunteer offered a cup of water and waved away an attempt to return it. The traveler looked confused by the permission. The volunteer pointed toward the departing movement, then mimed drinking, smiling with an effort that made the traveler smile back. In the scene retained by the surviving field service, the cup goes with its holder, gripped carefully between both hands. Its return is no longer another thing to arrange.",
+    "place": "Surviving field service, 2040",
+    "category": "field dispatch",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076317",
+    "headline": "The last clean square on the board",
+    "body": "At the evacuation departure point, a volunteer wipes an old excursion timetable from a board. The chalk has settled into scratches made by years of ordinary journeys. One destination will not quite disappear. She writes the departure instruction around it instead. In the account sent from the moving evacuation, she remembers a traveler tracing the faded letters with a finger. They were the name of somewhere people had once chosen to go for a day.",
+    "place": "Surviving field service, 2040",
+    "category": "evacuation dispatch",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076318",
+    "headline": "An ordinary name for the next turn",
+    "body": "The active evacuation's recorded departure instructions use a familiar road name. Hearing it, a civilian asks whether that is the road with the old service station. The escort answers only the route question. In the surviving service's account, the civilian visibly relaxes for a moment, then tightens their hold on a bag. 'Knowing a name helped,' the witness says. The movement has begun over an actual neighboring connection; the report does not certify the destination.",
+    "place": "Surviving field service, 2040",
+    "category": "evacuation dispatch",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076319",
+    "headline": "A volunteer turned the label inward",
+    "body": "During the recorded departure of the evacuation now moving, a volunteer helps a traveler turn a coat label inward where it has been scratching their neck. It is an oddly tender interruption in the practical rush. 'They said thank you as if I'd done something enormous,' the volunteer reports to the surviving regional service. The journey remains underway, not complete. The retained account closes with the traveler adjusting the collar and following the departure instructions.",
+    "place": "Surviving regional service, 2040",
+    "category": "evacuation dispatch",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076320",
+    "headline": "The question at the loading point",
+    "body": "In the departure account for the ongoing evacuation, someone asks whether to lock a bicycle left beside the loading point. The volunteer answering starts to say yes, then asks the traveler what they would prefer. 'I didn't want to take another decision away from them,' she told the surviving service. The person locks it. The volunteer waits while the key is put away, giving that small act the time it needs before the departure continues.",
+    "place": "Surviving field archive, 2040",
+    "category": "evacuation dispatch",
+    "format": "brief",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076321",
+    "headline": "There had been nothing to unbolt",
+    "body": "In the interview recorded after the swarm operation's confirmed defeat, repair specialist Neral Voss described his first impulse on seeing the attacking body. He had looked for fasteners. Years of work on engines had trained him to break a problem into pieces that could be removed and replaced. Through the observer's instrument, nothing offered him that comfort.\n\n'I wasn't thinking about being brave,' he said. 'I was thinking that somebody had built it very badly. Then I remembered nobody had built it.'\n\nWhen the result came through, Voss was checking his tool roll. He opened each pocket, touched what was inside, and closed it again. The failed operation gave him a reason to breathe more easily, but no explanation he could repair. At the surviving field service, he laid a small wrench on the interview table. He said he had brought it because the interviewer might want to understand what his hands had been expecting to find.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076322",
+    "headline": "Enough room for a boot",
+    "body": "The field account begins after confirmation that the swarm operation had ended defeated. A soldier sat down to loosen a boot and discovered that the knot had tightened beyond his fingers. He asked for help with an awkwardness he had not shown while receiving the report. The person beside him worked at the lace with the tip of a key.\n\nAsked about the moment by the surviving regional service, the soldier said he had suddenly become aware of how little space he occupied. A boot, a leg, a place to sit. The organism in the earlier sighting had made those human measurements seem absurd.\n\n'You hear that it failed, and you want to feel big again,' he said. 'I mostly wanted my foot out.'\n\nThe knot finally came free. The soldier spread his toes, then immediately put the boot back on loosely. He could not remember anybody instructing him to keep it ready. That part had become automatic.",
+    "place": "Surviving field archive, 2040",
+    "category": "military dispatch",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076323",
+    "headline": "An announcement through the serving hatch",
+    "body": "At a surviving support canteen, Mara Keld heard the confirmed defeat of the swarm operation through the serving hatch. A worker had come to tell the kitchen, but the dishwasher was running and Keld asked him to repeat himself. He repeated the whole announcement at shouting volume. It sounded less reassuring that way.\n\nThe cook switched the machine off. In the sudden quiet, water continued dripping inside it. Nobody seemed able to decide whether the message required a speech, a toast, or simply permission to sit down.\n\nKeld took a loaf off the cooling rack and cut it. The first slices were too thick, then too thin. 'My hands wanted to do a different day,' she said in the service's interview.\n\nThey ate standing around the worktable. Someone began discussing tomorrow's meal, and the conversation held there for a while. Keld said this was the part she wanted remembered: after news of the failed attack, they managed to speak about something that had not happened yet.",
+    "place": "Surviving regional service, 2040",
+    "category": "military dispatch",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076324",
+    "headline": "What would surrender have looked like?",
+    "body": "The soldier interviewed after the confirmed swarm defeat had served in exercises built around another human force. There were signals for laying down weapons, procedures for approaching a position, ways to show that an encounter had ended. Asked what had felt different about this operation, she began listing those procedures and stopped halfway through.\n\n'You can't wait for its hands to go up,' she said.\n\nThe retained field interview contains no claim that she caused the defeat. What she described was the difficulty of believing a result when it came without any familiar gesture from the other side. The operation had failed. There was no voice admitting it, no person looking back.\n\nWhile the interviewer changed a battery, she watched the disconnected microphone. When it was ready again, she asked whether the first part had recorded properly. She wanted the question about surrender left in. 'People should know what we keep expecting,' she said, 'even after we know better.'",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076325",
+    "headline": "They could sing the first line",
+    "body": "News of the defeated swarm operation reached a surviving district singing group during rehearsal in a borrowed room. The conductor read the message from a phone, then suggested they resume the piece. It was a song the group had known for years. They managed the first line together and lost one another on the second.\n\nSinger Olma Dey said the problem was not crying. People were listening too carefully for the next person's voice. A delayed breath became a missed entrance; a missed entrance pulled another voice off course.\n\n'We wanted to prove we could still do it,' she said. 'That made it harder.'\n\nThe conductor put the music down and asked everyone to hum the opening note. They held it for as long as it was comfortable, then stopped without a signal. Outside, somebody was moving furniture in the corridor. The group waited for the scraping to end before trying again. The news had been good. Receiving it still took practice.",
+    "place": "Surviving regional service, 2040",
+    "category": "local feature",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-defeated"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended defeated. The event does not establish who caused its failure, present control, civilian losses, or a wider victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076326",
+    "headline": "A walking map becomes something else",
+    "body": "The confirmed territorial loss reached a surviving outdoor shop while owner Sorel Nym was replacing a bootlace. A customer brought the revised boundary on a phone and held it beside a walking map spread over the counter. They compared a ridge, a bend, and the printed line of a trail. The map still described the climb in cheerful little symbols.\n\nNym had walked parts of that country. Asked by the regional service whether he thought of it as destroyed, he shook his head. 'That's what makes this difficult. I can picture it exactly as it was. I don't know which picture I should be using now.'\n\nHe removed the route recommendation from the shop window and put it behind the counter pending access advice. The walking map stayed open. On its edge, an illustrated figure with a backpack pointed toward a viewpoint. Nym laid a ruler over that figure while he finished threading the customer's lace, then moved the ruler away again.",
+    "place": "Surviving regional service, 2040",
+    "category": "local feature",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076327",
+    "headline": "The farmer asked about the shape",
+    "body": "At the surviving regional advice hall, farmer Evin Tal asked to see the shape of the confirmed territorial loss before he asked about its area. The volunteer enlarged the boundary on a screen. Tal leaned close, following the edge with a finger held just above the glass.\n\n'People give you an amount and you think you understand,' he said. 'But the shape tells you what you have to go around.'\n\nHe made no claim that his own holding was inside it. He was trying to work out what the altered ground meant for journeys he had considered routine. Each familiar place on the map brought another question about access.\n\nThe volunteer gave him paper to write the questions down. Tal drew the boundary instead, then added the routes he knew from memory. When the interviewer asked for a copy, he refused gently. 'These are my guesses,' he said. He folded the paper and took it to the route-advice queue.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076328",
+    "headline": "Two ways to draw an edge",
+    "body": "The survey team at a surviving regional office received confirmation that the swarm had secured additional ground. Cartographer Nisa Rel marked the new control boundary with a smooth computer line. Her colleague, watching over her shoulder, asked why it looked so tidy.\n\nThey had no better line to use. The confirmed gain was real, and the map had to remain readable. Still, Rel said the drawing made her think of a property fence. It gave the living occupation a cleanliness she did not feel.\n\nOn paper she tried a shaded band instead. That looked like weather. The next attempt looked like a road closure. Finally she returned to the plain boundary with its date visible.\n\n'It isn't the line that frightens me,' she told the service. 'It's remembering that the line is an agreement between us about how to draw something that has made no agreement with us.'\n\nShe saved the map, checked the date once more, and turned the screen so the waiting visitors could read it.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076329",
+    "headline": "The instructor no longer offered that drive",
+    "body": "After the confirmed territorial loss, a driving instructor in a surviving district put an old practice route aside for review. It had been his favorite: a difficult turn, a narrow stretch, a place where nervous learners could stop and collect themselves. He could describe the whole lesson without looking at the map.\n\n'I used to say there was nothing on that road we couldn't deal with slowly,' he told the regional service. He pressed his lips together after repeating the sentence.\n\nHe was not reporting the road destroyed or declaring every mile inaccessible. He was responding to a control boundary that made his old assurance unusable. For the next lesson, he chose from routes still approved locally.\n\nIn the interview, his hands rested on an imaginary steering wheel. He demonstrated the difficult turn once, gently, as if a learner were beside him. Then he lowered his hands and asked whether the interviewer had passed their driving test on the first attempt. For a moment, the conversation became easy.",
+    "place": "Surviving regional service, 2040",
+    "category": "local feature",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076330",
+    "headline": "A place name on an envelope",
+    "body": "At a surviving correspondence office, a worker read the confirmed territorial-loss bulletin and placed an envelope beside the map. Its address had been written by hand, with the destination underlined. The worker did not know whether the intended route remained usable. She moved the envelope to the tray for access review instead of marking it undeliverable.\n\n'I kept thinking how recently somebody sat down and expected this to be ordinary,' she said in the service's interview.\n\nThere was nothing dramatic about the envelope. A corner had been bent. The return address was slightly crooked. The paper carried the pressure marks of whatever had been written above it.\n\nThe new control boundary established ground held by the swarm, not the fate of the recipient. The worker resisted opening that uncertainty into a story of her own. She wrote the date of the route check on a removable slip and attached it to the envelope. Then she moved it where it would be checked again, rather than forgotten behind the map.",
+    "place": "Surviving regional service, 2040",
+    "category": "territorial loss",
+    "format": "expanded",
+    "trigger": "territorial_loss",
+    "theaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific"
+    ],
+    "siteIds": [],
+    "requiresInhabitedTarget": true,
+    "eventKinds": [
+      "swarm-won"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended won with positive securedAreaKm2. This proves a territorial loss, not a ruined city, processed population, or a continuing advance.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "The event is in an inhabited non-polar terrestrial theater. This stronger gate grounds roads, land maps, farms, and walking routes without applying them to an ocean gain. The surviving publisher remains separately required."
+    ]
+  },
+  {
+    "id": "N076331",
+    "headline": "The lesson was how to leave",
+    "body": "The retained departure account records a human formation beginning its confirmed retreat. A senior transport coordinator moved among the waiting crews, asking each crew whether loose equipment had been secured. A younger soldier later said the inspection had angered him. He wanted the coordinator to acknowledge the scale of what was happening, not discuss straps.\n\nDuring the interview he changed his mind aloud. 'Maybe that's how he was acknowledging it,' he said. 'He couldn't make the distance shorter. He could stop a box hitting somebody.'\n\nThe coordinator made each crew repeat the instruction back before moving on. Nobody was allowed to answer with a nod he might not see. The scene stays at the beginning: buckles being tested, readiness being checked, faces turned toward the last instruction.\n\nThe younger soldier remembered wanting a final look back and being embarrassed by that desire. He took the look anyway. What he described to the surviving service was not the enemy, but the place where his own formation had been waiting.",
+    "place": "Surviving regional archive, 2040",
+    "category": "archival dispatch",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076332",
+    "headline": "A rattle under the seat",
+    "body": "In the retained account of the confirmed human retreat departure, the first thing the operator notices is a rattle under the seat. It had probably been there earlier. As the formation prepared to move out, it became unbearable. He stopped checking the controls long enough to reach down and wedge the loose object with a folded cloth.\n\nThe interviewer asked why this tiny repair dominated his memory. 'Because afterwards it stayed quiet,' he answered. 'I did something, and it stayed done.'\n\nAround the transport position, the departure instructions were being repeated. They concerned a real neighboring route and a formation taking its personnel and equipment away. The operator recalled listening for somebody to use the word temporary. Nobody in his hearing did.\n\nAsked to imitate the rattle for the recording, the operator shook his head. He had no wish to make the sound come back. In that beginning, a folded cloth stops a rattle. The operator puts both hands back on the controls and waits for the departure signal.",
+    "place": "Surviving field archive, 2040",
+    "category": "archival dispatch",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076333",
+    "headline": "The map passed out of reach",
+    "body": "A signal assistant's retained testimony about the confirmed human retreat begins with a map being taken off a wall. The corners curled as soon as the tape came free. She tried to flatten it against her leg while the other equipment was packed, then rolled it around an empty tube.\n\n'I had been standing in front of it for so long that I knew where to put my hand without looking,' she told the surviving service. With the map rolled, she found herself pointing at the bare wall once more.\n\nThe recorded formation departure followed. It was movement away from the previous position, not a swarm withdrawal, and the account offers no later arrival. The assistant remembered carrying the tube awkwardly because it would not fit inside her bag.\n\nAsked whether she still thought about the map, she said she thought about the wall behind it. Dust had collected around the edges, leaving a clean rectangle. For a moment she had wanted to wipe the rest of the wall before leaving.",
+    "place": "Surviving regional archive, 2040",
+    "category": "archival dispatch",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076334",
+    "headline": "No speech at the departure point",
+    "body": "The retained witness record of the human retreat contains a long description of people waiting and almost nothing about what they said. The formation's departure is confirmed. The witness, a transport orderly, remembers checking a strap on the same bag repeatedly while waiting for the movement signal.\n\nIn the service's interview, she said she had expected a speech. Someone would explain what was being preserved, what would happen next, how to think about leaving. Instead there were route instructions and reminders about equipment.\n\n'At the time I thought somebody had forgotten the important part,' she said. 'Now I think we were all waiting for somebody else to know it.'\n\nThe dated account ends as the neighboring journey begins. The orderly lifts her bag and finds the strap twisted despite all the checking. She stops long enough to straighten it. Nobody tells her to hurry, and this is the kindness she remembers: being allowed a moment for a small, fixable thing while the formation moved away.",
+    "place": "Surviving field archive, 2040",
+    "category": "archival dispatch",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-retreat"
+    ],
+    "prerequisites": [
+      "A surviving source theater reports an actual human-retreat departure. It is a dated departure record, not proof of current travel, arrival, pursuit, or the reason for withdrawal.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076335",
+    "headline": "A hunter who would not call it running",
+    "body": "In an interview after confirmation that the swarm operation had completed its withdrawal, reserve scout Benna Olt objected to the suggestion that it had run away. Before serving, she had worked around livestock. She was familiar with the human habit of making an animal's movements into a story about its feelings.\n\n'I don't know what frightened it, or if frightened is even a useful word,' she said. 'I know this operation withdrew.'\n\nThe surviving service's recording catches her scraping mud from the edge of a boot with a blunt stick. She works slowly, setting the removed pieces on a sheet rather than letting them fall. Asked whether she felt relief, she answers at once that she does.\n\nThen she looks at the little collection of mud and adds that relief is something happening in her body. It does not tell her what happened in the other one. She finishes cleaning the boot, turns it over, and checks the sole before putting it back on.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076336",
+    "headline": "The space after an alarm",
+    "body": "The confirmed completion of the swarm withdrawal reached a surviving support depot where an alarm notice had occupied the center of the wallboard. Shift leader Iren Pell removed it and discovered that nobody wanted to put a new notice in the empty space. People placed routine messages around the edges instead.\n\n'It looked like we were saving a place for it,' she told the regional service.\n\nPell finally pinned the cleaning roster in the center. The roster had been there before the operation began. Its paper was creased and stained with a thumbprint. A worker immediately asked whether the listed duties still applied, and the argument that followed was the first ordinary dispute Pell remembered hearing that shift.\n\nThe completed withdrawal was a real event, not a general all-clear. Pell kept the dated operation notice in a folder. But she wanted the wallboard back. In the interview, she said she had never expected to feel grateful for people complaining about who had to sweep under the shelves.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076337",
+    "headline": "A completed movement and an unfinished meal",
+    "body": "Field operator Vale Senn's account of receiving the completed swarm-withdrawal report begins with an unfinished meal. The food had gone cold while he worked. When the result arrived, he picked up the container and found he could not remember what was in it without looking.\n\n'I had made it myself,' he said. 'That was the strange part.'\n\nHe removed the lid and named the ingredients to himself. The organism's operation had withdrawn and returned its surviving tissue through its own process. Senn did not interpret that as a promise about the next operation. But for the first time during that watch, he found himself able to dislike his dinner for a normal reason: he had used too much salt.\n\nThe surviving service's interview dwells on this because Senn does. He says people keep asking whether he felt triumphant. He felt hungry, tired, and annoyed at the salt. He considers the return of that small annoyance the most honest answer he can give.",
+    "place": "Surviving field service, 2040",
+    "category": "swarm withdrawal",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076338",
+    "headline": "She kept the route question open",
+    "body": "After the swarm operation's withdrawal was confirmed complete, a surviving transport office received a stream of questions about routes. Dispatcher Meri Doss understood the impatience. People had heard a conclusion and wanted to resume something: a delivery, a visit, a journey postponed at the first alarm.\n\nHer desk held a separate sheet for each route inquiry. She did not tear them up when the operation report arrived. Instead she called through the checks that still applied. 'People wanted the creature going away to put everything else back,' she said.\n\nA waiting driver offered to help sort the sheets by destination. Doss accepted. They worked in silence until he asked whether she knew the handwriting on a particularly messy note. She laughed because she did; it was hers.\n\nThe completed withdrawal supplied a genuine piece of good news. At this office, using that news still meant handling ordinary questions individually. Doss said the laughter helped more than anyone demanding that she smile.",
+    "place": "Surviving regional service, 2040",
+    "category": "swarm withdrawal",
+    "format": "expanded",
+    "trigger": "retreat",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-withdrawn"
+    ],
+    "prerequisites": [
+      "A witnessed swarm operation has ended withdrawn. Its surviving tissue completed the native return; no human victory, liberation, permanent safety, or current movement is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076339",
+    "headline": "A target that looked busy",
+    "body": "The retained field account of the feeding-contact strike describes the crew waiting for the observer to finish looking. The target was already confirmed, the formation supplied, but the observer took longer than expected to put what she saw into words. When asked later, she said the organism had looked busy.\n\n'Not angry. Not interested in us in the way I expected. Busy.'\n\nThe strike caused actual recorded tissue loss at the feeding contact. The interview offers no claim that feeding everywhere stopped. Instead the observer describes the moment when her crew returned to their own work: handling equipment, checking the view, repeating what could be seen.\n\nShe said the resemblance bothered her. Both sides required time and material. Both could be interrupted. Only one side had to explain to frightened people why they were there.\n\nAt the surviving service, the interviewer asked whether this made the organism seem less monstrous. The observer shook her head. 'A monster might stop to hate you,' she said. 'Work doesn't have to.'",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue loss during a strike on an actually observed feeding contact. No person processing, permanent feeding shutdown, or casualty total is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076340",
+    "headline": "The crew chief wanted the receipt",
+    "body": "After the confirmed damaging strike at the feeding contact, a crew chief asked the ammunition handler for the expenditure sheet. In the retained field recording, the handler sounds surprised. The target had been living tissue, the result real, and the chief was asking about a piece of paper.\n\nInterviewed by the surviving service, the chief said he wanted to know what the formation had spent because the answer had edges. It could be checked. The feeding body through the sight had not offered him an equally comfortable scale.\n\n'If we used something, it was no longer in the box,' he said. 'I needed at least one part of the event to work that way.'\n\nHe and the handler went through the sheet together. They corrected a smudged entry and signed beneath it. The confirmed tissue loss stayed a local result, not a prediction that the hunger was finished. When asked what he expected next, the chief tapped the expenditure sheet. He said the first job was to be ready to pay for whatever they attempted.",
+    "place": "Surviving field service, 2040",
+    "category": "feeding interdiction",
+    "format": "expanded",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "feeding-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue loss during a strike on an actually observed feeding contact. No person processing, permanent feeding shutdown, or casualty total is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076341",
+    "headline": "The bridge inspector describes an artery",
+    "body": "Former bridge inspector Sella Var supplied this account after her formation's confirmed interdiction of a living artery. She had spent years looking at structures under load. The first thing she searched for in the observed target was a point where one component depended on another. She understood that impulse. Understanding the material was harder.\n\n'I knew the question I wanted to ask it,' she said. 'I didn't know how something like that would answer.'\n\nThe strike caused recorded tissue or cargo loss at the artery. Var would not translate the result into a claim that the whole network had failed. In the field recording, she instead describes her own eyes returning to the connection after each check of the equipment.\n\nAn interviewer asked whether the old profession had helped. Var considered this for a long time. She said it had given her something to do besides stare. Then she asked for a piece of paper and drew a bridge she had once inspected, complete with the little footway beside it for a person carrying tools.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue or cargo loss at an observed living artery. No total severance, cargo composition, distant starvation, or permanent closure is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076342",
+    "headline": "The signal was not a timetable",
+    "body": "In the retained account of the damaging artery interdiction, the formation's signal operator remembers wanting a timetable. Her previous civilian job had involved freight schedules. Watching the observed living route, she kept imagining that its movement would become predictable if she could find the right list of departures.\n\nThe crew had an actual contact, not a guessed route, and the strike inflicted recorded local loss. What the operator could not obtain was the ordinary confidence that transport systems were made for people who might explain them.\n\n'There was no dispatcher at the other end who was having a difficult shift,' she said. 'That absence felt enormous.'\n\nAfter the strike, she rewrote a hurried note so another operator could read it. The note concerned their own communications equipment. She read it aloud once before filing it.\n\nThe surviving regional service asked permission to keep that part of the recording. She agreed, saying it showed what she was trying to recover: a message that went somewhere, reached a person, and could be understood without imagining a mind inside the landscape.",
+    "place": "Surviving field archive, 2040",
+    "category": "artery interdiction",
+    "format": "expanded",
+    "trigger": "supply_disruption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "artery-interdicted"
+    ],
+    "prerequisites": [
+      "A participating human formation caused positive recorded tissue or cargo loss at an observed living artery. No total severance, cargo composition, distant starvation, or permanent closure is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076343",
+    "headline": "The kettle completed its cycle",
+    "body": "In a surviving command-region apartment, the kettle clicked off during the announcement that a nuclear weapon had detonated. Len Oris remembers this because he poured the water before remembering he had not put anything in the cup. The television showed an official speaking from a desk. Oris had expected a picture of the end of the war, although he could not later say what that picture would have looked like.\n\nHis neighbor came to the open doorway carrying a packet of tea. They watched the announcement together. When it ended, the neighbor asked whether to make another pot. Neither touched the first one.\n\nThe confirmed detonation supplied no answer in that room about who was alive at the target or what the organism could still do. On the recording made for this service, Oris keeps bringing the conversation back to the kettle. 'It had a job,' he says. 'It knew when it was finished.'",
+    "place": "Surviving command-region service, 2040",
+    "category": "local feature",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076344",
+    "headline": "An ordinary room receives an enormous word",
+    "body": "The nuclear detonation announcement reached a surviving command-region repair shop through a small radio with a damaged volume control. Apprentice Teri Nal held the dial between two fingers to keep the speaker from crackling. For the whole statement, she could not let go.\n\nShop owner Davor Es stood beside a partly dismantled fan. He says he watched Nal's hand because it was easier than watching her face. When the statement finished, she released the dial and the static returned. They both jumped.\n\nThe announcement confirmed detonation. It did not give the shop a verified account of the target's people, the organism's remaining capabilities, or local exposure. Nal asked whether she should look for an advisory. Es said yes, then realized he had answered in the voice he used when assigning a repair.\n\nShe moved to the telephone. He stayed with the fan and turned its unpowered blades by hand. In the service interview he says he was ashamed of wanting it to spin. 'I just wanted a thing to do what it had been made to do.'",
+    "place": "Surviving command-region service, 2040",
+    "category": "nuclear aftermath",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076345",
+    "headline": "The operator asked for a plain sentence",
+    "body": "At a surviving command-region information line, operator Rika Senn received calls after the confirmed nuclear detonation. One caller wanted a prediction. Another wanted to know whether a relative's address had been affected. Senn could not resolve either question from the announcement in front of her. She asked each caller to slow down while she found the appropriate reporting channel.\n\nIn her interview with this service, she described one person who said only, 'Tell me what happened without saying what it means.' Senn read the confirmed fact of detonation in a plain sentence. The caller thanked her and stayed on the line.\n\nFor a while neither spoke. Senn could hear a television somewhere behind the caller, playing a different account of the same enormous event. She asked whether the person wanted to end the call. They said not yet.\n\nSenn watched the call timer advance. She had never before thought of silence as something she could offer on purpose. When the caller finally disconnected, she wrote the necessary entry and took the next call.",
+    "place": "Surviving command-region service, 2040",
+    "category": "nuclear aftermath",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076346",
+    "headline": "The meal after the announcement",
+    "body": "A family in the surviving command region agreed to let this service record their discussion after the confirmed nuclear detonation announcement. The table was already set. They served the meal because it was ready, then found they had different ideas about what the announcement should allow them to feel.\n\nOne adult wanted to say it was over. Another asked what evidence would make that sentence true. Their argument stayed quiet because the youngest person at the table had stopped eating to listen.\n\nEventually someone asked for the bread. Passing it required everybody to move a hand, shift a plate, make room. The conversation changed to whether there was enough butter.\n\nThe recording contains no new assessment of the strike's effects. Its subject is a household trying to fit a confirmed detonation into the scale of an evening. After the interviewer prepared to leave, the person who had wanted to say it was over asked whether the recorder was still running. 'Don't make me sound foolish,' they said. 'I wanted it to be possible.'",
+    "place": "Surviving command-region service, 2040",
+    "category": "local feature",
+    "format": "expanded",
+    "trigger": "nuclear",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "nuclear-detonation"
+    ],
+    "prerequisites": [
+      "A nuclear strike reached detonated status and its command theater remains viable. Detonation alone is not proof of victory, casualty figures, radiation injury, target destruction, or current exclusion boundaries.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076347",
+    "headline": "The watcher was asked to describe the people",
+    "body": "The field observer's first account of the confirmed custody described the organism's guarding tissue in considerable detail. When the surviving service interviewed her, the reporter asked her to begin again with the people. She became uncomfortable. She had spent so much effort understanding the boundary that the people inside it had slipped into the background of her explanation.\n\nShe remembered someone standing with one hand supporting the opposite elbow. That same figure had bent to adjust something near a shoe. The movements were familiar enough that she had initially considered them unimportant.\n\n'What was I waiting for them to do?' she asked. 'Something that belonged in a horror story?'\n\nAt the recording table, she finds herself supporting the same elbow. She lowers her hand as though she has been caught borrowing something. Then she asks to record the description again. This time she starts with a person shifting their weight from one foot to the other, trying to get comfortable while contained by something alive.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076348",
+    "headline": "An enclosure with no outside staff",
+    "body": "In the retained observation of confirmed living custody, the watcher spent a long time looking for somebody on the outside who was attending to the people inside. She describes this search almost apologetically. Every enclosure she knew from human life had workers around it: attendants, guards, cleaners, somebody carrying a bucket or a clipboard.\n\n'I thought I might have missed them,' she said. 'I kept widening the view.'\n\nWhat held the captives was the organism's committed living guard. There was no human official in her observation to approach, bargain with, or ask for a list. The absence made her want to call out, although she did not claim that doing so could help.\n\nAt the surviving service's interview table, she drew a small square and surrounded it with empty space. The square stood for the people, she explained. Asked what the empty space represented, she said it was everybody she had expected to find around them. She turned the paper over before the next question.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076349",
+    "headline": "The observer could imagine a conversation",
+    "body": "A recorded watcher of the confirmed living custody saw a held person's lips move. He could not hear anything. In the interview received by the surviving regional service, he admits that he began inventing the words while watching: a question about water, a reassurance, a name spoken to keep it familiar.\n\nHe stopped himself when he realized he was choosing words that would make the scene bearable. 'They might have been counting,' he said. 'Or swearing. I didn't have the right to give them better lines.'\n\nThe living boundary remained the defining feature of his observation. Yet what stayed with him was the possibility that the person inside still had their own irritations, jokes, and stubbornly ordinary concerns.\n\nCurrent custody is confirmed; no identity or later outcome follows from this testimony. The watcher asks that his imagined words not be printed as dialogue. When the interviewer agrees, he relaxes a little. He says the person he saw should at least be allowed to keep words he could not hear.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076350",
+    "headline": "The end of the measuring tape",
+    "body": "Survey assistant Amra Del had been asked to describe the observed custody boundary. The actual capture was confirmed, and living captives remained held. In her retained field account, Del says she tried to think in distances: the people, the guarding tissue, the space a person might cross if nothing stopped them.\n\nThe exercise brought back a memory of holding the far end of a measuring tape while a colleague walked away. There had always been another person at the other end, somebody she could ask to stop pulling.\n\nHere, she said, the space seemed to belong to the organism. Not because she could measure an intention, but because the people inside could not simply choose to leave it.\n\nAt the surviving service, she showed the interviewer the little tape she still carried. She pulled out a short length and let it recoil into its case. The snap startled them both. Del laughed once, without amusement, and put it away before continuing her account of the living people she had watched.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "swarm-captured"
+    ],
+    "prerequisites": [
+      "A witnessed native roundup reached custody, its operation still has custody status, and the authoritative pool retains living captives. No processing, rescue, identity match, or fate of missing people is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076351",
+    "headline": "The recorder had to ask permission",
+    "body": "The testimony following the confirmed escape begins with a request: do not switch the recorder on without asking. The interviewer agrees, asks, and waits for an answer. The survivor says yes, then asks to hear the click when recording begins.\n\nWhat follows is not a complete account of captivity. The speaker returns to the first movement beyond the former guarding boundary, describing the strange burden of having to choose a direction. Inside, choices had been small and constrained. Outside, even an ordinary patch of uneven ground presented alternatives.\n\n'I didn't feel free in a large way,' the survivor says. 'I felt responsible for where my foot went.'\n\nThe interviewer keeps a hand near the switch without touching it. The speaker watches that hand between answers, then looks away for longer stretches. Permission has become something both people in the room must keep attending to. Near the end, they ask for the recorder to be turned off before another question. The interviewer does so. That audible click closes the account.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076352",
+    "headline": "No heroic version of the opening",
+    "body": "Asked to describe the confirmed escape from custody, the recorded survivor refuses the interviewer's first phrasing. 'I didn't break through it,' they say. 'Don't make that the story.' The speaker describes reaching the space beyond the living boundary, refusing to turn that movement into a heroic charge. The survivor's testimony stays with the opening as it was encountered, without assigning themselves a victory over it.\n\nThey remember hesitation. A chance to move did not instantly erase the habit of staying within a boundary. The speaker describes checking the ground, looking back, and being angry at the time those checks seemed to take.\n\nThe interviewer asks what finally made them move. 'I moved,' the survivor answers. 'I don't have a better reason to give you.'\n\nThe interviewer crosses out the opening phrase on the page and reads the replacement aloud. The speaker listens, then asks for another word to be changed. Its value is smaller and more difficult than a rescue story: someone who had been held describing the moment they were no longer held, and refusing to make it cleaner for the listener.",
+    "place": "Surviving field archive, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076353",
+    "headline": "The empty hand was difficult to explain",
+    "body": "In the account recorded after the confirmed escape, the survivor repeatedly opens and closes an empty hand. They say they had become used to keeping their hands close to their body while held by the living guard. Beyond it, they did not immediately know what to do with the extra space.\n\nThe interviewer asks whether the hand movement is uncomfortable. The survivor says no. 'I'm checking that I can make a gesture nobody needs.' They open the hand again, this time with a small flourish, then seem embarrassed by it.\n\nThe interviewer moves a cup away from the edge of the table to leave more room. The speaker notices and spreads the fingers wider. Neither comments on the small accommodation. The hand continues its unnecessary work.\n\nAt the end of the recording received by the surviving field service, the speaker asks what the interviewer has written. Told it is a description of the hand, they laugh softly. 'I suppose that is what happened,' they say, and ask for that sentence to stay in.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076354",
+    "headline": "A direction chosen without permission",
+    "body": "The surviving regional service received a witness recording from the confirmed living escape. In it, the speaker describes noticing an ordinary bend in the path beyond the former custody boundary. They remember wanting to follow the bend because it would take the boundary out of view, then fearing what might lie where they could not see.\n\nThe interviewer asks which direction they chose. The survivor answers, but requests that the route detail not be broadcast as advice to others. What was possible at that moment, they say, is not a promise about another person's journey.\n\nAt the table, the speaker follows that remembered bend with a finger, then pulls the hand back into their lap. Choosing a direction has become exhausting work.\n\n'I thought getting out would mean I stopped thinking about it,' the speaker says. 'Instead I had to decide how much I needed to keep looking back.'\n\nThey ask for a pause before continuing. When the recording resumes, the first thing audible is a question to the interviewer: whether they, too, keep turning toward sounds they cannot yet identify.",
+    "place": "Surviving field service, 2040",
+    "category": "field interview",
+    "format": "expanded",
+    "trigger": "escape",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "captives-escaped"
+    ],
+    "prerequisites": [
+      "A witnessed captives-escaped event records actual living people transferred out of custody. The native owner can emit it after failed custody or a voluntary swarm withdrawal; the cause is not established by this event kind alone. No named missing-person match, family reunion, safe destination, or complete population release is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076355",
+    "headline": "The fuel gauge was easier to discuss",
+    "body": "Before the confirmed reinforcement departure, driver Enna Sol checked the fuel gauge with her replacement watching. The retained account includes their brief disagreement over how the needle looked from the passenger seat. They changed places and looked again. Both later admitted that the argument had been a way to avoid talking about the neighboring front.\n\nThe formation's actual departure committed personnel and equipment to the route. It was not a promise that assistance had arrived. In the recorded scene, the map was still folded around the first stretch of the journey and the driver was adjusting her seat.\n\nAsked by the surviving service what she had expected the organism to look like, Sol said she had tried not to imagine it in advance. Other people's descriptions kept becoming pictures from older wars: vehicles, smoke, a shape coming over a rise.\n\n'I knew those pictures were wrong,' she said. 'I didn't have a replacement.'\n\nShe could describe the gauge exactly. She did so, carefully, before the interview moved to the moment the formation departed.",
+    "place": "Surviving field archive, 2040",
+    "category": "archival dispatch",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076356",
+    "headline": "They practiced saying where they were going",
+    "body": "The retained testimony of the confirmed reinforcement departure records soldiers repeating the name of their neighboring destination. Some pronounced it differently. A transport clerk corrected them, then apologized for caring about pronunciation at such a moment.\n\nThe soldier interviewed by the surviving service said the correction had helped. A place with a name people could disagree about was less abstract than the threatened front on the briefing sheet. He repeated the corrected pronunciation during the interview and asked whether he had remembered it.\n\nThis account stays at departure. The formation had begun its real paid journey with personnel and equipment; the record is not evidence that it reached or defended the destination.\n\nThe soldier remembered looking around at the other people waiting to move and wondering which of them could picture the place. He did not ask. Instead he asked the clerk where the stress belonged in its name. The clerk answered once more, patiently, while a driver called for the group to get ready.",
+    "place": "Surviving regional archive, 2040",
+    "category": "archival dispatch",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076357",
+    "headline": "A tool borrowed for the journey",
+    "body": "In the preserved account of the confirmed reinforcement departure, a depot mechanic lends a driver a small adjustable wrench. The driver objects that the vehicle already has tools. The mechanic says he knows this wrench and would rather she carried it.\n\nThe surviving service asked him whether it was a good-luck gesture. He looked offended at first, then said he supposed it partly was. 'But it also worked. I wanted that part to be true.'\n\nThe actual formation departure took people and equipment toward a neighboring front. The account does not say the wrench arrived there, or that its presence changed any outcome. It records the mechanic turning it once in his hand before passing it over.\n\nHe had seen the reported organism described in dimensions too large to hold comfortably in his mind. The wrench gave him a smaller scale of assistance. Asked what he said as the driver left, he remembered only asking for it back when she could. He made clear in the interview that this was a hope, not a promise he had received.",
+    "place": "Surviving field archive, 2040",
+    "category": "archival dispatch",
+    "format": "expanded",
+    "trigger": "defense",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-reinforce"
+    ],
+    "prerequisites": [
+      "An actual paid human-reinforce operation departed over a real neighboring route. The historical departure does not establish arrival, current travel, combat, or victory.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076358",
+    "headline": "The list began with what could be carried",
+    "body": "The field log from the departure of the active evacuation records a volunteer helping a traveler repack a bag. The traveler had placed heavy objects at the top and kept lifting the bag to prove it was manageable. Each time, the handles tightened painfully around the same fingers.\n\nThe volunteer did not choose what to discard. She laid a cloth on the ground, placed the contents on it with permission, and asked what needed to be reachable first. The traveler could answer that question. Together they rearranged the load.\n\nOne object rolls to the edge of the cloth. The volunteer catches it and puts it back without asking why it matters. The traveler notices, and stops explaining each possession before it is moved.\n\nIn the recording received by the surviving service, the volunteer says she learned to avoid the word essentials. 'Everybody was carrying something that would look unnecessary to someone else,' she said. 'I wasn't going to make them defend it to me.' The traveler lifts the repacked bag once more, nods, and takes a place in the departing movement.",
+    "place": "Surviving field service, 2040",
+    "category": "evacuation dispatch",
+    "format": "expanded",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076359",
+    "headline": "A question the escort could answer",
+    "body": "At the recorded departure of the evacuation now moving, a civilian asked the escort what the organism wanted. The escort looked away, checked the people waiting for instructions, and said he could not answer that. The civilian asked whether they were leaving by the road on the map. This time he could answer.\n\nThe surviving service's witness account describes the exchange without making the escort sound wise. He was tired, the witness said, and relieved to be given a practical question. The departing civilian seemed relieved too.\n\nThe civilian repeats the route in small pieces, asking about the first junction before the second. The escort points with one finger rather than sweeping a hand across the map. The next turn is a size both can discuss.\n\nThe witness remembered a flap of paper coming loose from the escort's clipboard. He pressed it down with his thumb while pointing to the route. The civilian followed his finger, then checked the position of the bag at their feet before the departure continued.",
+    "place": "Surviving field archive, 2040",
+    "category": "evacuation dispatch",
+    "format": "expanded",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  },
+  {
+    "id": "N076360",
+    "headline": "The volunteer stopped saying just",
+    "body": "In the departure record of the active evacuation, a volunteer asks a traveler to 'just come this way.' The traveler stops and repeats the first word. The volunteer remembers hearing how it sounded: as if the movement required nothing more difficult than changing queues.\n\n'I dropped it after that,' she told the surviving regional service. 'I said what needed doing, and I let it be difficult.'\n\nThe volunteer recalls adjusting her own stance afterward. She had been pointing while already turning away, expecting the traveler to follow. She turned back to face them before giving the direction again.\n\nThe traveler adjusts a bag, looks back toward the way they came, and then follows the direction given. The volunteer does not hurry them through the look. Asked what she could see in that direction, she said the important thing was not what she saw. It was that the traveler was allowed to look before taking the next step.",
+    "place": "Surviving field service, 2040",
+    "category": "evacuation dispatch",
+    "format": "expanded",
+    "trigger": "evacuation",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "eventKinds": [
+      "human-evacuate"
+    ],
+    "prerequisites": [
+      "An actual human-evacuate departure is backed by a currently moving evacuation formation with matching source and start time. Departure is not arrival; no complete evacuation or destination safety is inferred.",
+      "Field scenes and recorded testimony are authored human detail tied to this event; publication comes from the surviving witness service, never an assumed live office at a destroyed target."
+    ]
+  }
+]

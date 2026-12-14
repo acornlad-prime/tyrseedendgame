@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createInvasionDraftStore} from '../src/invasion-drafts.js';
+const field=(name,value,options=null,formId='test-front')=>({dataset:{invasionField:name},value,tagName:options?'SELECT':'INPUT',type:options?'select-one':'number',options:options?.map(value=>({value})),closest:()=>({dataset:{invasionFormId:formId}})});
+const root=(fields,details=[])=>({querySelectorAll:selector=>selector==='[data-invasion-field]'?fields:details});
+test('explicit numeric/select drafts survive lazy remount without rewriting mounted controls or authority',()=>{const d=createInvasionDraftStore(),s={elapsed:10},a=field('amountKg','1234'),b=field('role','defense',['feeding','defense']);d.remember(a,s);d.remember(b,s);const next=[field('amountKg','500'),field('role','feeding',['feeding','defense'])];d.restore(root(next),s);assert.deepEqual(next.map(x=>x.value),['1234','defense']);next[0].value='789';d.restore(root(next),s);assert.equal(next[0].value,'789');assert.deepEqual(s,{elapsed:10});});
+test('only explicit edits persist, invalid current options are dropped and imported authority clears drafts',()=>{const d=createInvasionDraftStore(),s={};d.remember(field('role','old',['old']),s);const next=field('role','current',['current']);d.restore(root([next]),s);assert.equal(next.value,'current');d.remember(field('amountKg','1234'),s);const fresh=field('amountKg','900');d.restore(root([fresh]),{});assert.equal(fresh.value,'900');});
+test('dependent target selection restores before route options and form/theater identities remain separate',()=>{const d=createInvasionDraftStore(),s={};d.remember(field('targetTheaterId','b',['a','b']),s);d.remember(field('sectorId','interior',['interior']),s);d.remember(field('amountKg','33',null,'other-front'),s);const target=field('targetTheaterId','a',['a','b']),sector=field('sectorId','east',['east']),own=field('amountKg','5');d.restore(root([target,sector,own]),s,{targetsOnly:true});assert.equal(target.value,'b');sector.options.push({value:'interior'});d.restore(root([target,sector,own]),s);assert.equal(sector.value,'interior');assert.equal(own.value,'5');});
+test('nested plain disclosure openness survives remount but disconnected events cannot overwrite it',()=>{const d=createInvasionDraftStore(),s={},detail={dataset:{key:'invasion-form-test'},open:true,isConnected:true,closest:()=>({})};d.rememberDetail(detail,s);d.rememberDetail({...detail,open:false,isConnected:false},s);const next={...detail,open:false};d.restore(root([], [next]),s);assert.equal(next.open,true);});
+
+test('same artery form at opposite endpoints keeps distinct source-context drafts',()=>{const d=createInvasionDraftStore(),s={};const at=(source,value)=>{const f=field('amountKg',value,null,'ship-shared-link');f.closest=()=>({dataset:{invasionFormId:'ship-shared-link',invasionForm:'planetary-metabolism-ship',invasionBase:JSON.stringify({fromId:source,linkId:'shared-link'})}});return f;};d.remember(at('source-a','1234'),s);const b=at('source-b','500');d.restore(root([b]),s);assert.equal(b.value,'500');d.remember(at('source-b','700'),s);const a=at('source-a','900');d.restore(root([a]),s);assert.equal(a.value,'1234');});
+
+test('explicit drafts reapply after a live patch without leaking across source contexts',()=>{
+ const d=createInvasionDraftStore(),s={},f=field('source0','congo',['congo','default']);d.remember(f,s);d.restore(root([f]),s);f.value='default';d.restore(root([f]),s,{refresh:true});assert.equal(f.value,'congo');
+ f.options=[{value:'default'}];d.restore(root([f]),s,{refresh:true});assert.equal(f.value,'congo','invalid draft is dropped without making up a replacement');
+ const next=field('source0','default',['default']);d.restore(root([next]),s,{refresh:true});assert.equal(next.value,'default');
+});
+
+test('live restore never assigns a focused native selector while its picker is open',()=>{
+ const d=createInvasionDraftStore(),s={},f=field('source0','congo',['congo','china']);d.remember(f,s);f.value='china';f.ownerDocument={activeElement:f};d.restore(root([f]),s,{refresh:true});assert.equal(f.value,'china');d.remember(f,s);f.ownerDocument.activeElement=null;d.restore(root([f]),s,{refresh:true});assert.equal(f.value,'china');
+});

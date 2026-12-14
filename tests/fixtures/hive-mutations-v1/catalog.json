@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "scope": "Bounded genetic-access study and simultaneous native brood scenarios; not full-campaign, pacing, browser, or deployment evidence.",
+  "runner": "timeout 70s node --test tests/hive-mutations-engine.test.js tests/hive-mutations.test.js tests/predatory-growth-engine.test.js tests/predatory-growth.test.js",
+  "scenarios": [
+    {
+      "id": "earned-genetic-study",
+      "test": "tests/hive-mutations-engine.test.js",
+      "name": "immutable earned connected-body checkpoint continues a real paid genetic study without assistance",
+      "checkpoint": {
+        "path": "tests/fixtures/early-organism/earned-v1/connected-mixed-body.json",
+        "sha256": "6c1d3284fe3315b59166c2da5a31d714e57daf3a4cdfb2b83c994130b0c979ce",
+        "kind": "earned-derived",
+        "parentKind": "earned",
+        "parentNativeSeconds": 547,
+        "provenancePath": "tests/fixtures/early-organism/earned-v1/provenance.json",
+        "assistance": []
+      },
+      "continuation": {
+        "timeStep": 0.25,
+        "maxAffordabilitySeconds": 10,
+        "maxStudySeconds": 30,
+        "commands": [
+          "pause only if paused",
+          "hive-mutation learn sieve"
+        ],
+        "stopAt": [
+          "unknown encounter",
+          "personal decision",
+          "study learned",
+          "native budget exhausted"
+        ]
+      },
+      "expected": [
+        "No source, gut or usable reserve granted",
+        "12 kg paid once for study",
+        "Native shared project energy used",
+        "No feeding surface or body automatically expressed",
+        "Exact current save restore during study and after completion"
+      ]
+    },
+    {
+      "id": "authored-simultaneous-broods",
+      "test": "tests/hive-mutations-engine.test.js",
+      "name": "three native spawned bodies operate simultaneously with distinct finite-feeding, freight and defense effects",
+      "checkpoint": {
+        "kind": "authored",
+        "constructor": "authored() in tests/hive-mutations-engine.test.js",
+        "sourceSha256": "34e3515bc4eb48e1e068e7e7aecc6b1dd10424598ea7c537b747046e10b2235d",
+        "notes": "Two commanded connected sites, existing organ capital, native rooting/defense discovery flags and 2000 kg reserve are explicitly authored. Not earned or unassisted pacing evidence."
+      },
+      "continuation": {
+        "timeStep": 0.25,
+        "maxSecondsPerMilestone": 150,
+        "commands": [
+          "Learn crawler, jaws, porter, interceptor",
+          "Spawn hive_crawler, hive_porter, hive_interceptor through native creature action",
+          "Learn armor and pay native group-adapt on the interceptor"
+        ]
+      },
+      "expected": [
+        "Crawler increases actual native intake while finite food depletes",
+        "Carrier raises actual native living link capacity by 1.5 kg/s",
+        "Interceptor raises supplied native body defense by 4",
+        "3 separate native groups coexist with 176 kg initial body capital and 2.15 energy/s upkeep",
+        "Only selected interceptor receives paid armor; other groups unchanged",
+        "Exact current-save restore at every milestone"
+      ]
+    },
+    {
+      "id": "regional-genetic-access",
+      "test": "tests/hive-mutations-engine.test.js",
+      "name": "authored regional sampling body must debit real native ecological stock before late genes appear",
+      "checkpoint": {
+        "kind": "authored",
+        "constructor": "authored() plus an explicitly authored arid sampling root; no earned travel or conquest claimed"
+      },
+      "continuation": {
+        "timeStep": 0.25,
+        "commands": [
+          "feed at the actual arid sampling root"
+        ]
+      },
+      "expected": [
+        "Exactly 3 kg removed from finite native site stock",
+        "Native biosphere harvest receipt records the same 3 kg",
+        "Resident population unchanged",
+        "Arid genetics now accessible",
+        "Exact current save restores"
+      ],
+      "additionalFocusedCoverage": "tests/hive-mutations.test.js covers forest and deep-water source gates, the mandatory maintained deep pressure chain, learned knowledge after source loss, and real existing native gatherer/carrier/colossus effects."
+    }
+  ],
+  "modules": [
+    "src/hive-mutations.js",
+    "src/hive-mutations-content.js",
+    "src/hive-mutations-ui.js",
+    "src/predatory-growth.js",
+    "src/content.js",
+    "src/forces.js"
+  ],
+  "coverageGaps": [
+    "No full fresh-campaign playthrough or long-term population behavior is asserted.",
+    "Browser click and rendering acceptance is performed separately by the release owner.",
+    "Existing site authorities, movement and reservations retain their own owners; this segment covers actual brood effects and native paid refitting, not every force operation.",
+    "Later forest/deep-water arrival and pressure-mantle construction are authored source-gate unit inputs, not an earned regional journey. The arid food-stock debit itself is exercised through the public native feed action."
+  ]
+}

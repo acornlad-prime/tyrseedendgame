@@ -1,0 +1,3522 @@
+{
+  "kind": "earned-unassisted-continuation",
+  "name": "final",
+  "at": 23793,
+  "sha256": "360c869d82a56b5c9330f17a2e3bbd58d49547179e49972e7637bfd50841fdb5",
+  "stateSha256": "360c869d82a56b5c9330f17a2e3bbd58d49547179e49972e7637bfd50841fdb5",
+  "sourceFingerprint": "78489e7ca6eedd3e3ea90f6fa4ed8c39183648a43ae5eadeb3808f4fcbbab767",
+  "runnerSha256": "64c774eb6cfcd3bbaa3bb402096a0044014c70e664dbc84ab77a66a43fed0001",
+  "policySha256": "bc707ca7cea5cd4e89edecf92c8d2c9c986ac4a6c2837e8c0c4be7468eb9fb4b",
+  "parent": {
+    "path": "tests/fixtures/planetary-mind-v045/earned-retained-half-billion-developing-v1.json.gz.b64",
+    "sha256": "d3f58cae7d4438fded896644f5d1fa691fc4d38734512a8f98d41acef780378c",
+    "at": 23673,
+    "evidencePath": "tests/fixtures/planetary-mind-v045/earned-retained-half-billion-developing-v1-manifest.json",
+    "evidenceSha256": "fa564c246c7dcd0adfd3d151d7653906c55638904a30c21271a2861422f75a82",
+    "kind": "earned-unassisted-continuation",
+    "sourceFingerprint": "234e1acd4782b8f3346e68dd947c61fcbd05b719568c89cd6fd653de509d4d2e",
+    "journal": {
+      "verifiedRecords": 40,
+      "laterRecordsNotReplayed": 0,
+      "headHash": "bd2a5af6ba9c1f386eb9f335712fb428bd26b962f471091e0b9fb31cd0e8c838"
+    },
+    "ancestryLimitation": "Existing immutable parent provenance is verified, not replayed or retroactively certified on current source."
+  },
+  "resourceGrants": [],
+  "bodyGrants": [],
+  "authorityGrants": [],
+  "assistance": [],
+  "endingCleared": false,
+  "exactRestore": true,
+  "journal": {
+    "file": "journal.jsonl",
+    "records": 43,
+    "headHash": "1abc956a3ae4609e4b2754acaba23c5eabc9160acc72e80a9a1c5a2c911198b3"
+  },
+  "controller": {
+    "owned": [
+      [
+        "neural-support-1",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "af_east_south",
+            "amountKg": 20200000000
+          },
+          "at": 20163,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "neural-support-2",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "as_west",
+            "amountKg": 6357155712
+          },
+          "at": 20163,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "neural-support-3",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "eu_eastern",
+            "amountKg": 148023565
+          },
+          "at": 20163,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "neural-support-4",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "sa_southern",
+            "amountKg": 20200000000
+          },
+          "at": 20163,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "neural-support-5",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "af_west",
+            "amountKg": 200000000
+          },
+          "at": 20163,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "neural-support-6",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "oc_pacific",
+            "amountKg": 200000000
+          },
+          "at": 20163,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "neural-support-7",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "af_east_south",
+            "amountKg": 180000000000
+          },
+          "at": 20463,
+          "matureSupportBeforeKg": 20200000000
+        }
+      ],
+      [
+        "planetary-assault-774",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 1020628737.8003483,
+            "infiltrationKg": 500,
+            "defenseKg": 386603842.6074144,
+            "fuelKg": 187543773.5130724,
+            "objective": "industry"
+          },
+          "at": 20463
+        }
+      ],
+      [
+        "planetary-assault-775",
+        {
+          "action": "planetary-roundup",
+          "payload": {
+            "theaterId": "af_east_south",
+            "peopleSource": "population",
+            "people": 10000000,
+            "defenseKg": 1000000000,
+            "fuelKg": 25827315.977781907
+          },
+          "at": 20463
+        }
+      ],
+      [
+        "planetary-assault-776",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_china",
+            "targetTheaterId": "as_china",
+            "assaultKg": 54475529.52743563,
+            "infiltrationKg": 1000,
+            "defenseKg": 30658715.479143653,
+            "fuelKg": 14601966.969543137,
+            "objective": "industry"
+          },
+          "at": 20463
+        }
+      ],
+      [
+        "planetary-assault-777",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_northeast",
+            "targetTheaterId": "as_northeast",
+            "assaultKg": 1729475.1562118246,
+            "infiltrationKg": 600.4237528732434,
+            "defenseKg": 852429.8702064962,
+            "fuelKg": 591828.4283427369,
+            "objective": "industry"
+          },
+          "at": 20463
+        }
+      ],
+      [
+        "planetary-assault-778",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_southeast",
+            "targetTheaterId": "as_southeast",
+            "assaultKg": 42702143726.31379,
+            "infiltrationKg": 320.3156677608028,
+            "defenseKg": 17283194055.065975,
+            "fuelKg": 14614015045.577572,
+            "objective": "industry"
+          },
+          "at": 20463
+        }
+      ],
+      [
+        "planetary-assault-779",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 990575691.1465732,
+            "infiltrationKg": 492.00146664814986,
+            "defenseKg": 371465884.17996526,
+            "fuelKg": 273045837.16552293,
+            "objective": "industry"
+          },
+          "at": 20463
+        }
+      ],
+      [
+        "planetary-assault-780",
+        {
+          "action": "planetary-roundup",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "peopleSource": "population",
+            "people": 999000,
+            "defenseKg": 99900000,
+            "fuelKg": 2580148.8661804125
+          },
+          "at": 20463
+        }
+      ],
+      [
+        "neural-brood-8",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "af_east_south",
+            "people": 627265,
+            "confirm": true
+          },
+          "at": 20473
+        }
+      ],
+      [
+        "neural-brood-9",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62663,
+            "confirm": true
+          },
+          "at": 20473
+        }
+      ],
+      [
+        "neural-brood-10",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "af_east_south",
+            "people": 372735,
+            "confirm": true
+          },
+          "at": 20483
+        }
+      ],
+      [
+        "neural-brood-11",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62666,
+            "confirm": true
+          },
+          "at": 20483
+        }
+      ],
+      [
+        "neural-brood-12",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62672,
+            "confirm": true
+          },
+          "at": 20503
+        }
+      ],
+      [
+        "neural-brood-13",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62672,
+            "confirm": true
+          },
+          "at": 20513
+        }
+      ],
+      [
+        "neural-brood-14",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62672,
+            "confirm": true
+          },
+          "at": 20533
+        }
+      ],
+      [
+        "neural-brood-15",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62672,
+            "confirm": true
+          },
+          "at": 20543
+        }
+      ],
+      [
+        "neural-brood-16",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62672,
+            "confirm": true
+          },
+          "at": 20563
+        }
+      ],
+      [
+        "neural-brood-17",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62658,
+            "confirm": true
+          },
+          "at": 20573
+        }
+      ],
+      [
+        "neural-brood-18",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 62653,
+            "confirm": true
+          },
+          "at": 20593
+        }
+      ],
+      [
+        "planetary-assault-793",
+        {
+          "action": "planetary-recon",
+          "payload": {
+            "theaterId": "af_east_south",
+            "infiltrationKg": 1000,
+            "fuelKg": 23.457034914226913
+          },
+          "at": 20603
+        }
+      ],
+      [
+        "neural-brood-19",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 64765,
+            "confirm": true
+          },
+          "at": 20603
+        }
+      ],
+      [
+        "neural-brood-20",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_southern",
+            "siteId": "southern",
+            "people": 53782,
+            "confirm": true
+          },
+          "at": 20623
+        }
+      ],
+      [
+        "planetary-assault-803",
+        {
+          "action": "planetary-withdraw",
+          "payload": {
+            "id": "planetary-assault-803"
+          },
+          "at": 20903
+        }
+      ],
+      [
+        "neural-brood-21",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "af_east_south",
+            "people": 9000000,
+            "confirm": true
+          },
+          "at": 20763
+        }
+      ],
+      [
+        "planetary-assault-810",
+        {
+          "action": "planetary-withdraw",
+          "payload": {
+            "id": "planetary-assault-810"
+          },
+          "at": 20903
+        }
+      ],
+      [
+        "planetary-assault-812",
+        {
+          "action": "planetary-recon",
+          "payload": {
+            "theaterId": "oc_australia",
+            "infiltrationKg": 1000,
+            "fuelKg": 9.355186086132074
+          },
+          "at": 20843
+        }
+      ],
+      [
+        "neural-support-8",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "sa_andes",
+            "amountKg": 400000000000
+          },
+          "at": 20903,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "planetary-assault-818",
+        {
+          "action": "planetary-roundup",
+          "payload": {
+            "theaterId": "sa_andes",
+            "peopleSource": "population",
+            "people": 20000000,
+            "defenseKg": 2000000000,
+            "fuelKg": 66658695.55812876
+          },
+          "at": 20903
+        }
+      ],
+      [
+        "neural-support-9",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "af_east_south",
+            "amountKg": 1399800000000
+          },
+          "at": 20923,
+          "matureSupportBeforeKg": 200200000000
+        }
+      ],
+      [
+        "planetary-assault-821",
+        {
+          "action": "planetary-roundup",
+          "payload": {
+            "theaterId": "af_east_south",
+            "peopleSource": "population",
+            "people": 69990000,
+            "defenseKg": 6999000000,
+            "fuelKg": 221077500.50385392
+          },
+          "at": 20923
+        }
+      ],
+      [
+        "planetary-assault-831",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 1019968400.9397831,
+            "infiltrationKg": 499.6765048660159,
+            "defenseKg": 386478778.14555126,
+            "fuelKg": 35305531.87540366,
+            "objective": "industry"
+          },
+          "at": 21023
+        }
+      ],
+      [
+        "planetary-assault-843",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_southeast",
+            "targetTheaterId": "as_southeast",
+            "assaultKg": 42485500783.86107,
+            "infiltrationKg": 318.69059410590285,
+            "defenseKg": 17239352204.419445,
+            "fuelKg": 1679761499.2585626,
+            "objective": "industry"
+          },
+          "at": 21113
+        }
+      ],
+      [
+        "neural-brood-22",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_andes",
+            "people": 20000000,
+            "confirm": true
+          },
+          "at": 21203
+        }
+      ],
+      [
+        "planetary-assault-852",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_southeast",
+            "targetTheaterId": "as_southeast",
+            "assaultKg": 42485500776.25632,
+            "infiltrationKg": 318.6905940488583,
+            "defenseKg": 17239352202.876553,
+            "fuelKg": 1679761499.001285,
+            "objective": "industry",
+            "strongholdSiteId": "archipelago"
+          },
+          "at": 21203
+        }
+      ],
+      [
+        "planetary-assault-855",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 1019885869.5779812,
+            "infiltrationKg": 499.6360732385565,
+            "defenseKg": 386463142.06317925,
+            "fuelKg": 31812139.680813283,
+            "objective": "industry"
+          },
+          "at": 21223
+        }
+      ],
+      [
+        "neural-brood-23",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "af_east_south",
+            "people": 69990000,
+            "confirm": true
+          },
+          "at": 21383
+        }
+      ],
+      [
+        "planetary-assault-867",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 1017020789.9931687,
+            "infiltrationKg": 498.23248764533287,
+            "defenseKg": 385920312.8645229,
+            "fuelKg": 28188720.802818403,
+            "objective": "industry"
+          },
+          "at": 21413
+        }
+      ],
+      [
+        "planetary-assault-874",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 934253715.938595,
+            "infiltrationKg": 464.02733538840624,
+            "defenseKg": 355446827.8782793,
+            "fuelKg": 38886286.15070599,
+            "objective": "industry"
+          },
+          "at": 21523
+        }
+      ],
+      [
+        "planetary-assault-879",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 1016845627.768769,
+            "infiltrationKg": 498.1466767045312,
+            "defenseKg": 385887079.19756764,
+            "fuelKg": 28184916.745385062,
+            "objective": "industry"
+          },
+          "at": 21583
+        }
+      ],
+      [
+        "planetary-freight-2226",
+        {
+          "action": "planetary-metabolism-found",
+          "payload": {
+            "linkId": "planetary-artery-328",
+            "fromId": "ocn_indian",
+            "capitalKg": 8000000000000,
+            "reserveKg": 5050000000000,
+            "fuelKg": 1500000000000,
+            "profile": "balanced"
+          },
+          "at": 21653
+        }
+      ],
+      [
+        "planetary-freight-2227",
+        {
+          "action": "planetary-metabolism-ship",
+          "payload": {
+            "linkId": "planetary-artery-267",
+            "fromId": "ocn_s_atlantic",
+            "kind": "reserve",
+            "amountKg": 1100000000000
+          },
+          "at": 21653
+        }
+      ],
+      [
+        "planetary-freight-2228",
+        {
+          "action": "planetary-metabolism-ship",
+          "payload": {
+            "linkId": "planetary-artery-262",
+            "fromId": "sa_southern",
+            "kind": "reserve",
+            "amountKg": 600000000000
+          },
+          "at": 21653
+        }
+      ],
+      [
+        "planetary-assault-887",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 931369182.7371906,
+            "infiltrationKg": 462.59463864612854,
+            "defenseKg": 345898863.2262526,
+            "fuelKg": 38365826.99716959,
+            "objective": "industry"
+          },
+          "at": 21703
+        }
+      ],
+      [
+        "planetary-assault-897",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 928457508.5078808,
+            "infiltrationKg": 461.14846143420414,
+            "defenseKg": 331858698.44618046,
+            "fuelKg": 37634047.20370165,
+            "objective": "industry"
+          },
+          "at": 21883
+        }
+      ],
+      [
+        "planetary-assault-900",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 896076807.1910453,
+            "infiltrationKg": 438.98274367732506,
+            "defenseKg": 362845018.64608115,
+            "fuelKg": 25560837.182545066,
+            "objective": "industry"
+          },
+          "at": 21893
+        }
+      ],
+      [
+        "planetary-assault-906",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_southeast",
+            "targetTheaterId": "as_southeast",
+            "assaultKg": 42485500776.25632,
+            "infiltrationKg": 318.6905940488583,
+            "defenseKg": 17239352202.876553,
+            "fuelKg": 1679761499.001285,
+            "objective": "industry",
+            "strongholdSiteId": "archipelago"
+          },
+          "at": 22023
+        }
+      ],
+      [
+        "planetary-assault-908",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 925573737.3132614,
+            "infiltrationKg": 459.71614316724964,
+            "defenseKg": 317880715.83318347,
+            "fuelKg": 36908520.06092714,
+            "objective": "industry"
+          },
+          "at": 22053
+        }
+      ],
+      [
+        "planetary-assault-916",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 922935965.0960218,
+            "infiltrationKg": 458.4060082515992,
+            "defenseKg": 304800945.75573325,
+            "fuelKg": 36233515.65261234,
+            "objective": "industry"
+          },
+          "at": 22223
+        }
+      ],
+      [
+        "planetary-assault-917",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 752209250.2782724,
+            "infiltrationKg": 368.5028759328427,
+            "defenseKg": 332861300.9990692,
+            "fuelKg": 22362726.973251548,
+            "objective": "industry"
+          },
+          "at": 22233
+        }
+      ],
+      [
+        "planetary-reclaim-2244",
+        {
+          "action": "planetary-metabolism-reclaim",
+          "payload": {
+            "theaterId": "ocn_s_atlantic",
+            "role": "feeding",
+            "amountKg": 7956805042242.049,
+            "confirm": true
+          },
+          "at": 22323
+        }
+      ],
+      [
+        "planetary-assault-924",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 921364784.1586411,
+            "infiltrationKg": 457.6256304041822,
+            "defenseKg": 290713895.09423023,
+            "fuelKg": 35539603.71347052,
+            "objective": "industry"
+          },
+          "at": 22393
+        }
+      ],
+      [
+        "planetary-assault-931",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 917545919.306156,
+            "infiltrationKg": 455.72886761750505,
+            "defenseKg": 286157631.88871974,
+            "fuelKg": 35236608.69312551,
+            "objective": "industry"
+          },
+          "at": 22553
+        }
+      ],
+      [
+        "planetary-assault-932",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 697699352.0090601,
+            "infiltrationKg": 341.79879821566476,
+            "defenseKg": 320800670.4973145,
+            "fuelKg": 21131581.016409963,
+            "objective": "industry"
+          },
+          "at": 22563
+        }
+      ],
+      [
+        "planetary-assault-940",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "sa_amazon",
+            "targetTheaterId": "sa_amazon",
+            "assaultKg": 914193919.7785175,
+            "infiltrationKg": 454.0639885996352,
+            "defenseKg": 290793032.6259932,
+            "fuelKg": 35371903.4055391,
+            "objective": "industry"
+          },
+          "at": 22713
+        }
+      ],
+      [
+        "neural-support-10",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "af_east_south",
+            "amountKg": 2400000000000
+          },
+          "at": 22783,
+          "matureSupportBeforeKg": 1600000000000
+        }
+      ],
+      [
+        "planetary-assault-947",
+        {
+          "action": "planetary-roundup",
+          "payload": {
+            "theaterId": "af_east_south",
+            "peopleSource": "population",
+            "people": 120000000,
+            "defenseKg": 12000000000,
+            "fuelKg": 364224000
+          },
+          "at": 22783
+        }
+      ],
+      [
+        "planetary-assault-948",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 683272110.7547885,
+            "infiltrationKg": 334.73097780264925,
+            "defenseKg": 310523877.1678441,
+            "fuelKg": 20576793.368736267,
+            "objective": "industry"
+          },
+          "at": 22783
+        }
+      ],
+      [
+        "planetary-assault-953",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_southeast",
+            "targetTheaterId": "as_southeast",
+            "assaultKg": 42485500776.25632,
+            "infiltrationKg": 318.6905940488583,
+            "defenseKg": 17239352202.876553,
+            "fuelKg": 1679761499.001285,
+            "objective": "industry",
+            "strongholdSiteId": "archipelago"
+          },
+          "at": 22843
+        }
+      ],
+      [
+        "neural-support-11",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "sa_andes",
+            "amountKg": 600000000000
+          },
+          "at": 22873,
+          "matureSupportBeforeKg": 400000000000
+        }
+      ],
+      [
+        "planetary-assault-956",
+        {
+          "action": "planetary-roundup",
+          "payload": {
+            "theaterId": "sa_andes",
+            "peopleSource": "population",
+            "people": 30000000,
+            "defenseKg": 3000000000,
+            "fuelKg": 91056000
+          },
+          "at": 22873
+        }
+      ],
+      [
+        "planetary-assault-964",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 682291913.6324393,
+            "infiltrationKg": 334.2507850126337,
+            "defenseKg": 316595310.726574,
+            "fuelKg": 20758157.21252119,
+            "objective": "industry"
+          },
+          "at": 22963
+        }
+      ],
+      [
+        "planetary-reclaim-2261",
+        {
+          "action": "planetary-metabolism-reclaim",
+          "payload": {
+            "theaterId": "ocn_indian",
+            "role": "feeding",
+            "amountKg": 15371238861507.775,
+            "confirm": true
+          },
+          "at": 22993
+        }
+      ],
+      [
+        "neural-brood-24",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "af_east_south",
+            "people": 120000000,
+            "confirm": true
+          },
+          "at": 23093
+        }
+      ],
+      [
+        "planetary-assault-970",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 682250003.6468327,
+            "infiltrationKg": 334.23025355782744,
+            "defenseKg": 310291272.81429666,
+            "fuelKg": 20553507.401905827,
+            "objective": "industry"
+          },
+          "at": 23133
+        }
+      ],
+      [
+        "neural-brood-25",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "sa_andes",
+            "people": 30000000,
+            "confirm": true
+          },
+          "at": 23173
+        }
+      ],
+      [
+        "planetary-assault-977",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 679765252.6405215,
+            "infiltrationKg": 333.01298869241407,
+            "defenseKg": 315500681.5805049,
+            "fuelKg": 20683806.111856773,
+            "objective": "industry"
+          },
+          "at": 23303
+        }
+      ],
+      [
+        "neural-support-12",
+        {
+          "action": "planetary-neural-support-grow",
+          "payload": {
+            "theaterId": "as_south",
+            "amountKg": 5000000000000
+          },
+          "at": 23363,
+          "matureSupportBeforeKg": 0
+        }
+      ],
+      [
+        "planetary-assault-981",
+        {
+          "action": "planetary-withdraw",
+          "payload": {
+            "id": "planetary-assault-981"
+          },
+          "at": 23663
+        }
+      ],
+      [
+        "planetary-reclaim-2270",
+        {
+          "action": "planetary-metabolism-reclaim",
+          "payload": {
+            "theaterId": "ocn_southern",
+            "role": "feeding",
+            "amountKg": 10000000000000,
+            "confirm": true
+          },
+          "at": 23403
+        }
+      ],
+      [
+        "planetary-assault-985",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 679304781.6174123,
+            "infiltrationKg": 332.78740665359163,
+            "defenseKg": 315375763.5888403,
+            "fuelKg": 20672672.428410467,
+            "objective": "industry"
+          },
+          "at": 23473
+        }
+      ],
+      [
+        "planetary-assault-992",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "af_north",
+            "targetTheaterId": "af_north",
+            "assaultKg": 679078444.8785324,
+            "infiltrationKg": 332.67652561992196,
+            "defenseKg": 315307979.0243654,
+            "fuelKg": 20666993.046465337,
+            "objective": "industry"
+          },
+          "at": 23643
+        }
+      ],
+      [
+        "neural-brood-26",
+        {
+          "action": "planetary-neural-harvest",
+          "payload": {
+            "theaterId": "as_south",
+            "siteId": "granary",
+            "people": 248488131,
+            "confirm": true
+          },
+          "at": 23663
+        }
+      ],
+      [
+        "planetary-assault-993",
+        {
+          "action": "planetary-assault",
+          "payload": {
+            "sourceTheaterId": "as_southeast",
+            "targetTheaterId": "as_southeast",
+            "assaultKg": 42485500776.25632,
+            "infiltrationKg": 318.6905940488583,
+            "defenseKg": 17239352202.876553,
+            "fuelKg": 1679761499.001285,
+            "objective": "industry",
+            "strongholdSiteId": "archipelago"
+          },
+          "at": 23663
+        }
+      ]
+    ],
+    "watchers": [
+      [
+        "neural-support-1",
+        {
+          "progress": "[80800000000,20200000000]",
+          "lastProgressAt": 20453,
+          "reason": "shared native construction work at af_east_south"
+        }
+      ],
+      [
+        "neural-support-2",
+        {
+          "progress": "[25426376947.315075,6356594236.828769]",
+          "lastProgressAt": 20453,
+          "reason": "shared native construction work at as_west"
+        }
+      ],
+      [
+        "neural-support-3",
+        {
+          "progress": "[592094260,148023565]",
+          "lastProgressAt": 20453,
+          "reason": "shared native construction work at eu_eastern"
+        }
+      ],
+      [
+        "neural-support-4",
+        {
+          "progress": "[80799384848.28694,20199846212.071735]",
+          "lastProgressAt": 20453,
+          "reason": "shared native construction work at sa_southern"
+        }
+      ],
+      [
+        "neural-support-5",
+        {
+          "progress": "[800000000,200000000]",
+          "lastProgressAt": 20453,
+          "reason": "shared native construction work at af_west"
+        }
+      ],
+      [
+        "neural-support-6",
+        {
+          "progress": "[800000000,200000000]",
+          "lastProgressAt": 20453,
+          "reason": "shared native construction work at oc_pacific"
+        }
+      ],
+      [
+        "neural-support-7",
+        {
+          "progress": "[720000000000,180000000000]",
+          "lastProgressAt": 20753,
+          "reason": "shared native construction work at af_east_south"
+        }
+      ],
+      [
+        "planetary-assault-774",
+        {
+          "progress": "[\"fighting\",68574.33586098425,0,0,null,null,null,270653.33164951263]",
+          "lastProgressAt": 21013,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-774",
+            "theaterId": "af_north",
+            "at": 21013,
+            "lossUnits": 1120396.2731340064,
+            "formations": [
+              {
+                "id": "planetary-formation-15",
+                "kind": "evacuate",
+                "arrivesAt": 21020.618571722833
+              },
+              {
+                "id": "planetary-formation-107",
+                "kind": "retreat",
+                "arrivesAt": 21020.618571722833
+              },
+              {
+                "id": "planetary-formation-553",
+                "kind": "evacuate",
+                "arrivesAt": 21080.618571722833
+              },
+              {
+                "id": "planetary-formation-579",
+                "kind": "evacuate",
+                "arrivesAt": 21080.618571722833
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 270653.33164951263,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-775",
+        {
+          "progress": "[\"custody\",0,10000000,0,null,null,9000000,0]",
+          "lastProgressAt": 20753,
+          "reason": "Paid custody waits for progressing local support, due no later than native 20793.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-776",
+        {
+          "progress": "[\"fighting\",0,0,0,null,null,null,63294.42186025868]",
+          "lastProgressAt": 20813,
+          "reason": "assault fighting at as_china; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-776",
+            "theaterId": "as_china",
+            "at": 20813,
+            "lossUnits": 1053306.580117073,
+            "formations": [
+              {
+                "id": "planetary-formation-18",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-28",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-37",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-38",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-48",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-121",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-199",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-204",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-397",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-403",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 776.4871010973584,
+            "creditedUnits": 63294.42186025868,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-777",
+        {
+          "progress": "[\"fighting\",0,0,0,null,null,null,976.4303714389243]",
+          "lastProgressAt": 20743,
+          "reason": "assault fighting at as_northeast; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-777",
+            "theaterId": "as_northeast",
+            "at": 20743,
+            "lossUnits": 29298.041658504095,
+            "formations": [
+              {
+                "id": "planetary-formation-19",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-39",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-252",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-257",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 18.116716282602283,
+            "creditedUnits": 976.4303714389243,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-778",
+        {
+          "progress": "[\"fighting\",2897751.700907865,0,0,null,null,null,76221136.34596941]",
+          "lastProgressAt": 21103,
+          "reason": "assault fighting at as_southeast; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-778",
+            "theaterId": "as_southeast",
+            "at": 21103,
+            "lossUnits": 235867226.1877207,
+            "formations": [
+              {
+                "id": "planetary-formation-115",
+                "kind": "retreat",
+                "arrivesAt": 21134.494576078734
+              },
+              {
+                "id": "planetary-formation-834",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-837",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-841",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 76221136.34596941,
+            "attribution": "ambiguous local interval; no credit"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-779",
+        {
+          "progress": "[\"fighting\",65229.62994904418,0,0,null,null,null,6202553.5286196275]",
+          "lastProgressAt": 21513,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-779",
+            "theaterId": "sa_amazon",
+            "at": 21513,
+            "lossUnits": 6329106.221536001,
+            "formations": [
+              {
+                "id": "planetary-formation-261",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-338",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 6202553.5286196275,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-780",
+        {
+          "progress": "[\"custody\",0,999000,0,null,null,53782,0]",
+          "lastProgressAt": 20623,
+          "reason": "The paid boundary tissue remains exclusively committed until these living captives are processed or released.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-8",
+        {
+          "progress": "[56453850,28226925]",
+          "lastProgressAt": 20593,
+          "reason": "Living melds need biological development and remaining shared local work."
+        }
+      ],
+      [
+        "neural-brood-9",
+        {
+          "progress": "[5639653.813703172,2819826.9068515855]",
+          "lastProgressAt": 20593,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-10",
+        {
+          "progress": "[33546150,16773075]",
+          "lastProgressAt": 20603,
+          "reason": "Living melds need biological development and remaining shared local work."
+        }
+      ],
+      [
+        "neural-brood-11",
+        {
+          "progress": "[5639923.8724176,2819961.9362087986]",
+          "lastProgressAt": 20603,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-12",
+        {
+          "progress": "[11280836.611352494,5640418.3056762405]",
+          "lastProgressAt": 20623,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-13",
+        {
+          "progress": "[5640464.047848663,2820232.0239243265]",
+          "lastProgressAt": 20633,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-14",
+        {
+          "progress": "[11281016.978348276,5640508.489174131]",
+          "lastProgressAt": 20653,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-15",
+        {
+          "progress": "[5640464.222317556,2820232.111158776]",
+          "lastProgressAt": 20663,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-16",
+        {
+          "progress": "[11281017.34115166,5640508.670575817]",
+          "lastProgressAt": 20683,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-17",
+        {
+          "progress": "[5639204.405831879,2819602.202915937]",
+          "lastProgressAt": 20693,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-18",
+        {
+          "progress": "[11276877.765434265,5638438.8827171195]",
+          "lastProgressAt": 20713,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "planetary-assault-793",
+        {
+          "progress": "[\"returning\",0,0,168.5,null,null,null,0]",
+          "lastProgressAt": 20943,
+          "reason": "The local contact survey is complete. Its actual infiltration body is returning along the paid route.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-19",
+        {
+          "progress": "[5828834.093149296,2914417.0465746433]",
+          "lastProgressAt": 20723,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "neural-brood-20",
+        {
+          "progress": "[10761449.516667018,5380724.758333501]",
+          "lastProgressAt": 20743,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ],
+      [
+        "planetary-assault-803",
+        {
+          "progress": "[\"fighting\",0,0,0,null,null,null,439.1184713283146]",
+          "lastProgressAt": 20903,
+          "reason": "assault fighting at as_northeast; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-803",
+            "theaterId": "as_northeast",
+            "at": 20903,
+            "lossUnits": 29788.904052241196,
+            "formations": [
+              {
+                "id": "planetary-formation-19",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-39",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-252",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-257",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 17.61975275594159,
+            "creditedUnits": 439.1184713283146,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-21",
+        {
+          "progress": "[810000000,405000000]",
+          "lastProgressAt": 20893,
+          "reason": "Living melds need biological development and remaining shared local work."
+        }
+      ],
+      [
+        "planetary-assault-810",
+        {
+          "progress": "[\"fighting\",0,0,0,null,null,null,8990.263796271058]",
+          "lastProgressAt": 20903,
+          "reason": "assault fighting at as_china; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-810",
+            "theaterId": "as_china",
+            "at": 20903,
+            "lossUnits": 1065865.958598581,
+            "formations": [
+              {
+                "id": "planetary-formation-18",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-28",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-37",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-38",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-48",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-121",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-123",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-199",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-204",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-397",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-403",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 1708.8281157817692,
+            "creditedUnits": 8990.263796271058,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-812",
+        {
+          "progress": "[\"returning\",0,0,73.5,null,null,null,0]",
+          "lastProgressAt": 20993,
+          "reason": "The local contact survey is complete. Its actual infiltration body is returning along the paid route.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-support-8",
+        {
+          "progress": "[1600000000000,400000000000]",
+          "lastProgressAt": 21193,
+          "reason": "shared native construction work at sa_andes"
+        }
+      ],
+      [
+        "planetary-assault-818",
+        {
+          "progress": "[\"custody\",0,20000000,0,null,null,20000000,0]",
+          "lastProgressAt": 21193,
+          "reason": "Paid custody waits for progressing local support, due no later than native 21233.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-support-9",
+        {
+          "progress": "[5345730178333.758,1399800000000]",
+          "lastProgressAt": 21373,
+          "reason": "shared native construction work at af_east_south"
+        }
+      ],
+      [
+        "planetary-assault-821",
+        {
+          "progress": "[\"custody\",0,69990000,0,null,null,69990000,0]",
+          "lastProgressAt": 21373,
+          "reason": "Paid custody waits for progressing local support, due no later than native 21642.136956962062.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-831",
+        {
+          "progress": "[\"fighting\",66785.19734170099,0,0,null,null,null,311758.08053306025]",
+          "lastProgressAt": 21213,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-831",
+            "theaterId": "af_north",
+            "at": 21213,
+            "lossUnits": 1443701.7270306058,
+            "formations": [
+              {
+                "id": "planetary-formation-591",
+                "kind": "evacuate",
+                "arrivesAt": 21290.618571722833
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 311758.08053306025,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-843",
+        {
+          "progress": "[\"fighting\",979836.13313626,0,0,null,null,null,0]",
+          "lastProgressAt": 21193,
+          "reason": "assault fighting at as_southeast; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-843",
+            "theaterId": "as_southeast",
+            "at": 21193,
+            "lossUnits": 235868897.3878504,
+            "formations": [
+              {
+                "id": "planetary-formation-848",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-834",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-837",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-841",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 0,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-22",
+        {
+          "progress": "[1800000000,900000000]",
+          "lastProgressAt": 21323,
+          "reason": "Living melds need biological development and remaining shared local work."
+        }
+      ],
+      [
+        "planetary-assault-855",
+        {
+          "progress": "[\"fighting\",69455.85479859673,0,0,null,null,null,1327787.2228019198]",
+          "lastProgressAt": 21403,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-855",
+            "theaterId": "af_north",
+            "at": 21403,
+            "lossUnits": 3411083.5360022015,
+            "formations": [
+              {
+                "id": "planetary-formation-15",
+                "kind": "evacuate",
+                "arrivesAt": 21620.618571722833
+              },
+              {
+                "id": "planetary-formation-35",
+                "kind": "evacuate",
+                "arrivesAt": 21560.618571722833
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "evacuate",
+                "arrivesAt": 21535.46370902669
+              },
+              {
+                "id": "planetary-formation-107",
+                "kind": "retreat",
+                "arrivesAt": 21620.618571722833
+              },
+              {
+                "id": "planetary-formation-109",
+                "kind": "retreat",
+                "arrivesAt": 21560.618571722833
+              },
+              {
+                "id": "planetary-formation-114",
+                "kind": "evacuate",
+                "arrivesAt": 21505.46370902669
+              },
+              {
+                "id": "planetary-formation-119",
+                "kind": "evacuate",
+                "arrivesAt": 21535.46370902669
+              },
+              {
+                "id": "planetary-formation-585",
+                "kind": "evacuate",
+                "arrivesAt": 21530.618571722833
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 100511.51788071496,
+            "creditedUnits": 1327787.2228019198,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-23",
+        {
+          "progress": "[6299100000,3149550000]",
+          "lastProgressAt": 21503,
+          "reason": "Living melds need biological development and remaining shared local work."
+        }
+      ],
+      [
+        "planetary-assault-867",
+        {
+          "progress": "[\"fighting\",69549.20719928168,0,0,null,null,null,388763.0141047044]",
+          "lastProgressAt": 21573,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-867",
+            "theaterId": "af_north",
+            "at": 21573,
+            "lossUnits": 3814247.675009187,
+            "formations": [
+              {
+                "id": "planetary-formation-15",
+                "kind": "evacuate",
+                "arrivesAt": 21620.618571722833
+              },
+              {
+                "id": "planetary-formation-107",
+                "kind": "retreat",
+                "arrivesAt": 21620.618571722833
+              },
+              {
+                "id": "planetary-formation-553",
+                "kind": "evacuate",
+                "arrivesAt": 21680.618571722833
+              },
+              {
+                "id": "planetary-formation-579",
+                "kind": "evacuate",
+                "arrivesAt": 21680.618571722833
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 388763.0141047044,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-874",
+        {
+          "progress": "[\"fighting\",64029.01417096831,0,0,null,null,null,3693793.906820368]",
+          "lastProgressAt": 21693,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-874",
+            "theaterId": "sa_amazon",
+            "at": 21693,
+            "lossUnits": 13147189.592012154,
+            "formations": [
+              {
+                "id": "planetary-formation-261",
+                "kind": "interdict",
+                "arrivesAt": 21706.75
+              },
+              {
+                "id": "planetary-formation-338",
+                "kind": "interdict",
+                "arrivesAt": 21706.75
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "interdict",
+                "arrivesAt": 21706.75
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "interdict",
+                "arrivesAt": 21706.75
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 263119.0006268993,
+            "creditedUnits": 3693793.906820368,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-879",
+        {
+          "progress": "[\"fighting\",34136.326600206325,0,0,null,null,null,4325482.843630265]",
+          "lastProgressAt": 21853,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-879",
+            "theaterId": "af_north",
+            "at": 21853,
+            "lossUnits": 10083727.146806758,
+            "formations": [
+              {
+                "id": "planetary-formation-13",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-17",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-18",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-28",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-33",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 22352.89112708007
+              },
+              {
+                "id": "planetary-formation-37",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-38",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-48",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-106",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-108",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-114",
+                "kind": "retreat",
+                "arrivesAt": 22352.89112708007
+              },
+              {
+                "id": "planetary-formation-121",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-123",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-199",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-204",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-391",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-591",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 223865.71159225702,
+            "creditedUnits": 4325482.843630265,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-887",
+        {
+          "progress": "[\"fighting\",63512.20190168321,0,0,null,null,null,3671443.409920277]",
+          "lastProgressAt": 21873,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-887",
+            "theaterId": "sa_amazon",
+            "at": 21873,
+            "lossUnits": 20823853.11362562,
+            "formations": [
+              {
+                "id": "planetary-formation-261",
+                "kind": "interdict",
+                "arrivesAt": 21886.75
+              },
+              {
+                "id": "planetary-formation-338",
+                "kind": "interdict",
+                "arrivesAt": 21886.75
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "interdict",
+                "arrivesAt": 21886.75
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "interdict",
+                "arrivesAt": 21886.75
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 261529.35283495486,
+            "creditedUnits": 3671443.409920277,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-897",
+        {
+          "progress": "[\"fighting\",59297.45859458831,0,0,null,null,null,3384527.542200759]",
+          "lastProgressAt": 22043,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-897",
+            "theaterId": "sa_amazon",
+            "at": 22043,
+            "lossUnits": 28201371.428819705,
+            "formations": [
+              {
+                "id": "planetary-formation-261",
+                "kind": "interdict",
+                "arrivesAt": 22066.75
+              },
+              {
+                "id": "planetary-formation-338",
+                "kind": "interdict",
+                "arrivesAt": 22066.75
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "interdict",
+                "arrivesAt": 22066.75
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "interdict",
+                "arrivesAt": 22066.75
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 259657.77590630949,
+            "creditedUnits": 3384527.542200759,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-900",
+        {
+          "progress": "[\"fighting\",16482.414665290726,0,0,null,null,null,5339074.709988942]",
+          "lastProgressAt": 22193,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-900",
+            "theaterId": "af_north",
+            "at": 22193,
+            "lossUnits": 16750644.818718428,
+            "formations": [
+              {
+                "id": "planetary-formation-9",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-13",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-15",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-17",
+                "kind": "retreat",
+                "arrivesAt": 22668.355715168494
+              },
+              {
+                "id": "planetary-formation-18",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-28",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-29",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-33",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-35",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 22352.89112708007
+              },
+              {
+                "id": "planetary-formation-37",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-38",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-48",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-106",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-107",
+                "kind": "retreat",
+                "arrivesAt": 22220.618571722833
+              },
+              {
+                "id": "planetary-formation-108",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-114",
+                "kind": "retreat",
+                "arrivesAt": 22352.89112708007
+              },
+              {
+                "id": "planetary-formation-121",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-123",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-164",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-199",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-204",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-391",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-553",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-579",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-585",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-591",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 175319.0331755262,
+            "creditedUnits": 5339074.709988942,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-908",
+        {
+          "progress": "[\"fighting\",59120.801438541894,0,0,null,null,null,3100957.367546223]",
+          "lastProgressAt": 22213,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-908",
+            "theaterId": "sa_amazon",
+            "at": 22213,
+            "lossUnits": 35577279.69406405,
+            "formations": [
+              {
+                "id": "planetary-formation-261",
+                "kind": "interdict",
+                "arrivesAt": 22246.75
+              },
+              {
+                "id": "planetary-formation-338",
+                "kind": "interdict",
+                "arrivesAt": 22246.75
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "interdict",
+                "arrivesAt": 22246.75
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "interdict",
+                "arrivesAt": 22246.75
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 257819.11486651003,
+            "creditedUnits": 3100957.367546223,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-916",
+        {
+          "progress": "[\"fighting\",60150.41319800169,0,0,null,null,null,3083095.4028814957]",
+          "lastProgressAt": 22383,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-916",
+            "theaterId": "sa_amazon",
+            "at": 22383,
+            "lossUnits": 41691807.71032696,
+            "formations": [
+              {
+                "id": "planetary-formation-261",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-338",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "defend-industry",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 256584.49053431302,
+            "creditedUnits": 3083095.4028814957,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-917",
+        {
+          "progress": "[\"fighting\",39195.760011845894,0,0,null,null,null,5093742.153923061]",
+          "lastProgressAt": 22513,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-917",
+            "theaterId": "af_north",
+            "at": 22513,
+            "lossUnits": 22264462.209725842,
+            "formations": [
+              {
+                "id": "planetary-formation-9",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-13",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-15",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-17",
+                "kind": "retreat",
+                "arrivesAt": 22668.355715168494
+              },
+              {
+                "id": "planetary-formation-18",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-28",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-29",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-33",
+                "kind": "retreat",
+                "arrivesAt": 22998.355715168494
+              },
+              {
+                "id": "planetary-formation-35",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-37",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-38",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-48",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-106",
+                "kind": "retreat",
+                "arrivesAt": 22908.355715168494
+              },
+              {
+                "id": "planetary-formation-108",
+                "kind": "retreat",
+                "arrivesAt": 23058.355715168494
+              },
+              {
+                "id": "planetary-formation-121",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-123",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-164",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-199",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-204",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-391",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-553",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-579",
+                "kind": "retreat",
+                "arrivesAt": 22878.355715168494
+              },
+              {
+                "id": "planetary-formation-585",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              },
+              {
+                "id": "planetary-formation-591",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 186193.49526449665,
+            "creditedUnits": 5093742.153923061,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-924",
+        {
+          "progress": "[\"fighting\",57009.063511283006,0,0,null,null,null,3057625.8385711163]",
+          "lastProgressAt": 22543,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-924",
+            "theaterId": "sa_amazon",
+            "at": 22543,
+            "lossUnits": 46227997.28140764,
+            "formations": [
+              {
+                "id": "planetary-formation-261",
+                "kind": "interdict",
+                "arrivesAt": 22546.75
+              },
+              {
+                "id": "planetary-formation-338",
+                "kind": "interdict",
+                "arrivesAt": 22546.75
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "interdict",
+                "arrivesAt": 22546.75
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "interdict",
+                "arrivesAt": 22546.75
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 254557.77660155296,
+            "creditedUnits": 3057625.8385711163,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-931",
+        {
+          "progress": "[\"fighting\",57433.398996649674,0,0,null,null,null,2398578.3194323853]",
+          "lastProgressAt": 22703,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-931",
+            "theaterId": "sa_amazon",
+            "at": 22703,
+            "lossUnits": 50278688.743579686,
+            "formations": [
+              {
+                "id": "planetary-formation-937",
+                "kind": "interdict",
+                "arrivesAt": 22726.75
+              },
+              {
+                "id": "planetary-formation-938",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-341",
+                "kind": "interdict",
+                "arrivesAt": 22666.75
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "interdict",
+                "arrivesAt": 22666.75
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 253463.28364721686,
+            "creditedUnits": 2398578.3194323853,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-932",
+        {
+          "progress": "[\"fighting\",48618.02835978229,0,0,null,null,null,3175180.3369868696]",
+          "lastProgressAt": 22773,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-932",
+            "theaterId": "af_north",
+            "at": 22773,
+            "lossUnits": 26527814.10405979,
+            "formations": [
+              {
+                "id": "planetary-formation-9",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-13",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-15",
+                "kind": "retreat",
+                "arrivesAt": 22910.618571722833
+              },
+              {
+                "id": "planetary-formation-18",
+                "kind": "retreat",
+                "arrivesAt": 23298.355715168494
+              },
+              {
+                "id": "planetary-formation-28",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-29",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-33",
+                "kind": "retreat",
+                "arrivesAt": 22998.355715168494
+              },
+              {
+                "id": "planetary-formation-35",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 23132.89112708007
+              },
+              {
+                "id": "planetary-formation-37",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-38",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-48",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-106",
+                "kind": "retreat",
+                "arrivesAt": 22908.355715168494
+              },
+              {
+                "id": "planetary-formation-107",
+                "kind": "retreat",
+                "arrivesAt": 22820.618571722833
+              },
+              {
+                "id": "planetary-formation-108",
+                "kind": "retreat",
+                "arrivesAt": 23058.355715168494
+              },
+              {
+                "id": "planetary-formation-121",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-123",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-164",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-199",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-204",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-391",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-553",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-579",
+                "kind": "retreat",
+                "arrivesAt": 22878.355715168494
+              },
+              {
+                "id": "planetary-formation-585",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              },
+              {
+                "id": "planetary-formation-591",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 195366.29367918894,
+            "creditedUnits": 3175180.3369868696,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-940",
+        {
+          "progress": "[\"fighting\",57693.37933515891,0,0,null,null,null,503623.93978233635]",
+          "lastProgressAt": 22863,
+          "reason": "assault fighting at sa_amazon; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-940",
+            "theaterId": "sa_amazon",
+            "at": 22863,
+            "lossUnits": 52203820.08428461,
+            "formations": [
+              {
+                "id": "planetary-formation-951",
+                "kind": "interdict",
+                "arrivesAt": 22876.75
+              },
+              {
+                "id": "planetary-formation-952",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-942",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-346",
+                "kind": "interdict",
+                "arrivesAt": 22666.75
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 1476.367965117097,
+            "creditedUnits": 503623.93978233635,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-support-10",
+        {
+          "progress": "[9516631576827.092,2400000000000]",
+          "lastProgressAt": 23083,
+          "reason": "shared native construction work at af_east_south"
+        }
+      ],
+      [
+        "planetary-assault-947",
+        {
+          "progress": "[\"custody\",0,120000000,0,null,null,120000000,0]",
+          "lastProgressAt": 23083,
+          "reason": "Paid custody waits for progressing local support, due no later than native 23115.62808607751.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-948",
+        {
+          "progress": "[\"fighting\",49574.859131918565,0,0,null,null,null,266763.7815629877]",
+          "lastProgressAt": 22953,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-948",
+            "theaterId": "af_north",
+            "at": 22953,
+            "lossUnits": 27187544.635172885,
+            "formations": [
+              {
+                "id": "planetary-formation-9",
+                "kind": "evacuate",
+                "arrivesAt": 22969.6252600908
+              },
+              {
+                "id": "planetary-formation-13",
+                "kind": "evacuate",
+                "arrivesAt": 23030.618571722833
+              },
+              {
+                "id": "planetary-formation-18",
+                "kind": "retreat",
+                "arrivesAt": 23298.355715168494
+              },
+              {
+                "id": "planetary-formation-28",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-29",
+                "kind": "evacuate",
+                "arrivesAt": 22969.6252600908
+              },
+              {
+                "id": "planetary-formation-33",
+                "kind": "retreat",
+                "arrivesAt": 22998.355715168494
+              },
+              {
+                "id": "planetary-formation-35",
+                "kind": "evacuate",
+                "arrivesAt": 23030.618571722833
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 23132.89112708007
+              },
+              {
+                "id": "planetary-formation-37",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-38",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-48",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-108",
+                "kind": "retreat",
+                "arrivesAt": 23058.355715168494
+              },
+              {
+                "id": "planetary-formation-121",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-123",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-164",
+                "kind": "evacuate",
+                "arrivesAt": 22969.6252600908
+              },
+              {
+                "id": "planetary-formation-199",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-204",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-391",
+                "kind": "retreat",
+                "arrivesAt": 23028.355715168494
+              },
+              {
+                "id": "planetary-formation-553",
+                "kind": "evacuate",
+                "arrivesAt": 23030.618571722833
+              },
+              {
+                "id": "planetary-formation-585",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              },
+              {
+                "id": "planetary-formation-591",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 266763.7815629877,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-support-11",
+        {
+          "progress": "[2400000000000,600000000000]",
+          "lastProgressAt": 23163,
+          "reason": "shared native construction work at sa_andes"
+        }
+      ],
+      [
+        "planetary-assault-956",
+        {
+          "progress": "[\"custody\",0,30000000,0,null,null,30000000,0]",
+          "lastProgressAt": 23163,
+          "reason": "Paid custody waits for progressing local support, due no later than native 23203.",
+          "enemyAttrition": null,
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-964",
+        {
+          "progress": "[\"fighting\",48064.34534999149,0,0,null,null,null,0]",
+          "lastProgressAt": 23123,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-964",
+            "theaterId": "af_north",
+            "at": 23123,
+            "lossUnits": 27197457.968269236,
+            "formations": [
+              {
+                "id": "planetary-formation-18",
+                "kind": "retreat",
+                "arrivesAt": 23298.355715168494
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 23132.89112708007
+              },
+              {
+                "id": "planetary-formation-109",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-585",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              },
+              {
+                "id": "planetary-formation-591",
+                "kind": "retreat",
+                "arrivesAt": 23178.355715168494
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 0,
+            "attribution": "ambiguous local interval; no credit"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-24",
+        {
+          "progress": "[10800000000,5400000000]",
+          "lastProgressAt": 23213,
+          "reason": "Living melds need biological development and remaining shared local work."
+        }
+      ],
+      [
+        "planetary-assault-970",
+        {
+          "progress": "[\"fighting\",47290.574839525005,0,0,null,null,null,797866.7299387716]",
+          "lastProgressAt": 23293,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-970",
+            "theaterId": "af_north",
+            "at": 23293,
+            "lossUnits": 28370744.02018731,
+            "formations": [
+              {
+                "id": "planetary-formation-9",
+                "kind": "evacuate",
+                "arrivesAt": 23389.6252600908
+              },
+              {
+                "id": "planetary-formation-15",
+                "kind": "retreat",
+                "arrivesAt": 23510.618571722833
+              },
+              {
+                "id": "planetary-formation-18",
+                "kind": "retreat",
+                "arrivesAt": 23298.355715168494
+              },
+              {
+                "id": "planetary-formation-29",
+                "kind": "evacuate",
+                "arrivesAt": 23389.6252600908
+              },
+              {
+                "id": "planetary-formation-107",
+                "kind": "retreat",
+                "arrivesAt": 23420.618571722833
+              },
+              {
+                "id": "planetary-formation-109",
+                "kind": "retreat",
+                "arrivesAt": 23360.618571722833
+              },
+              {
+                "id": "planetary-formation-164",
+                "kind": "evacuate",
+                "arrivesAt": 23389.6252600908
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 68918.27676994354,
+            "creditedUnits": 797866.7299387716,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-25",
+        {
+          "progress": "[2700000000,1350000000]",
+          "lastProgressAt": 23293,
+          "reason": "Living melds need biological development and remaining shared local work."
+        }
+      ],
+      [
+        "planetary-assault-977",
+        {
+          "progress": "[\"fighting\",47313.94721197031,0,0,null,null,null,266518.984484002]",
+          "lastProgressAt": 23463,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-977",
+            "theaterId": "af_north",
+            "at": 23463,
+            "lossUnits": 28647139.686298877,
+            "formations": [
+              {
+                "id": "planetary-formation-13",
+                "kind": "evacuate",
+                "arrivesAt": 23630.618571722833
+              },
+              {
+                "id": "planetary-formation-15",
+                "kind": "retreat",
+                "arrivesAt": 23510.618571722833
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 23912.89112708007
+              },
+              {
+                "id": "planetary-formation-553",
+                "kind": "evacuate",
+                "arrivesAt": 23630.618571722833
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 266518.984484002,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-support-12",
+        {
+          "progress": "[19883334212847.11,4970833553211.777]",
+          "lastProgressAt": 23653,
+          "reason": "shared native construction work at as_south"
+        }
+      ],
+      [
+        "planetary-assault-981",
+        {
+          "progress": "[\"custody\",0,249990000,0,null,null,249990000,0]",
+          "lastProgressAt": 23653,
+          "reason": "Protected original support is progressing with 29166446788.222656 kg real loss inside its explicit 1% budget; due by 23693.",
+          "enemyAttrition": null,
+          "custodyWait": {
+            "matureKg": 4969863569660.156,
+            "developingKg": 0,
+            "survivingKg": 4969863569660.156,
+            "lostKg": 30136430339.84375,
+            "lossFraction": 0.00602728606796875,
+            "reason": "Original paid support matured; only its surviving capacity may set the smaller retained cohort."
+          }
+        }
+      ],
+      [
+        "planetary-assault-985",
+        {
+          "progress": "[\"fighting\",47727.010638028085,0,0,null,null,null,0]",
+          "lastProgressAt": 23633,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-985",
+            "theaterId": "af_north",
+            "at": 23633,
+            "lossUnits": 28805043.86522786,
+            "formations": [
+              {
+                "id": "planetary-formation-9",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-29",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 23912.89112708007
+              },
+              {
+                "id": "planetary-formation-164",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 0,
+            "creditedUnits": 0,
+            "attribution": "ambiguous local interval; no credit"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "planetary-assault-992",
+        {
+          "progress": "[\"fighting\",44681.56081396016,0,0,null,null,null,266348.7341554649]",
+          "lastProgressAt": 23793,
+          "reason": "assault fighting at af_north; no territorial, capture, transport or attributable enemy-attrition progress",
+          "enemyAttrition": {
+            "operationId": "planetary-assault-992",
+            "theaterId": "af_north",
+            "at": 23793,
+            "lossUnits": 29500584.35074739,
+            "formations": [
+              {
+                "id": "planetary-formation-9",
+                "kind": "evacuate",
+                "arrivesAt": 23809.6252600908
+              },
+              {
+                "id": "planetary-formation-17",
+                "kind": "evacuate",
+                "arrivesAt": 23960.618571722833
+              },
+              {
+                "id": "planetary-formation-29",
+                "kind": "evacuate",
+                "arrivesAt": 23809.6252600908
+              },
+              {
+                "id": "planetary-formation-36",
+                "kind": "retreat",
+                "arrivesAt": 23912.89112708007
+              },
+              {
+                "id": "planetary-formation-107",
+                "kind": "defend-refuge",
+                "arrivesAt": null
+              },
+              {
+                "id": "planetary-formation-109",
+                "kind": "retreat",
+                "arrivesAt": 23960.618571722833
+              },
+              {
+                "id": "planetary-formation-164",
+                "kind": "evacuate",
+                "arrivesAt": 23809.6252600908
+              }
+            ],
+            "eligible": true,
+            "deltaUnits": 197291.22558854148,
+            "creditedUnits": 266348.7341554649,
+            "attribution": "exclusive target-local canonical enemy equipment loss; not own losses or fuel"
+          },
+          "custodyWait": null
+        }
+      ],
+      [
+        "neural-brood-26",
+        {
+          "progress": "[22312901456.663452,11156450728.331724]",
+          "lastProgressAt": 23783,
+          "reason": "Actual local neural tissue was destroyed. Tissue physically carried elsewhere was not struck here."
+        }
+      ]
+    ],
+    "lastProgressAt": 23793,
+    "initialRetained": {
+      "inputKg": 22479620895,
+      "heldKg": 22477213801.03411,
+      "lostKg": 2407093.965888937,
+      "balanceErrorKg": 4.0046870708465576e-08,
+      "conserved": true,
+      "historicalIdentityEndedPeople": 499547131,
+      "livingIdentityEndedEquivalentPeople": 499493640.0229803,
+      "lostRetainedEquivalentPeople": 53490.97701975416,
+      "independentPeople": 0,
+      "foodCreditedKg": 0,
+      "workKg": 44959241790.00001,
+      "workFuelKg": 359673934.32000005,
+      "maintenanceFuelKg": 889710700.5507821,
+      "workEnergy": 0,
+      "maintenanceEnergy": 0,
+      "sourceCount": 10,
+      "classification": "identity-ended-hive-tissue"
+    },
+    "initialSupport": {
+      "inputKg": 10027105179277,
+      "supportInputKg": 10027105179277,
+      "grownInputKg": 0,
+      "lostKg": 31116525233.990234,
+      "workKg": 40057926358274.89,
+      "discardedWorkKg": 69957521769.39636,
+      "maturedKg": 9996992209126.16,
+      "maintenanceFuelKg": 295872381486.64795,
+      "workFuelKg": 320463410866.18646,
+      "transferredKg": 0,
+      "heldKg": 9995988654042.994,
+      "balanceErrorKg": 0.015625,
+      "conserved": true,
+      "transferredRetainedKg": 0,
+      "grownEquivalentMinds": 0,
+      "humanIdentitiesCreated": 0
+    },
+    "stagePolicySha256": "bc707ca7cea5cd4e89edecf92c8d2c9c986ac4a6c2837e8c0c4be7468eb9fb4b",
+    "stageOrigin": {
+      "at": 21513,
+      "supportInputKg": 2027105179277,
+      "retainedPeople": 101059000
+    },
+    "captureCommitted": {
+      "af_east_south": 120000000,
+      "sa_andes": 30000000,
+      "as_south": 249990000
+    },
+    "logistics": {
+      "indian-to-south-asia": {
+        "status": "delivered",
+        "linkId": "planetary-artery-328",
+        "createdAt": 21513,
+        "constructionDeadlineAt": 22113,
+        "repairKg": 1500000000000,
+        "capitalBeforeKg": 45813823973.39233,
+        "maturedBeforeKg": 36594995301.70172,
+        "workBeforeKg": 73189990603.40344,
+        "constructionLossBeforeKg": 0,
+        "lastProgressAt": 23353,
+        "observedWorkKg": 3000000000000,
+        "broodIds": [
+          "planetary-artery-brood-2216"
+        ],
+        "biologicalWait": false,
+        "maturedKg": 1500000000000,
+        "lostKg": 0,
+        "remainingWorkKg": 0,
+        "maturedAt": 21653,
+        "shipmentId": "planetary-freight-2226",
+        "dispatchedAt": 21653,
+        "shipmentDeadlineAt": 23816.272238238325,
+        "quotedJourneySeconds": 1730.6177905906595,
+        "wholeInitialCargoKg": 14550000000000,
+        "paidMovementFuelKg": 126827037534.40306,
+        "loadedKg": 14142000000000,
+        "travelRemainingSeconds": 0.44312008706492634,
+        "fuelConsumedKg": 408120000000,
+        "remainingCarriedFuelKg": 1092000000000,
+        "reason": null,
+        "departureObservedAt": 22993,
+        "deliveredAt": 23353.5,
+        "deliveredKg": 14141880000000,
+        "deliveredRoles": {
+          "assault": 1600000000000,
+          "infiltration": 0,
+          "feeding": 2800000000000,
+          "freight": 1600000000000,
+          "defense": 1200000000000,
+          "synapse": 800000000000
+        },
+        "deliveredReserveKg": 5050000000000,
+        "deliveredFuelKg": 1091880000000
+      },
+      "south-atlantic-to-africa": {
+        "status": "delivered",
+        "linkId": "planetary-artery-267",
+        "createdAt": 21513,
+        "constructionDeadlineAt": 22113,
+        "repairKg": 300000000000,
+        "capitalBeforeKg": 3497015758.5628414,
+        "maturedBeforeKg": 0,
+        "workBeforeKg": 0,
+        "constructionLossBeforeKg": 0,
+        "lastProgressAt": 22773,
+        "observedWorkKg": 600000000000,
+        "broodIds": [
+          "planetary-artery-brood-2217",
+          "planetary-artery-brood-2218"
+        ],
+        "biologicalWait": false,
+        "maturedKg": 300000000000,
+        "lostKg": 0,
+        "remainingWorkKg": 0,
+        "maturedAt": 21653,
+        "shipmentId": "planetary-freight-2227",
+        "dispatchedAt": 21653,
+        "shipmentDeadlineAt": 23063.688230527492,
+        "quotedJourneySeconds": 1128.5505844219927,
+        "wholeInitialCargoKg": 1100000000000,
+        "paidMovementFuelKg": 12161864270.157696,
+        "loadedKg": 1100000000000,
+        "travelRemainingSeconds": 8.426676899912763,
+        "fuelConsumedKg": 0,
+        "remainingCarriedFuelKg": 0,
+        "reason": null,
+        "departureObservedAt": 22323,
+        "deliveredAt": 22781.5,
+        "deliveredKg": 1100000000000,
+        "deliveredRoles": null,
+        "deliveredReserveKg": 0,
+        "deliveredFuelKg": 0
+      },
+      "southern-to-andes": {
+        "status": "delivered",
+        "linkId": "planetary-artery-262",
+        "createdAt": 21513,
+        "constructionDeadlineAt": 22113,
+        "repairKg": 60000000000,
+        "capitalBeforeKg": 4511876261.077295,
+        "maturedBeforeKg": 0,
+        "workBeforeKg": 0,
+        "constructionLossBeforeKg": 0,
+        "lastProgressAt": 22863,
+        "observedWorkKg": 120000000000,
+        "broodIds": [
+          "planetary-artery-brood-2219"
+        ],
+        "biologicalWait": false,
+        "maturedKg": 60000000000,
+        "lostKg": 0,
+        "remainingWorkKg": 0,
+        "maturedAt": 21653,
+        "shipmentId": "planetary-freight-2228",
+        "dispatchedAt": 21653,
+        "shipmentDeadlineAt": 23169.77177538153,
+        "quotedJourneySeconds": 1213.417420305225,
+        "wholeInitialCargoKg": 600000000000,
+        "paidMovementFuelKg": 3701759124.254942,
+        "loadedKg": 600000000000,
+        "travelRemainingSeconds": 3.31660585103765,
+        "fuelConsumedKg": 0,
+        "remainingCarriedFuelKg": 0,
+        "reason": null,
+        "departureObservedAt": 22613,
+        "deliveredAt": 22866.5,
+        "deliveredKg": 600000000000,
+        "deliveredRoles": null,
+        "deliveredReserveKg": 0,
+        "deliveredFuelKg": 0
+      }
+    },
+    "reclaims": {
+      "south-atlantic-to-africa": {
+        "orderId": "planetary-reclaim-2244",
+        "status": "completed",
+        "at": 22323,
+        "deadlineAt": 23223,
+        "lastProgressAt": 22663,
+        "processedKg": 7956805042242.07,
+        "initialKg": 7956805042242.049,
+        "quotedWorkKg": 159136100844840.97,
+        "quotedDuration": 333.33333333333337,
+        "reserveYieldBeforeKg": 0,
+        "fuelYieldBeforeKg": 0,
+        "remainingKg": 0,
+        "lostKg": 0,
+        "workKg": 159136100844835.62,
+        "actualReserveYieldKg": 4376242773233.047,
+        "actualFuelYieldKg": 1909633210138.0674,
+        "reason": "The paid mature-tissue reclaim finished. Its actual output is held locally; rebuilding tissue still requires new maturation.",
+        "completedAt": 22656.5
+      },
+      "indian-to-south-asia": {
+        "orderId": "planetary-reclaim-2261",
+        "status": "completed",
+        "at": 22993,
+        "deadlineAt": 23893,
+        "lastProgressAt": 23403,
+        "processedKg": 15371238861507.775,
+        "initialKg": 15371238861507.775,
+        "quotedWorkKg": 307424777230155.5,
+        "quotedDuration": 407.5768779525619,
+        "reserveYieldBeforeKg": 0,
+        "fuelYieldBeforeKg": 0,
+        "remainingKg": 0,
+        "lostKg": 0,
+        "workKg": 307424777230165.3,
+        "actualReserveYieldKg": 8454181373829.412,
+        "actualFuelYieldKg": 3689097326761.7344,
+        "reason": "The paid mature-tissue reclaim finished. Its actual output is held locally; rebuilding tissue still requires new maturation.",
+        "completedAt": 23400.75
+      }
+    },
+    "lossRecovery": {
+      "protection": {
+        "at": 23403,
+        "capability": "radiation-repair",
+        "paidFuelKg": 158752547891.9244
+      },
+      "reclaim": {
+        "orderId": "planetary-reclaim-2270",
+        "at": 23403,
+        "deadlineAt": 24303,
+        "initialKg": 10000000000000,
+        "status": "completed",
+        "lastProgressAt": 23723,
+        "processedKg": 9999999999999.715,
+        "reserveYieldBeforeKg": 0,
+        "fuelYieldBeforeKg": 0,
+        "quotedSeconds": 314.3648780313138,
+        "quotedWorkKg": 200000000000000,
+        "attentionProjection": {
+          "id": "home",
+          "capacity": 502092437.9541191,
+          "demand": 112655990.56767997,
+          "workFrontFactor": 1,
+          "currentDemand": 112655990.49267998
+        },
+        "remainingKg": 0,
+        "lostKg": 0,
+        "workKg": 199999999999995.22,
+        "actualReserveYieldKg": 5500000000000.053,
+        "actualFuelYieldKg": 2400000000000.004,
+        "reason": "The paid mature-tissue reclaim finished. Its actual output is held locally; rebuilding tissue still requires new maturation.",
+        "completedAt": 23717.5
+      },
+      "initialized": true,
+      "cohortCommittedAt": 23663,
+      "originalRegionalTarget": 250000000,
+      "retainedTargetPeople": 248498131,
+      "addedPeople": 248488131,
+      "supportedCapacityAtCommit": 248493178.48300782,
+      "supportLossKgAtCommit": 30136430339.84375,
+      "originalSupportDeadlineAt": 23693,
+      "releasedLivingPeople": 1501869,
+      "custodyResolved": true,
+      "custodyReleasedAt": 23663
+    },
+    "policyTransition": null
+  },
+  "journalFixture": "earned-supported-half-billion-v1-journal.jsonl.gz.b64",
+  "reportFixture": "earned-supported-half-billion-v1-report.json.gz.b64"
+}

@@ -1,0 +1,42 @@
+{
+  "originalFile": "unified-terminal.log",
+  "originalSha256": "93014b2ca35d3c67b12bc71c13e5326720c16c9bb944c52b03a6e19d198d3193",
+  "excerpts": [
+    {
+      "line": 1,
+      "text": "{\"branch\":\"unified\",\"label\":\"three actual occupations\",\"elapsed\":14000,\"wallSeconds\":0.534904497}"
+    },
+    {
+      "line": 2,
+      "text": "{\"branch\":\"unified\",\"label\":\"paid conversion unified\",\"elapsed\":14000,\"wallSeconds\":0.58446624}"
+    },
+    {
+      "line": 3,
+      "text": "{\"branch\":\"unified\",\"label\":\"completed inaugural convert expedition\",\"elapsed\":14000,\"wallSeconds\":0.6238127690000002}"
+    },
+    {
+      "line": 4,
+      "text": "{\"branch\":\"unified\",\"label\":\"maintained invasive swarm\",\"elapsed\":14000,\"wallSeconds\":0.9957994579999999}"
+    },
+    {
+      "line": 5,
+      "text": "{\"branch\":\"unified\",\"label\":\"actual community assimilated\",\"elapsed\":14000,\"wallSeconds\":1.035884244}"
+    },
+    {
+      "line": 6,
+      "text": "{\"branch\":\"unified\",\"label\":\"regime-ready\",\"elapsed\":14000,\"wallSeconds\":1.04203332}"
+    },
+    {
+      "line": 8,
+      "text": "{\"branch\":\"unified\",\"label\":\"inheritance-latest\",\"elapsed\":14600,\"wallSeconds\":69.367722403}"
+    },
+    {
+      "line": 9,
+      "text": "{\"branch\":\"unified\",\"label\":\"final\",\"elapsed\":15020,\"wallSeconds\":128.107544948}"
+    },
+    {
+      "line": 10,
+      "text": "BRANCH_SUCCESS {\"branch\":\"unified\",\"completed\":true,\"simulatedSeconds\":1020,\"totalSimulatedSeconds\":15020,\"wallSeconds\":128.226795981,\"cpuSeconds\":143.080909,\"configurations\":[\"host\"],\"spent\":66964.4394810404,\"milestones\":[{\"label\":\"three actual occupations\",\"elapsed\":14000},{\"label\":\"paid conversion unified\",\"elapsed\":14000},{\"label\":\"completed inaugural convert expedition\",\"elapsed\":14000},{\"label\":\"maintained invasive swarm\",\"elapsed\":14000},{\"label\":\"actual community assimilated\",\"elapsed\":14000},{\"label\":\"regime-ready\",\"elapsed\":14000},{\"label\":\"inheritance-latest\",\"elapsed\":14600},{\"label\":\"final\",\"elapsed\":15020}]}"
+    }
+  ]
+}

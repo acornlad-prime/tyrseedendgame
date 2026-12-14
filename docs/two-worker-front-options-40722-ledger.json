@@ -1,0 +1,393 @@
+{
+  "source": {
+    "path": "artifacts/planetary-mind-v045/north-asian-followon-01/final.json",
+    "at": 40722.5,
+    "sha256": "03a4553c599f56b23bbb5d527dc12b1e3b098c9f6b7cdcf4cd432c468984b156"
+  },
+  "prospectiveOnly": true,
+  "stageDeadlineAt": 42732.5,
+  "horizonFromSourceSeconds": 2010,
+  "candidates": [
+    {
+      "action": "planetary-assault",
+      "payload": {
+        "sourceTheaterId": "eu_atlantic",
+        "targetTheaterId": "eu_central",
+        "objective": "territory",
+        "assaultKg": 300000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 150000000000,
+        "fuelKg": 150000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "kind": "assault",
+        "sourceTheaterId": "eu_atlantic",
+        "targetTheaterId": "eu_central",
+        "assaultKg": 300000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 150000000000,
+        "fuelKg": 150000000000,
+        "areaKm2": 2419766.88,
+        "objective": "territory",
+        "strongholdSiteId": null,
+        "strongholdRequiredMassKg": 0,
+        "minimumFuel": 12055585839.196903,
+        "duration": 19.77001025361702,
+        "minimumSeconds": 19.77001025361702,
+        "coordinationFactor": 1,
+        "stealthFactor": 1,
+        "route": {
+          "ok": true,
+          "reason": "",
+          "message": "",
+          "distanceKm": 1310.0211948634328,
+          "travelSeconds": 109.16843290528607,
+          "marine": false,
+          "movementFuelPerKg": 0.005895095376885448
+        }
+      },
+      "watchdogSeconds": 900,
+      "watchdogAt": 41622.5,
+      "stageMarginAfterWatchdogSeconds": 1110,
+      "source": {
+        "reserveKg": 8927947772683.814,
+        "reserveProtectedKg": 8464240000000,
+        "reserveMarginKg": 463707772683.81445,
+        "fuelKg": 1880885233828.6528,
+        "billKgPerSecond": 182703209.07568112,
+        "unspentPredationWorkFuelProtectedKg": 128000000000,
+        "tacticalUpperBoundFuelKg": 834001177.2173226,
+        "endingFuelKg": 1234817782409.3164,
+        "arteryGuardReservedKg": 0,
+        "localDefenseKg": 1500001270929.0723,
+        "remainingAssaultKg": 1700000775420.3455,
+        "remainingDefenseKg": 1350001270929.0723,
+        "remainingFreightKg": 2000002943989.5999,
+        "remainingSynapseKg": 1000001471994.7999
+      },
+      "mobile": {
+        "massKg": 450000000000,
+        "initialFuelKg": 150000000000,
+        "maximum2010SecondMaintenanceKg": 32562000000,
+        "fuelAfterQuotedMinimumAndWholeWindowMaintenanceKg": 105382414160.8031
+      },
+      "attentionDemand": 9000001
+    },
+    {
+      "action": "planetary-assault",
+      "payload": {
+        "sourceTheaterId": "na_us",
+        "targetTheaterId": "na_northern",
+        "objective": "territory",
+        "assaultKg": 200000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 100000000000,
+        "fuelKg": 120000000000
+      },
+      "quote": {
+        "ok": true,
+        "reason": "",
+        "message": "",
+        "kind": "assault",
+        "sourceTheaterId": "na_us",
+        "targetTheaterId": "na_northern",
+        "assaultKg": 200000000000,
+        "infiltrationKg": 0,
+        "defenseKg": 100000000000,
+        "fuelKg": 120000000000,
+        "areaKm2": 10510558.50365624,
+        "objective": "territory",
+        "strongholdSiteId": null,
+        "strongholdRequiredMassKg": 0,
+        "minimumFuel": 58288471214.43236,
+        "duration": 822.9543679458503,
+        "minimumSeconds": 822.9543679458503,
+        "coordinationFactor": 0.15,
+        "stealthFactor": 0,
+        "route": {
+          "ok": true,
+          "reason": "",
+          "message": "",
+          "distanceKm": 2386.054086608813,
+          "travelSeconds": 198.83784055073443,
+          "marine": false,
+          "movementFuelPerKg": 0.010737243389739658
+        }
+      },
+      "watchdogSeconds": 1800,
+      "watchdogAt": 42522.5,
+      "stageMarginAfterWatchdogSeconds": 210,
+      "source": {
+        "reserveKg": 10880642743483.074,
+        "reserveProtectedKg": 8464240000000,
+        "reserveMarginKg": 2416402743483.074,
+        "fuelKg": 1166119811857.2168,
+        "billKgPerSecond": 182705040.68671355,
+        "unspentPredationWorkFuelProtectedKg": 128000000000,
+        "tacticalUpperBoundFuelKg": 333603865.4727091,
+        "endingFuelKg": 550549076211.45,
+        "arteryGuardReservedKg": 0,
+        "localDefenseKg": 1499996476055.7896,
+        "remainingAssaultKg": 1799948716973.5088,
+        "remainingDefenseKg": 1399996476055.7896,
+        "remainingFreightKg": 2000051747139.9692,
+        "remainingSynapseKg": 1000025873569.9846
+      },
+      "mobile": {
+        "massKg": 300000000000,
+        "initialFuelKg": 120000000000,
+        "maximum2010SecondMaintenanceKg": 21708000000,
+        "fuelAfterQuotedMinimumAndWholeWindowMaintenanceKg": 40003528785.56764
+      },
+      "attentionDemand": 6000001
+    }
+  ],
+  "targetHold": {
+    "action": "planetary-metabolism-hold",
+    "payload": {
+      "theaterId": "na_northern"
+    },
+    "quote": {
+      "ok": true,
+      "reason": "",
+      "message": "",
+      "theaterId": "na_northern",
+      "costKg": 0,
+      "attentionProjection": {
+        "holderId": "na_northern",
+        "rowId": "body:na_northern",
+        "current": {
+          "componentId": "na_northern",
+          "holderIds": [
+            "na_northern"
+          ],
+          "connectedToHome": false,
+          "capacity": 0,
+          "demand": 7654.6580272917345,
+          "allocated": 0,
+          "ratio": 0,
+          "overextended": true,
+          "neuralAttentionSupply": 0,
+          "effectiveEquivalentMinds": 0,
+          "rowDemand": 7120.07104948831,
+          "rowFactor": 0,
+          "rowAllocated": 0,
+          "frontFactor": 0.15,
+          "coordinationFactor": 0,
+          "stealthFactor": 0,
+          "attentionDemand": 7654.6580272917345,
+          "focusMode": "focused",
+          "activeKg": 711997104.948831,
+          "harvestActiveKg": 711997104.948831,
+          "combatActiveKg": 0,
+          "developingActiveKg": 0,
+          "developingMaterialKg": 0,
+          "harvestActive": true,
+          "processingActive": false,
+          "precision": 1,
+          "defenseActive": false,
+          "harvestIdleReason": "",
+          "workloadIdle": false,
+          "workloadReason": "Feed the committed geographic source.",
+          "workloadTargets": [
+            {
+              "kind": "harvest",
+              "sourceKind": "theater",
+              "sourceId": "na_northern",
+              "remainingKg": 13254355793941.123,
+              "label": "Feed the committed geographic source"
+            }
+          ],
+          "rows": [
+            {
+              "id": "body:na_northern",
+              "holderId": "na_northern",
+              "theaterId": "na_northern",
+              "category": "operations",
+              "demand": 7120.07104948831,
+              "activeKg": 711997104.948831,
+              "harvestActiveKg": 711997104.948831,
+              "combatActiveKg": 0,
+              "developingActiveKg": 0,
+              "developingMaterialKg": 0,
+              "harvestActive": true,
+              "processingActive": false,
+              "defenseActive": false,
+              "harvestIdleReason": "",
+              "workloadIdle": false,
+              "workloadReason": "Feed the committed geographic source.",
+              "workloadTargets": [
+                {
+                  "kind": "harvest",
+                  "sourceKind": "theater",
+                  "sourceId": "na_northern",
+                  "remainingKg": 13254355793941.123,
+                  "label": "Feed the committed geographic source"
+                }
+              ],
+              "precision": 1,
+              "weight": 1.375,
+              "componentId": "na_northern",
+              "factor": 0,
+              "allocated": 0
+            },
+            {
+              "id": "planetary-plan-24",
+              "holderId": "na_northern",
+              "theaterId": "na_northern",
+              "category": "operations",
+              "demand": 534.5869778034252,
+              "weight": 1.375,
+              "componentId": "na_northern",
+              "factor": 0,
+              "allocated": 0
+            }
+          ]
+        },
+        "projected": {
+          "componentId": "na_northern",
+          "holderIds": [
+            "na_northern"
+          ],
+          "connectedToHome": false,
+          "capacity": 0,
+          "demand": 534.6869778034252,
+          "allocated": 0,
+          "ratio": 0,
+          "overextended": true,
+          "neuralAttentionSupply": 0,
+          "effectiveEquivalentMinds": 0,
+          "rowDemand": 0.1,
+          "rowFactor": 0,
+          "rowAllocated": 0,
+          "frontFactor": 0.15,
+          "coordinationFactor": 0,
+          "stealthFactor": 0,
+          "attentionDemand": 534.6869778034252,
+          "focusMode": "focused",
+          "activeKg": 0,
+          "harvestActiveKg": 0,
+          "combatActiveKg": 0,
+          "developingActiveKg": 0,
+          "developingMaterialKg": 0,
+          "harvestActive": false,
+          "processingActive": false,
+          "precision": 1,
+          "defenseActive": false,
+          "harvestIdleReason": "Feeding and expansion are explicitly held.",
+          "workloadIdle": true,
+          "workloadReason": "Feeding and expansion are explicitly held. Obsolete feeding or expansion intent is idle. Guards and maintenance remain; actual battles, transport and tactical plans still use their separate attention.",
+          "workloadTargets": [],
+          "rows": [
+            {
+              "id": "body:na_northern",
+              "holderId": "na_northern",
+              "theaterId": "na_northern",
+              "category": "operations",
+              "demand": 0.1,
+              "activeKg": 0,
+              "harvestActiveKg": 0,
+              "combatActiveKg": 0,
+              "developingActiveKg": 0,
+              "developingMaterialKg": 0,
+              "harvestActive": false,
+              "processingActive": false,
+              "defenseActive": false,
+              "harvestIdleReason": "Feeding and expansion are explicitly held.",
+              "workloadIdle": true,
+              "workloadReason": "Feeding and expansion are explicitly held. Obsolete feeding or expansion intent is idle. Guards and maintenance remain; actual battles, transport and tactical plans still use their separate attention.",
+              "workloadTargets": [],
+              "precision": 1,
+              "weight": 1.375,
+              "componentId": "na_northern",
+              "factor": 0,
+              "allocated": 0
+            },
+            {
+              "id": "planetary-plan-24",
+              "holderId": "na_northern",
+              "theaterId": "na_northern",
+              "category": "operations",
+              "demand": 534.5869778034252,
+              "weight": 1.375,
+              "componentId": "na_northern",
+              "factor": 0,
+              "allocated": 0
+            }
+          ]
+        },
+        "marginal": {
+          "capacity": 0,
+          "demand": -7119.971049488309,
+          "allocated": 0,
+          "neuralAttentionSupply": 0,
+          "effectiveEquivalentMinds": 0,
+          "rowDemand": -7119.971049488309,
+          "rowFactor": 0,
+          "activeKg": -711997104.948831,
+          "frontFactor": 0,
+          "coordinationFactor": 0,
+          "developingActiveKg": 0
+        },
+        "legacyCapacity": 15,
+        "projectedLegacyCapacity": 15,
+        "conditional": true,
+        "conditions": [
+          "Projected anatomy, paid supply and physical links must actually exist as shown.",
+          "Allocation uses current priorities and committed workload, not completed throughput.",
+          "Future field work and biological maturation still require their shared paid work and fuel."
+        ],
+        "phase": "immediate",
+        "label": "Immediately after this commitment"
+      }
+    }
+  },
+  "attention": {
+    "capacity": 4070654239.90259,
+    "currentDemand": 3868586934.7434607,
+    "combinedCandidateDemand": 15000002,
+    "capacityMarginAfterCandidates": 187067303.15912914
+  },
+  "pendingShipments": [
+    {
+      "id": "planetary-freight-2423",
+      "fromId": "ocn_n_pacific",
+      "toId": "as_southeast",
+      "amountKg": 3000000000000,
+      "loadedKg": 3000000000000,
+      "remainingSeconds": 305.48770024173916,
+      "startedAt": 39882.5
+    },
+    {
+      "id": "planetary-freight-2425",
+      "fromId": "ocn_s_atlantic",
+      "toId": "af_east_south",
+      "amountKg": 700000000000,
+      "loadedKg": 700000000000,
+      "remainingSeconds": 372.17667689991276,
+      "startedAt": 40562.5
+    },
+    {
+      "id": "planetary-freight-2426",
+      "fromId": "ocn_s_atlantic",
+      "toId": "ocn_southern",
+      "amountKg": 1000000000000,
+      "loadedKg": 1000000000000,
+      "remainingSeconds": 287.0870218830997,
+      "startedAt": 40562.5
+    },
+    {
+      "id": "planetary-freight-2427",
+      "fromId": "as_southeast",
+      "toId": "ocn_indian",
+      "amountKg": 800000000000,
+      "loadedKg": 800000000000,
+      "remainingSeconds": 343.448733746596,
+      "startedAt": 40592.5
+    }
+  ],
+  "unchanged": true
+}

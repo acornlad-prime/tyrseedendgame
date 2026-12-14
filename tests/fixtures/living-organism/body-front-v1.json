@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "classification": "authored",
+  "sourceCommit": "e4cff1f27f76ae910113f253a50a981de25fa161",
+  "description": "Small detached module boundary. Existing native constructors supply schemas. Initial capital, knowledge and controlled sites are authored, not earned campaign evidence. Subsequent operations use native commands and .25-second allocated module steps. No population or consent transition is granted.",
+  "selectedSite": "marsh",
+  "sites": ["hollow", "marsh"],
+  "biomass": 10000,
+  "organs": {"feeder": 2, "cortex": 2, "nursery": 1},
+  "discoveries": ["rooting", "defense"]
+}

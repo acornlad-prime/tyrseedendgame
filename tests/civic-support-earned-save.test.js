@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import zlib from 'node:zlib';
+import {createHash} from 'node:crypto';
+import {restoreGame,act,step} from '../src/engine.js';
+import {planetaryCivilizationTick} from '../src/civilization-scale.js';
+import {planetaryScaleRegions,planetaryScaleBank} from '../src/planetary-scale.js';
+const bytes=fs.readFileSync(new URL('./fixtures/v032-civic-support/earned-migration-checkpoint.json.gz',import.meta.url));
+const provenance=JSON.parse(fs.readFileSync(new URL('./fixtures/v032-civic-support/provenance.json',import.meta.url)));
+function earned(){const raw=JSON.parse(zlib.gunzipSync(bytes));assert.equal(createHash('sha256').update(bytes).digest('hex'),provenance.compressedSha256);assert.equal(raw.sequence,1973);assert.equal(raw.eventHash,provenance.eventHash);const s=restoreGame(raw.state);assert.equal(s.elapsed,16254.75);assert.ok(act(s,'choice',{id:'consider'}).ok);return s;}
+function start(s){const result=act(s,'civilization-support',{regionId:'site:granary',sourceSiteId:'granary',totalBudget:600,rate:1});assert.ok(result.ok,result.message);return s.planetaryCivilization.supportOrders.find(o=>o.id===result.id);}
+test('genuine fresh Migration support tick remains strictly restorable without extending faction schema',()=>{const s=earned(),keys=Object.keys(s.campaign.factions.cities).sort(),order=start(s);step(s,.25);assert.ok(order.paid>0);assert.deepEqual(Object.keys(s.campaign.factions.cities).sort(),keys);assert.equal(Object.hasOwn(s.campaign.factions.cities,'gifted'),false);const restored=restoreGame(JSON.parse(JSON.stringify(s)));assert.deepEqual(restored.campaign.factions,s.campaign.factions);assert.deepEqual(restored.planetaryCivilization.supportOrders,s.planetaryCivilization.supportOrders);const invalid=structuredClone(s);invalid.campaign.factions.cities.gifted=order.paid;assert.throws(()=>restoreGame(invalid),'unsupported faction properties still fail strict validation');});
+test('earned support conserves real regional stock, recipient balance and the existing bounded donation ledger',()=>{const s=earned(),order=start(s),payer=planetaryScaleBank(s,'site:granary'),recipient=s.campaign.factions.cities;const before={stock:payer.biomass,exports:payer.exportedKg,bank:recipient.biomass,earned:recipient.earned,paid:order.paid};planetaryCivilizationTick(s,.25,{planetaryScaleRegions,planetaryScaleBank});assert.equal(order.paid-before.paid,.25);assert.ok(Math.abs(payer.biomass-(before.stock-.25))<1e-9);assert.equal(payer.exportedKg-before.exports,.25);assert.equal(recipient.biomass-before.bank,.25);assert.equal(recipient.earned,before.earned,'donations are not productive income');assert.equal(Object.hasOwn(recipient,'gifted'),false);assert.equal(order.totalBudget,600);});

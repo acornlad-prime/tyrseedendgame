@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {continuousHash,verifyContinuousJournal,validateNativeHoldStageRepairTransition} from '../scripts/helpers/continuous-campaign-v054.mjs';
+const read=p=>JSON.parse(fs.readFileSync(p));
+test('hold-stage restore repair accepts exact reviewed215 boundary without advancing or rewriting its life',()=>{
+ const life=read('artifacts/v054-continuous/215-final-guidance-display-boundary/checkpoint.json'),receipt=read('artifacts/v054-native-hold-stage-repair-215.json'),proof=verifyContinuousJournal(life.records),before=JSON.stringify(life);
+ assert.equal(proof.stateSha256,continuousHash(life.state));assert.equal(life.state.elapsed,69161.25);assert.equal(validateNativeHoldStageRepairTransition(receipt,proof.sourceFingerprint,receipt.toFingerprint,proof.stateSha256),true);assert.equal(JSON.stringify(life),before);
+ for(const change of [p=>p.kind='reviewed-presentation-transition',p=>p.historicalStateRewritten=true,p=>p.appliedBy='rewrite old sightings',p=>p.stateChangesAtBoundary.push('mass'),p=>p.stateSha256='f'.repeat(64),p=>p.sourceReview.files[0].afterSha256='f'.repeat(64),p=>p.afterManifest.find(r=>r.path==='src/engine.js').sha256='f'.repeat(64),p=>p.beforeManifest.find(r=>r.path==='src/engine.js').sha256='f'.repeat(64)]){const altered=structuredClone(receipt);change(altered);assert.throws(()=>validateNativeHoldStageRepairTransition(altered,proof.sourceFingerprint,receipt.toFingerprint,proof.stateSha256));}
+});

@@ -1,0 +1,6 @@
+.evolution-mother-panel{border-left:3px solid var(--accent,#a4c8a0)}
+.evolution-mother-encounter{max-width:72ch}.evolution-mother-encounter p{line-height:1.65}
+.evolution-mother-panel details{margin:1rem 0;padding:.65rem;border:1px solid var(--border,#405247);border-radius:.45rem}
+.evolution-mother-panel summary{cursor:pointer}.evolution-mother-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:.85rem 0}
+.evolution-mother-aid{padding:.8rem 0}.evolution-mother-answer{font-weight:600}.evolution-mother-panel button{white-space:normal;text-align:left;min-height:44px}
+@media(max-width:600px){.evolution-mother-actions{display:grid;grid-template-columns:1fr}.evolution-mother-panel button{width:100%}}

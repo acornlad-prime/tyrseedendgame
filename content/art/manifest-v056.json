@@ -1,0 +1,2109 @@
+{
+  "version": 1,
+  "release": "0.56.0",
+  "kind": "authored-game-art-manifest",
+  "status": "all-pixels-reviewed-integration-pending",
+  "count": 72,
+  "categories": {
+    "organism": 12,
+    "environment": 16,
+    "anatomy": 16,
+    "process": 12,
+    "human": 12,
+    "transition": 4
+  },
+  "countingRule": "Distinct authored subject paintings; SVG icons and procedural map variants excluded. Planned files are not shipped art.",
+  "assets": [
+    {
+      "id": "O01",
+      "category": "organism",
+      "subject": "A newly emerged coherent low colonial organism; swollen digestive folds, anchoring tendrils, asymmetric dark chitin shelter and a narrow feeding slit on damp mineral ground.",
+      "title": "Rooted predatory colony",
+      "alt": "Rooted predatory colony \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O01.webp",
+      "placement": "organism",
+      "requires": [
+        "body:rooted"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A newly emerged coherent low colonial organism; swollen digestive folds, anchoring tendrils, asymmetric dark chitin shelter and a narrow feeding slit on damp mineral ground.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-211199ae-e658-46af-9f50-14440ce09bc4.png",
+        "sha256": "b9aedd28aa4306f1180b7d5969b49f12bdb5d0607c63f07bf66f784e11ef57c5",
+        "assetSha256": "015e994d40c808469b08803fd26a5415df94f62cdd7c9cd5bde32d37db5d33d2",
+        "promptRecord": "Retained subject brief; exact initial tool prompt not retained in this manifest."
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O02",
+      "category": "organism",
+      "subject": "Magnified single alien cell in dark meltwater, translucent irregular membrane, one dense internal nucleus-like knot, fine predatory filaments gripping organic debris; microscopic not a giant monster.",
+      "title": "The solitary invasive cell",
+      "alt": "The solitary invasive cell \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O02.webp",
+      "placement": "organism",
+      "requires": [
+        "stage:cell"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Magnified single alien cell in dark meltwater, translucent irregular membrane, one dense internal nucleus-like knot, fine predatory filaments gripping organic debris; microscopic not a giant monster.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-6423d863-b685-443d-b89e-228df83ea481.png",
+        "sha256": "d24078edb4893eb6d458c5c20aa55665ae4540aab524afa926ef61577df67259",
+        "assetSha256": "2577c9452dbac785506ca9d792b7419b9fb66d22103266475310392f8a6410c3",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O03",
+      "category": "organism",
+      "subject": "A thin contiguous alien microbial film seen at magnified shallow oblique angle, interconnected translucent cells spreading over a mineral grain, ragged adhesive feeding edge, no giant organs.",
+      "title": "Predatory surface film",
+      "alt": "Predatory surface film \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O03.webp",
+      "placement": "organism",
+      "requires": [
+        "stage:colony",
+        "shape:film"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A thin contiguous alien microbial film seen at magnified shallow oblique angle, interconnected translucent cells spreading over a mineral grain, ragged adhesive feeding edge, no giant organs.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-ac1a49ff-aa9b-4be3-931d-7b27dadf802a.png",
+        "sha256": "68cbe68a308cee0d94a874665d60f88c287455a275b2ec384d5bcd8b795f4f06",
+        "assetSha256": "b8969eb7cb596790c308e7d81ea9a447f10913541ed5c582e46b6294c007d3e5",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O04",
+      "category": "organism",
+      "subject": "A dense uneven cluster of translucent predatory microbial cells, compressed outer membrane and folded internal channels, beadlike wet compartments under magnification, clearly different from a flat film.",
+      "title": "Contractile colony cluster",
+      "alt": "Contractile colony cluster \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O04.webp",
+      "placement": "organism",
+      "requires": [
+        "stage:colony",
+        "shape:cluster"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A dense uneven cluster of translucent predatory microbial cells, compressed outer membrane and folded internal channels, beadlike wet compartments under magnification, clearly different from a flat film.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-a47f5081-03d0-4c20-8abe-3b6b8227ac1b.png",
+        "sha256": "d0bdc3869b72e1ff0ff150097dcd447e44caa8c109322b1587cb0c9c94db32ee",
+        "assetSha256": "23c5c11431ae32cea11b9fe460162ad07d2d66143d66e620c349b8aa9fa4a400",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O05",
+      "category": "organism",
+      "subject": "A magnified branching microbial colony across a crevice, thin unequal connecting strands leading to separate cellular feeding tips, open gaps and mineral anchors rather than a compact blob.",
+      "title": "Branching microbial hunter",
+      "alt": "Branching microbial hunter \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O05.webp",
+      "placement": "organism",
+      "requires": [
+        "stage:colony",
+        "shape:branch"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium science-fiction natural-history painting, extreme microscope close-up of a branching microbial colony on one tiny mineral grain. Individually visible translucent single cells connected by thin living strands, unequal branch tips with minute feeding filaments; water film and small organic particles provide microscopic scale. Soft defocused microscope background, NO landscape, mountains, canyon, buildings or giant bridge. Alien burgundy/ivory membranes, convincing delicate cellular texture. No text, labels, gore or human anatomy. Wide composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-a6a90525-6ed7-487b-a6d6-0862b653129c.png",
+        "sha256": "80756c2f6a677520ec7c34c39b0e75b079377acd42ad1bf48b6e930b227217d9",
+        "assetSha256": "06fce8afe27a7b189b802f075a2e33b2db8692c0b2487198101f956affb6a49e",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "O06",
+      "category": "organism",
+      "subject": "A small emerging macroscopic alien tissue patch on a wet rock, outer skin now continuous across former cells, uneven supporting fibres, first contracting slit and vulnerable semi-transparent circulation.",
+      "title": "First macroscopic tissue",
+      "alt": "First macroscopic tissue \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O06.webp",
+      "placement": "organism",
+      "requires": [
+        "stage:tissue"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A small emerging macroscopic alien tissue patch on a wet rock, outer skin now continuous across former cells, uneven supporting fibres, first contracting slit and vulnerable semi-transparent circulation.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-d77e4307-6b63-4a27-8151-63a64b59bdf3.png",
+        "sha256": "2cd13712c5e12ee57a846ab1ca4d415bea4dd269ab5e1b0e91d09a4a10854ede",
+        "assetSha256": "9e3a53d89226607667c02e215b94751837c928707c8d983433561c0d217f19cd",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "O07",
+      "category": "organism",
+      "subject": "Low crawling disposable alien extension with a soft wedge body, multiple fine feeding threads sweeping leaf litter and short muscular locomotor lobes, no human face or heroic pose.",
+      "title": "Foraging crawler",
+      "alt": "Foraging crawler \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O07.webp",
+      "placement": "organism",
+      "requires": [
+        "creature:hive_crawler"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Low crawling disposable alien extension with a soft wedge body, multiple fine feeding threads sweeping leaf litter and short muscular locomotor lobes, no human face or heroic pose.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-92399c2e-0c76-4f31-953c-7002abe053ce.png",
+        "sha256": "77ad76d0f222379659bc13fc26202c801633354aad8c02e04df82a9d7aa6592d",
+        "assetSha256": "115bce972c91f3de52d2e8e69fb70d5fef55944ece1a9ba8fd0784d3c31cab5c",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O08",
+      "category": "organism",
+      "subject": "A mobile muscular cargo sac with layered pressure bands, closed translucent freight chambers and blunt anchoring feet, no weapons or feeding mouth; side-on view crossing rough ground.",
+      "title": "Peristaltic freight carrier",
+      "alt": "Peristaltic freight carrier \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O08.webp",
+      "placement": "organism",
+      "requires": [
+        "creature:hive_porter"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A mobile muscular cargo sac with layered pressure bands, closed translucent freight chambers and blunt anchoring feet, no weapons or feeding mouth; side-on view crossing rough ground.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-d644b8ba-b2d3-4084-8d22-522be9e421c4.png",
+        "sha256": "ed64760e9a576fa8d66cd3245ecfdd2bc09fbd7e17dbf6e915eb431ee8e99937",
+        "assetSha256": "128b9cd5fba5387475c0de8e926f0e80b6a3fd347fc0eff9bd72b5e10d901c81",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O09",
+      "category": "organism",
+      "subject": "Blunt asymmetrical defensive alien body beneath heavy overlapping mineral plates, braced broad limbs and a recessed soft core, compact shieldlike silhouette rather than humanoid soldier.",
+      "title": "Armored interceptor",
+      "alt": "Armored interceptor \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O09.webp",
+      "placement": "organism",
+      "requires": [
+        "creature:hive_interceptor"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Blunt asymmetrical defensive alien body beneath heavy overlapping mineral plates, braced broad limbs and a recessed soft core, compact shieldlike silhouette rather than humanoid soldier.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-00a01425-4409-42dd-9f10-50a056d45be3.png",
+        "sha256": "5b0f1f014c3d311b3b1cb12e05e8c4dc4007274272a0af6d10b25e1a711f1ee2",
+        "assetSha256": "75e9f05ffd2d75ae4f9c1d0b967acf5106a432514fca03f4800e46df450a45b4",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O10",
+      "category": "organism",
+      "subject": "Submerged alien circulation body suspended just above the seabed, wide folded exchange membranes, pressure-braced muscular trunks and tethering filaments, dark water with cold filtered light; no human divers.",
+      "title": "Ocean circulation body",
+      "alt": "Ocean circulation body \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O10.webp",
+      "placement": "organism",
+      "requires": [
+        "expression:marine-circulation"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Submerged alien circulation body suspended just above the seabed, wide folded exchange membranes, pressure-braced muscular trunks and tethering filaments, dark water with cold filtered light; no human divers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-ab9661d2-f15e-4c60-92b1-f83c209de316.png",
+        "sha256": "0e076731aacbf78a20b75cca53200cb904eebe644281a07ba2b024f5d71609c3",
+        "assetSha256": "a461110f09ee3754dc59f5cc1ce7efc3a9918829994e3508662f88126a761760",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "O11",
+      "category": "organism",
+      "subject": "A gigantic alien field-body seen from a high oblique distance across empty terrain, low branching vascular ridges and digestive basins integrated into ground, no city or population inference, terrain-scale presence.",
+      "title": "Continental feeding organism",
+      "alt": "Continental feeding organism \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O11.webp",
+      "placement": "organism",
+      "requires": [
+        "phase:planetary"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A gigantic alien field-body seen from a high oblique distance across empty terrain, low branching vascular ridges and digestive basins integrated into ground, no city or population inference, terrain-scale presence.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-88bfa680-2c54-4374-a662-1cf91d35ac94.png",
+        "sha256": "f48d3d029828fdbf473d1dd9f396c3962cb3dec32a2768fa53336c9be1d30146",
+        "assetSha256": "5f6d716b58792b50e564ab753a3975b815860b48fe4c1a3a458dfebdc3172cab",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "O12",
+      "category": "organism",
+      "subject": "Immense nonhuman neural folds linked by circulation trunks, many unequal connected cortical ridges embedded into dark terrain, restrained electrical-looking wet reflections rather than magical glow; unified alien anatomy without human faces.",
+      "title": "Distributed neural world-body",
+      "alt": "Distributed neural world-body \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/O12.webp",
+      "placement": "organism",
+      "requires": [
+        "stage:integrating"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Immense nonhuman neural folds linked by circulation trunks, many unequal connected cortical ridges embedded into dark terrain, restrained electrical-looking wet reflections rather than magical glow; unified alien anatomy without human faces.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-053b8be9-e76d-4abd-8b76-f9b407e679d7.png",
+        "sha256": "d64526382c644864b839fed399664a9fb4f80e0a50a2610a3c7d6117b209620e",
+        "assetSha256": "c7354f0da254dbb8879682ffa9ee1bf2a2ab0ac77ec08e7249c971b2d1862344",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "E01",
+      "category": "environment",
+      "subject": "Surviving fictional2040 Antarctic research logistics station on a cold rocky shore, weathered modules and cargo gantry, foreground meltwater, distant ice and ocean, no identifiable people or monster.",
+      "title": "Antarctic logistics shore",
+      "alt": "Antarctic logistics shore \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E01.webp",
+      "placement": "environment",
+      "requires": [
+        "site:city"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Surviving fictional2040 Antarctic research logistics station on a cold rocky shore, weathered modules and cargo gantry, foreground meltwater, distant ice and ocean, no identifiable people or monster.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-3bf10ccf-10c7-4120-8966-18945dd6aa95.png",
+        "sha256": "348ef35e2bbd7ae7cece498ce0b263215b1615dab79dc958b58beada33f7ebb1",
+        "assetSha256": "789265d4acb9681a6e03fa3a1270ed01f334d54ec99a28146e8f184f0d56ba7e",
+        "promptRecord": "Retained subject brief; exact initial tool prompt not retained in this manifest."
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 640
+    },
+    {
+      "id": "E02",
+      "category": "environment",
+      "subject": "Inside a cold mineral fissure beneath Antarctic rock, milky meltwater threading through basalt, embedded organic detritus and thin ice, claustrophobic low light; no organism or humans.",
+      "title": "Basal meltwater hollow",
+      "alt": "Basal meltwater hollow \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E02.webp",
+      "placement": "environment",
+      "requires": [
+        "site:hollow"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art for a fictional 2040 strategy game. Wide composition, convincing terrestrial geography and human infrastructure, rich atmosphere and varied natural light. NO alien organism, NO tissue, NO infection, NO monsters, NO tendrils or slime, NO destruction. This is an ordinary intact place BEFORE any alien arrival. No text, labels, logos or watermark. Subject: Inside a cold mineral fissure beneath Antarctic rock, milky meltwater threading through basalt, embedded organic detritus and thin ice, claustrophobic low light; no organism or humans.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-f0d985ea-f171-4c1b-98ea-b773a8345228.png",
+        "sha256": "a106f8eefc819906ca6c7c54b74f7df63a1a2e8dd66f86bd0610f3abc1c5aec3",
+        "assetSha256": "961cea1f2f60d4c1a970e30a6f560051f114c1006cdcdc1a83bee1f96de46ef1",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "E03",
+      "category": "environment",
+      "subject": "Wind-scoured Santa Cruz steppe, low dry scrub, distant basalt escarpment and a weathered fenced service road under enormous pale sky; no people or organism.",
+      "title": "Patagonian interior",
+      "alt": "Patagonian interior \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E03.webp",
+      "placement": "environment",
+      "requires": [
+        "site:uplands"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Wind-scoured Santa Cruz steppe, low dry scrub, distant basalt escarpment and a weathered fenced service road under enormous pale sky; no people or organism.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-c74c6696-f4cd-47cd-a10c-962b1521ed13.png",
+        "sha256": "a386ff53f2f46d225ceb2ac8b12485d54a8958e983940a655b4c64d5b16e6f91",
+        "assetSha256": "8adfa7a08daa3ad7344518b7d3f7855424f6768eddbb509dfe29fad33e8b7ef5",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "E04",
+      "category": "environment",
+      "subject": "Punta Arenas working harbor, wet quay bollards and weathered warehouses, Strait of Magellan swell beyond, cold shipping infrastructure and subdued inhabited windows; no disaster or organism.",
+      "title": "Magallanes harbor",
+      "alt": "Magallanes harbor \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E04.webp",
+      "placement": "environment",
+      "requires": [
+        "site:coast"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Punta Arenas working harbor, wet quay bollards and weathered warehouses, Strait of Magellan swell beyond, cold shipping infrastructure and subdued inhabited windows; no disaster or organism.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-921a25ac-d2ce-48a7-bfe7-f8f874da09ac.png",
+        "sha256": "72c685902caa0171eb11a91912fbeb57a7885140a075d890d467c619f74b6486",
+        "assetSha256": "76502313ba1473c566e1189f64ddf9e21470baf2e6f4b8c901ee300b1f8d6768",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "E05",
+      "category": "environment",
+      "subject": "South Holland industrial delta, concrete tidal gates, pumping station and narrow maintenance footbridges between gray water channels, dense distant urban skyline, ordinary working infrastructure not a ruin.",
+      "title": "Delta flood infrastructure",
+      "alt": "Delta flood infrastructure \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E05.webp",
+      "placement": "environment",
+      "requires": [
+        "site:floodplain"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art for a fictional 2040 strategy game. Wide composition, convincing terrestrial geography and human infrastructure, rich atmosphere and varied natural light. NO alien organism, NO tissue, NO infection, NO monsters, NO tendrils or slime, NO destruction. This is an ordinary intact place BEFORE any alien arrival. No text, labels, logos or watermark. Subject: South Holland industrial delta, concrete tidal gates, pumping station and narrow maintenance footbridges between gray water channels, dense distant urban skyline, ordinary working infrastructure not a ruin.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-b99e827d-01bd-48ae-9c0e-7975e0cebbfa.png",
+        "sha256": "daa1b4c2727d526b2b3703e81088fe723e712109b470e860f6eb931ed79b9334",
+        "assetSha256": "8358392415ee450b867d5b691ff845d845d258642e4ec404d75314c125934082",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "E06",
+      "category": "environment",
+      "subject": "Uttar Pradesh grain logistics landscape, raised storage silos and crowded market roofs beyond irrigated fields, monsoon humidity and warm late-afternoon light, no visible people or organism.",
+      "title": "Monsoon grain district",
+      "alt": "Monsoon grain district \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E06.webp",
+      "placement": "environment",
+      "requires": [
+        "site:granary"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Uttar Pradesh grain logistics landscape, raised storage silos and crowded market roofs beyond irrigated fields, monsoon humidity and warm late-afternoon light, no visible people or organism.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-8bab96f6-9850-4512-aac3-96f93d75d958.png",
+        "sha256": "af35e018c73298297e626e2275c186f02686790f5ffcc5ad24308a629418c60e",
+        "assetSha256": "e3d9ef5a8247ee273e9b90f434a417569834a8fbc367b396f1aaf0a35c49515e",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "E07",
+      "category": "environment",
+      "subject": "Republic of Congo river-edge forest, dense layered buttress roots and wet leaf canopy opening toward a broad brown channel, small distant practical river landing, no humans or creature.",
+      "title": "Congo river forest",
+      "alt": "Congo river forest \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E07.webp",
+      "placement": "environment",
+      "requires": [
+        "site:forest"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Republic of Congo river-edge forest, dense layered buttress roots and wet leaf canopy opening toward a broad brown channel, small distant practical river landing, no humans or creature.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-d5f255d6-008e-423b-bc88-87c2d6ed28d5.png",
+        "sha256": "d316c8298eeea3258de01f4f40719006b02d9acb815d8530879006e322696894",
+        "assetSha256": "0f00abbd175b9c02efbb0e5c1773aa86bf447fb7faa29ad9b0edee49a21f5bde",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "E08",
+      "category": "environment",
+      "subject": "A surviving Ruhr steel and rail complex, immense weathered furnaces, gantries and freight tracks in restrained rust and charcoal, warm process light behind windows; ordinary industry not alien occupation.",
+      "title": "Ruhr industrial works",
+      "alt": "Ruhr industrial works \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E08.webp",
+      "placement": "environment",
+      "requires": [
+        "site:foundry"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A surviving Ruhr steel and rail complex, immense weathered furnaces, gantries and freight tracks in restrained rust and charcoal, warm process light behind windows; ordinary industry not alien occupation.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-730e7159-3cca-4874-bd07-04be527661f8.png",
+        "sha256": "30b95664b2e735a42c3417b2cb387e6d50a0d7bf1178cc0d256320ada5423f4e",
+        "assetSha256": "a082e713ff3bf2849b5218488184e4f173f2c6c15e0f60cfce87cf1ae51c7221",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "E09",
+      "category": "environment",
+      "subject": "European fortified ridgeline and modern service terraces above a wooded valley, layered masonry and utility corridors, overcast olive-gray light; surviving town, no monster or event claim.",
+      "title": "Luxembourg ridge town",
+      "alt": "Luxembourg ridge town \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E09.webp",
+      "placement": "environment",
+      "requires": [
+        "site:plateau"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. European fortified ridgeline and modern service terraces above a wooded valley, layered masonry and utility corridors, overcast olive-gray light; surviving town, no monster or event claim.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-0c78d497-755e-4e92-aaea-d545cf86cbf7.png",
+        "sha256": "7aba2a10e6b1f970bfa428a1a92bde5d88ae4679504073e336f002a5da37fff9",
+        "assetSha256": "48e6746aaaec7a81ebf611f413fcef58133bfb271b58a45017fe58d1ab332072",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "E10",
+      "category": "environment",
+      "subject": "Delhi NCT dense urban service roofs and concrete heat shelters, water tanks, shaded transit street and hazy amber daylight, credible2040 adaptation infrastructure, no people or catastrophe.",
+      "title": "Delhi urban heat",
+      "alt": "Delhi urban heat \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E10.webp",
+      "placement": "environment",
+      "requires": [
+        "site:metropolis"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art for a fictional 2040 strategy game. Wide composition, convincing terrestrial geography and human infrastructure, rich atmosphere and varied natural light. NO alien organism, NO tissue, NO infection, NO monsters, NO tendrils or slime, NO destruction. This is an ordinary intact place BEFORE any alien arrival. No text, labels, logos or watermark. Subject: Delhi NCT dense urban service roofs and concrete heat shelters, water tanks, shaded transit street and hazy amber daylight, credible2040 adaptation infrastructure, no people or catastrophe.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-20668f1c-b823-43a5-81e6-ec7675df3155.png",
+        "sha256": "3bd4cdd2a8bd371e88af62de8b6cc8b8408c48a35dff8ebaf702f28c374b4221",
+        "assetSha256": "c6ed561b87061a64629f881a270a22e26b40a2bd1074c03e3b37fa901e7cd562",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "E11",
+      "category": "environment",
+      "subject": "Southeast Sulawesi island port and shallow tropical channel, low cargo pier, corrugated buildings, limestone shore and mangrove margins, humid turquoise-green light, no monster or event claim.",
+      "title": "Sulawesi island passage",
+      "alt": "Sulawesi island passage \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E11.webp",
+      "placement": "environment",
+      "requires": [
+        "site:archipelago"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art for a fictional 2040 strategy game. Wide composition, convincing terrestrial geography and human infrastructure, rich atmosphere and varied natural light. NO alien organism, NO tissue, NO infection, NO monsters, NO tendrils or slime, NO destruction. This is an ordinary intact place BEFORE any alien arrival. No text, labels, logos or watermark. Subject: Southeast Sulawesi island port and shallow tropical channel, low cargo pier, corrugated buildings, limestone shore and mangrove margins, humid turquoise-green light, no monster or event claim.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-96985847-e89f-4db6-8116-b91eb47c8e2b.png",
+        "sha256": "6e5ce90643f3e12be665e7ecfe5968afb5ee8641d29da6e61f50268b781ba566",
+        "assetSha256": "27965164ab640148aed8300d5f10898f18c9fcd912d0e4f06fabf8cff9a99d73",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "E12",
+      "category": "environment",
+      "subject": "Doha coast desalination and water-storage infrastructure beside pale desert terrain, large intake structures, pipes and angular service buildings, sharp dawn light; no people or organism.",
+      "title": "Qatar water infrastructure",
+      "alt": "Qatar water infrastructure \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E12.webp",
+      "placement": "environment",
+      "requires": [
+        "site:saltfront"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Doha coast desalination and water-storage infrastructure beside pale desert terrain, large intake structures, pipes and angular service buildings, sharp dawn light; no people or organism.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-1983f8a4-b120-4b65-a4c5-022a23360a6b.png",
+        "sha256": "d475e18378cf90c22412419b7c24741b075486e3b3d9af1746d91934d5345cf3",
+        "assetSha256": "899bf581661e49d8074eb6120efadd27f38f65930969c786062804ad1984373b",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "E13",
+      "category": "environment",
+      "subject": "Manitoba rail and hydro service corridor under early snow, black spruce, long industrial sheds and low river ice, cool white-blue day, no active disaster or organism.",
+      "title": "Manitoba winter corridor",
+      "alt": "Manitoba winter corridor \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E13.webp",
+      "placement": "environment",
+      "requires": [
+        "site:shield"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art of a Manitoba winter rail and hydro corridor in fictional2040. Snow-covered spruce, frozen river, substations and long freight tracks under violet dawn. Ordinary intact terrestrial environment before alien arrival. No organism, infection, tissue, monsters, destruction, labels or logos. Wide composition with recognizable Canadian prairie-boreal geography.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-a6e99679-ba54-4f47-9a20-966da1a86cc5.png",
+        "sha256": "b94356912dc90e3f36ea73221678f4b1c754bad763e92e971aacef4c19f5927f",
+        "assetSha256": "880633749df01143fee6421b71eab78b82bfe57172d8427aa46751d36d39bdf6",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 664
+    },
+    {
+      "id": "E14",
+      "category": "environment",
+      "subject": "Nakuru County volcanic basin, mineral flats and grassland leading toward a practical settlement and geothermal service pipes, dusty violet late light, no people or monster.",
+      "title": "Nakuru volcanic basin",
+      "alt": "Nakuru volcanic basin \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E14.webp",
+      "placement": "environment",
+      "requires": [
+        "site:caldera"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art for a fictional 2040 strategy game. Wide composition, convincing terrestrial geography and human infrastructure, rich atmosphere and varied natural light. NO alien organism, NO tissue, NO infection, NO monsters, NO tendrils or slime, NO destruction. This is an ordinary intact place BEFORE any alien arrival. No text, labels, logos or watermark. Subject: Nakuru County volcanic basin, mineral flats and grassland leading toward a practical settlement and geothermal service pipes, dusty violet late light, no people or monster.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-fc07f9e1-cb1b-4784-b414-98eeace18fdb.png",
+        "sha256": "8ce7e57d129730a31b94d7d5e92fd38ccff547aaf6e5392ce9e4a7a749d1798b",
+        "assetSha256": "3f70c31f5f6a56117730ab83c1345a5fd585fa8e4711372a67def5eaaa2426fa",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "E15",
+      "category": "environment",
+      "subject": "Northern Territory red-rock service road and remote water-storage infrastructure, harsh dry ground and sparse scrub under intense high sky, no people or creature.",
+      "title": "Northern Territory interior",
+      "alt": "Northern Territory interior \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E15.webp",
+      "placement": "environment",
+      "requires": [
+        "site:desert"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art for a fictional 2040 strategy game. Wide composition, convincing terrestrial geography and human infrastructure, rich atmosphere and varied natural light. NO alien organism, NO tissue, NO infection, NO monsters, NO tendrils or slime, NO destruction. This is an ordinary intact place BEFORE any alien arrival. No text, labels, logos or watermark. Subject: Northern Territory red-rock service road and remote water-storage infrastructure, harsh dry ground and sparse scrub under intense high sky, no people or creature.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-7e55e620-769d-47b1-99ed-de563d25e03c.png",
+        "sha256": "a3979ce02178e94cae57eddd703fd031556e5263f135c9e852ad0670bd66c946",
+        "assetSha256": "e7b49377b976936e61f6e74393036937cc3e65d98eda3f7397d9813b42b1a796",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "E16",
+      "category": "environment",
+      "subject": "Svalbard mountainside archive and research service entrance near Longyearbyen, dark rock and blue snow, stark polar light, practical cables and stairs, no invented destruction or organism.",
+      "title": "Svalbard polar archive",
+      "alt": "Svalbard polar archive \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/E16.webp",
+      "placement": "environment",
+      "requires": [
+        "site:icevault"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted environment concept art for a fictional 2040 strategy game. Wide composition, convincing terrestrial geography and human infrastructure, rich atmosphere and varied natural light. NO alien organism, NO tissue, NO infection, NO monsters, NO tendrils or slime, NO destruction. This is an ordinary intact place BEFORE any alien arrival. No text, labels, logos or watermark. Subject: Svalbard mountainside archive and research service entrance near Longyearbyen, dark rock and blue snow, stark polar light, practical cables and stairs, no invented destruction or organism.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-1251c3b0-4485-4827-8a8f-207b2dcb8eb8.png",
+        "sha256": "61d420b4c1777ba562a37d15d20c3e812b516d64177ec6c3b77719953140df52",
+        "assetSha256": "907ca73d840aa4a3b5380e952af53046fd194153decdd43b9b9210bb5de0ebc4",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "A01",
+      "category": "anatomy",
+      "subject": "Oblique cutaway of a thick alien geological-processing organ, fibrous sheath, nested muscular sorting folds, coarse mineral grit moving through dark channels and a side outlet; mineral processing, not edible food.",
+      "title": "Geological sorting folds",
+      "alt": "Geological sorting folds \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A01.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:substrate"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Oblique cutaway of a thick alien geological-processing organ, fibrous sheath, nested muscular sorting folds, coarse mineral grit moving through dark channels and a side outlet; mineral processing, not edible food.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-a725f392-7989-4cbf-adba-656042b94254.png",
+        "sha256": "7846c36b0a2a0239d588369c4221fda5f3787c8da7e65784f45bc6a93d4864ec",
+        "assetSha256": "0d083b0b21de82de5101153106d391d6ee6fbff2a3b62ce83636f433d763609b",
+        "promptRecord": "Retained subject brief; exact initial tool prompt not retained in this manifest."
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "A02",
+      "category": "anatomy",
+      "subject": "Functional cutaway of hollow feeding tendrils embedded in organic substrate, fine barbed contact mesh and converging wet intake channels entering a muscular trunk; no mineral digestion or people.",
+      "title": "Feeding tendril bundle",
+      "alt": "Feeding tendril bundle \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A02.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:feeder"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Functional cutaway of hollow feeding tendrils embedded in organic substrate, fine barbed contact mesh and converging wet intake channels entering a muscular trunk; no mineral digestion or people. Functional close-up cutaway, isolated anatomy dominates the frame, no landscape scene. No human body or human remains. No rocks unless this subject explicitly calls for mineral armor.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-683ce11b-b460-42f7-bc6e-18323c04724a.png",
+        "sha256": "6ee82c2a1290d22cd50ae10dcf6614595fbae193cb80cd59dda5596856013046",
+        "assetSha256": "2d752ae84f26c9e564cb01175a8483c64361a9f89481435f3a36461a8bf2a119",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A03",
+      "category": "anatomy",
+      "subject": "Translucent alien collector crown opened toward weak light, layered thin frilled vanes supported by fibrous struts, branching vessels and soft basal chamber, asymmetric biological solar-exchange surface.",
+      "title": "Collector crown",
+      "alt": "Collector crown \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A03.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:collector"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Translucent alien collector crown opened toward weak light, layered thin frilled vanes supported by fibrous struts, branching vessels and soft basal chamber, asymmetric biological solar-exchange surface. Functional close-up cutaway, isolated anatomy dominates the frame, no landscape scene. No human body or human remains. No rocks unless this subject explicitly calls for mineral armor.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-dd500320-0ca4-41c7-b156-bdb911d27f0d.png",
+        "sha256": "6a7b864c5478b7ee9039c903a622a9c7db10da51e36ce0168f19adb52e1026f1",
+        "assetSha256": "5f174cf42e43b8468b176d1162f35d2dd4a9f23d8a89f87d509b71c8fc33d11b",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A04",
+      "category": "anatomy",
+      "subject": "Cutaway of alien sensory tissue with unequal nested pressure membranes, tension cords, fluid-filled sensory pits and compact signal bundles, visually functional sound and vibration reception, no eyeball bouquet.",
+      "title": "Listening pressure organ",
+      "alt": "Listening pressure organ \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A04.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:senses"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Cutaway of alien sensory tissue with unequal nested pressure membranes, tension cords, fluid-filled sensory pits and compact signal bundles, visually functional sound and vibration reception, no eyeball bouquet. Functional close-up cutaway, isolated anatomy dominates the frame, no landscape scene. No human body or human remains. No rocks unless this subject explicitly calls for mineral armor.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-6f9de75b-ca62-4ee9-8db7-0f2c84dc24d3.png",
+        "sha256": "97d17a8489c4005f1391ba407e77e4d967a2ac9f0b5227c5bf7058fd3f1dbccd",
+        "assetSha256": "9f4ac3d67e995673f23f895b6dba73316fd793d9de9d8a6d30acb4051697d3f9",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "A05",
+      "category": "anatomy",
+      "subject": "Oblique section of a protected alien cortex chamber, dense convoluted nonhuman neural folds, branching signal tracts and small vessels within a thick ribbed sheath, no human brain likeness or memories.",
+      "title": "Nerve chamber",
+      "alt": "Nerve chamber \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A05.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:cortex"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Oblique section of a protected alien cortex chamber, dense convoluted nonhuman neural folds, branching signal tracts and small vessels within a thick ribbed sheath, no human brain likeness or memories. Functional close-up cutaway, isolated anatomy dominates the frame, no landscape scene. No human body or human remains. No rocks unless this subject explicitly calls for mineral armor.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-62a17f1b-e543-4efd-acf6-3091ff563114.png",
+        "sha256": "6b43c0d6deb42ab4a114458240ba6123783f2bd6198ea06fc5418e7b393b0bf4",
+        "assetSha256": "ee94484c22cc9e010509aa3598e0f8f1cf5f470596d4397b5a5a2969e5fc4d3c",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A06",
+      "category": "anatomy",
+      "subject": "Cross-section through layered alien protective mantle: overlapping mineralized plates, sacrificial outer ridges, fibrous cushioning and vulnerable perfused inner tissue, clear thickness and interfaces.",
+      "title": "Armored mantle",
+      "alt": "Armored mantle \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A06.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:shell"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Cross-section through layered alien protective mantle: overlapping mineralized plates, sacrificial outer ridges, fibrous cushioning and vulnerable perfused inner tissue, clear thickness and interfaces. Functional close-up cutaway, isolated anatomy dominates the frame, no landscape scene. No human body or human remains. No rocks unless this subject explicitly calls for mineral armor.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-98fbf0ef-d669-4abd-b76e-cb23f0c62195.png",
+        "sha256": "9e4870ea3f93824da1b996074257ba379c4e381710af45cd53d367ec3ad37fbf",
+        "assetSha256": "f7d3768c310636a6cbf85f7e5b1682195280859eadd62ebec4a06bf3ec59ffdc",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A07",
+      "category": "anatomy",
+      "subject": "Open cutaway through one alien brood nursery with several unequal translucent developmental sacs attached by feeding cords, immature nonhuman curled forms, muscular partitions and warm dark wet recesses.",
+      "title": "Brood nursery",
+      "alt": "Brood nursery \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A07.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:nursery"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Open cutaway through one alien brood nursery with several unequal translucent developmental sacs attached by feeding cords, immature nonhuman curled forms, muscular partitions and warm dark wet recesses. Functional close-up cutaway, isolated anatomy dominates the frame, no landscape scene. No human body or human remains. No rocks unless this subject explicitly calls for mineral armor.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-3b16362b-fc7b-4044-800a-325bddfbdbeb.png",
+        "sha256": "2a818ac4b46e0709c304cf016c755e8fd4a0c36e2e24cbfa130fb6ba25b1e8f6",
+        "assetSha256": "a7a744d53e95e689ff3783ffa377b60c1331a27f7c0bc47cdf7966253bd01fba",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A08",
+      "category": "anatomy",
+      "subject": "Cutaway of an alien reserve heart with thick contracting chambers, muscular one-way folds, stored nutrient sacs and branching pulse conduits, coherent nonhuman plumbing, no human heart shape.",
+      "title": "Reserve heart",
+      "alt": "Reserve heart \u2014 non-graphic teaching-model illustration, not the literal appearance of installed anatomy.",
+      "src": "./art/v056/A08.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:heart"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "A non-graphic scientific concept painting of a fictional alien nutrient-storage pump, shown as a manufactured museum teaching model. Three asymmetrical amber reservoir chambers, opaque indigo shell, pale branching valve partitions, cutaway geometry clearly legible. No wet flesh, no gore, no wounds, no human anatomy, no sexual features. Premium matte painted material with subtle translucent resin, dark neutral studio background, no labels or text. Wide frame. Preserve the function of storing and pumping reserves, not a human heart.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-cbb4ecff-677d-452d-a506-5260bbcfcccc.png",
+        "sha256": "8d44d5646d221463c7dcb7039a3f24614f2e4686bc347ee80abcaff3ba173422",
+        "assetSha256": "0444034b54837e9e4da098e7e2ec3a4364e072c20d28227e9765bc942f3cff3f",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A09",
+      "category": "anatomy",
+      "subject": "Longitudinal cutaway of a living supply artery with peristaltic muscle rings, separate wet cargo lumen and perfused wall, closed valves and fibrous outer anchoring cords, no mechanical steel pipe.",
+      "title": "Living supply conduit",
+      "alt": "Living supply conduit \u2014 non-graphic teaching-model illustration, not the literal appearance of installed anatomy.",
+      "src": "./art/v056/A09.webp",
+      "placement": "anatomy",
+      "requires": [
+        "organ:conduit"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "A non-graphic scientific concept painting of a fictional living freight conduit, shown as a clean museum teaching model. Long curved indigo tube with offset cutaway windows exposing separate cargo compartments and sequential valve collars, amber translucent cargo beads inside. Matte shell and pale structural fibres, no wet flesh, no wounds, no blood, no human anatomy or sexual features. Wide elegant oblique composition, dark neutral studio background, no labels/text.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-64e7a1ba-df2a-4e6b-a4a6-1731fb66fbb6.png",
+        "sha256": "57da772ff35b5fe0eae5410660a4f1ca710716e8e331d4c4331a97ad3e320db6",
+        "assetSha256": "a9e1d6ac096848cecf35b5de792a2bdafaa8c5e1fd4fbb161f153ad38309f67d",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "A10",
+      "category": "anatomy",
+      "subject": "Magnified oblique cutaway of a ciliated alien prey trap, dense fine moving-hair structures on folded membranes, narrowing sieve chambers and dark outlet, suspended tiny organic particles not humans.",
+      "title": "Ciliated prey sieve",
+      "alt": "Ciliated prey sieve \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A10.webp",
+      "placement": "anatomy",
+      "requires": [
+        "mutation:sieve"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Magnified oblique cutaway of a ciliated alien prey trap, dense fine moving-hair structures on folded membranes, narrowing sieve chambers and dark outlet, suspended tiny organic particles not humans. Fictional nonhuman biological concept, no human anatomy, no wounds, no blood, no sexual features. Functional organ study, distinct silhouette and material layers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-cab0d580-e0aa-4f4e-9018-e96e936aca92.png",
+        "sha256": "58a24098bd80a9eaae041354bf22b1243f0706020bea0c4aca300e8aad86a244",
+        "assetSha256": "41ee390aa01417694350165c723779d67a4fbef08261e4a982a1c8a20875cd8f",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A11",
+      "category": "anatomy",
+      "subject": "Alien chemical mimicry gland cutaway, asymmetric translucent secretion sacs, tiny controlled pores, branching ducts and damp lure surface, no magical glow or human disguise.",
+      "title": "Chemical lure gland",
+      "alt": "Chemical lure gland \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A11.webp",
+      "placement": "anatomy",
+      "requires": [
+        "mutation:lure"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Alien chemical mimicry gland cutaway, asymmetric translucent secretion sacs, tiny controlled pores, branching ducts and damp lure surface, no magical glow or human disguise. Fictional nonhuman biological concept, no human anatomy, no wounds, no blood, no sexual features. Functional organ study, distinct silhouette and material layers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-3168271c-b105-48d7-8073-7d5653e7c2c4.png",
+        "sha256": "d84228380e6f868c812166e7da191365429b831e586d2be42123e41bdc12bcc7",
+        "assetSha256": "b2c6bc1d126a12838b641d4bf01d2da27239bbc44ca7ba3c8cbb89f6b7c6e40c",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A12",
+      "category": "anatomy",
+      "subject": "An alien contractile feeding mouth in partial section, opposed uneven muscular lips and inward mineral ridges, tension fibres and a deep wet lumen, no human teeth or recognizable face.",
+      "title": "Contractile mouth",
+      "alt": "Contractile mouth \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A12.webp",
+      "placement": "anatomy",
+      "requires": [
+        "mutation:jaws"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. An alien contractile feeding mouth in partial section, opposed uneven muscular lips and inward mineral ridges, tension fibres and a deep wet lumen, no human teeth or recognizable face. Fictional nonhuman biological concept, no human anatomy, no wounds, no blood, no sexual features. Functional organ study, distinct silhouette and material layers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-d6e21d6b-7e61-452c-95b4-43b23c3f9d61.png",
+        "sha256": "dbae356a256cff31eccede6a733d1dbd78584b843bc146659734905dba784075",
+        "assetSha256": "74f1f0bbfe3980c415d1d884520632eb8e91b4abe250702e15c41a9da350df1c",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "A13",
+      "category": "anatomy",
+      "subject": "Section through soil containing a protected alien reserve node, layered mineral roof, buried wet sacs and narrow circulation channels rising through rootlike cords, intact core distinct from surrounding grit.",
+      "title": "Buried reserve node",
+      "alt": "Buried reserve node \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A13.webp",
+      "placement": "anatomy",
+      "requires": [
+        "expression:buried-nodes"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Section through soil containing a protected alien reserve node, layered mineral roof, buried wet sacs and narrow circulation channels rising through rootlike cords, intact core distinct from surrounding grit. Fictional nonhuman biological concept, no human anatomy, no wounds, no blood, no sexual features. Functional organ study, distinct silhouette and material layers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-7ff7ab6c-02d1-41ce-81cc-c6f9b014fab5.png",
+        "sha256": "cd844ef68e569dde46419cefc44b1142e634d54e85bd13f5d5dbc7118d1c663b",
+        "assetSha256": "8d3375b2b4dfb2fd4658ef36aae20d1d27163df77b97e11242d542ebfe731803",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A14",
+      "category": "anatomy",
+      "subject": "Microscopic repair-layer cutaway with damaged surface fibres separated from pale rebuilding membranes and dense protective cell clusters, visible biological material boundaries, no promise of immunity or glowing radiation.",
+      "title": "Stress repair tissue",
+      "alt": "Stress repair tissue \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A14.webp",
+      "placement": "anatomy",
+      "requires": [
+        "expression:radiation-repair"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Microscopic repair-layer cutaway with damaged surface fibres separated from pale rebuilding membranes and dense protective cell clusters, visible biological material boundaries, no promise of immunity or glowing radiation. Fictional nonhuman biological concept, no human anatomy, no wounds, no blood, no sexual features. Functional organ study, distinct silhouette and material layers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-6c66a851-5ff3-4290-be40-0f7525195ec7.png",
+        "sha256": "7fd9d0498642edf011b9edc6b8cfd408451b755da501cd6465a9bb939b2d8171",
+        "assetSha256": "55680d0dd2bc9ac7587283568ffd71f81f1eb85f78e66a2625c68b55c74cab99",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "A15",
+      "category": "anatomy",
+      "subject": "Alien outer defensive layer peeling away in a controlled cutaway, charred dry rind above intact wet cushioning and perfused feeding core, expendable material visibly finite, no invulnerable armor.",
+      "title": "Sacrificial surface layers",
+      "alt": "Sacrificial surface layers \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A15.webp",
+      "placement": "anatomy",
+      "requires": [
+        "expression:sacrificial-layers"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Alien outer defensive layer peeling away in a controlled cutaway, charred dry rind above intact wet cushioning and perfused feeding core, expendable material visibly finite, no invulnerable armor. Fictional nonhuman biological concept, no human anatomy, no wounds, no blood, no sexual features. Functional organ study, distinct silhouette and material layers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-fec64d83-c769-4ee7-934f-17c1c20a782c.png",
+        "sha256": "97071fae030cd6e51fe8883b79fd6527aae70b19f0e115bda50edbfb1e1eff4d",
+        "assetSha256": "0adc125931ba6559c052c0d5d9ad490f46ef1594ced05f61f04cd38d75a0f04c",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "A16",
+      "category": "anatomy",
+      "subject": "Interconnected alien signal nodules inside a branching tissue junction, thin axonlike cords wrapped around vascular trunks, unequal relay folds and supporting membranes; no human faces or electronic chips.",
+      "title": "Distributed synaptic organ",
+      "alt": "Distributed synaptic organ \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/A16.webp",
+      "placement": "anatomy",
+      "requires": [
+        "expression:distributed-synapse"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Interconnected alien signal nodules inside a branching tissue junction, thin axonlike cords wrapped around vascular trunks, unequal relay folds and supporting membranes; no human faces or electronic chips. Fictional nonhuman biological concept, no human anatomy, no wounds, no blood, no sexual features. Functional organ study, distinct silhouette and material layers.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-f5acd621-fc57-4826-bdfd-7a7080a8167d.png",
+        "sha256": "ea639b0944ab33b2b719bbf40e9060288e0c9ebf7d8e91adee55fd1de5d7dfc9",
+        "assetSha256": "bf8ef23afe9f346d8350fb4cee635bd6271d3647d2d56ec56ec615679f6baf35",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "P01",
+      "category": "process",
+      "subject": "Close view of alien feeding tissue enveloping decayed plant matter, wet folds breaking down recognizable leaves and fibrous organic fragments, controlled intake and waste separation, no people or rocks as food.",
+      "title": "Organic dissolution",
+      "alt": "Organic dissolution \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P01.webp",
+      "placement": "process",
+      "requires": [
+        "process:feeding"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Close view of alien feeding tissue enveloping decayed plant matter, wet folds breaking down recognizable leaves and fibrous organic fragments, controlled intake and waste separation, no people or rocks as food. Nonhuman organism only, no people, no human remains, no wounds or blood. Show the biological process as an illustrative natural-history painting, with distinct material flow and composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-21379ecd-ced6-4aa3-8568-42b21581d3d2.png",
+        "sha256": "1d9be6916bf19e62cc789e9599787c9e81e3cc019f30c7a72ba2f5d0cac2206f",
+        "assetSha256": "a908e36e5b98c6362d10275a872b007c66a8208461321f3825215d0291daf6d1",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "P02",
+      "category": "process",
+      "subject": "A section of old alien feeding anatomy being physically resorbed while a different folded layer grows beneath, vascular seams holding both layers, incomplete soft new tissue clearly unfinished, no free transformation flash.",
+      "title": "Paid tissue refit",
+      "alt": "Paid tissue refit \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P02.webp",
+      "placement": "process",
+      "requires": [
+        "process:refit"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A section of old alien feeding anatomy being physically resorbed while a different folded layer grows beneath, vascular seams holding both layers, incomplete soft new tissue clearly unfinished, no free transformation flash. Nonhuman organism only, no people, no human remains, no wounds or blood. Show the biological process as an illustrative natural-history painting, with distinct material flow and composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-d86b8cc1-5571-4669-b1b6-0d300b6445b8.png",
+        "sha256": "ddefdd2b6363302366c4bf4e1b937fb0e81c67bcd1440fcb08d725b4590bc912",
+        "assetSha256": "4a1bca898e6c4aa98f2e3638edbf066c8d2be0bb69a1ebe8e8255f4c26a8b038",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "P03",
+      "category": "process",
+      "subject": "Alien membrane advancing a short distance across bare substrate by laying thin branching fibres then swelling connective tissue, distinct established thick edge and fragile new fringe, close grounded perspective.",
+      "title": "Surface expansion",
+      "alt": "Surface expansion \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P03.webp",
+      "placement": "process",
+      "requires": [
+        "process:expand"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Alien membrane advancing a short distance across bare substrate by laying thin branching fibres then swelling connective tissue, distinct established thick edge and fragile new fringe, close grounded perspective. Nonhuman organism only, no people, no human remains, no wounds or blood. Show the biological process as an illustrative natural-history painting, with distinct material flow and composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-f214eb16-5e5f-4a64-9c56-1bad0f765417.png",
+        "sha256": "8d0f186130533401cbfa1c5cb4d60f933c33e68c32859fc8c1eea0609831fac3",
+        "assetSha256": "b27ebd5219ad7218085acd504497cb7fcfadb976512d0fb97a391dcf35b1caca",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "P04",
+      "category": "process",
+      "subject": "A living artery curving between two tissue anchors with a translucent close cutaway showing distinct fluid cargo boluses inside contracting chambers, wet supported wall and valves, no vehicles or teleportation.",
+      "title": "Arterial perfusion",
+      "alt": "Arterial perfusion \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P04.webp",
+      "placement": "process",
+      "requires": [
+        "process:perfusion"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A living artery curving between two tissue anchors with a translucent close cutaway showing distinct fluid cargo boluses inside contracting chambers, wet supported wall and valves, no vehicles or teleportation. Nonhuman organism only, no people, no human remains, no wounds or blood. Show the biological process as an illustrative natural-history painting, with distinct material flow and composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-01e32db0-a6dc-4e16-9982-b66afdd7176a.png",
+        "sha256": "4b4e0783a7f6bb2ad95044c1d12f85ec0a57c0f8c7946c48738c07d1b5362efe",
+        "assetSha256": "3eb4180c758744c4c625a74d591378adf5eff9709a11abdc9b5cfb09e5738353",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "P05",
+      "category": "process",
+      "subject": "A single immature alien crawler unfolding in a translucent developmental sac attached to a nursery wall, soft incomplete limb buds, nutrient cords, no adult fighting or mature armor.",
+      "title": "Brood development",
+      "alt": "Brood development \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P05.webp",
+      "placement": "process",
+      "requires": [
+        "process:brood"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. A single immature alien crawler unfolding in a translucent developmental sac attached to a nursery wall, soft incomplete limb buds, nutrient cords, no adult fighting or mature armor. Nonhuman organism only, no people, no human remains, no wounds or blood. Show the biological process as an illustrative natural-history painting, with distinct material flow and composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-3bcb7d78-6c03-49a7-9a2f-2cdf15e6a9b7.png",
+        "sha256": "461632370953b7d8c4e5dae2a5dcf4ab1924ea5b195d899a1057c23f0a51bc00",
+        "assetSha256": "ab2979459dab1322a3f359f47fd43c0ea2ff4a2c2c0d89aa034c84d9bcef5c05",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "P06",
+      "category": "process",
+      "subject": "Alien supporting tissue folding inward and being dismantled into small recoverable lobules while dark spent fibres remain attached, physically finite dissolution, no growth or magical regeneration.",
+      "title": "Tissue reclamation",
+      "alt": "Tissue reclamation \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P06.webp",
+      "placement": "process",
+      "requires": [
+        "process:reclaim"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Alien supporting tissue folding inward and being dismantled into small recoverable lobules while dark spent fibres remain attached, physically finite dissolution, no growth or magical regeneration. Nonhuman organism only, no people, no human remains, no wounds or blood. Show the biological process as an illustrative natural-history painting, with distinct material flow and composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-0e376964-a590-4008-81e1-35b6909ce697.png",
+        "sha256": "305d799d33206407f7fd9b3832e9358b55e9b95c88aee3c20c0ec96331e1b434",
+        "assetSha256": "1dfcd57ed276c2076296b1cc0e62685403d13533f163cd94df8f70082cca6a21",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "P07",
+      "category": "process",
+      "subject": "Fictional alien parasitic implantation illustrated without identifiable human victim: a narrow anatomical section of living host-like skin and muscle containing a small attached fibrous parasite, intact external surface, restrained grossness, no surgical instructions or labels.",
+      "title": "Host implantation",
+      "alt": "Host implantation \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P07.webp",
+      "placement": "process",
+      "requires": [
+        "process:hidden-implant"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original dark science-fiction game concept illustration, restrained non-graphic biological horror. A fictional parasite attachment stage shown as a clean natural-history sectional model: opaque neutral mannequin-like host silhouette and a small alien filament network layered beneath an intact outer contour. No real human anatomy, no incision, blood, wound, nudity or medical procedure. Abstract educational model, not a person being harmed. Painterly premium concept art, wide frame, clear readable subject, no text or labels.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-a005bb47-9077-444f-8a88-0a11c04e9b13.png",
+        "sha256": "b41b76d9c46d0763496850c9abad08c2b9ac319b2609f0c48c386e4c1416f35e",
+        "assetSha256": "2aad6313680e5e7d026c920851d26ce6b88a860911a3897560a13ee8381e827a",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "P08",
+      "category": "process",
+      "subject": "Alien horror material study of maintained living-host concealment: partial anonymous clothed adult silhouette seen from behind in shadow with a small illustrative inset-like exposed layer of nonhuman folded tissue beneath an intact skin boundary; no personality copy, dead corpse or specific person.",
+      "title": "Concealed host body",
+      "alt": "Concealed host body \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P08.webp",
+      "placement": "process",
+      "requires": [
+        "process:hidden-mature"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original dark science-fiction game concept illustration, restrained non-graphic biological horror. An anonymous fully clothed adult seen from behind in a dim utility corridor. Posture subtly rigid; a small translucent illustrative inset shows a fictional alien filament bundle maintaining a concealed sheath. Host exterior intact, no injury or nudity, no personality-copy implication. Painterly premium concept art, wide frame, clear readable subject, no text or labels.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-0a250ee6-c007-4e6c-93d0-2bc79be19126.png",
+        "sha256": "12e4cb1b45953c8b78e69dd0477f3f9d19cb0a57e9dea22868e5497e3e5ad3ef",
+        "assetSha256": "fe534f37efa98831d8a4ef1515d54d10151791bad1d56f97ba5ca81b2aea8197",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "P09",
+      "category": "process",
+      "subject": "Non-graphic but gross alien emergence from an anonymous emptied garment shell, asymmetric pale muscular folds and torn translucent exterior membranes opening outward, no identifiable person, no celebration, no duplicate surviving host.",
+      "title": "Destructive emergence",
+      "alt": "Destructive emergence \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P09.webp",
+      "placement": "process",
+      "requires": [
+        "process:hidden-emerging"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original dark science-fiction game concept illustration, restrained non-graphic biological horror. An alien composite organism emerging from an abandoned garment shell on the floor: torn empty work coat around asymmetric chitin and membrane folds, narrow rupture and cords. No visible person, no human body parts, blood, wounds or duplicate surviving host. Suggest irreversible transformation through empty clothing and alien anatomy only. Painterly premium concept art, wide frame, clear readable subject, no text or labels.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-a2219d76-2886-421f-9ab9-f95d76a66f9f.png",
+        "sha256": "7249546412efb19774ddd0bb36ff90269c4ad0ecb189dfa0c0110e85c1635299",
+        "assetSha256": "222df71fb7b33481d2a26bea6555c747bb6815f093809ba52a4e9944304bb31c",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "P10",
+      "category": "process",
+      "subject": "Distributed tiny hidden alien nodules threaded through a damp service cavity, separate deposits linked by fine fibrous tendrils and moist sacs, no citywide takeover or copied citizens, dim inspection-lamp composition.",
+      "title": "Rooted hidden colony",
+      "alt": "Rooted hidden colony \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P10.webp",
+      "placement": "process",
+      "requires": [
+        "process:hidden-colony"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Distributed tiny hidden alien nodules threaded through a damp service cavity, separate deposits linked by fine fibrous tendrils and moist sacs, no citywide takeover or copied citizens, dim inspection-lamp composition.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-5ccc654e-3bcc-4849-a8b8-e5e8c69d8258.png",
+        "sha256": "d9e41e0b9d2c8d8784784821a644b0ffe380e200c81eda717e72b1292048e1fd",
+        "assetSha256": "c534593e85dcc0d4c698cf24a06c143f0b5d5af1e4baca3a4270a96b1aedaab7",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "P11",
+      "category": "process",
+      "subject": "Huge alien load-bearing tissue knitting into fractured bedrock, fixed mineral struts embedded in native crust and wet pressure membranes between them, cross-section shows anchored rock not loose ore cargo.",
+      "title": "Geological anchoring",
+      "alt": "Geological anchoring \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P11.webp",
+      "placement": "process",
+      "requires": [
+        "process:reconfigure"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Huge alien load-bearing tissue knitting into fractured bedrock, fixed mineral struts embedded in native crust and wet pressure membranes between them, cross-section shows anchored rock not loose ore cargo.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-1ec87bbf-d421-4de0-8720-8991eaa2390d.png",
+        "sha256": "c1090f3751d7a1681784d1198778ae2620b28d37e7702f79fd58dba99062900a",
+        "assetSha256": "6967d3ce93514e29b8862181819eeb5dfff38f46281fb88fd3740e8b21b548eb",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "P12",
+      "category": "process",
+      "subject": "Alien hunting appendage returning with a finite rough carbonaceous stone and pale ice fragments cradled in a muscular cargo chamber, cold near-space lighting, separate living tissue and nonliving cargo, no edible asteroid metaphor.",
+      "title": "Physical cargo recovery",
+      "alt": "Physical cargo recovery \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/P12.webp",
+      "placement": "process",
+      "requires": [
+        "process:hunt-return"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Alien hunting appendage returning with a finite rough carbonaceous stone and pale ice fragments cradled in a muscular cargo chamber, cold near-space lighting, separate living tissue and nonliving cargo, no edible asteroid metaphor.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-e29e1f1d-b502-4b05-a708-c003085c313d.png",
+        "sha256": "8367cbef48340f8722a104ce282acb5b884436213eb7d9bd9485c583ea57862a",
+        "assetSha256": "570dfa3d2290b057eccb9562470f8470c3e5ecd4213da2936bb04917acdf5d68",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "H01",
+      "category": "human",
+      "subject": "Competent exhausted adult response workers in practical protective suits inspecting a surviving industrial service entrance, specimen case and gloves foreground, lamps and temporary cordon, no visible organism or invented casualty outcome.",
+      "title": "Inspection cordon",
+      "alt": "Inspection cordon \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H01.webp",
+      "placement": "news",
+      "requires": [
+        "news:hidden_exposed"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted game concept art for The Long Hunger, fictional biological-horror strategy. Convincing physical materials, readable functional silhouette, selective detail, atmospheric depth. No text, labels, arrows, numbers, UI, logos, watermarks, clean plastic toy, cute mascot or radial flower geometry. Organism tissue is wet alien membrane, bruised wine/ivory, dark chitin and deep recesses with restrained secretion highlights, never humanoid hero. Vary camera and light to suit this subject; do not repeat a generic horizontal blob. Wide landscape composition. Competent exhausted adult response workers in practical protective suits inspecting a surviving industrial service entrance, specimen case and gloves foreground, lamps and temporary cordon, no visible organism or invented casualty outcome.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-47b47893-a335-4145-80de-47b9771f2a0b.png",
+        "sha256": "9c2037611bded7b79f108a96e482e067715ba6b7df3aa760d68e5d597cb333e2",
+        "assetSha256": "b1279f7c6deb0a8f7c4ed8fd1424fcb1eeaf73ebd416d61ec8ebf908c03f1580",
+        "promptRecord": "Retained subject brief; exact initial tool prompt not retained in this manifest."
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "H02",
+      "category": "human",
+      "subject": "A surviving community search coordination room, maps without legible labels, abandoned work gloves and family chairs, adults sorting blank forms under harsh light, uncertainty and labor rather than confirmed deaths.",
+      "title": "Missing return notice",
+      "alt": "Missing return notice \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H02.webp",
+      "placement": "news",
+      "requires": [
+        "news:anomaly"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people, no text or logos. Subject: A surviving community search coordination room, maps without legible labels, abandoned work gloves and family chairs, adults sorting blank forms under harsh light, uncertainty and labor rather than confirmed deaths. This is atmosphere illustrating the news topic, not a claimed photograph of an actual rescue or casualty.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-45531592-52a1-4429-aac4-2cce8dd55d02.png",
+        "sha256": "06c61532c6caa73ed708d9476e3433b8c18443af28bb7ec064c3aaa6028525ee",
+        "assetSha256": "fb6b435da5bbd1228a6e9c2332910a0ac8773fdff4b5925e71ac862e71799211",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "H03",
+      "category": "human",
+      "subject": "A cramped local scientific press briefing with adults examining an indistinct specimen photograph turned away from viewer, portable lights and worried working faces, no exact organism revelation or triumph.",
+      "title": "Public discovery briefing",
+      "alt": "Public discovery briefing \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H03.webp",
+      "placement": "news",
+      "requires": [
+        "news:discovery"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people, no text or logos. Subject: A cramped local scientific press briefing with adults examining an indistinct specimen photograph turned away from viewer, portable lights and worried working faces, no exact organism revelation or triumph. This is atmosphere illustrating the news topic, not a claimed photograph of an actual rescue or casualty.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-e6f508d5-e44e-4780-bf62-ce207db1e9f7.png",
+        "sha256": "4c145e4a836a30705ccc84eb4b08d8a33e2157cb42ec59fc583caabae2b9b78f",
+        "assetSha256": "cf3c0385b37f08b95273dc3ec0ed8ce04efebef56816797b17dbd5a037e7fe36",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "H04",
+      "category": "human",
+      "subject": "Civilians waiting with small bags at a functioning controlled departure lane, practical transit workers checking passages, vehicles still present and stationary, no guaranteed rescue destination or arrival shown.",
+      "title": "Evacuation departure",
+      "alt": "Evacuation departure \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H04.webp",
+      "placement": "news",
+      "requires": [
+        "news:evacuation"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people, no text or logos. Subject: Civilians waiting with small bags at a functioning controlled departure lane, practical transit workers checking passages, vehicles still present and stationary, no guaranteed rescue destination or arrival shown. This is atmosphere illustrating the news topic, not a claimed photograph of an actual rescue or casualty.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-63682b6d-7d8a-4a4c-8eee-b593d24414e7.png",
+        "sha256": "6d469825abb9524ecca6bb3043ea169e5b2d52a00f4bd42af99d4e1593524371",
+        "assetSha256": "7a331dc4fd51f10b663900d8273c99c27a42c073b272f548207dfc7299dbb9a3",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "H05",
+      "category": "human",
+      "subject": "A temporary registration desk in a surviving transit hall, exhausted adults carrying ordinary possessions, partition screens and water containers, uncertain waiting not restored homes or invented statistics.",
+      "title": "Displacement registration",
+      "alt": "Displacement registration \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H05.webp",
+      "placement": "news",
+      "requires": [
+        "news:displacement"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people, no text or logos. Subject: A temporary registration desk in a surviving transit hall, exhausted adults carrying ordinary possessions, partition screens and water containers, uncertain waiting not restored homes or invented statistics. This is atmosphere illustrating the news topic, not a claimed photograph of an actual rescue or casualty.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-c7d40e0e-88d4-4763-9ec9-cdc0d2ecc683.png",
+        "sha256": "d5390b73f0660f5cea2a989e8441d22a3c1613d3b900ff8c1dbebe4d6d3008dc",
+        "assetSha256": "62e90ce5313a514b06653629fbf72e576a262ea9dc7da03d7a03a6b02e809cc4",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "H06",
+      "category": "human",
+      "subject": "A quiet human memorial table in a surviving community hall, blank cards, personal work objects and folded clothing, adults standing apart in grief, no visible remains, exact identities or resurrection.",
+      "title": "Memorial without remains",
+      "alt": "Memorial without remains \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H06.webp",
+      "placement": "news",
+      "requires": [
+        "news:consumption"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people, no text or logos. Subject: A quiet human memorial table in a surviving community hall, blank cards, personal work objects and folded clothing, adults standing apart in grief, no visible remains, exact identities or resurrection. This is atmosphere illustrating the news topic, not a claimed photograph of an actual rescue or casualty.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-eadfe639-4117-410d-b32a-c11537944a4d.png",
+        "sha256": "4ed6f07f82526842e5c4aa2d4fb157036775f593854411ffd67a00d0a67ccc8f",
+        "assetSha256": "88692e848d7b67acb3b44377eed11b14c897628c795bc0b35dedad42e3e936cd",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "H07",
+      "category": "human",
+      "subject": "A surviving municipal archive office hurriedly boxing paper and digital records from a lost district, anxious adult clerks and empty shelves, no literal destroyed-city panorama or invented evacuation success.",
+      "title": "Lost district records",
+      "alt": "Lost district records \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H07.webp",
+      "placement": "news",
+      "requires": [
+        "news:territorial_loss"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people, no text or logos. Subject: A surviving municipal archive office hurriedly boxing paper and digital records from a lost district, anxious adult clerks and empty shelves, no literal destroyed-city panorama or invented evacuation success. This is atmosphere illustrating the news topic, not a claimed photograph of an actual rescue or casualty.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-9c3bf6b4-c559-4fe9-bdae-1cb8fd77f994.png",
+        "sha256": "3a8f9044a395f3193815643c286c70b0766071aa30bf42fe3e40bc2a61f234c6",
+        "assetSha256": "f0ae41f41ebae441a02c56e92b52263c3ecb017cfc5a4df395cb6f6bf88826b3",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "H08",
+      "category": "human",
+      "subject": "A battered but surviving human defensive position after a reported repulse, tired adults repairing barriers and checking equipment, no triumphant pose, no complete exterminated monster or invented casualties.",
+      "title": "Defense aftermath",
+      "alt": "Defense aftermath \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H08.webp",
+      "placement": "news",
+      "requires": [
+        "news:defense"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people. Wide cinematic frame, no text, labels, UI or logos. Subject: A battered but surviving human defensive position after a reported repulse, tired adults repairing barriers and checking equipment, no triumphant pose, no complete exterminated monster or invented casualties.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-c9de0c54-e186-46cb-b70d-0c3d556c0e80.png",
+        "sha256": "d1c14d0b453a8432c85fbaa6c7a5701509e316fdbb898e63e96208e0dce1e101",
+        "assetSha256": "1433574753cfb1385e61975be42c4052fc2787323a82634066c0906e85620c34",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "H09",
+      "category": "human",
+      "subject": "Adults in a functioning shelter corridor under stark emergency lighting, closed blast door, stored water and tense waiting, no explosion or casualty claim, no readable signs or national flags.",
+      "title": "Nuclear warning shelter",
+      "alt": "Nuclear warning shelter \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H09.webp",
+      "placement": "news",
+      "requires": [
+        "news:nuclear"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people. Wide cinematic frame, no text, labels, UI or logos. Subject: Adults in a functioning shelter corridor under stark emergency lighting, closed blast door, stored water and tense waiting, no explosion or casualty claim, no readable signs or national flags.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-4065e6e5-cd71-478c-af63-e5e0d1832909.png",
+        "sha256": "173c58d218598e95ec3f4ea4829e27cd3bfb5e24c582bcc684d0d58ce58b8340",
+        "assetSha256": "ac2aac8a67722175223b92f50be88c2bb9232cd15599a59b7c9fb194c72d2d29",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "H10",
+      "category": "human",
+      "subject": "An industrial distribution yard with stopped loading gear and workers gathered beside a closed gate, finite stacked containers and practical paperwork, no magically vanished supplies or invented famine victims.",
+      "title": "Supply interruption",
+      "alt": "Supply interruption \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H10.webp",
+      "placement": "news",
+      "requires": [
+        "news:supply_disruption"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people. Wide cinematic frame, no text, labels, UI or logos. Subject: An industrial distribution yard with stopped loading gear and workers gathered beside a closed gate, finite stacked containers and practical paperwork, no magically vanished supplies or invented famine victims.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-63b16360-6b8c-4110-be2d-adf704b9fd26.png",
+        "sha256": "eef12b976e087614a072526992c0b8040e53c57a0546063269d2c1d77837de8f",
+        "assetSha256": "c6e289c48bd4226ff4a39fa8fa0bf4ed249351cbf3249107d86e127bd45665c4",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "H11",
+      "category": "human",
+      "subject": "A surviving improvised medical reception area, adult clinicians arranging empty stretchers and dividing scarce workspace, worried civilians in background, no graphic wounds, dead bodies or claimed rescue outcome.",
+      "title": "Catastrophe triage",
+      "alt": "Catastrophe triage \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H11.webp",
+      "placement": "news",
+      "requires": [
+        "news:catastrophe"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people. Wide cinematic frame, no text, labels, UI or logos. Subject: A surviving improvised medical reception area, adult clinicians arranging empty stretchers and dividing scarce workspace, worried civilians in background, no graphic wounds, dead bodies or claimed rescue outcome.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-92213981-7d43-4fae-92a6-f2c659bf00cd.png",
+        "sha256": "03de999ae7d6dd4cd4684e6286e1c5f0993ffcad74cc7111462890370fb8adf0",
+        "assetSha256": "1433bdb4c8bfe99166be1154f2cca83e09b1489d1b5a568928756f7e5d9334a2",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "H12",
+      "category": "human",
+      "subject": "Human responders withdrawing equipment along a wet service road, tired crew, muddy utility transport and portable barriers being carried away, no triumphant attack or civilians claimed arrived elsewhere.",
+      "title": "Withdrawal route",
+      "alt": "Withdrawal route \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/H12.webp",
+      "placement": "news",
+      "requires": [
+        "news:retreat"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted editorial concept illustration for a fictional 2040 biological-horror strategy game. Grounded human perspective, competent ordinary adults, tangible infrastructure, varied composition and light. No alien anatomy unless explicitly requested, no gore, no visible injuries, no identifiable real people. Wide cinematic frame, no text, labels, UI or logos. Subject: Human responders withdrawing equipment along a wet service road, tired crew, muddy utility transport and portable barriers being carried away, no triumphant attack or civilians claimed arrived elsewhere.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-5377dcb1-ef91-4240-910e-aab1bb30ad19.png",
+        "sha256": "0c0235ad947bce67d10ad92efe349d5975967740bdad139706ce79b909579774",
+        "assetSha256": "4c43cd640f2d35893b984ba803ef3e0f68ddda41b66a0270fb61337ee5ca4859",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 800
+    },
+    {
+      "id": "T01",
+      "category": "transition",
+      "subject": "Macro-to-micro conceptual biological transition, a connected predatory cellular sheet becoming continuous folded living tissue, same material across scale, no text, no magical instant evolution or human imagery.",
+      "title": "From cells to a body",
+      "alt": "From cells to a body \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/T01.webp",
+      "placement": "transition",
+      "requires": [
+        "transition:multicellular"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted science-fiction biological-horror strategy game transition illustration. Alien nonhuman organism, convincing physical materials and scale, no humanoid face, no human rescue, no wounds or blood. Wide cinematic frame, no text, labels, UI or logos. Subject: Macro-to-micro conceptual biological transition, a connected predatory cellular sheet becoming continuous folded living tissue, same material across scale, no text, no magical instant evolution or human imagery.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-e0d914dd-8e6b-4066-9e63-2dab6ee56bba.png",
+        "sha256": "863a1834657d089c7d7c6c305ec84d4aa5f96dea03afa7d29fe1bcbfd272a1a7",
+        "assetSha256": "2fe7772a5f6ba150bb7e46fab81143d556c6fc316e85effbf3d8ddc20b8ad596",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 686
+    },
+    {
+      "id": "T02",
+      "category": "transition",
+      "subject": "A distant view of the first large alien body and its actual connecting tissue at a harsh coastline beneath a vast Earth sky, small local footprint against enormous untouched horizon, no instant global occupation.",
+      "title": "Beyond the birthplace",
+      "alt": "Beyond the birthplace \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/T02.webp",
+      "placement": "transition",
+      "requires": [
+        "transition:planetary"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted science-fiction biological-horror strategy game transition illustration. Alien nonhuman organism, convincing physical materials and scale, no humanoid face, no human rescue, no wounds or blood. Wide cinematic frame, no text, labels, UI or logos. Subject: A distant view of the first large alien body and its actual connecting tissue at a harsh coastline beneath a vast Earth sky, small local footprint against enormous untouched horizon, no instant global occupation.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-50c6916a-d152-488e-aa40-7e397334d5a9.png",
+        "sha256": "141e12a677472308fb57d5694ec3a4a0d3698d92c402928e66e0a298fb7d1c0d",
+        "assetSha256": "90512dcf8ff1dc48d927a50629d9def54d6fac6f6b7ded6efd7c1b5b6510a9c3",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 686
+    },
+    {
+      "id": "T03",
+      "category": "transition",
+      "subject": "Near-orbital alien appendage rejoining the edge of a living world-body while carrying finite stone and ice fragments, immense scale but precise separate cargo, no conquered starfield or unlimited harvest.",
+      "title": "The first hunt returns",
+      "alt": "The first hunt returns \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/T03.webp",
+      "placement": "transition",
+      "requires": [
+        "transition:hunt-return"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted science-fiction biological-horror strategy game transition illustration. Alien nonhuman organism, convincing physical materials and scale, no humanoid face, no human rescue, no wounds or blood. Wide cinematic frame, no text, labels, UI or logos. Subject: Near-orbital alien appendage rejoining the edge of a living world-body while carrying finite stone and ice fragments, immense scale but precise separate cargo, no conquered starfield or unlimited harvest.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-e97f2047-a05a-4bf4-9806-3d1945d5fd94.png",
+        "sha256": "9adddc19add723b5599d24604fab9cedfa88cfd13af5f201e09b9f1eee045ec1",
+        "assetSha256": "eb11a5f545aed2e4e3deb2b125ca3e4d7ea1b7eb01c8c9c1e453b426127685d3",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "T04",
+      "category": "transition",
+      "subject": "Earth seen from space as a living predatory world-body: recognizable coastlines and oceans overlaid with immense organic circulation bands, asymmetrical sensory and hunting anatomy, dark void and one restrained sun rim, no human survivors or rescue imagery, epic unsettling original concept art.",
+      "title": "Earth as predator",
+      "alt": "Earth as predator \u2014 illustrative concept art, not a measured diagram.",
+      "src": "./art/v056/T04.webp",
+      "placement": "transition",
+      "requires": [
+        "ending:planetary-organism"
+      ],
+      "excludes": [],
+      "status": "ready",
+      "nativeBinding": "Only the corresponding actual known stage, installed/previewed anatomy, active process, known place, published report or reached transition permits this illustration.",
+      "prompt": "Original premium painted science-fiction biological-horror strategy game transition illustration. Alien nonhuman organism, convincing physical materials and scale, no humanoid face, no human rescue, no wounds or blood. Wide cinematic frame, no text, labels, UI or logos. Subject: Earth seen from space as a living predatory world-body: recognizable coastlines and oceans overlaid with immense organic circulation bands, asymmetrical sensory and hunting anatomy, dark void and one restrained sun rim, no human survivors or rescue imagery, epic unsettling original concept art.",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "sourcePath": "/workspace/scratch/fdd83f03dfdd/generated_images/exec-1a4816a5-5abc-48a6-9001-8acb5f0293bf.png",
+        "sha256": "5a50dd50ceeb49546805d8b3ef8fe4ffbfdfe6aa24d7702d3a1454808183a4dc",
+        "assetSha256": "1c1d41024876613d692a1a4b5582fa34cd103b36f75dc5f14b942cecc6cb70e8",
+        "promptRecord": "exact prompt"
+      },
+      "review": {
+        "status": "approved",
+        "notes": "Lead actual pixel inspection: distinct subject/function; conceptual illustration not literal anatomy, telemetry or photograph."
+      },
+      "width": 1600,
+      "height": 900
+    }
+  ]
+}

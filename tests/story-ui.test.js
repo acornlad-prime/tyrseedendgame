@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {storyChronicle,storyOffersPanel,storyDecisionControls} from '../src/story-ui.js';
+test('authored chronicle is read-only and escapes remembered words and locations',()=>{const view={story:{experienced:1,total:78,chapters:[{act:1,experienced:1,total:12}],records:[{eventId:'a',act:1,time:90,thread:'contact',title:'<script>',choice:'"yes"',outcome:'A & B',focusSiteId:'x" onclick="bad'}]}};const before=structuredClone(view),text=storyChronicle(view);assert.match(text,/&lt;script&gt;/);assert.match(text,/A &amp; B/);assert.doesNotMatch(text,/<script>/);assert.deepEqual(view,before);assert.equal(storyChronicle({}),'');});
+
+test('available correspondence has safe nonmodal prose, explicit decision controls and an honest empty state',()=>{
+ const row={id:'story_test',eventKey:'story_test|daughter-1|',title:'A <living> letter',body:'Before & after',thread:'daughter',act:2,deadlineText:'No reply deadline',disabledReason:''},view={story:{offers:[row],quiet:30,pending:null}},before=structuredClone(view),html=storyOffersPanel(view);
+ assert.match(html,/<details/);assert.match(html,/&lt;living&gt;/);assert.match(html,/Before &amp; after/);assert.match(html,/data-action="story-open"/);assert.match(html,/data-life-payload/);assert.match(html,/No reply deadline/);assert.doesNotMatch(html,/data-action="choice"/);assert.equal(storyDecisionControls(view),'');assert.deepEqual(view,before);
+ assert.match(storyOffersPanel({story:{offers:[]}}),/No personal correspondence is currently waiting/);assert.match(storyDecisionControls({story:{pending:{id:'story_test'}}}),/story-defer/);
+});

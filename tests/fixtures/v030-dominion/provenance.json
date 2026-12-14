@@ -1,0 +1,227 @@
+{
+  "sourceRevision": "721517b",
+  "checkpoint": "docs/qa/v030-dominion/pre-fix-marine-arrival.json.gz.b64",
+  "elapsed": 9090.25,
+  "stateSha256": "4ae6cd913398bc7e0d38aff89d2962c24e1e6258a1c7bcc9562320f54e2c1d97",
+  "journalSha256": "8c5381d704f0556678b19fcdebcea394c5ca7f9cd3eae98826f1a3e67d4eaf36",
+  "journalActions": 12542,
+  "sourceRevisions": [
+    {
+      "sha": "721517b",
+      "elapsed": 0
+    }
+  ],
+  "description": "Untouched native state from the genuine public-act/step Tithe campaign after the first paid marine arrival. Three paid wardens hold the 180-person research hub; the challenge resistance loop is reproducible after the recovered supply failure.",
+  "trace": [
+    {
+      "elapsed": 8484.25,
+      "resistance": 75.20999999996495,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8514.25,
+      "resistance": 74.00999999996434,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8544.25,
+      "resistance": 72.80999999996372,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8574.25,
+      "resistance": 71.60999999996311,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8604.25,
+      "resistance": 70.4099999999625,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8634.25,
+      "resistance": 69.20999999996188,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8664.25,
+      "resistance": 68.00999999996127,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8694.25,
+      "resistance": 66.80999999996065,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8724.25,
+      "resistance": 65.60999999996004,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8754.25,
+      "resistance": 64.40999999995942,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8784.25,
+      "resistance": 63.20999999995938,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8814.25,
+      "resistance": 62.00999999995962,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8844.25,
+      "resistance": 60.80999999995986,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8874.25,
+      "resistance": 59.609999999960095,
+      "support": true,
+      "sustained": 9.75,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8904.25,
+      "resistance": 58.409999999960334,
+      "support": true,
+      "sustained": 39.75,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8934.25,
+      "resistance": 77.20999999996029,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8964.25,
+      "resistance": 76.00999999995967,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 8994.25,
+      "resistance": 74.80999999995906,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 9024.25,
+      "resistance": 73.60999999995845,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 9054.25,
+      "resistance": 72.40999999995783,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    },
+    {
+      "elapsed": 9084.25,
+      "resistance": 71.20999999995722,
+      "support": true,
+      "sustained": 0,
+      "challenge": 0,
+      "challenged": false,
+      "service": 1,
+      "maintenance": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {MOBILE_WIDTHS,MOBILE_CHECKS,validateLaterMobileReport,sameMobileOwners} from '../scripts/helpers/later-mobile-v053.mjs';
+const complete=()=>({kind:'later-mobile-v053',passed:true,ciExecution:true,browserChecksRun:true,noGrants:true,errors:[],desktopChecks:[{name:'earned-inherited-mesh',width:1440,passed:true,nativeSourceVerified:true,exactSavedState:true,noPaidOrder:true,horizontalOverflow:false,screenshotSha256:'a'.repeat(64)},{name:'personal-origin-ending',width:1440,passed:true,nativePassagesVerified:true,exactSavedState:true,horizontalOverflow:false,screenshotSha256:'a'.repeat(64)}],checks:MOBILE_WIDTHS.flatMap(width=>MOBILE_CHECKS.map(name=>({name,width,passed:true,hasTouch:true,horizontalOverflow:false,screenshotSha256:'a'.repeat(64),...(name==='earth-committed'?{nativeEquality:true,reloadVerified:true,touchCommit:true}:{})})))});
+test('later mobile evidence requires each distinct view at both phone widths',()=>{assert(validateLaterMobileReport(complete()));const missing=complete();missing.checks.pop();assert.throws(()=>validateLaterMobileReport(missing));const duplicate=complete();duplicate.checks[0]=duplicate.checks[1];assert.throws(()=>validateLaterMobileReport(duplicate));});
+test('later mobile evidence rejects unexecuted, overflowing and unverified touch commands',()=>{for(const alter of [r=>r.browserChecksRun=false,r=>r.noGrants=false,r=>r.checks[0].horizontalOverflow=true,r=>r.checks.find(c=>c.name==='earth-committed').reloadVerified=false,r=>r.checks.find(c=>c.name==='earth-committed').touchCommit=false]){const r=complete();alter(r);assert.throws(()=>validateLaterMobileReport(r));}});
+test('read-only inspection preserves paused native owners and elapsed time',()=>{const s={elapsed:10,paused:true,sites:{a:{biomass:2}},planetaryCognition:{focus:{as_south:'routine'}}};sameMobileOwners(structuredClone(s),s,'unchanged');for(const mutate of [s=>s.elapsed++,s=>s.paused=false,s=>s.sites.a.biomass++,s=>s.planetaryCognition.focus.as_south='instinct']){const changed=structuredClone(s);mutate(changed);assert.throws(()=>sameMobileOwners(changed,s,'changed'));}});
+test('new terminal callback is mandatory without expanding the mobile view set',()=>{const r=complete();r.desktopChecks=[];assert.throws(()=>validateLaterMobileReport(r));const altered=complete();altered.desktopChecks[0].exactSavedState=false;assert.throws(()=>validateLaterMobileReport(altered));});
+
+test('mesh read permits exactly native first-organs acknowledgment, not unrelated state changes',async()=>{
+ const {assertMeshOnboardingState}=await import('../scripts/helpers/later-mobile-v053.mjs');
+ const input={openingGuidance:{version:1,seen:[],dismissed:false},microbialOrigin:{stage:'emerged'},elapsed:945,paused:true,sites:[{biomass:26}]};
+ const actual=structuredClone(input);actual.openingGuidance.seen=['first-organs'];assert.equal(assertMeshOnboardingState(actual,input).path,'openingGuidance.seen');
+ for(const mutate of [s=>s.elapsed++,s=>s.sites[0].biomass++,s=>s.openingGuidance.seen.push('first-senses'),s=>s.openingGuidance.dismissed=true,s=>s.newUnknownField=true]){const changed=structuredClone(actual);mutate(changed);assert.throws(()=>assertMeshOnboardingState(changed,input));}
+});
+test('failed mesh tail carries pinned19 checks only when runtime and inputs match',async()=>{
+ const {readFile}=await import('node:fs/promises');const {loadMeshResumePrior,MOBILE_PRIOR_ROOT}=await import('../scripts/helpers/later-mobile-v053.mjs');const prior=JSON.parse(await readFile(MOBILE_PRIOR_ROOT+'/result.json'));
+ const result=await loadMeshResumePrior(prior);assert.equal(result.screenshots.length,19);
+ for(const mutate of [r=>r.build.sourceSha256='0'.repeat(64),r=>r.build.manifestSha256='0'.repeat(64),r=>r.inputHelperSha256='0'.repeat(64),r=>r.inputs.mesh.stateSha256='0'.repeat(64)]){const changed=structuredClone(prior);mutate(changed);await assert.rejects(loadMeshResumePrior(changed));}
+});
+
+test('presentation bridge allows only three exact reviewed source changes',async()=>{
+ const {readFile}=await import('node:fs/promises'),{assertReviewedUiSourceDiff,REVIEWED_UI_SOURCE_DIFF}=await import('../scripts/helpers/later-mobile-v053.mjs');const before=JSON.parse(await readFile('docs/qa/v053-pre-review-build-manifest.json'));const after=structuredClone(before);for(const row of after.inputs)if(REVIEWED_UI_SOURCE_DIFF[row.path])row.sha256=REVIEWED_UI_SOURCE_DIFF[row.path][1];assertReviewedUiSourceDiff(before,after);const extra=structuredClone(after);extra.inputs.find(x=>x.path==='src/engine.js').sha256='0'.repeat(64);assert.throws(()=>assertReviewedUiSourceDiff(before,extra));const wrong=structuredClone(after);wrong.inputs.find(x=>x.path==='src/app.js').sha256='0'.repeat(64);assert.throws(()=>assertReviewedUiSourceDiff(before,wrong));
+});

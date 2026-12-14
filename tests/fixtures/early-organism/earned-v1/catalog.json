@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "scenario": "early-organism-connected-mixed",
+  "expectedTerminal": {
+    "stage": "emerged",
+    "feeder": 1,
+    "connected": "meltwater",
+    "metabolism": "mixed"
+  },
+  "checkpoints": [
+    {
+      "id": "first-feeder",
+      "path": "first-feeder.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 464,
+      "sha256": "ccad5620895e49ca022e5e30111ef59db8aee4fcf8331be6143943da1727e56e",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "decision-boundary",
+      "path": "decision-boundary.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 545.25,
+      "sha256": "c973f2d6a47fd7c9bd55cfef54423978c496586ee02e0a7a3a61fa555e9c73c9",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    },
+    {
+      "id": "connected-mixed-body",
+      "path": "connected-mixed-body.json",
+      "kind": "earned",
+      "assistance": [],
+      "nativeSeconds": 547,
+      "sha256": "6c1d3284fe3315b59166c2da5a31d714e57daf3a4cdfb2b83c994130b0c979ce",
+      "sourceFingerprint": "1a197230775bce86bb144353af503e8443a133566cfab90044fdb8d1bc362ed2",
+      "exactRestore": true
+    }
+  ],
+  "coverageGaps": [
+    "No browser validation",
+    "No completed strategic first hunt",
+    "One policy only; not a balance comparison"
+  ],
+  "failures": []
+}

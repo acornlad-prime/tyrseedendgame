@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {gunzipSync} from 'node:zlib';
+import {planetaryMetabolismProof} from '../src/planetary-metabolism.js';
+import {restorePlanetaryNeuralSupport} from '../src/planetary-neural-support.js';
+const root='docs/qa/decision-boundary-owner-v068/';
+const hash=b=>createHash('sha256').update(b).digest('hex');
+test('preserved authored owner comparison reaches honest paid biological boundaries',async()=>{const report=JSON.parse(await readFile(root+'result.json'));assert.equal(report.reason,'bounded-intent-complete');assert.equal(report.error,null);assert.equal(report.steps,3605);assert.equal(report.nativeSeconds,901.25);assert.deepEqual(report.assistanceAfterInput,[]);assert.equal(hash(await readFile(report.input.path)),report.input.sha256);assert.equal(hash(await readFile(root+'executed-instrument.mjs')),report.instrumentSha256);assert.deepEqual(report.branches[0].terminalLedger,report.branches[1].terminalLedger);assert.deepEqual(report.branches[0].events,report.branches[1].events.filter(e=>e.kind!=='foothold-complete'));assert.deepEqual(report.branches.map(b=>b.playerIntentCommands),[4,1]);for(const artifact of report.artifacts){const bytes=await readFile(root+artifact.path);assert.equal(hash(bytes),artifact.sha256);const state=JSON.parse(gunzipSync(bytes));assert.equal(planetaryMetabolismProof(state).conserved,true);assert.deepEqual(restorePlanetaryNeuralSupport(state.planetaryNeuralSupport,state),state.planetaryNeuralSupport);assert.equal(state.elapsed,901.25);}});

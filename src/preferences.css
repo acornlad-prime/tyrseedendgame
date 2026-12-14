@@ -1,0 +1,52 @@
+/* Independent presentation layer. These preferences never alter a game save. */
+.feedback-live{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.preferences-group{min-width:0;border:0;border-top:1px solid var(--line);padding:18px 0 0;margin:24px 0 0}
+.preferences-group legend{font:14px var(--sans);font-weight:600;padding:0 8px 0 0;color:var(--text)}
+.preferences-group .preference-toggle{display:flex;align-items:flex-start;gap:12px;margin:17px 0;cursor:pointer;font:14px/1.5 var(--sans);color:var(--text);text-transform:none;letter-spacing:normal}
+.preference-toggle input{flex:none;width:20px;height:20px;accent-color:var(--green);margin:1px 0 0}
+.preference-toggle small{display:block;margin-top:4px;font:12px/1.6 var(--sans);color:var(--muted)}
+.preference-select{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:20px 0;font:14px var(--sans);color:var(--text);text-transform:none;letter-spacing:normal}
+.preference-select select{max-width:70%;min-width:0;min-height:42px;padding:9px;background:var(--surface);border:1px solid var(--line);border-radius:4px;color:var(--text);font:14px var(--sans)}
+.preference-volume{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0 6px}
+.preference-volume label{margin:0;font:13px var(--sans);color:var(--text);text-transform:none;letter-spacing:normal}
+.preference-volume input{accent-color:var(--green);flex:1;min-width:80px;min-height:32px;max-width:200px}
+.preference-volume output{font:12px var(--mono);min-width:4ch;text-align:right}
+.preference-volume .small-button{min-height:40px}
+.preferences-group [data-preference-audio],.preferences-group [data-preference-soundscape],.preferences-group .preference-soundscape-guide,.preferences-group .preference-storage,.preferences-group .preference-keyboard{font:12px/1.7 var(--sans);color:var(--muted);margin:12px 0 0}
+.preferences-group .preference-soundscape-guide{border-left:2px solid var(--line);padding-left:12px;text-wrap:pretty}
+.preferences-group .preference-keyboard{border-top:1px solid var(--line);padding-top:15px}
+:where(button,a,input,select,textarea,[tabindex],[role="button"]):focus-visible{outline:3px solid var(--bright,#e4ffac);outline-offset:4px}
+html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-motion="reduce"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+/* An explicit motion override restores only existing gentle transitions. */
+html[data-motion="full"] button{transition:background .18s,border-color .18s,color .18s!important}
+html[data-motion="full"] .objective-bar div{transition:width .5s!important}
+html[data-motion="full"] .progress-track i{transition:width .3s!important}
+html[data-motion="full"] #toast{transition:opacity .2s,transform .2s!important}
+html[data-contrast="high"]{--bg:#090d08;--surface:#10160e;--surface2:#162010;--line:#738168;--muted:#d1ddc3;--dim:#bdcaaa;--text:#fff;--green:#e1ffab;--bright:#efffcf;--orange:#ffce91;--red:#ffc4b3}
+html[data-contrast="high"] :is(input,select,textarea){background:#0d140b;color:#fff;border-color:#9eaf87}
+html[data-contrast="high"] button:disabled{opacity:.7}
+html[data-contrast="high"] :focus-visible{outline-color:#fff;outline-width:3px;box-shadow:0 0 0 6px #1f3513}
+html[data-text-size="large"]{font-size:18px}
+html[data-text-size="large"] :is(button,input,select,textarea,p,li,label,small,time,.eyebrow,.blocked-reason,.stat-list,.resource-name,.resource-value,.help-keys,.project-top,.force-state,.state-label,.governance-status,.cargo-key,.top-time,.specimen-code,.stage-scale,.anatomy-footer,.modal-footnote){font-size:1rem!important;line-height:1.6!important}
+html[data-text-size="large"] :is(button,input,select){min-height:44px}
+html[data-text-size="large"] :is(.small-button,.choice,.nav-button,.settings-buttons button){height:auto;white-space:normal}
+html[data-text-size="large"] .icon-button{min-width:44px;min-height:44px}
+html[data-text-size="large"] .topbar{height:auto;min-height:90px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+html[data-text-size="large"] .top-time{flex-wrap:wrap}
+html[data-text-size="large"] .time-controls{flex-shrink:0}
+html[data-text-size="large"] .navigation{overflow-x:auto;align-items:stretch}
+html[data-text-size="large"] .nav-button{flex-shrink:0;min-width:max-content}
+html[data-text-size="large"] .settings-buttons{flex-wrap:wrap}
+html[data-text-size="large"] .modal{max-width:min(740px,calc(100vw - 32px))}
+html[data-text-size="large"] .preference-toggle input{min-height:24px;width:24px;height:24px}
+@media(max-width:760px){html[data-text-size="large"] :is(.card-grid,.orders-fields,.founding-costs,.force-grid,.operation-list,.commissioning-checks){grid-template-columns:1fr}html[data-text-size="large"] .topbar{display:flex}html[data-text-size="large"] .brand{flex:1 1 100%}html[data-text-size="large"] .top-time{margin-left:0}}
+@media(max-width:480px){.preference-select{align-items:flex-start;flex-direction:column;gap:10px}.preference-select select{width:100%;max-width:100%}.preference-volume input{max-width:none}.preference-volume label{flex-basis:100%}}
+
+/* New chapter cards use the same motion preference, including before setup. */
+@media(prefers-reduced-motion:reduce){html:not([data-motion="full"]) .life-rhythm-transition{animation:none!important;transform:none!important}}
+html[data-motion="reduce"] .life-rhythm-transition{transform:none!important}
+/* Preserve the roomy new-life layout at both text sizes. */
+html[data-text-size="large"] .origin-modal{max-width:min(960px,calc(100vw - 32px))}
+html[data-text-size="large"] .origin-grid{grid-template-columns:1fr}
+html[data-text-size="large"] .origin-summary{font-size:18px;line-height:1.6}
+html[data-text-size="large"] .origin-footer{flex-wrap:wrap}

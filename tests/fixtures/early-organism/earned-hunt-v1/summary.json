@@ -1,0 +1,319 @@
+{
+  "kind": "earned-derived",
+  "assistance": [],
+  "terminal": true,
+  "consumed": true,
+  "search": true,
+  "nativeSeconds": 440.25,
+  "totalLifeSeconds": 987.25,
+  "computeSeconds": 5.160277593000001,
+  "cpuSeconds": 6.984788,
+  "longestChosenActionIdleSeconds": 268.25,
+  "commands": [
+    {
+      "at": 582,
+      "action": "build",
+      "p": {
+        "id": "feeder"
+      },
+      "message": ""
+    },
+    {
+      "at": 613,
+      "action": "life-contact-action",
+      "p": {
+        "id": "direct"
+      },
+      "message": "Preparation committed."
+    },
+    {
+      "at": 613,
+      "action": "stance",
+      "p": {
+        "id": "conceal"
+      },
+      "message": ""
+    },
+    {
+      "at": 643,
+      "action": "stance",
+      "p": {
+        "id": "balanced"
+      },
+      "message": ""
+    },
+    {
+      "at": 717.5,
+      "action": "choice",
+      "p": {
+        "id": "attack"
+      },
+      "message": ""
+    },
+    {
+      "at": 718,
+      "action": "stance",
+      "p": {
+        "id": "conceal"
+      },
+      "message": ""
+    },
+    {
+      "at": 718,
+      "action": "local-habitat",
+      "p": {
+        "kind": "select",
+        "id": "sediment"
+      },
+      "message": "Feed at Sheltered sediment"
+    },
+    {
+      "at": 718,
+      "action": "life-contact-action",
+      "p": {
+        "id": "purge"
+      },
+      "message": "Local evidence changed."
+    },
+    {
+      "at": 719,
+      "action": "life-contact-action",
+      "p": {
+        "id": "purge"
+      },
+      "message": "Local evidence changed."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "start",
+      "path": "start.json",
+      "sha256": "386a9b886c14743c66d0d8b3776ae3d7132c85d5dd33f6b2b4e08ca4a639e6ae",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 547,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    },
+    {
+      "id": "visitor-boundary",
+      "path": "visitor-boundary.json",
+      "sha256": "64096b311771cd09369766bb2e47c3ad7fd84b8428197aba82c5eb6fa11c3163",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 717.5,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    },
+    {
+      "id": "consumed",
+      "path": "consumed.json",
+      "sha256": "9d7b8af62bed0e51d6f97e5d32c3f59d135a80c47a609a974d8de73b93d2ea5e",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 717.5,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    },
+    {
+      "id": "funded-search",
+      "path": "funded-search.json",
+      "sha256": "7b05113105e9adac88c20b69ecad59b30cae5deb03c6b011941dd44f626d3b99",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 747.5,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    },
+    {
+      "id": "aftermath",
+      "path": "aftermath.json",
+      "sha256": "85931e6d456a6f92cfe56f4cfce592dd56744861cab2b79091a596d1c07ad2e6",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 987.25,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    },
+    {
+      "id": "final",
+      "path": "final.json",
+      "sha256": "85931e6d456a6f92cfe56f4cfce592dd56744861cab2b79091a596d1c07ad2e6",
+      "kind": "earned-derived",
+      "assistance": [],
+      "nativeSeconds": 987.25,
+      "sourceFingerprint": "0b8b5a6ae26cce8768a2a573f2807560016225460242ce55997d969a8d68b057"
+    }
+  ],
+  "failures": [],
+  "final": {
+    "phase": "evaded",
+    "visitor": {
+      "version": 2,
+      "sourceId": "first-visitor",
+      "people": 1,
+      "deaths": 1,
+      "yieldedKg": 45,
+      "siteId": "hollow",
+      "at": 717.5,
+      "legacy": false
+    },
+    "localHabitat": {
+      "version": 1,
+      "siteId": "hollow",
+      "started": true,
+      "initialStockKg": 2191.1565984971962,
+      "selectedId": "sediment",
+      "metabolism": "mixed",
+      "nodes": [
+        {
+          "id": "sediment",
+          "known": true,
+          "connected": true,
+          "health": 1,
+          "consumedKg": 44.080604765420816,
+          "investmentKg": 0,
+          "wasteKg": 12.67992019535379
+        },
+        {
+          "id": "fissure",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "carcass",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "meltwater",
+          "known": true,
+          "connected": true,
+          "health": 1,
+          "consumedKg": 79.66676461763204,
+          "investmentKg": 8,
+          "wasteKg": 11.90825426585091
+        },
+        {
+          "id": "brine",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "borehole",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "waste",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        },
+        {
+          "id": "shore",
+          "known": false,
+          "connected": false,
+          "health": 1,
+          "consumedKg": 0,
+          "investmentKg": 0,
+          "wasteKg": 0
+        }
+      ],
+      "organs": {
+        "digestion": 0,
+        "transport": 0,
+        "insulation": 0
+      },
+      "gutKg": 7.9484141876801155,
+      "extractedKg": 123.74736938305301,
+      "externalInputKg": 45,
+      "assimilatedKg": 136.21078073416805,
+      "wasteKg": 24.588174461204744,
+      "spentKg": 18,
+      "reclaimedKg": 0,
+      "job": null,
+      "recent": [
+        {
+          "at": 346,
+          "text": "Your first body feeds from sheltered sediment. Trace nearby routes before that finite pocket runs out. The source, gut and usable reserve are separate."
+        },
+        {
+          "at": 464,
+          "text": "Trace Meltwater channel committed: 0 kg, 20 seconds. Existing feeding continues."
+        },
+        {
+          "at": 484,
+          "text": "Trace Meltwater channel completed. "
+        },
+        {
+          "at": 491,
+          "text": "Extend to Meltwater channel committed: 8 kg, 18 seconds. Existing feeding continues."
+        },
+        {
+          "at": 509,
+          "text": "Extend to Meltwater channel completed. The feeding source has changed; intake and oxygen conditions now follow this route."
+        },
+        {
+          "at": 522,
+          "text": "Grow mixed metabolic tissue committed: 10 kg, 25 seconds. Existing feeding continues."
+        },
+        {
+          "at": 547,
+          "text": "Grow mixed metabolic tissue completed. "
+        },
+        {
+          "at": 718,
+          "text": "Feeding now follows sheltered sediment. Its food, oxygen and exposure determine output."
+        }
+      ],
+      "lastRate": 0.17126489690201754
+    },
+    "hunt": {
+      "version": 1,
+      "evidence": {
+        "feeding": 0,
+        "residue": 0,
+        "missing": 1,
+        "witness": 0
+      },
+      "observed": false,
+      "returnSeconds": 0,
+      "preparation": null,
+      "method": "direct",
+      "decoy": false,
+      "spentKg": 16,
+      "actions": [
+        {
+          "id": "direct",
+          "at": 613,
+          "costKg": 10
+        },
+        {
+          "id": "purge",
+          "at": 718,
+          "costKg": 3
+        },
+        {
+          "id": "purge",
+          "at": 719,
+          "costKg": 3
+        }
+      ]
+    }
+  }
+}

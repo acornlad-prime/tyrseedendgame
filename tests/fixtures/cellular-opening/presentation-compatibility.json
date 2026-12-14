@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "kind": "reviewed-presentation-only",
+  "reviewedAt": "2026-10-22T22:28:49.779Z",
+  "earnedSourceFingerprint": "76073254465745c1fc1e7046fe8a3b55a06abf715186fe3299a1ebfca7ab27e2",
+  "currentSourceFingerprint": "3969cb00b9831d3771c763be162640b93e8c649c306692115c8c6068efa501ea",
+  "runtimeSha256": "f710e02b9aa7bc59a384425455a4da14efddba4fe5c2f8f2a614807a2d1b091e",
+  "allowedChanges": [
+    {
+      "path": "src/app.js",
+      "earnedSha256": "8daa4b8115b8e01020420fbcca5eb971b3d2e551bb28f05e8217350903aa7500",
+      "currentSha256": "75c8f6fac934e98828596125d76665d016e8f4142508a4aa6da54cea39096e91"
+    },
+    {
+      "path": "src/microbial-origin-ui.js",
+      "earnedSha256": "c225690e4ee7d3fc0f754e17a46c5f18d913e3d8e51986c1dc6d08cc4b07e3fe",
+      "currentSha256": "162bb4590736abe1f1e69a3aa277e1bf0239160009e97494467b601884079aac"
+    },
+    {
+      "path": "src/opening-guidance-ui.js",
+      "earnedSha256": "3e4c1401b5e1e780389b9354fbcbc5e415520e85a7b1075aa3cb075d1bbbc7ff",
+      "currentSha256": "38049ad17dce3fbc44d1291ff296315518e4933dfe380c1fa59b1d3c07fa8e4b"
+    },
+    {
+      "path": "src/progressive-ui.js",
+      "earnedSha256": "6608353ac9377f07b53c3a4e562da4f91cee81e1c05776814fc41df333b1a2e3",
+      "currentSha256": "bd753ee77f4ff203f41266483ff8e1bd3a9b88bf3c2b65412a508097d55b9065"
+    }
+  ],
+  "reviewPatchPath": "docs/qa/reactive-presentation-layout-20261022.patch",
+  "reviewPatchSha256": "24a65585f31252a0504cfe493e432fe5fbd274df0369d14c14f31d374d2a049a",
+  "review": "Reviewed exact patch and verified its reverse recreates each earned source hash. app.js only exposes existing feeding markup at the original body; progressive and detection modules change explanatory text. Microbial UI quotes candidate rates from cloned economy/forecast objects and renders existing actions. No action routing, save shape, prices, rules, source material, population, clocks or simulation dependency changed. Pure preview tests compare native commands under normal and constrained energy and verify no input mutation. Reviewed exact prior-to-current patch: app markup moves retained effects and feeding choices to a dedicated full-width panel only for originalFilm && version4, before a feeder. Non-early body markup remains identical. Adult quote values/actions are unchanged; only extra explanations collapse. Default retained-template rendering is unchanged. Every new CSS selector is scoped to .early-film-body. Microscopic, first-feeder and first-human scenario DOM branches and all simulation dependencies are unaffected. Only early-emerged desktop/mobile require new browser execution; eight other scenarios retain explicitly inherited evidence.",
+  "simulationDependencyCount": 239,
+  "simulationDependencyFingerprint": "96a2b6120aecd4d1386a49559f67ae72ec1d929828f66c3277c76a850a570bea",
+  "priorPresentationReviewPath": "docs/qa/reactive-presentation-compatibility-initial-20261022.json",
+  "priorPresentationReviewSha256": "3e01aec669ae44032310c8437e37848e2cc55e70c6e715fde4eb6025bfca5f96",
+  "assetReview": {
+    "priorManifestPath": "docs/qa/reactive-browser-build-manifest.json",
+    "priorManifestSha256": "75c6cf8d970feb4a6f9181288f09f28d9441194fb5c217f293e53699576bee7e",
+    "allowedChanges": [
+      {
+        "path": "src/microbial-origin.css",
+        "priorSha256": "5ef4fa67b4cbf70b33b117a85157e2c6f186a8d9c8a112798d68d03c6cedab87",
+        "currentSha256": "70d005417218567db20d957268b4a634c7f0e470e650f3ff358652c5760648ad"
+      }
+    ],
+    "note": "CSS hashes are compared with the actual prior browser manifest, not misrepresented as part of original earning provenance."
+  }
+}

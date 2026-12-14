@@ -1,0 +1,70 @@
+{
+  "originalFile": "run-connected.log",
+  "originalSha256": "b12cc45be74834d79e03896b670692bd1ff8c66c93ce11aa67d0480a1b427206",
+  "excerpts": [
+    {
+      "line": 1,
+      "text": "{\"label\":\"microscopic origin\",\"elapsed\":0,\"cpuSeconds\":0.0464789770000001}"
+    },
+    {
+      "line": 2,
+      "text": "{\"label\":\"cell\",\"elapsed\":12,\"cpuSeconds\":0.15799490700000013}"
+    },
+    {
+      "line": 3,
+      "text": "{\"label\":\"colony\",\"elapsed\":47,\"cpuSeconds\":0.22399652200000003}"
+    },
+    {
+      "line": 4,
+      "text": "{\"label\":\"habitat\",\"elapsed\":116,\"cpuSeconds\":0.2882960320000001}"
+    },
+    {
+      "line": 5,
+      "text": "{\"label\":\"tissue\",\"elapsed\":196,\"cpuSeconds\":0.38572890700000007}"
+    },
+    {
+      "line": 6,
+      "text": "{\"label\":\"adult emergence\",\"elapsed\":254,\"cpuSeconds\":0.5185050130000001}"
+    },
+    {
+      "line": 7,
+      "text": "{\"label\":\"latest\",\"elapsed\":600,\"cpuSeconds\":3.3094113250000006}"
+    },
+    {
+      "line": 9,
+      "text": "{\"label\":\"regional revelation\",\"elapsed\":924,\"cpuSeconds\":5.860856717}"
+    },
+    {
+      "line": 10,
+      "text": "{\"label\":\"latest\",\"elapsed\":1200,\"cpuSeconds\":9.040521738999999}"
+    },
+    {
+      "line": 12,
+      "text": "{\"label\":\"marine arrival coast\",\"elapsed\":1526,\"cpuSeconds\":13.936875442}"
+    },
+    {
+      "line": 13,
+      "text": "{\"label\":\"marine arrival uplands\",\"elapsed\":1536,\"cpuSeconds\":14.148113096000001}"
+    },
+    {
+      "line": 14,
+      "text": "{\"label\":\"first overseas root\",\"elapsed\":1571,\"cpuSeconds\":14.621999116000001}"
+    },
+    {
+      "line": 15,
+      "text": "{\"label\":\"latest\",\"elapsed\":1800,\"cpuSeconds\":18.457263985}"
+    },
+    {
+      "line": 17,
+      "text": "{\"label\":\"latest\",\"elapsed\":2400,\"cpuSeconds\":29.682480573}"
+    },
+    {
+      "line": 19,
+      "text": "{\"label\":\"marine arrival floodplain\",\"elapsed\":2479,\"cpuSeconds\":31.492730819000002}"
+    },
+    {
+      "line": 20,
+      "text": "{\"label\":\"paid cooperative government\",\"elapsed\":2839,\"cpuSeconds\":40.690584292}"
+    }
+  ]
+}

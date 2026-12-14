@@ -1,0 +1,27 @@
+{
+  "purpose": "Diagnostic regression fixture only, never a fresh life source",
+  "source": "docs/qa/v031/PPAIR/conversion-partnership/checkpoint.json.gz",
+  "runId": "af682d8e-c637-4fd0-b402-8ef27052378e",
+  "sourceRevisions": [
+    {
+      "sha": "318b8af8ad52d34cf3d146356688d86404d1c6f5",
+      "elapsed": 0
+    },
+    {
+      "sha": "1cdf208f79d5e1ead583fd2299d91f5034192c29",
+      "elapsed": 3190.75
+    },
+    {
+      "sha": "b95ece793b0fb2dce6ba162b593374d53a1a2fc0",
+      "elapsed": 3604.75
+    },
+    {
+      "sha": "8a0d33609a860e5c75548ba027533bd9bebfb1b3",
+      "elapsed": 4148.75
+    }
+  ],
+  "elapsed": 4148.75,
+  "checkpointSha256": "1759dfb60900bb95ea39a33b374566a9d13dc05b10e7d31623c43f4c686564ee",
+  "sequence": 759,
+  "eventHash": "627aa126c7badf7658e9c97bd359f4c56e3b56cc366681d8b7a7def3bd549739"
+}

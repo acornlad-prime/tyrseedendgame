@@ -1,0 +1,29 @@
+{
+  "name": "the-long-hunger",
+  "version": "0.77.0",
+  "private": true,
+  "type": "module",
+  "description": "A living incremental strategy game. Begin beneath the world.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.mjs",
+    "test:campaign": "node scripts/run-campaign-tests.mjs",
+    "test:browser": "node scripts/hunger-browser-smoke.mjs",
+    "test:browser:full": "node scripts/browser-smoke.mjs",
+    "fixtures:ui:generate": "node scripts/release-ui-fixtures.mjs generate",
+    "fixtures:ui:check": "node scripts/release-ui-fixtures.mjs check",
+    "fixtures:ui:revalidate": "node scripts/release-ui-fixtures.mjs revalidate",
+    "test:fixtures:construction": "node scripts/release-ui-fixtures.mjs verify-construction",
+    "fixtures:ui:migrate": "node scripts/release-ui-fixtures.mjs migrate",
+    "test:segment": "node scripts/campaign-segment.mjs",
+    "test:segments:unit": "node --test tests/campaign-segment-runner.test.js",
+    "test:segments": "node scripts/campaign-segments.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

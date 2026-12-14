@@ -1,0 +1,5 @@
+.evolution-aftermath-panel{margin:1.2rem 0;padding:1rem;border:1px solid var(--border,#405247);border-radius:.6rem;text-align:left}
+.evolution-aftermath-panel p{line-height:1.6}.evolution-aftermath-panel details{margin:.75rem 0;padding:.65rem;border:1px solid var(--border,#405247);border-radius:.4rem}
+.evolution-aftermath-panel summary{cursor:pointer}.evolution-aftermath-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:.8rem 0}
+.evolution-aftermath-panel button{white-space:normal;text-align:left;min-height:44px;margin:.25rem}.evolution-aftermath-place,.evolution-aftermath-receipt{padding:.75rem;border-left:3px solid var(--accent,#a4c8a0)}
+@media(max-width:600px){.evolution-aftermath-actions{display:grid;grid-template-columns:1fr}.evolution-aftermath-panel button{width:100%;margin:.25rem 0}}

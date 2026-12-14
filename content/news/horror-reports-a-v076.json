@@ -1,0 +1,2561 @@
+[
+  {
+    "id": "N076001",
+    "headline": "The spare key still fits",
+    "body": "Every evening, a neighbor uses the spare key to water the plants in a missing resident's flat. The leaves have begun turning toward the window she opens for them. In an interview carried by the surviving local service, she describes how quickly a home starts needing decisions: milk, rent, a leaking tap. The reported disappearance remains unresolved. She has repaired the tap. She cannot decide whether to buy more milk.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076002",
+    "headline": "Last week's coat",
+    "body": "A dry cleaner has moved an uncollected coat away from the window so its shoulders will not fade. Its owner is among the people still reported missing. Asked why he keeps the garment in its plastic sleeve, the cleaner says that dust works its way into everything. The shop bell sounds during the interview. He looks toward it before finishing the sentence.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076003",
+    "headline": "A name in the shift change",
+    "body": "The workshop foreman still pauses at the missing worker's name before assigning the morning jobs. Nobody has been told to answer for them. An apprentice interviewed beside the running compressor says the pause is worse when everyone anticipates it: conversation stops early, leaving a space around a space. The unresolved disappearance has acquired the precision of a daily sound. It lasts until the next name.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076004",
+    "headline": "Too much soup",
+    "body": "At a shared kitchen, volunteers freeze the extra portion rather than argue about whether it should have been cooked. The resident who usually takes it remains missing in the current community report. Steam fogs the container lid. A cook says she can reduce the recipe tomorrow, then asks a colleague to find another container. They have been having this conversation without quite having it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076005",
+    "headline": "The route people describe with their hands",
+    "body": "Residents discussing the unresolved disappearance keep tracing familiar journeys in the air. A turn, a shortcut, the place where somebody usually stops to talk. Interviewer Sana Rook notices that their hands slow near the end of each route. These are recollections, not new sightings. On the street outside, people can still walk the roads they are describing. That ordinary fact now requires an effort of imagination.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076006",
+    "headline": "An unused bicycle needs air",
+    "body": "A repairer checks the tires of a bicycle belonging to a resident still missing. Rubber loses pressure whether anyone rides or not, he explains. He has permission from the household to keep it usable. His pump makes a small rasp with every stroke. When asked whether the work is hopeful, he says it is maintenance. The distinction holds until he tests the bell.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076007",
+    "headline": "Before anyone says missing",
+    "body": "A bakery customer recalls the interval before the disappearance was reported, when absence could still be explained with an errand or a late start. She had put an order aside and complained about the wasted shelf space. The current case remains unresolved. During the interview, she wraps a fresh loaf with brisk, angry movements. She says she would like to make the same complaint again.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076008",
+    "headline": "The dog walker changes the conversation",
+    "body": "A neighbor caring for a missing person's dog asks interviewers to stop describing the animal as waiting faithfully. It needs exercise and somebody to wash its bowl. The reported absence supplies no ending for that story. At the corner, the dog pulls toward an interesting smell and the neighbor follows. She calls this a relief: one creature in the household can still have a simple reason for turning left.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076009",
+    "headline": "Someone must open the shutters",
+    "body": "The small repair shop opens late because another keyholder has to cross town. Its usual opener remains missing. A customer offers to help lift the stiff shutter, and the resulting noise briefly ends the conversation about the disappearance. Inside, unfinished repairs sit in their familiar places. Nobody has taken over the stool nearest the light. Customers stand while they explain what needs fixing.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076010",
+    "headline": "A familiar voice in an ordinary recording",
+    "body": "A household interviewed about the unresolved case keeps a mundane recording of the missing resident explaining how to reset a troublesome appliance. There is no appeal, omen or final message in it. The speaker becomes impatient with a button and starts again. A relative says that impatience is the part they replay. Afterward, the appliance carries on working, untroubled by the voice that taught them.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076011",
+    "headline": "The neighborhood learns to knock",
+    "body": "People checking on one another after the reported disappearance have begun agreeing on when to knock. A resident says an unexpected knock can make a whole room stop breathing for a moment, while no knock leaves too much room for thought. They settle on visits after supper. The arrangement solves a small problem. Outside the doorway, the larger absence remains exactly where it was.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076012",
+    "headline": "The unfinished game",
+    "body": "Regulars at a community club have left a board game unfinished since one of its players was reported missing. Now somebody needs the table for a repair class. They photograph the pieces and put them away. Nobody calls it giving up. In the interview, a club member describes carefully separating the pieces by color, then losing track of which bag should hold the missing player's turn.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "brief",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076013",
+    "headline": "No one owns the last ordinary hour",
+    "body": "The oral-history interviewer asks residents what they remember from before the disappearance was reported. At first, everyone offers the most ominous detail they can find. A light left on. An interrupted errand. A conversation that seems, afterward, to have been shorter than it should.\n\nThen a shop assistant describes an argument about the price of washing powder, and the room briefly becomes recognizable. Somebody laughs. Somebody else remembers being annoyed with the missing resident and begins to explain why, then stops because annoyance now feels disloyal.\n\nThe interviewer asks them to finish. An unresolved disappearance can make an entire ordinary life look like preparation for its final known moment. These residents are trying to resist that transformation. They remember bad jokes, small debts, generosity offered awkwardly. No account resolves the case. What emerges is harder to reduce to a warning: a person who occupied time before other people began searching through it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "expanded",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076014",
+    "headline": "The room that cannot remain untouched",
+    "body": "The relative speaking to the local service has come to deal with a damp patch in a missing resident's home. Leaving everything exactly as it was seemed respectful until the ceiling began staining. Now furniture has to move.\n\nShe photographs the room before shifting a chair. Then she takes another photograph because the first one cuts off a lamp. A neighbor holds the ladder while she moves a box of ordinary possessions out of reach of the drip. The work is hot, awkward and necessary. It does not resemble the solemn act she expected uncertainty to demand.\n\nThe case still records an unresolved absence. Repairing the room neither answers it nor places it farther away. By the end of the interview, the chair is in a new position and the floor is covered with sheets. She says she hopes the resident would complain about the arrangement. She does not say she expects to hear the complaint.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "expanded",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076015",
+    "headline": "What the searcher's meal sounds like",
+    "body": "At a meal shared by residents discussing a reported disappearance, forks scrape plates with unusual clarity. People who have spent the day exchanging recollections run out of things to repeat. A volunteer brings more bread, and several people thank her too loudly.\n\nThe recording was made for a community account of living with an unresolved case. It contains no dramatic discovery. Somebody asks whether an earlier description was accurate. Somebody else admits they cannot remember and has been repeating a neighbor's version. They work backward until the borrowed details have been separated from what each person actually saw.\n\nThen the meal resumes. A resident says the difficult part is not constant fear but the return of appetite. You become hungry while somebody is missing. You want the bread passed. The microphone catches the basket moving across the table and, beneath it, people making room for a need they feel ashamed to have.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "expanded",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076016",
+    "headline": "A staircase with an acoustic problem",
+    "body": "People in the building can identify one another by their steps. The resident carrying groceries pauses at the turn. The worker on the early shift takes the stairs quickly. Someone always catches a heel on the same loose strip.\n\nA tenant describes this to a reporter after a neighbor's disappearance enters the community case. Since then, an ordinary footfall can assemble an expectation before she has time to think. The expectation ends when another person comes into view. It is not a sighting; it is the building continuing to make its familiar noises.\n\nDuring the interview, a delivery worker climbs the stairs and apologizes for getting the floor wrong. The tenant gives directions. Her voice is perfectly ordinary until the worker leaves, when she asks to pause the recording. Outside her door, the loose strip has been repaired. There are people keeping the building in good order while its residents wait for an answer they cannot maintain into existence.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "expanded",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076017",
+    "headline": "The household budget includes uncertainty",
+    "body": "In a recorded household interview, a family member spreads the coming month's expenses across the kitchen table. The person who normally shares them remains missing. Electricity will still be charged; the window still needs repairing. Uncertainty has not persuaded any of these things to become uncertain too.\n\nA relative suggests postponing a small purchase. Another asks whether postponement has become a way of refusing to say anything about the future. The argument is about a kettle. Everyone in the room knows it is also about the unresolved disappearance, but nobody can find a useful way to conduct that second argument.\n\nThey eventually borrow a kettle from next door. The neighbor brings it over with the cord tied in a loose loop and asks nothing about what the loan means. For a few minutes, the household can agree on a practical action without making it stand for a verdict. Water begins to heat while the expenses remain spread out beside it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "expanded",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076018",
+    "headline": "Keeping company without keeping watch",
+    "body": "A community group has started offering company to households affected by the reported disappearance. One volunteer explains the difference between visiting and watching: a visitor can talk about the weather, help carry something, or be told to go home. A watch turns every movement near the window into a possible signal.\n\nDuring a recorded visit, the people in the room sort a box of tangled cables. None of the cables has any connection to the case. This is why the task was chosen. They argue mildly about what an obsolete adapter once belonged to, and the disagreement has a welcome answer: somebody finds the matching appliance.\n\nThe disappearance remains unresolved when the visit ends. Nobody has been persuaded to stop worrying. The volunteer leaves after washing a cup and asks when another ordinary visit would be useful. On the recording, the household member takes a long time to choose a day. Choosing still means expecting to occupy it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "missing persons",
+    "format": "expanded",
+    "trigger": "anomaly",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A reported community hunting case still records missing people; their fate remains unresolved."
+    ]
+  },
+  {
+    "id": "N076019",
+    "headline": "The world has another kind of living thing",
+    "body": "A natural-history guide ends her tour early after receiving the confirmed observation report. In the final gallery, specimens are arranged beneath labels that have helped generations understand what belongs with what. She does not remove any labels. Instead she tells visitors that the living world has become harder to sort. A man asks whether the new organism has a place in the collection. She looks toward the locked specimen cabinets.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076020",
+    "headline": "The bell rings through the announcement",
+    "body": "A lesson continues on the far side of a classroom wall while adults hear the first confirmed organism report in the hall. Multiplication tables carry through the plaster. Teacher Deniz Quill says the sound made the announcement feel briefly impossible: such information ought to have required every other sound to stop. The lesson ends on schedule. People remain in the hall after there is nothing more to hear.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076021",
+    "headline": "The observer had brought the wrong word",
+    "body": "'Obstruction,' the road worker says in the preserved interview. 'That was the first word I used.' It belonged to fallen branches, parked vehicles and things a crew could eventually remove. The observation established an organism. He remembers repeating his first description to a colleague and hearing it become absurd halfway through the sentence. On the recording, he laughs once at the mistake, then asks to start again.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076022",
+    "headline": "The map was open on the bonnet",
+    "body": "The survey team had a map weighted down with a work glove when they made the recorded observation. Familiar roads surrounded the place where the living organism had entered their attention. A witness describes looking from map to site, then back again, expecting one to explain the other. A gust lifted the paper and someone caught it automatically. That useful, ordinary reflex is what the witness remembers most clearly.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076023",
+    "headline": "A sermon without a comparison",
+    "body": "The speaker at a small gathering in the reporting region sets aside the comparison he had prepared for the discovery news. Familiar beasts, punishment and tests of faith would all give the observation a story before anyone understands it, he tells the room. He asks instead what people need from one another tonight. The answers concern company, meals and someone to remain available after the lights are out.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076024",
+    "headline": "Customers hear it between prices",
+    "body": "The market radio announces the verified sighting between a price report and the usual advertising break. A stallholder reaches to turn it up, then realizes her hand is wet from rinsing vegetables. She dries it on her apron while the bulletin continues. By the time the volume rises, the announcer is repeating the central fact. Shoppers have stopped comparing prices without putting down the things they were holding.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076025",
+    "headline": "A meter reader stops counting doors",
+    "body": "The meter reader's archived testimony begins with the number she had reached on an ordinary route. She will not repeat the number publicly because it would identify a household. What matters, she says, is that she kept counting after noticing the organism. Her working mind continued toward the next familiar task while another part struggled to recognize what was there. She eventually stopped with her pencil touching an unfinished figure.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076026",
+    "headline": "Mother hears it twice",
+    "body": "The confirmed discovery bulletin reaches a household in a language the mother understands less easily than her daughter. The daughter translates it, and the mother asks her to repeat the sentence without simplifying it. They are standing over laundry, each holding an end of a sheet. Neither lets go. Later the daughter says she had never felt a translation become heavy before. They fold the sheet only after the second telling.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076027",
+    "headline": "The lens cap in the pocket",
+    "body": "A witness to the organism remembers putting a lens cap in his pocket, taking it out, and putting it back. The camera gave him steps to follow while the observation refused to become familiar. In his preserved account, he says he kept touching the cap through the fabric to check it was there. 'It was something I knew the shape of without looking,' he explains.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076028",
+    "headline": "The first job left unfinished",
+    "body": "The site worker's archived statement says he had been checking a loose fastening when he noticed the organism. He tightened it before alerting his colleague, then worried afterward about the delay. The colleague remembers it differently: the first normal thing anyone had done after seeing something they could not classify. They agree on the observation. Neither can explain why the small completed repair figures so strongly in the account.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076029",
+    "headline": "A cue nobody follows",
+    "body": "The discovery bulletin interrupts a community theatre rehearsal through a phone left near the stage. Actors cluster around it while a stagehand waits with the lighting cue still held. The confirmed organism has entered the room without becoming part of the play. Eventually an actor asks to stop for the evening. The stagehand brings up the working lights, revealing unfinished scenery that suddenly looks comforting in its obvious artificiality.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076030",
+    "headline": "The background keeps moving",
+    "body": "A window cleaner interviewed after the discovery bulletin describes hearing it from a radio behind an open window. Traffic continued below; somebody laughed in another room. He says he had expected knowledge of an unfamiliar organism to arrive with a visible change in the sky. Instead he finished the pane in front of him. The glass became clearer while his understanding of the world became less so.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "brief",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076031",
+    "headline": "The plumb line beside something alive",
+    "body": "The scaffolder's preserved account begins with a hanging plumb line. He had been using it to make an ordinary judgment about alignment when the organism was observed. The small weight remained steady enough to serve its purpose. Nothing about the tool explained why his own judgment had become difficult.\n\nHe called a colleague over and asked them to look without saying what they should see. In the interview, both witnesses remember this courtesy with irritation. Each had wanted the other to provide a name first. Naming it would have meant somebody understood it well enough to begin the next practical sentence.\n\nThey did establish that they were looking at a living organism. They did not finish the work they had been doing. The scaffolder wound the line around its holder with the care he normally reserves for avoiding tangles. Asked why that detail stayed with him, he says the cord was willing to become smaller. It fitted in the space he had brought for it.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "expanded",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076032",
+    "headline": "The quiet after somebody said alive",
+    "body": "The installation crew's recorded testimony contains an argument about who first said alive. Nobody disputes the observation itself. They disagree because the word divided their memory of the job into before and after, and each remembers being the last person to understand.\n\nA worker had been balancing a tool against his boot. When the discussion changed from an unfamiliar obstruction to an organism, he put it down flat. Another remembers reaching for a drink and forgetting to swallow immediately. Their accounts offer no grand instant of recognition, only small bodily hesitations as familiar work stopped making sense.\n\nThe surviving reporting source preserves the disagreement rather than resolving it. The crew eventually left their observation as an observation, not a diagnosis. In the interview, one worker says the silence afterward felt like waiting for instructions from a person who had stepped out of the room. Then he corrects himself: there had never been such a person. That was what they were slowly realizing.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "expanded",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076033",
+    "headline": "The family argument over the volume",
+    "body": "When the confirmed discovery is replayed, one household member wants the radio louder and another wants it switched off. Their interview is recorded later, after they have stopped arguing about the knob and begun arguing about what each of them was trying to do.\n\nThe person asking for volume says a real observation should be heard properly. The person asking for silence says that repeating it in every room makes the house feel unable to contain anything else. Both can quote the central announcement almost exactly. Neither has been withholding the news from the other.\n\nThey settle on listening together at agreed times. During the interview, ordinary sounds slowly fill the spaces between their answers: a cup touching a saucer, a chair shifting, somebody walking upstairs. The organism remains real when the radio is quiet. The household is learning the less dramatic fact that a person must sometimes turn away from a thing without deciding it has ceased to exist.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "expanded",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076034",
+    "headline": "The haircut continues on one side",
+    "body": "The barber has completed one side of a haircut when the confirmed discovery bulletin comes through the radio. His customer asks him to stop clipping so they can hear. In the mirror, the unfinished haircut gives the room an absurdly ordinary problem while the announcer establishes an unfamiliar living organism as a fact.\n\nOther customers look toward the mirror rather than directly at one another. A person near the door begins to speak, stops and listens again. The barber lowers the clippers onto the counter. Their vibration continues against the surface until he remembers to switch them off.\n\nAfter the bulletin, the seated customer asks whether they can finish. The barber says yes with more relief than the question seems to require. He resumes at the uneven edge, making a small correction whose result he can see immediately. In the later account, both men remember being grateful for the haircut. It gave them a reason to remain together without having to know what to say.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "expanded",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076035",
+    "headline": "Listening at the laundrette",
+    "body": "The laundrette's machines keep turning through the discovery bulletin. A customer interviewed afterward remembers the clothing most clearly: familiar sleeves rising behind round windows, disappearing, then rising again. The confirmed report about the organism reached a place designed around cycles that people trust to finish.\n\nNobody stopped a machine. Someone offered a chair to a person who had been standing. The proprietor had to repeat that a wash was ready because its owner was listening to the radio. All of these things appear in the recorded account without becoming omens. They are what people did while an extraordinary fact entered an ordinary room.\n\nWhen asked what frightened him, the proprietor says he could not decide which response would look foolish tomorrow: continuing to fold towels or abandoning them. He chose to fold them. The account ends with him explaining a stubborn crease, briefly grateful to be describing something whose behavior he understands.",
+    "place": "Surviving reporting region, 2040",
+    "category": "first recognition",
+    "format": "expanded",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076036",
+    "headline": "The witness unties a boot",
+    "body": "The witness is interviewed after the organism observation, in a place the surviving reporting source can still reach. During the first questions, a bootlace keeps catching beneath the chair leg. The witness frees it twice and then bends down to retie it.\n\nThe interviewer stops recording until the witness says to continue. The knot takes longer than expected. In the retained audio, the witness explains that seeing the organism had made familiar bodily actions feel strangely conspicuous: breathing, standing, keeping balance on uneven ground. A person occupies the world through habits that rarely ask to be noticed.\n\nThe account does not describe an injury or an attack. The disturbance lies in having seen a kind of living thing those habits were not prepared to accommodate. The witness finally finishes the knot and places both feet flat on the floor. Asked whether to return to the sighting, they say yes, but ask the interviewer to sit where they can see another human face while doing it.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "first recognition",
+    "format": "expanded",
+    "trigger": "discovery",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human source has observed the organism or received a delivered observation report; no particular anatomy or outcome is implied."
+    ]
+  },
+  {
+    "id": "N076037",
+    "headline": "The plates did not need a wall",
+    "body": "The surveyor had brought a folding rule. In her recorded field account, she describes holding it closed while looking at the pale overlapping plates of the organism's armored mantle. She had come expecting to measure an obstruction. Beneath the mineral layers was soft living tissue. 'I kept looking for where somebody had fixed it on,' she says. Her unused rule made a neat clicking sound when she folded it again.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records shell capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "shell",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076038",
+    "headline": "The pulse reaches the next section",
+    "body": "The pipe fitter's field recording begins with an apology for breathing into the microphone. Ahead of him, muscular walls contract along the observed living conduit. He has spent his working life hearing movement inside things that stay still. Here the carrier itself participates. He moves his toolbox away from his feet without opening it. 'Everything in there was suddenly for something else,' he says.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records conduit capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "conduit",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076039",
+    "headline": "Under the familiar layer of earth",
+    "body": "A grounds worker describes finding fine feeding tendrils where he expected ordinary roots. Organic matter was being drawn along their walls. He lowered his spade onto the ground rather than pressing it farther in. In the relayed account, he remembers cleaning dirt off the blade afterward, an unnecessary task performed very carefully. 'I wanted one thing I could finish,' he says. The observed feeder remained outside that small completed job.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records feeder capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "feeder",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076040",
+    "headline": "The warmth had an owner",
+    "body": "The witness to the brood nursery remembers unfastening her coat before she understood why the place felt unlike an ordinary work site. The observed chambers belonged to the creature's capacity to grow more living bodies. She fastened the coat again, although that did not change the warmth. In her later account, the nursery frightened her through an ordinary bodily mistake: she had briefly experienced its conditions as pleasant.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records nursery capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "nursery",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076041",
+    "headline": "Light through the collector",
+    "body": "The glazing worker first tried to judge the collector crown by how light passed through it. Translucent membranes supplied familiar visual clues and then defeated his interpretation. This was an operating organ, not glazing stretched over a frame. He lifted his own clear protective visor and looked again. 'I wanted less between my eyes and it,' he says in the preserved account. 'Then I wanted more.'",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records collector capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "collector",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076042",
+    "headline": "The heat was inside the tissue",
+    "body": "The maintenance observer's first note about the metabolic furnace was simply hot. A familiar word delayed the harder observation: the chamber consuming stored matter was inside living tissue. In the recorded account, he describes reaching automatically for the wrench loop on his belt. He did not take out the tool. His fingers stayed hooked through the empty space beside it until somebody asked him a question.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records furnace capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "furnace",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076043",
+    "headline": "No loading bay",
+    "body": "The freight worker watching the observed refinery kept searching for the separation between delivered material and processing equipment. Specialized organs made the distinction less visible than his experience expected. His recorded account contains a long pause after the word inside. He explains that he meant inside the organism, not inside a building. 'I said it wrong the first time because I was hoping for a building,' he says.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records refinery capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "refinery",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076044",
+    "headline": "A folded place to grow",
+    "body": "The observer describes the mobile nursery's compact reserve and feeding surface enclosed in folded growth chambers. Nothing departed during the account. The unsettling feature was how much ordinary work the anatomy gathered into one body. A worker standing beside the observer kept checking the wheels of his own handcart. He later said he wanted to look at something whose ability to move was obvious and uncomplicated.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records mobile_nursery capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "mobile_nursery",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076045",
+    "headline": "They were living bodies",
+    "body": "A road worker's preserved statement records the moment he recognized the creature's armed groups as bodies rather than equipment. He had been looking for operators. The observation did not become an attack in his account; the recognition was enough. He moved his lunch bag from the ground to his lap. Asked why, he says he wanted to feel its small ordinary weight and know exactly what he was holding.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records armed-groups capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "armed-groups",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076046",
+    "headline": "The edge of a plate",
+    "body": "In the observer's drawing, an overlapping mineral plate ends above soft tissue. He has drawn the edge repeatedly, pressing hard enough to mark the sheet beneath. The witnessed shell bothered him because its protective layers looked manufactured until he tried to locate a manufacturer. In the accompanying testimony, he says he studied his own fingernails afterward. They supplied an answer that made him feel less comfortable, not more.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records shell capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "shell",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076047",
+    "headline": "The artery beside the work",
+    "body": "The observer kept laying his measuring tape straight, then looking toward the muscular conduit. Material passed through living walls while his tape insisted on a rigid line. In the field account, the contrast became almost comic before it became unbearable. He rolled the tape up and left the measurement unfinished. No connection was severed. A worker had simply reached the edge of what he could treat as an ordinary job.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records conduit capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "conduit",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076048",
+    "headline": "The soil came off the boot",
+    "body": "A witness to the feeder brushed soil from a boot with the usual impatient gesture. Then she watched the fine tendrils drawing organic matter along their walls and stopped. The dirt she had discarded belonged to the same physical world as that appetite. In her later interview, she remembers picking her foot up again, then putting it down. She could not think of a different place to stand.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "brief",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records feeder capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "feeder",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076049",
+    "headline": "What the armored mantle covered",
+    "body": "The building inspector's preserved account starts with a familiar professional error: he looked at the organism's armored mantle as if it had been installed. Pale mineral plates overlapped above soft tissue. He searched for the places a person would have reached to fasten one layer over another.\n\nThen he recognized the mistake. The protection belonged to the body. There was no separate building underneath it waiting to be described in the vocabulary he had brought. He stepped back far enough to see his colleague in the same view, a human being wearing a hard hat beside anatomy that supplied its own armor.\n\nIn the interview relayed by the surviving source, he remembers the chin strap more clearly than the rest of the colleague's face. It was twisted. He wanted to point it out and could not make the minor correction sound reasonable. They finished the observation without touching the structure. Later, he untwisted his own strap and found that his hands were shaking with effort.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "expanded",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records shell capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "shell",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076050",
+    "headline": "A working line without machinery",
+    "body": "The utility worker had agreed to describe what observers could see of the living conduit. He expected the difficult part to be scale or access. In the preserved field account, the difficult part was a pulse.\n\nMuscular walls contracted along the artery. He followed the movement with his eyes and waited for a motor to account for it. His colleague asked what he was looking for. The worker answered pump, then heard how inadequate the answer sounded. The process belonged to the tissue in front of them.\n\nThey made their observation without approaching or interrupting the connection. During the later interview, the worker brought an ordinary section of hose to illustrate how automatically he separates a thing carrying material from a thing doing work. He held it between his hands and tried to make the comparison useful. Then he put it on the floor. The hose remained where he left it, a passive object, and he stared at it with unexpected gratitude.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "expanded",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records conduit capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "conduit",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076051",
+    "headline": "The nursery was already a place",
+    "body": "The witness's account of the brood nursery avoids describing a birth. What she recorded was an operating structure with growth as its function, chambers belonging to the organism's capacity to make living bodies. The distinction matters, but it does not remove the memory that follows.\n\nShe had taken off a glove to adjust her recording equipment. The familiar movement exposed her hand beside the unfamiliar anatomy, and for a moment her own skin became part of what she was noticing. She looked at the small marks on her knuckles, then at the nursery, then put the glove back on.\n\nIn the testimony preserved outside the observation site, she says she had expected to fear an event: something emerging, moving or attacking. None of those things occurs in this account. The structure itself was enough. A living body contained the means for further bodies, and she stood beside it with an instrument designed to turn a brief visit into something she could stop remembering on purpose.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "expanded",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records nursery capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "nursery",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076052",
+    "headline": "The crown took the light",
+    "body": "The observer's sketch of the collector crown includes the ordinary sky behind it. He says he added the sky because otherwise the translucent membranes looked like an isolated specimen. In the field, they had belonged to the same light falling on his sleeves and the ground around his feet.\n\nThe crown was an operating collection organ. Light and heat served the body through living membranes. He knew the functional description before approaching the observation, yet found himself waiting for the more familiar signs of machinery: a support label, a cable, some evidence of assembly separate from growth.\n\nIn the archived interview, he describes trying to shade his eyes without blocking his colleague's view. The small courtesy continued while both watched something neither could make ordinary. His colleague eventually asked him to lower his arm. He did, and the light reached his face again. That sensation is where his account ends, because it placed his own body and the observed organ inside the same simple physical fact.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "expanded",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records collector capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "collector",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076053",
+    "headline": "Heat without a shift change",
+    "body": "The furnace technician was asked to comment on an observed metabolic furnace because he knew hot working spaces. His preserved account begins with all the things his experience taught him to seek: access, controls, separation between a process and the people responsible for it.\n\nThe observed chamber used stored matter inside living tissue. It was not his workplace translated into an unfamiliar material. He could recognize a function while misunderstanding almost everything about how to stand in relation to it. He kept finding himself reaching toward a control that existed only in the layout of a machine he had once operated.\n\nThe observation ended without intervention. Later, interviewed in the surviving reporting community, he demonstrated the habitual reach with an embarrassed smile. His arm moved easily to the old position. He did it again, slower. The body remembers work, he said. Then he looked at his hand and asked the interviewer to keep the second demonstration, because it showed how difficult it was to stop making the wrong thing familiar.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "expanded",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records furnace capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "furnace",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076054",
+    "headline": "The chambers fitted inside the folds",
+    "body": "The logistics worker's account of the mobile nursery starts with an involuntary act of planning. Seeing reserve, feeding surface and growth chambers gathered into folded anatomy, he began mentally dividing the structure into separate loads. It was how he understood anything that might need moving.\n\nNo departure occurs in the preserved observation. The structure's capacity is the subject. Yet he found the folded arrangement difficult to leave in the present tense. His trade kept supplying a route, a destination and an imagined arrival, none of which the observation established.\n\nHe stopped making notes and held the pencil against his thumb until his colleague asked for it. In the later interview, he recalls the little triangular pressure mark left on his skin. He was relieved by its trivial cause. The nursery had made practical experience feel like a machine running without permission inside his head. Giving away the pencil interrupted it long enough for him to look again at the anatomy actually present.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "living structure",
+    "format": "expanded",
+    "trigger": "visible_growth",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records mobile_nursery capability. No new construction, production, movement, damage or growth rate is inferred.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "mobile_nursery",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076055",
+    "headline": "No fallow season for a mouth",
+    "body": "The agronomy lecturer begins with a field left fallow. Roots remain, insects move through the soil, and next season still belongs in the explanation. Then he turns to the confirmed ecological feeding report. What the organism takes becomes part of another living demand. The comparison troubles the farmers gathered in the surviving reporting region more than the unfamiliar vocabulary does.\n\nTheir questions arrive in the language of work. What would they look for from a tractor? What should they tell somebody who insists that all damaged ground eventually comes back? The lecturer separates those questions from what this observation can answer. He does not offer a recovery timetable.\n\nAfter the meeting, a grower rubs dried soil from a boot onto the pavement. He usually apologizes for the mess. This time he looks down at it for a while. The interview ends with him scraping the remaining earth carefully into the verge, an ordinary habit performed with an attention it never needed before.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "expanded",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076056",
+    "headline": "The observation lasted longer than the description",
+    "body": "The ecological observer's preserved account uses one short phrase for the event: the organism was feeding. Watching took longer. Living material that had belonged to the surrounding ecology was becoming available to another body. The observer remembers shifting the strap of her equipment from one shoulder to the other. 'It kept being a physical thing I was standing there to see,' she says. 'The words finished much sooner.'",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076057",
+    "headline": "The gardener puts down the fork",
+    "body": "The ecological feeding bulletin reaches a gardener while he is turning compost. He drives the fork into the heap and leaves it upright. Around the tines, ordinary decay has made rich, warm material from things he once cut back. The creature's appetite has made the work feel briefly unfamiliar. He eventually resumes, naming the jobs aloud: turn this side, wet that corner, leave the rest. His own small cycle still has instructions.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076058",
+    "headline": "Every living thing had a separate name",
+    "body": "The field observer says she began the ecological feeding account by naming what she could identify, then found herself switching to the collective word biomass. It was easier to keep saying. In the preserved testimony, she returns to the smaller names as far as her knowledge allows. The organism's feeding had already made individual distinctions seem irrelevant. She did not want the ease of her own account to finish that work.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076059",
+    "headline": "A fisher describes the food beneath the catch",
+    "body": "A fisher responding to the ecological feeding bulletin talks about all the living things a catch depends on that never appear in a market display. He draws the relationships with a wet finger on a tabletop. The marks dry while he is still explaining them. The observation does not establish a local fishery loss. His concern is how easily an appetite can be discussed without naming the world that feeds it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076060",
+    "headline": "The plates go back into the cupboard",
+    "body": "After hearing the ecological feeding bulletin, a household abandons its argument about whether leftovers are worth keeping. Someone finds smaller containers; someone clears a shelf. No local shortage has been announced. The news has simply made discarding food feel less automatic. During the recorded account, a child asks whether the organism would eat the scraps. An adult closes the container before answering that the question is not theirs to test.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076061",
+    "headline": "A farmer refuses the word waste",
+    "body": "The interview turns when the farmer hears dead leaves called waste. He names what uses them, what grows beneath them and what his own work would cost without those processes. The organism's ecological feeding is the reason for the conversation. Material can appear idle while sustaining a place, he says. Beside his chair, a leaf tracked indoors breaks into fragments under a visitor's shoe.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076062",
+    "headline": "The recordist leaves the quiet in",
+    "body": "A field recordist listens alone to an archive made before the reported ecological feeding. Her finger rests on the control she usually uses to shorten uninteresting pauses. Through the headphones come wind, faint calls and noises she never identified. She lets the quiet passages run. Later she says they had once seemed empty because she was waiting for a featured sound. Tonight she hears how much living went on without one.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076063",
+    "headline": "The inventory has roots",
+    "body": "A student responding to the ecological observation says she first imagined the creature taking from a storehouse. Her biology instructor asks her to picture the supposed goods making the storehouse livable. The distinction changes the discussion. Feeding draws on a living system rather than a pile awaiting collection. On her way home, the student stops at a tree planted through the pavement and looks at the space allowed for its roots.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076064",
+    "headline": "The remedy stays in the shed",
+    "body": "A grower hears the confirmed ecological feeding bulletin and walks toward the shed where he keeps familiar pest treatments. Halfway through taking out a container, he stops. Nothing in the report has told him that this remedy applies. He returns it to the shelf without opening it. The surviving community's account records his anger afterward: he had wanted work to do, and reached for the thing that made him feel competent.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076065",
+    "headline": "The grass drawing covers the second sheet",
+    "body": "After the feeding news, a child drawing a patch of grass runs out of paper below the soil line. Her parent tapes another sheet underneath. The additional space fills with roots and small creatures, including several the child has invented because she knows things live there but not their names. The parent leaves those labels as questions. They finish with a drawing too tall for the refrigerator and look for another place to hang it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076066",
+    "headline": "The seed collector talks about patience",
+    "body": "The seed collector's response to the feeding observation concerns time. A collection can preserve possibilities, she says, but a seed is not the whole place it might eventually grow in. Rain, soil and other life are part of the bargain. She weighs a small envelope in her palm during the interview. Its lightness used to seem efficient. Tonight it also describes how much a packet cannot carry.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076067",
+    "headline": "The watering can waits on the path",
+    "body": "The confirmed ecological feeding report comes through a gardener's headphones while she is watering a narrow planted strip. She sets the can down and watches a little water settle into the soil. The plants in front of her have not become evidence of the distant event. They have become harder to regard as decoration. She removes the headphones and finishes watering by hand, close enough to notice the small spaces between stems.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "brief",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076068",
+    "headline": "The strip beside the road",
+    "body": "The road worker is trimming growth in the surviving reporting community when the ecological feeding bulletin comes through his colleague's radio. He stops with the cuttings gathered against one boot. For years, he has understood this narrow strip through the task of keeping it from spreading onto the road.\n\nHe describes looking down and noticing how many different shapes were caught in the pile. A colleague asks whether he is going to finish clearing it. He says yes, then takes longer than usual. Nothing in the bulletin establishes damage to this roadside. The reported appetite has changed what the ordinary work looks like.\n\nIn the recorded account, he is embarrassed by how small the realization sounds. The strip had never been empty, even when he drove past without looking. He puts the cut material where it is normally collected and resumes the job. The account ends with the scrape of his rake, a familiar sound made by a man paying unfamiliar attention.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "expanded",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076069",
+    "headline": "An archive of what ordinary abundance sounded like",
+    "body": "The recording is explicitly older than the feeding event. A field recordist plays it in the surviving community because listeners keep asking what an ecosystem is supposed to sound like. She explains that no single recording can answer, but ordinary attention can begin somewhere.\n\nThere are calls, pauses, interference from wind and a faint noise she never managed to identify. A listener asks whether the unidentified sound came from the organism. It did not establish any such thing, she says; mystery in an old recording is not retroactive evidence. Then she lets the sequence play without commentary.\n\nThe confirmed ecological feeding remains the reason people have gathered. What the archive supplies is a sense of simultaneous lives, each pursuing something small. Afterward, the recordist says she used to trim long quiet passages for impatient audiences. She keeps them now. People need time to hear that a living place contains more than the loudest event anyone has noticed.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "expanded",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076070",
+    "headline": "The grower who stopped calling it empty ground",
+    "body": "The grower describes an uncultivated strip he once wanted cleared. In his account, it was awkward land: hard to work, difficult to reach, rarely worth discussing. The confirmed feeding observation has made him reconsider the word empty, though it has not transformed him into someone who knows every species living there.\n\nDuring the interview, he names what he does know. The strip holds water differently from the worked soil. Small creatures move through it. Roots occupy ground he had treated as unused because they did not belong to a crop. He is talking about his own surviving surroundings, not claiming to reconstruct the feeding site.\n\nAsked whether the creature has made him more protective, he says it has made him embarrassed by a habit of description. An appetite sees material it can use. He would prefer his own understanding of a place to contain more than that. The interview ends with him struggling to name a plant beside the path.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "expanded",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076071",
+    "headline": "The field account has dirt in the fold",
+    "body": "The ecologist's notes from the feeding observation have dried grit trapped in the fold of the page. During the interview, she brushes it out and then stops, looking at the small scatter on the table. It was ordinary material carried away on her own hands.\n\nThe observed organism had been taking living material from an ecology that already used it. Her notes record that fact, but the movement of her hand has supplied an uncomfortable comparison. She had also carried something away, without noticing until it became an inconvenience in a clean room.\n\nShe does not equate the acts or use the comparison to soften the creature's feeding. Instead she gathers the grit onto a scrap of paper and continues the account. What troubles her is how easily place becomes substance once separated from where it belonged. The preserved testimony includes the sound of the little paper packet being folded, carefully enough that nothing spills while she speaks.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "ecological feeding",
+    "format": "expanded",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076072",
+    "headline": "A land surveyor confronts a biological boundary",
+    "body": "The surveyor interviewed after the feeding report can locate an ownership boundary with professional confidence. What she cannot do is make that line describe where living dependencies stop. Roots, water and animals do not organize themselves around a property's paperwork.\n\nConfirmed ecological feeding has made the distinction newly urgent to the people asking her questions. They want to know what belongs to the affected place and what belongs safely elsewhere. She explains that a map can answer one version of that question without answering the other. No new spread or downstream consequence is being claimed in the interview.\n\nAt the end, she folds her measuring equipment with practiced care. She likes work that allows an answer to be checked. Her unease comes from knowing that precise boundaries can still invite imprecise comfort. In the surviving street outside, a plant has grown through a small crack between adjoining properties. She points it out, then says it is only an example.",
+    "place": "Surviving reporting region, 2040",
+    "category": "ecological feeding",
+    "format": "expanded",
+    "trigger": "feeding",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "Surviving human evidence establishes ecological feeding or a directly observed harvest; human consumption and supply-chain failure are not implied."
+    ]
+  },
+  {
+    "id": "N076073",
+    "headline": "The observer lowers the binoculars",
+    "body": "The custody witness lowered the binoculars to wipe sweat from the eyepieces. Without the lenses, the people held by the organism were harder to distinguish. That change in his own view made him hesitate. In the preserved account, he describes raising the instrument again although he had already completed the observation. 'They were still there when I wasn't looking,' he says. He disliked how much effort that simple fact required.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076074",
+    "headline": "The lawyer starts with the person",
+    "body": "A lawyer responding to the captivity report begins her public explanation with the people held, rather than the creature holding them. Listeners keep asking how familiar protections can operate without a familiar custodian. She cannot give those protections a working route merely by naming them. Yet she names them carefully. An observer at the discussion says it was the first time that evening the captives sounded like people with claims, rather than objects of fear.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076075",
+    "headline": "The parcel is packed before the question",
+    "body": "A volunteer hears that people remain held by the organism and starts assembling a parcel from ordinary donated supplies. Only after folding the cloth does she ask where it could be sent. There is no delivery arrangement in this account. She puts the supplies back slowly, keeping the cloth folded. In the later interview, she says her hands had wanted the emergency to be the kind they already knew how to answer.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076076",
+    "headline": "A greeting stopped in the wrist",
+    "body": "The witness to continuing custody remembers beginning to raise a hand toward the people held. It was the reflex of somebody entering a shared space, an acknowledgment offered before thought. She stopped before completing the gesture. The organism's custody was not an ordinary encounter. In her preserved testimony, she demonstrates the unfinished movement, palm turning slightly outward. The interviewer says it looks like something waiting to be completed.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076077",
+    "headline": "The question about night",
+    "body": "During a call-in discussion of the captivity observation, a listener asks how people held by an organism experience night. The presenter cannot answer for the captives. Instead, a support worker explains why listeners keep imagining familiar routines in unfamiliar custody. Bedtime gives fear a schedule. Outside the studio in the surviving reporting region, the evening lights come on while the question remains without a witness able to answer it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076078",
+    "headline": "A prayer refuses to finish the story",
+    "body": "At an open gathering prompted by the current captivity report, participants ask for the people held to remain named as living human concerns. They avoid a service that sounds like mourning and a celebration that sounds like rescue. The difficult middle leaves long silences between speakers. One attendee says the silence was useful because it did not make her choose an ending merely to remain in the room.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076079",
+    "headline": "The child's question goes to the adults",
+    "body": "In an education discussion about the custody report, a child asks who tells the organism that it has to let people go. The adults begin with the familiar language of rules, then realize that the question is about enforcement. The teacher does not pretend the two are the same. Later she says the class understood the difference quickly. It was the adults who needed time to bear it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076080",
+    "headline": "The observer searches for a doorway",
+    "body": "The custody observer kept trying to place a doorway into his understanding of the people held by the organism. He knew it was an expectation carried from human buildings. Still, his attention returned to the search. In the relayed field account, he says he finally looked at his own boots to interrupt it. They pointed toward a situation his experience could name as captivity without showing him an ordinary way through.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076081",
+    "headline": "Hope becomes a shared chore",
+    "body": "People meeting about the current captivity report disagree over whether practical preparation expresses hope or tempts disappointment. They settle the argument by making tea and clearing the room together. A participant describes hope afterward as something less like a feeling than refusing to let exhaustion make the decision. Nobody at the gathering announces a rescue. The work they can do tonight is simply to remain available to one another.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076082",
+    "headline": "The captive is not a unit of argument",
+    "body": "A radio caller discussing the custody observation wants the people held to prove his wider theory about the creature. Another caller interrupts to ask what happens to them in his explanation. The exchange becomes quieter. Captivity has made human beings into evidence for strangers, the host observes. She asks the discussion to return to their continuing needs before anyone tries to make the organism easier to understand through them.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076083",
+    "headline": "A visitor remembers the small requests",
+    "body": "A former prison volunteer interviewed about the captivity news recalls the ordinary requests she used to hear: a better pen, a message passed, a mistake corrected. She offers no testimony from the current captives. Her memory is a reminder that being held does not reduce a person to their confinement. The organism's custody is the reported fact. Somewhere inside that fact are needs larger than survival and smaller than history.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076084",
+    "headline": "The night cleaner sets an alarm",
+    "body": "A night cleaner hears the current captivity report while setting an alarm for her next shift. She cancels it, then sets it again. The people held by the organism remain captive while her own body still requires sleep and her employer expects her at work. In the community's recorded account, she says she felt ashamed of the small number on the screen. Then she plugged the phone in beside her bed.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "brief",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076085",
+    "headline": "Looking through glass at people held",
+    "body": "The observation equipment made the people in custody easier to distinguish and the witness's own position harder to bear. In his preserved account, he describes repeatedly adjusting the focus even after the image was clear. Adjusting something offered work for his hand while the actual condition remained beyond it.\n\nThe people were still held by the organism. The account does not convert their custody into a completed rescue, or imagine what they were thinking. It stays with the observer's practical failure to stop treating a controllable instrument as if controlling it might alter the scene.\n\nA colleague eventually asked to take a turn. The witness handed over the equipment with unnecessary instructions about the focus. Then he stood with nothing to hold and realized how much he had been using the instrument as a task. In the later interview, he says the waiting was worse without it. He could still see enough to know that looking away had not changed anything.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "captivity",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076086",
+    "headline": "A public question about obligations",
+    "body": "The captivity report prompts an argument in the civic hall about whether obligations can remain meaningful when there is no clear means of enforcing them. A speaker lists the treatment owed to any person held against their will. A listener demands to know how a list can affect the organism.\n\nThe speaker answers that inability to deliver a right is a failure to be faced, not a reason to erase the person who has it. The distinction does not satisfy everyone. Several people have come seeking an action, and language feels intolerably small beside continuing custody.\n\nYet the discussion changes when a participant asks who will speak about the captives if every sentence must first guarantee an outcome. Nobody can make that guarantee. They agree to keep the issue in public discussion without pretending that discussion has freed anyone. Outside, the hall's caretaker waits with the keys. He does not hurry the last people out, though the meeting has passed its allotted time.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076087",
+    "headline": "The gloves had to come off",
+    "body": "The mechanic hears the continuing custody report while removing a pair of work gloves. One catches on a rough fingernail. He pulls harder, then stops and works it loose carefully. The ordinary moment is the first part of his recorded account he can describe without borrowing language from the bulletin.\n\nThe people held by the organism have become horribly present to him through the ease of his own movement. He can take off a glove, walk outside, decide to eat. None of those actions requires another being to release him. He stands beside the bench after both gloves are off, uncertain what to do with that freedom for the next few seconds.\n\nEventually he answers a colleague's question about a repair. The practical answer comes easily. Later he says this disturbed him too: how quickly skill can resume while the mind continues carrying something it cannot repair. He finishes the job, washes his hands and listens for the next custody report without expecting his work to have changed it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076088",
+    "headline": "The waiting room is a borrowed room",
+    "body": "The support gathering has borrowed a room usually used for dance practice. Tape marks on the floor indicate positions from another activity. As people discuss the continuing captivity observation, a volunteer moves chairs so nobody has to sit facing the mirrors.\n\nThe room does not belong to the emergency. After the meeting, it must be cleared for the next booking. A participant resents this at first, then says the ordinary schedule provides a limit her own thoughts have lost. People can remain held while a meeting ends; ending the meeting does not settle their fate.\n\nAt the agreed time, attendees stack the chairs together. Someone finds a scarf and asks whose it is. The answer comes promptly from the doorway, a small resolved question that makes several people turn. They arrange to remain in contact without announcing any new operation or outcome. Then the volunteer removes the temporary sign, revealing the dance class's hours beneath it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076089",
+    "headline": "An ordinary preference matters in captivity",
+    "body": "A speaker at a public response to the custody report asks listeners to think about a harmless preference they would dislike losing: a particular drink, a way of sitting, quiet while eating. Then she asks why discussions of captives so quickly reduce human needs to bare endurance.\n\nShe is not claiming to know the conditions inside the organism's custody. Her point concerns the people listening outside it. Once held, human beings can become so completely identified with danger that their ordinary selves disappear from the account. The confirmed observation says they remain captive. It does not make them interchangeable.\n\nThe conversation afterward becomes specific in a different way. People describe their own ridiculous habits, some with embarrassed laughter. The exercise does not lighten the custody report. It makes the lives enclosed by it feel less abstract. A participant says she will remember the discussion whenever she hears the word people delivered as if it were merely a quantity.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076090",
+    "headline": "A meeting that ends without closure",
+    "body": "The facilitator asks attendees discussing the captivity report what they need before going home. The question is deliberately smaller than what they need in order to feel safe. Some ask for company on the walk. Someone wants a person available to answer a telephone. Another asks everyone to stop saying that good news must be close because they have waited so long.\n\nThe current observation establishes continuing custody. Time spent worrying has not purchased a different outcome. Saying this aloud is painful, but several attendees describe it as less exhausting than having to accept an optimistic forecast politely.\n\nThey exchange practical arrangements for the evening. No route, operation or release is announced. At the door, a participant asks whether a meeting can be useful if everyone leaves with the same terrible fact. The facilitator answers by offering to carry a bag down the stairs. The participant hands it over. They go slowly because the stairwell light has a short timer.",
+    "place": "Surviving reporting region, 2040",
+    "category": "captivity",
+    "format": "expanded",
+    "trigger": "captivity",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A current human custody observation establishes people still held; rescue, release, arrival, processing and individual identities are not inferred."
+    ]
+  },
+  {
+    "id": "N076091",
+    "headline": "The appetite included people",
+    "body": "The confirmed account is read aloud in a workers' canteen: people have been consumed by the organism. Cutlery continues for a moment after the sentence, then stops in scattered places. A worker interviewed later remembers being angry at his own plate. Eating had become a comparison he could neither use responsibly nor avoid. The canteen resumes serving because the living still need a meal, and nobody knows how to make that feel ordinary.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076092",
+    "headline": "A funeral director asks what can be offered",
+    "body": "The funeral director responding to confirmed human consumption discusses practices that do not depend on possessing remains. The event account names no individual here, and the interview is not a death notification. She demonstrates how a gathering can make room for grief without inventing a body to bury. Her hands keep returning to the edge of the empty lectern. She says her profession usually has something physical to arrange.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076093",
+    "headline": "The biological term reaches the bus",
+    "body": "A passenger hears the confirmed consumption report through another rider's radio and asks for the word to be repeated. It sounds clinical enough to have passed through her attention. On the second hearing she understands that people became material for the creature. The bus continues through the surviving reporting community. She misses her stop while trying to reconcile the sentence with everyone around her carrying bags and talking about supper.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076094",
+    "headline": "The butcher declines an easy comparison",
+    "body": "Asked to respond to the verified human-consumption event, a butcher refuses the interviewer’s suggested analogy. His trade has enough vocabulary to make a brutal comparison sound effortless. That is why he will not make it. He washes his hands before continuing, though the interview has interrupted no work. He says the people in the report deserve to remain people even when the organism has treated them as something it can use.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076095",
+    "headline": "A memorial before a monument",
+    "body": "At an informal gathering after the confirmed consumption report, participants leave a space at the center rather than inventing individual stories they cannot verify. The emptiness is deliberate and difficult to look at. A mason attending the gathering says a monument usually gives grief an edge the hand can find. This evening people stand around a fact that has become physical only through their refusal to fill the space.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076096",
+    "headline": "The lesson stops at the microscope",
+    "body": "A student studying ordinary tissue hears the confirmed human-consumption report and stops looking through the microscope. On the bench, the prepared slide remains an orderly teaching object. The biological language she has been learning now contains people consumed by the organism. She caps the instrument before leaving her seat. In the later account, she says closing something was the only action she could think to complete without having to explain herself.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076097",
+    "headline": "No lesson can be extracted cleanly",
+    "body": "A public speaker tries to turn the confirmed consumption event into a lesson about human arrogance. Someone in the audience asks him to stop using the victims as the ending of an argument. He folds his prepared remarks and sits down. The gathering continues without a moral. One attendee says this was harder to bear, but more respectful: the creature's feeding had already used people once.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076098",
+    "headline": "The ordinary word body",
+    "body": "A tailor responding to the confirmed consumption report describes her work through shoulders, reach and the way people move while trying on clothes. The word body usually means somebody becoming comfortable in a garment. The report has made that word difficult to say without another meaning intruding. She continues pinning a sleeve during the interview. Each adjustment is directed toward a person who will have preferences about how it feels.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076099",
+    "headline": "A city hears itself eating",
+    "body": "In the surviving reporting community, the consumption bulletin plays over the sound of food preparation. A cook later describes the chopping, scraping and boiling that suddenly became impossible to ignore. The confirmed event concerns human beings consumed by the organism; ordinary hunger has acquired a terrible neighboring meaning. She finishes the meal anyway. The people waiting for it should not have to prove their grief by going without it.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076100",
+    "headline": "The name inside the helmet",
+    "body": "A volunteer checking protective equipment hears the confirmed consumption bulletin with a helmet turned upside down in her hands. Human beings have been processed by the organism as material. Inside the helmet, a colleague has written a name in untidy letters so it can be returned after training. She runs her thumb beside the ink without touching it. Then she checks the strap again and puts the helmet with its owner's gloves.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076101",
+    "headline": "The grief arrives in a hardware aisle",
+    "body": "A shopper describes hearing the confirmed consumption report while choosing a replacement door handle. She continued comparing finishes for several minutes before the meaning caught up with her. In the recorded account, she rejects the idea that this delay showed indifference. The ordinary task had given her mind somewhere to stand. She left the shop with the handle, then sat outside unable to remember why the old one needed replacing.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076102",
+    "headline": "Witness is a job that continues afterward",
+    "body": "The surviving reporting service carries an interview about the burden of communicating confirmed human consumption. The speaker describes the pressure to make the account vivid enough to be believed and restrained enough to remain bearable. Neither pressure changes the completed event. At the end, the interviewer asks what would help. The answer is to stop requesting a more memorable sentence when the existing one already says what happened.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "brief",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076103",
+    "headline": "The swimming lesson after the announcement",
+    "body": "The instructor at the surviving community's pool has heard the confirmed human-consumption report before starting the adult swimming class. She watches students arrange themselves at the edge, embarrassed by their ordinary bodies: a scar, a belly, a movement they cannot make gracefully.\n\nThe news changes how she hears those small apologies. People consumed by the organism have been described through biological material. Here the same physical reality contains effort, preference and a woman who wants to learn without getting water in her ears. The instructor becomes unusually patient with the complaint.\n\nNothing about the lesson answers the event. She does not turn it into a speech. She helps students practice a movement and waits while they recover confidence. In her recorded account afterward, she says she needed to spend time with bodies doing something other than representing their vulnerability. The class ends with towels, wet footprints and people making arrangements for next time, plans spoken awkwardly but without asking her permission to exist.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "expanded",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076104",
+    "headline": "A public silence without a number",
+    "body": "At the gathering following the confirmed human-consumption event, organizers have chosen a period of silence without attaching it to a numerical claim. The report establishes the event, but this gathering is not a count of the dead. Participants stand in the surviving community's square while normal activity continues at its edges.\n\nA delivery worker moves a trolley around the group. Someone closes a nearby window. A child asks a question too softly for the recording to catch. The silence is neither complete nor protected from the world, and several people later say that made it harder to retreat into ceremony.\n\nWhen the gathering ends, a participant explains that she had expected a shared gesture to make the fact more manageable. Instead, it made her notice how many separate people were trying to live beside it. The organism has consumed human beings. A crowd can acknowledge that sentence together without turning it into something finished enough to leave behind.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "expanded",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076105",
+    "headline": "The upholsterer chooses a softer edge",
+    "body": "The upholsterer has a chair turned upside down on a bench when the verified consumption report comes through. A human body has been reduced in the news to something the organism could process. Beneath his hands is an object whose design assumes a person will remain a person long enough to sit comfortably.\n\nHe spends too long adjusting an edge that probably would not have troubled its owner. A colleague tells him it is already adequate. He says he knows and keeps working. The recorded account follows this small stubbornness rather than an argument about what anyone ought to feel.\n\nWhen the chair is finished, he sits in it himself and shifts his weight. He says the extra work was not useful as a response to the deaths. It was useful as a reminder of what his own work is for. Someone will lean back, notice a little comfort or fail to notice it, and continue with a day that belongs to them.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "expanded",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076106",
+    "headline": "A meal served after the announcement",
+    "body": "The community kitchen has already begun preparing food when the confirmed consumption bulletin arrives. A volunteer asks whether serving should pause. Another points out that people have come because they need to eat. Neither suggestion sounds adequate in the room where they are standing.\n\nThey continue the work more quietly. Vegetables are washed, pots moved, places set. The recorded account does not present these actions as defiance or healing. They are ordinary necessities taking place after people have learned that the organism has consumed human beings. Their own bodily needs now feel uncomfortably visible.\n\nDuring service, a guest thanks a volunteer and then apologizes for thanking her at such a time. The volunteer asks him not to apologize for being hungry. Later she admits that she needed to hear the sentence herself. The kitchen closes with its usual cleaning. There is no ceremonial final act, only hands putting away what the next meal will require.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "expanded",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076107",
+    "headline": "The shoes lined up by the pool",
+    "body": "The lifeguard on duty in the surviving reporting community hears the confirmed consumption bulletin during a break. Returning to the pool, she notices shoes left in pairs beneath the benches. Each pair belongs to a particular body moving through the building, a person who will expect to find them in the same place.\n\nShe finds herself checking the pairs without knowing what she is checking for. The organism's consumption of human beings has made familiar human arrangements look vulnerable in a way she cannot translate into her ordinary safety tasks. There is no local incident in this account.\n\nShe resumes watching the water. A swimmer asks where the lost-property box is, and she gives directions. The question helps because it has an answer. In the later interview, she says she was relieved when the swimmer found the missing item and went back to the changing room. A small belonging had returned to its ordinary place without having to stand for anything larger.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "expanded",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076108",
+    "headline": "The witness to the response, not the deaths",
+    "body": "The photographer is documenting the surviving community's response to the verified consumption event. She has no images of the people consumed and refuses to stage substitutes. Instead she records people encountering the news in ordinary surroundings, with their permission and without asking them to look more affected.\n\nOne photograph shows a worker folding a cloth repeatedly while listening. Another shows the backs of an audience facing an unseen speaker. A third contains a room after a gathering, with chairs slightly out of line. None depicts the event itself. Together they describe its arrival in lives that continue beyond it.\n\nAsked which image matters most, the photographer chooses one she did not take: a listener who asked to be left alone. She says the report already describes people used by another living thing. The response should preserve the ability of those still present to refuse being used, even for an account intended to honor the loss.",
+    "place": "Surviving reporting region, 2040",
+    "category": "human consumption",
+    "format": "expanded",
+    "trigger": "consumption",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "An exposed completed person-processing event has a valid native receipt and surviving human witness; no exact count or named individual fate is invented."
+    ],
+    "eventKinds": [
+      "people-processed"
+    ]
+  },
+  {
+    "id": "N076109",
+    "headline": "The nervous system in the weather slot",
+    "body": "The communal television is still mounted above the barometer. During the cortex report, customers glance between the neural structure described by observers and the instrument's neat promises of rain or clearing. A retired electrician asks for the sound to be raised. Nobody asks the usual question about tomorrow's weather. The room has encountered a different kind of forecast: living organization whose next act is not available on the dial.",
+    "place": "Surviving reporting region, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established."
+    ],
+    "capability": "cortex"
+  },
+  {
+    "id": "N076110",
+    "headline": "The folded chamber beside the observer",
+    "body": "The observer's pencil pauses at the folded nerve chamber. She has recorded cortex tissue, but the folds keep tempting her to add a familiar human outline around them. She turns the sketch sideways to break that habit. In the relayed field account, she recalls the paper becoming damp where her palm held it. Her own body had left the clearest thing on the page that she could immediately explain.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076111",
+    "headline": "The chess clock is still running",
+    "body": "News of the observed cortex reaches the chess club while a player's clock is running. He does not notice until his opponent taps the casing. The report concerns neural anatomy belonging to the organism; the player has already begun imagining its next move. He presses the clock and then laughs unhappily. Across the board is an opponent whose rules he knows, waiting patiently for him to return.",
+    "place": "Surviving reporting region, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established."
+    ],
+    "capability": "cortex"
+  },
+  {
+    "id": "N076112",
+    "headline": "A face shield reflects a human face",
+    "body": "At the cortex observation, a witness tries to describe the folded chamber to a colleague. His own face appears faintly in the colleague's protective visor, superimposed on their view. He shifts position to lose the reflection. In the preserved account, he says the human face made the nerve structure easier to misread. Without it, he could see more accurately and understand less comfortably what he was looking at.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076113",
+    "headline": "The drawing with no eyes",
+    "body": "The field illustrator has left room for a legend beside her sketch of the observed nerve chamber. She notices that the blank spaces make the structure resemble a face and changes the layout. The correction feels trivial until she shows both versions to her colleague. In the surviving source's interview, the colleague says the first picture looked as if it might answer a question. The corrected one simply occupied the page.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076114",
+    "headline": "A battery changes hands",
+    "body": "The recorder needs a fresh battery during the cortex observation. One observer holds out a hand and the other places the replacement in it without being asked twice. The small exchange interrupts their view of the organism's folded neural structure. In the archived testimony, they both mention it. They had been looking at nerve tissue they could describe but not converse with, then briefly returned to an effortless human understanding.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076115",
+    "headline": "The repair shop cannot use its usual test",
+    "body": "A technician responding to the cortex report describes how he tests a familiar machine: provide an input, observe an output, compare it with expectations. The method suggests questions, he says, but the organism is not equipment designed to satisfy a human specification. The observed nerve chamber remains a fact beyond his bench. He switches on a repaired radio, relieved when it does exactly what its owner expects.",
+    "place": "Surviving reporting region, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established."
+    ],
+    "capability": "cortex"
+  },
+  {
+    "id": "N076116",
+    "headline": "The microphone points the wrong way",
+    "body": "A sound recordist accompanying the observation has turned a microphone toward the nerve chamber before realizing why. The cortex is present; a voice has not been established. In the preserved account, she describes lowering the instrument and recording her colleague's description instead. 'I was waiting for it to make the kind of noise I would know how to answer,' she says. Her equipment had made the expectation look professional.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "brief",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076117",
+    "headline": "Beside a chamber that offered no face",
+    "body": "The observers took turns describing the cortex so that neither had to keep looking without speaking. Their preserved account records folded neural anatomy, a structure they could identify from outside. It contains no access to an interior voice or a reason for what the organism might do next.\n\nA witness remembers being troubled by the absence of a face. She kept shifting her position as if another angle would reveal where to direct attention socially. Her colleague noticed and asked whether something had changed. She said no, embarrassed that she had been trying to solve an anatomical fact with a habit learned from speaking to people.\n\nWhen the observation ended, the colleague asked for help fastening a case. They bent over it together, each understanding immediately which part the other needed held. The witness describes that brief cooperation at unusual length in the later interview. She says she had not known how much of ordinary life depends on another mind being available in familiar ways.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "expanded",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076118",
+    "headline": "The scale bar and the folds",
+    "body": "The anatomical sketch includes a scale bar, labels and the observer's initials. It should be an object that makes a difficult subject easier to return to. In the accompanying field testimony, the observer says drawing the nerve chamber had the opposite effect.\n\nAt first she tried to finish quickly, using familiar conventions to turn the folds into an arrangement she could recognize. Her colleague asked her to draw what was visible more slowly. She began again. The second sketch contained fewer assumptions and gave her less comfort. Cortex anatomy was present without the human expression her first drawing had quietly supplied.\n\nThe testimony is preserved by the surviving reporting source, separate from any claim about the organism's intentions. The observer remembers packing the sketches between stiff boards so they would not crease. Then she looked at the boards for a long moment. She had spent the visit describing folds and was leaving with an unusually strong wish to keep something flat.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "expanded",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076119",
+    "headline": "The phone held beside the nerve chamber",
+    "body": "The communications worker was checking a field handset when the cortex observation was recorded. A colleague spoke from a short distance away, and the voice reached him twice: once through air, once through the earpiece. He adjusted the volume and looked back toward the organism's folded nerve chamber.\n\nThe preserved account returns repeatedly to that doubled human voice. It belonged to a person he knew how to answer. The neural anatomy in front of them offered no comparable exchange. Seeing the structure made him want to hear something from it, although the observation established no voice at all.\n\nHe lowered the handset, then asked his colleague to repeat the routine test. Later he admitted that the equipment did not need another check. He wanted the familiar sequence: a call, a recognizable answer, confirmation that another person had heard. The colleague obliged without asking why. Their little exchange remained in the recording beside the description of the cortex, intelligible in a way the observed tissue was not.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "expanded",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  },
+  {
+    "id": "N076120",
+    "headline": "The observer asks for a cup of water",
+    "body": "The field account of the cortex ends with a request for water. The observer has spent the session trying to describe neural anatomy without turning its folded chamber into the seat of an invented human personality. She speaks carefully, stops, and finally asks her colleague for the cup sitting beside the equipment.\n\nThe colleague passes it over. She drinks and begins laughing, then explains that the exchange was exactly what her attention kept expecting from the organism: an ordinary request understood by somebody else. The observed cortex could not be made into that somebody by her need for it.\n\nThe surviving reporting source retains this portion of the testimony with the observer's permission. It contains no revelation about the creature's thoughts. It records a human being noticing how much she relies on responses she rarely has to question. When the interviewer later asks whether the cup had been empty or full, she answers immediately: full. That small certainty is the last word in the account.",
+    "place": "Archived field account via surviving reporting source, 2040",
+    "category": "neural observation",
+    "format": "expanded",
+    "trigger": "neural",
+    "theaterIds": [],
+    "siteIds": [],
+    "requiresInhabitedTarget": false,
+    "prerequisites": [
+      "A surviving human observation explicitly records cortex capability; minds, memories, communication and remote influence are not established.",
+      "This authored land-based scene requires a terrestrial actual event theater, not merely a terrestrial reporting office. Earlier scene detail remains historical if that locality is later lost."
+    ],
+    "capability": "cortex",
+    "eventTheaterIds": [
+      "eu_atlantic",
+      "eu_central",
+      "eu_eastern",
+      "af_north",
+      "af_west",
+      "af_central",
+      "af_east_south",
+      "as_west",
+      "as_south",
+      "as_china",
+      "as_northeast",
+      "as_southeast",
+      "as_north",
+      "na_northern",
+      "na_us",
+      "na_mexico",
+      "sa_amazon",
+      "sa_andes",
+      "sa_southern",
+      "oc_australia",
+      "oc_pacific",
+      "an_refuges"
+    ]
+  }
+]

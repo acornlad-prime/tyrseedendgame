@@ -1,0 +1,72 @@
+/** Pure projected rendering. No native action, quote or private-state probes. */
+const escape = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const rows = v => Array.isArray(v) ? v : [];
+const number = v => Number.isFinite(v) ? v.toLocaleString('en-US', { maximumFractionDigits: 1 }) : 'Not observed';
+const data = p => escape(JSON.stringify(p));
+const reason = q => q?.reason || q?.message || '';
+const button = (label, action, payload, why = '') => `<button type="button" class="small-button secondary" data-action="${escape(action)}" data-life-payload="${data(payload)}"${why ? ` disabled title="${escape(why)}"` : ''}>${escape(label)}</button>`;
+const blocked = why => why ? `<p class="blocked-reason">${escape(why)}</p>` : '';
+const metric = (label, value) => `<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`;
+const select = (field, label, choices, selected) => `<label>${escape(label)}<select data-conflict-field="${field}"><option value="">Choose a known option</option>${choices.map(c => `<option value="${escape(c.value ?? c.id)}"${String(c.value ?? c.id) === String(selected ?? '') ? ' selected' : ''}>${escape(c.name)}</option>`).join('')}</select></label>`;
+const input = (field, label, value, min, max, step = 1) => `<label>${escape(label)}<input type="number" data-conflict-field="${field}" value="${escape(value)}" min="${min}" max="${max}" step="${step}"></label>`;
+const live = j => ['active', 'working'].includes(j.status);
+function groupPicker(groups, field, label, selected = []) {
+  return `<fieldset><legend>${escape(label)}</legend>${groups.length ? groups.map(g => `<label><input type="checkbox" data-conflict-field="${field}" value="${escape(g.id)}"${selected.includes(g.id) ? ' checked' : ''}>${escape(g.name)} at ${escape(g.siteName)} · ${number(g.bodies)} bodies · ${number(g.readiness * 100)}% ready</label>`).join('') : '<p>No available local formation under your command. Existing assignments remain committed.</p>'}</fieldset>`;
+}
+function previewCard(preview, picker) {
+  if (!preview?.payload || !preview.result) return '';
+  const p = preview.payload, q = preview.result, site = id => [...rows(picker.sources), ...rows(picker.targets)].find(t => t.id === id)?.name || 'Reviewed place';
+  return `<section class="conflict-native-preview" tabindex="-1" aria-label="Review exact objective"><h4>Review this exact commitment</h4><p>Quoted at ${number(preview.time)} seconds. Confirmation checks the current support, target and commitments again.</p><p>${escape(site(p.sourceId))} → ${escape(site(p.targetId))}. Changing the draft above leaves this reviewed order unchanged. Review again to change the order.</p><p>${rows(p.groupIds).length} selected formations here${preview.kind === 'corridor' ? ` and ${rows(p.targetGroupIds).length} far-end formations` : ''}. Those same bodies are assigned when you confirm.</p><dl class="living-earth-metrics">${Number.isFinite(q.support) ? metric('Supply paid now', `${number(q.support)} kg`) : ''}${Number.isFinite(q.attention) ? metric('Attention committed', number(q.attention)) : ''}${Number.isFinite(p.withdrawAt) ? metric('Withdrawal threshold', `${number(p.withdrawAt * 100)}% surviving capital`) : ''}</dl>${blocked(reason(q))}${q.ok === true ? button('Commit this reviewed objective', `life-conflict-${preview.kind}`, p) : '<p>No commitment has been made.</p>'}<button type="button" class="small-button secondary" data-conflict-preview-dismiss="true">Dismiss review</button></section>`;
+}
+function objectiveForm(option, picker, draft, preview, selectedSite) {
+  const kind = option.id, sourceId = draft.sourceId || selectedSite || picker.sources?.[0]?.id, shared = `${select('sourceId', 'Send from a body you command', rows(picker.sources), sourceId)}${!['evacuation', 'sever', 'organ'].includes(kind) ? select('targetId', 'Exact destination', rows(picker.targets), draft.targetId) : ''}`;
+  const target = kind === 'organ' ? select('organTarget', 'Currently witnessed operating anatomy', rows(picker.organs).map(o => ({ value: JSON.stringify({ targetId: o.siteId, organId: o.organId }), name: `${o.name} at ${o.siteName}` })), draft.organId ? JSON.stringify({ targetId: draft.targetId, organId: draft.organId }) : '')
+    : kind === 'sever' ? select('connectionTarget', 'Actually witnessed connection', rows(picker.connections).map(c => ({ value: JSON.stringify({ targetId: c.targetId, connectionId: c.connectionId }), name: c.name })), draft.connectionId ? JSON.stringify({ targetId: draft.targetId, connectionId: draft.connectionId }) : '')
+      : kind === 'evacuation' ? select('departureTarget', 'Already funded and known civilian departure', rows(picker.departures).map(d => ({ value: JSON.stringify({ sourceId: d.sourceId, targetId: d.targetId, departure: { system: d.system, id: d.id } }), name: d.name })), '') : '';
+  const reviewed = preview?.kind === kind;
+  return `<details data-key="conflict-draft-${escape(kind)}"${reviewed ? ' open' : ''}><summary>${escape(option.name)}</summary><p>${escape(option.goal)}</p><div class="conflict-objective-form" data-conflict-form="${escape(kind)}"><div class="faction-grid">${shared}${target}${input('support', 'Supply from the sending body (kg)', draft.support ?? 40, 20, 2000)}${kind === 'corridor' ? input('targetSupport', 'Supply from far endpoint (kg)', draft.targetSupport ?? 40, 20, 2000) : ''}${input('withdrawAt', 'Withdraw below this fraction of initial capital', draft.withdrawAt ?? .5, .1, .9, .05)}</div>${groupPicker(rows(picker.groups), 'groupIds', 'Choose available formations at the sending body', rows(draft.groupIds))}${kind === 'corridor' ? groupPicker(rows(picker.groups), 'targetGroupIds', 'Commit separate formations already at the far endpoint', rows(draft.targetGroupIds)) : ''}<p>${escape(option.outcome)}</p><button type="button" class="small-button secondary" data-conflict-preview="true">Review exact costs and permission</button></div>${reviewed ? previewCard(preview, picker) : ''}</details>`;
+}
+function objectiveCard(j) {
+  const mine = j.actorId === 'player';
+  return `<article class="project-card conflict-objective"><h3>${escape(j.name)} · ${escape(j.targetName)}</h3><p>${escape(j.goal)}</p><p>${escape(j.status)}${mine ? ` · ${number((j.progress || 0) * 100)}% progress · ${number(j.survivorGroups)} surviving formations · ${number(j.supportRemaining)} kg unused operation supply` : ' · locally witnessed operation'}</p>${j.reason ? `<p>${escape(j.reason)}</p>` : ''}${mine && live(j) ? button('Withdraw surviving commitments', 'life-conflict-cancel', { id: j.id }, j.cancelReason || '') : ''}</article>`;
+}
+function withdrawalChoices(view) {
+  const v = view.strategicOperations;
+  if (!v?.withdrawals?.length) return '<p>The current branch has no reviewed withdrawal manifest. Prepare a surviving destination and choose the actual mobile organs and reserves in the branch withdrawal controls.</p>';
+  return `<p>Your branch withdrawal selection supplies these manifests. Change its selection there, then review the real sacrifice here. Cargo and surviving formations must arrive before abandonment.</p>${v.withdrawals.map(w => `<article class="project-card"><h4>Withdraw from ${escape(v.siteName)} to ${escape(w.targetName)}</h4><p>Preserve ${number(w.reserve)} kg loose reserves, ${rows(w.manifest).length} selected mobile organs and ${rows(w.groupIds).length} actual formations. Pay ${number(w.fee)} kg coordination and ${number(w.relocationFees)} kg relocation fees; passage supplies are also paid separately.</p><p class="blocked-reason">Leave ${number(w.fixedCapital)} kg fixed anatomy/infrastructure and all unselected reserves behind. What remains is abandoned only after the selected people and material arrive.</p>${button('Commit this covered withdrawal', 'life-conflict-withdrawal', { sourceId: w.sourceId, targetId: w.targetId, manifest: w.manifest, reserve: w.reserve, rearGuardIds: w.rearGuardIds, confirm: true }, typeof w.reason === 'string' ? w.reason : 'Review the current withdrawal cost first.')}${blocked(w.reason)}</article>`).join('')}`;
+}
+export function conflictRecoveryPanel(state, view, helpers = {}) {
+  const v = view?.livingConflict; if (!v?.visible) return '';
+  const active = rows(v.objectives).filter(live), ended = rows(v.objectives).filter(j => !live(j)), picker = v.picker || {};
+  return `<section class="panel conflict-recovery-panel" aria-label="Strategic objectives"><div class="eyebrow">Real aims, real commitments</div><h2>Operations with a purpose</h2><p>Assign bodies and supplies to a specific objective. People, surviving formations and material remain under their existing authority.</p>${rows(v.warnings).map(w=>`<p class="warning" data-key="public-warning-${escape(w.siteId)}-${escape(w.description)}"><strong>${escape(w.siteName)}: ${escape(w.status)}</strong>. ${escape(w.description)}</p>`).join('')}${active.map(objectiveCard).join('')}${rows(v.options).filter(o => o.id !== 'withdrawal' && (o.id !== 'organ' || rows(picker.organs).length)).map(o => objectiveForm(o, picker, helpers.conflictDraft?.[o.id] || {}, helpers.conflictPreview, state?.selectedSite)).join('')}<details data-key="conflict-covered-withdrawal"><summary>Cover a real branch withdrawal</summary>${withdrawalChoices(view)}</details>${rows(v.plans).length ? `<details><summary>Publicly disclosed human preparations</summary>${v.plans.map(p => `<article><h3>${escape(p.name)} · ${escape(p.siteName)}</h3><p>${escape(p.status)}. ${escape(p.description)}</p><p>${escape(p.reason)}</p></article>`).join('')}</details>` : ''}${ended.length ? `<details><summary>Past objectives (${ended.length})</summary>${ended.map(objectiveCard).join('')}</details>` : ''}</section>`;
+}
+function recoveryQuote(label, kind, r, q) {
+  const why = q?.ok === true ? '' : reason(q) || 'Review the current recovery cost first.';
+  return `<div class="conflict-recovery-choice"><h4>${escape(label)}</h4>${q?.ok === true ? `<p>Processing costs ${number(q.fee)} kg${q.makeup ? `; replacement tissue requires another ${number(q.makeup)} kg` : ''}. ${number(q.duration)} supplied seconds${q.amount ? `; ${number(q.amount)} kg is assigned from this finite lot` : ''}.</p>` : ''}${button(label, `life-conflict-${kind}`, { id: r.id, ...(q?.siteId ? { siteId: q.siteId } : {}), ...(kind === 'salvage' && q?.ok ? { amount: q.amount } : {}) }, why)}${blocked(why)}</div>`;
+}
+export function conflictRuinsPanel(state, view, helpers = {}) {
+  const v = view?.livingConflict; if (!v?.visible) return '';
+  const siteId = helpers.siteId || state?.selectedSite, all = helpers.allSites === true;
+  const ruins = rows(v.ruins).filter(r => all || r.siteId === siteId), work = rows(v.work).filter(j => all || j.siteId === siteId), cuts = rows(v.cuts).filter(c => all || [c.fromId, c.toId].includes(siteId));
+  if (!ruins.length && !work.length && !cuts.length) return '';
+  return `<section class="panel conflict-ruins-panel" aria-label="Finite ruins and recovery"><h2>What remains here</h2><p>Ruins contain only recoverable material set aside at its real loss. Previous cumulative losses do not produce new stock. Processing takes fresh local food and supplied time.</p>${ruins.map(r => `<article class="project-card"><h3>${escape(r.organId ? r.organId.replaceAll('_', ' ') : 'Branch remnants')} · ${escape(r.siteName)}</h3><dl class="living-earth-metrics">${metric('Still retained', `${number(r.remaining)} kg`)}${metric('Recovered', `${number(r.recovered)} kg`)}${metric('Used in restoration', `${number(r.restored)} kg`)}${metric('Irreversible loss', `${number(r.irreversible)} kg`)}</dl>${r.ownerId === 'player' ? `${recoveryQuote('Recover remaining material', 'salvage', r, r.salvage)}${r.organId ? recoveryQuote('Restore this exact organ', 'restore', r, r.restore) : ''}` : '<p>Another actor retains this material claim.</p>'}</article>`).join('')}${cuts.map(c => `<article class="project-card"><h3>${escape(c.fromName)} ↔ ${escape(c.toName)}</h3><p>${c.current ? escape(c.status) : 'Previously severed; present condition unconfirmed.'}</p>${c.current && c.status === 'severed' ? recoveryQuote('Repair the actual connection', 'repair', c, c.repair) : ''}</article>`).join('')}${work.map(j => `<article class="project-card"><h3>${escape(j.kind)} · ${escape(j.siteName)}</h3><p>${escape(j.status)}${j.actorId === 'player' ? ` · ${number((j.progressFraction || 0) * 100)}% complete · ${number(j.remainingMaterial)} kg still assigned` : ''}. ${escape(j.reason || j.description || '')}</p>${j.actorId === 'player' && live(j) ? button('Stop further processing', 'life-conflict-cancel', { id: j.id }) : ''}</article>`).join('')}</section>`;
+}
+/** Called only after a deliberate preview click. The host owns transient state. */
+export function parseConflictPreview(button) {
+  const form = button?.closest?.('[data-conflict-form]'); if (!form) return null;
+  const kind = form.dataset?.conflictForm; if (!['corridor', 'evacuation', 'sever', 'reclaim', 'organ'].includes(kind)) return null;
+  const payload = {}, allowed = new Set(['sourceId', 'targetId', 'support', 'targetSupport', 'withdrawAt', 'groupIds', 'targetGroupIds', 'organTarget', 'connectionTarget', 'departureTarget']);
+  for (const field of form.querySelectorAll('[data-conflict-field]')) {
+    const key = field.dataset?.conflictField; if (!allowed.has(key)) continue;
+    if (['groupIds', 'targetGroupIds'].includes(key)) { payload[key] ||= []; if (field.checked) payload[key].push(field.value); }
+    else if (['support', 'targetSupport', 'withdrawAt'].includes(key)) { if (field.value.trim() === '' || !Number.isFinite(Number(field.value))) return null; payload[key] = Number(field.value); }
+    else if (['organTarget', 'connectionTarget', 'departureTarget'].includes(key)) {
+      if (!field.value) continue;
+      let value; try { value = JSON.parse(field.value); } catch { return null; }
+      if (!value || typeof value !== 'object') return null;
+      for (const name of ['sourceId', 'targetId', 'connectionId', 'organId']) if (typeof value[name] === 'string') payload[name] = value[name];
+      if (value.departure && ['human', 'institution', 'incorporation'].includes(value.departure.system) && typeof value.departure.id === 'string') payload.departure = { system: value.departure.system, id: value.departure.id };
+    } else if (field.value) payload[key] = field.value;
+  }
+  return { kind, payload };
+}

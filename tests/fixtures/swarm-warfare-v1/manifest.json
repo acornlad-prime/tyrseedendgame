@@ -1,0 +1,25 @@
+{
+  "schema": 33,
+  "classification": "Authored funded local scenario followed exclusively through native quarter-second operations; not earned campaign pacing.",
+  "sourceCommit": "7adea1c5c4f822c5f8fc907daf3f5759a9bd69f6",
+  "uncommittedSourceHashes": {
+    "src/living-conflict.js": "6e7fd8a04b80a2d4921d8679b2b513848e8ce8ca26dbbd83ead650ff470076b8",
+    "tests/helpers/swarm-warfare-engine-fixture.js": "190d61aef7d7565ddae5f0c6328ab3826cd0d2776e602cd732eac9e52e1db98e"
+  },
+  "decodedSha256": "09169d80e392b88278da21ced18580c4337c196503b77cff18d503a75031185d",
+  "states": {
+    "boundary": {
+      "elapsed": 300.25,
+      "sha256": "4a6f5797a40e60204df78f05d32b7283019dab06f3d3f3d74c49589714ab8d9f"
+    },
+    "rescue": {
+      "elapsed": 420.25,
+      "sha256": "0f7bfcc4958c930c6d5e602349661f8c37b07cee1b23e4be6ea0971ff02659b4"
+    },
+    "damaged": {
+      "elapsed": 515.25,
+      "sha256": "48ff9f882ba38f62f6a0734bbfbb198cf886f1aa8be94866c6196bb7828770ab"
+    }
+  },
+  "provenance": "Generated 22 October 2026 via createSwarmWarfareEngineFixture, public raid start, native capture/custody/return, ordinary paid group movement to authored powered refuge. boundary waits only until original paid alternative preparation expires; rescue is later genuine autonomous paid local response at 420.25s, before battle; damaged uses separate native paid clearance preparation and supplied combat, no forced outcomes. Full first-ever autonomous rescue through arrival passed before caching. No population, statuses, observations, travel or combat granted after initialization."
+}

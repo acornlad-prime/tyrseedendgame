@@ -1,0 +1,38 @@
+/* The visible shape follows native lifecycle state; no decorative fake progress. */
+.hidden-bodies-panel{min-width:0;padding:18px;border-color:#71534c}.hidden-bodies-panel>header,.hidden-body-record>header{display:flex;justify-content:space-between;gap:18px;align-items:start}.hidden-bodies-panel h3{font:27px/1.2 var(--serif);margin:0 0 8px}.hidden-bodies-panel h4{font:23px/1.25 var(--serif);margin:0 0 5px}.hidden-bodies-panel p{font:13px/1.55 var(--sans);margin:7px 0}.hidden-bodies-panel small{font:12px/1.45 var(--sans);color:var(--muted)}.hidden-body-record{margin-top:14px;padding:16px;border:1px solid #765b50;border-radius:5px;background:linear-gradient(110deg,#26241c,#211e1b);min-width:0}.hidden-body-place{color:#d0bfa9}.hidden-body-status{text-transform:capitalize;font:12px/1.5 var(--sans);padding:4px 8px;background:#40312a;border:1px solid #8e6c57;border-radius:3px}.hidden-body-anatomy{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px;align-items:start;margin-top:12px}.hidden-body-cutaway{margin:0}.hidden-body-cutaway svg{display:block;width:100%;max-height:180px;background:radial-gradient(ellipse,#59392c55,#171b1700)}.hidden-body-cutaway figcaption{font:11px/1.45 var(--sans);color:#c3b29c;margin-top:7px}.hidden-host-outline{fill:#b59b6d36;stroke:#c3b090;stroke-width:2}.hidden-parasite-filaments{fill:none;stroke:#c38e73;stroke-width:3;stroke-linecap:round}.hidden-body-core{fill:#7b3f3d;stroke:#d6b29a;stroke-width:2}.hidden-colony-thread{fill:none;stroke:#9f7863;stroke-width:3}.hidden-emerged-fold{fill:#6c4c3b;stroke:#d0ac86;stroke-width:2}.hidden-body-cutaway[data-hidden-morphology=emerging] .hidden-emerged-fold{stroke-dasharray:5 3}.hidden-body-cutaway[data-hidden-morphology=isolated] .hidden-host-outline{stroke:#e8b77e;stroke-dasharray:4 3}.hidden-body-facts,.hidden-body-quote{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin:12px 0;font:13px/1.5 var(--sans)}.hidden-body-facts dt,.hidden-body-quote dt{color:#c9b79b;font-size:11px}.hidden-body-facts dd,.hidden-body-quote dd{margin:3px 0 0;font-variant-numeric:tabular-nums}.hidden-body-limitation,.hidden-host-fate{border-left:3px solid #c59172;padding:6px 10px;background:#332a23}.hidden-body-work{font:12px/1.5 var(--sans)}.hidden-body-work progress{display:block;width:100%;height:8px;margin-top:5px;accent-color:#c09372}.hidden-body-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px;margin:10px 0}.hidden-bodies-panel details{min-width:0;border-top:1px solid #655a46;margin-top:10px}.hidden-bodies-panel summary{min-height:40px;align-content:center;cursor:pointer;font:13px/1.5 var(--sans);color:#dfcbb1;padding:8px 0}.hidden-body-action{padding:0 10px 10px;background:#1c211c}.hidden-body-action button{min-height:40px;max-width:100%;white-space:normal}.hidden-body-evidence dl>div{display:flex;gap:16px;font:12px/1.5 var(--sans);margin:7px 0}.hidden-body-evidence dd{margin:0}.hidden-bodies-panel button:focus-visible,.hidden-bodies-panel summary:focus-visible{outline:3px solid #e9c99c;outline-offset:3px}.hidden-bodies-panel .micro-help-button{display:inline-grid;place-items:center;width:24px;height:24px;min-height:24px;padding:0;border-radius:50%;border:1px solid #bd9577;background:#392d26;color:#ead5b6;font:12px var(--sans);cursor:help}.hidden-bodies-panel .micro-help-popover{width:min(400px,70vw);border-color:#bd9577;background:#211e1a;color:#ead8c1}.biological-process-aside{display:flex;gap:12px;align-items:start;margin:10px 0;padding:10px 12px;border-left:2px solid #9e7960;background:#342b234d}.biological-process-aside>svg{width:100px;flex:0 0 100px;max-height:65px}.biological-process-aside strong{font:13px/1.4 var(--sans);color:#dcc1a0}.biological-process-aside p{font:12px/1.5 var(--sans);margin:5px 0}.biological-process-aside small{font:11px/1.5 var(--sans);color:#cbbda7}.bio-process-wall{fill:#83614a;stroke:#b28b6d;stroke-width:1.5}.bio-process-lumen{fill:#1a1e16;stroke:#d3ae86;stroke-width:1.4}.bio-process-threads{fill:none;stroke:#ba8580;stroke-width:2}.biological-process-aside[data-process-active=false] svg{opacity:.6}
+
+.hidden-body-anatomy.hidden-body-anatomy-text-only{grid-template-columns:minmax(0,1fr)}
+.hidden-body-cutaway[data-hidden-density="1"] :is(.hidden-body-core,.hidden-core-folds){transform:translate(87px,80px) scale(.45) translate(-87px,-80px)}
+.hidden-body-cutaway[data-hidden-density="2"] :is(.hidden-body-core,.hidden-core-folds){transform:translate(87px,80px) scale(.65) translate(-87px,-80px)}
+.hidden-body-cutaway[data-hidden-density="3"] :is(.hidden-body-core,.hidden-core-folds){transform:translate(87px,80px) scale(.82) translate(-87px,-80px)}
+
+/* Irregular internal folds are schematic physical anatomy, never extra resource owners. */
+.hidden-host-outline{fill:#b2947838;stroke:#b99b80;stroke-width:1.8;stroke-linejoin:round}
+.hidden-parasite-filaments{stroke:#b17a68;stroke-width:3.5;filter:drop-shadow(0 1px 1px #140b09)}
+.hidden-body-core{fill:#713d38;stroke:#c28a72;stroke-width:2}
+.hidden-core-folds{fill:none;stroke:#bb8a76;stroke-width:1.4;opacity:.8}
+.hidden-satellite-lobes{fill:#76493d;stroke:#b18268;stroke-width:1.2}
+.hidden-emerged-fold{fill:#65372f;stroke:#c39176;stroke-width:2;stroke-linejoin:round}
+.hidden-open-lamella{fill:#9e6550;stroke:#d0a184;stroke-width:1.2}
+.hidden-tissue-ridges{fill:none;stroke:#4a2824;stroke-width:3;stroke-linecap:round}
+.hidden-body-cutaway[data-hidden-density="1"] .hidden-core-folds{opacity:.25}
+.hidden-colony-thread{stroke:#b48b70;stroke-linecap:round}
+
+.bio-feeding-wall,.bio-perfusion-wall{fill:#744b3c;stroke:#bd8c70;stroke-width:1.5}
+.bio-feeding-lamellae{fill:none;stroke:#d0a184;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.bio-source-fragments{fill:#a2a078;stroke:#d1c2a1;stroke-width:1}
+.bio-refit-old{fill:#794b3b;stroke:#b78369;stroke-width:1.5}
+.bio-refit-new{fill:#c08a78;stroke:#e0b299;stroke-width:1.5}
+.bio-refit-seams{fill:none;stroke:#c59c7d;stroke-width:1;stroke-dasharray:2 3}
+.bio-perfusion-lumen{fill:#251b18;stroke:#c39073;stroke-width:1}
+.bio-perfusion-bands{fill:none;stroke:#a7735a;stroke-width:3}
+.bio-perfusion-bolus{fill:#a46251;stroke:#d0a188;stroke-width:1}
+.biological-process-aside .bio-process-diagram-note{display:block;margin-top:4px;font-size:10px;color:#b5aa96}
+
+.hidden-skin-edge{fill:none;stroke:#cfad8c;stroke-width:1.6;opacity:.55}
+.hidden-rupture-recess{fill:#120f0f;stroke:#361e1b;stroke-width:2}
+.hidden-stretched-membrane{fill:#bd9d7c22;stroke:#bea58a66;stroke-width:1}
+.hidden-wet-highlights{fill:none;stroke:#d8bca2;stroke-width:1.8;stroke-linecap:round;opacity:.75}
+.hidden-parasite-filaments{stroke:#b58a74;stroke-width:2.8;opacity:.8}
+.hidden-tissue-ridges{stroke:#c0957b;stroke-width:1.4;opacity:.65}
+.hidden-body-cutaway[data-hidden-density="1"] .hidden-wet-highlights{display:none}

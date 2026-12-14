@@ -1,0 +1,15 @@
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const exact=x=>Number.isFinite(x)?esc(String(x)):'not reported';
+
+export function frontierSourceAccessPanel(a){
+ if(!a)return '';
+ const complete=[a.securedAreaKm2,a.consumedAreaKm2,a.convertedAreaKm2].every(Number.isFinite),more=Number.isFinite(a.additionalSecuredAreaKm2)?a.additionalSecuredAreaKm2:null;
+ return `<div class="invasion-source-access"><p><strong>${more>0?`Secure another ${exact(more)} km² to finish feeding here.`:more===0?'Enough ground is held for this feeding goal.':'Check the ground this body can feed on.'}</strong></p><p>${a.scope==='connected-sectors'?'Connected held sectors':'This theater'}: ${exact(a.availableAreaKm2)} km² available to absorb.${a.remainingRequestedAreaKm2!==null?` ${exact(a.remainingRequestedAreaKm2)} km² of the chosen goal remains.`:''}</p><details data-key="source-access-calculation"><summary>How this is calculated</summary><p>${complete?`Secured ${exact(a.securedAreaKm2)} km² − previously exhausted ${exact(a.consumedAreaKm2)} km² − converted ${exact(a.convertedAreaKm2)} km².`:'The exhausted and converted area breakdown is unavailable.'}</p>${a.remainingRequestedAreaKm2!==null?`<p>Chosen goal ${exact(a.requestedAreaKm2)} km² − already absorbed ${exact(a.priorAbsorbedAreaKm2)} km² = ${exact(a.remainingRequestedAreaKm2)} km² still to absorb.</p>`:''}${a.clandestine?'<p>A small concealed feeding patch is included. It grants no held ground.</p>':''}${a.terminalResidueKg>0?`<p>Remaining source allowance: ${exact(a.terminalResidueKg)} kg. This residue grants no extra ground.</p>`:''}<p>An assault can open access. Imports bring material and fuel, but leave this watershed uneaten. Feeding still needs tissue, fuel and time.</p></details></div>`;
+}
+
+export function assaultFrontagePanel(f){
+ if(!f)return '';
+ if(f.scope==='none')return '<div class="invasion-frontage-remainder"><p>This pursuit hunts a force. It takes no territory.</p></div>';
+ const named=f.scope==='named-site',scope=named?'this named ground':f.scope==='sector'?'the selected sector':'this theater';
+ return `<div class="invasion-frontage-remainder"><p><strong>Target: ${exact(f.requestedAreaKm2)} km² of ${scope}.</strong> ${exact(f.availableAreaKm2)} km² is available${named?'':' after existing reservations'}. Your assigned tissue can hold at most ${exact(f.tissueCapacityKm2)} km².</p>${!f.conquersGround?'<p>This operation takes no ground.</p>':Number.isFinite(f.conditionalRemainingAreaKm2)?`<p>If the entire assault succeeds, ${exact(f.conditionalRemainingAreaKm2)} km² of unreserved ground remains. That figure changes if other forces take or lose ground.</p>`:'<p>The selected frontage exceeds the available ground or assigned tissue. Change the order to see what would remain.</p>'}<p>${named?'Taking the ground leaves its people and food intact. A supplied garrison must hold it.':f.scope==='sector'?'Other sectors, named sites, people and food remain to be dealt with.':'Named sites, people and food remain to be dealt with.'}</p></div>`;
+}
