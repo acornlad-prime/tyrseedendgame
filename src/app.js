@@ -1063,8 +1063,9 @@ function updateProjectionStatus(){
   const theaterName=id=>shownInvasion?.theaters?.find(t=>t.id===id)?.name||'';
   const text=reportStatusText({failure:projectionFailure,hasReport:!!displayProjection,current:!!displayProjection&&projectionMatches(displayProjection.meta),reportTheater:theaterName(reportTheaterId),selectedTheater:theaterName(invasionSelection),reportTime:time(displayProjection?.state.elapsed),currentTime:time(state.elapsed)});
   // Keep one fixed-height strip for the entire session. A fresh/stale report
-  // must not move the controls underneath the pointer or keyboard focus.
-  if(!node){node=document.createElement('div');node.id='world-report-status';node.setAttribute('role','status');app.before(node);}
+  // must not move the controls underneath the pointer or keyboard focus. Long
+  // reports scroll sideways on phones, so the strip must be keyboard reachable.
+  if(!node){node=document.createElement('div');node.id='world-report-status';node.setAttribute('role','status');node.tabIndex=0;app.before(node);}
   const message=text||'World report current.';
   if(node.dataset.message!==message){node.textContent='';node.dataset.message=message;if(projectionFailure){const retry=document.createElement('button');retry.dataset.ui='report-retry';retry.className='small-button';retry.textContent='Retry world report';const button=document.createElement('button');button.dataset.ui='export';button.className='small-button secondary';button.textContent='Export memory';node.append(retry,' ',button,' ');}node.append(message);}
   const busy=String(!!projectionFlight);if(app.getAttribute('aria-busy')!==busy)app.setAttribute('aria-busy',busy);

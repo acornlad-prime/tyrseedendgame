@@ -14,8 +14,4 @@ test('prepared repair fixtures distinguish paid landing, real built capacity and
 test('prepared bulk contract exercises exact quote, actual payment and duplicate refusal',()=>{
   const f=prepareBulkRepairFixture();assert.equal(f.payload.amount,f.quote.support.amount);assert.equal(f.payload.reserve,f.quote.playerCost+f.payload.amount);assert(f.payload.amount>f.quote.partnerCost-120,'The quote must also protect actual essential civic reserves.');assert.equal(f.fullCampaign,false);assert.deepEqual(restoreGame(structuredClone(f.state)),f.state);
 });
-test('both widths include repair checks using visible controls and exact save comparisons',()=>{
-  const s=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
-  for(const name of ['bulk','landing','support'])assert.equal(s.split(`await check(page,'prepared-repair-${name}',`).length-1,1);
-  assert.match(s,/widths=\[1440,390\]/);assert.match(s,/repair-capacity-without-supplies/);assert.match(s,/repair-supplies-restored/);assert.doesNotMatch(s,/localStorage|sessionStorage|addInitScript|setContent|window\.state/);
-});
+

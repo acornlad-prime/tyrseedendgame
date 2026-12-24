@@ -248,7 +248,7 @@ test('shared app edits use current composition checks and retain the real browse
 
 
 test('current browser runner does not load obsolete campaign fixture suites',()=>{
- const result=selectChecks(['scripts/hunger-browser-smoke.mjs']);
+ const result=selectChecks(['scripts/browser-gate.mjs']);
  assert(result.tests.includes('tests/hunger-browser-contract.test.js'));
  assert(!result.tests.includes('tests/evolution-browser-contracts.test.js'));
  assert.equal(result.browser,true);assert.equal(result.deploy,true);

@@ -92,8 +92,4 @@ test('browser layer contract checks every named map layer including feeding grou
   assert.deepEqual(buttons.map(m=>[m[1],m[3]]),expected);
   assert.deepEqual(buttons.filter(m=>m[2]==='true').map(m=>m[1]),[id]);
  }
- const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
- const section=source.slice(source.indexOf('async function planetaryInterface('),source.indexOf('async function planetaryMatureInterface('));
- assert.match(section,/PLANET_MAP_LAYERS\.map/);assert.match(section,/for\(const \{id:layer\} of PLANET_MAP_LAYERS\)/);assert.match(section,/button\.press\('Enter'\)/);
- assert.doesNotMatch(section,/\.count\(\),\s*6\)/);
 });

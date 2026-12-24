@@ -32,15 +32,15 @@ jobs:
           path: dist
 
   browser:
-    # Desktop/mobile interaction, old-save import and axe accessibility audits.
-    # KNOWN BROKEN since v0.40: tests/fixtures/release-ui-v1 snapshots predate the
-    # microscopic opening and `npm run fixtures:ui:generate` cannot rebuild them yet.
-    # The old pages.yml skipped this step on main; here it runs visibly but does not
-    # block deploys until the fixture builder is updated. Remove continue-on-error then.
-    needs: test
+    # Every screen, the opening, paid actions, old saves and axe accessibility
+    # audits, at desktop and phone widths. Blocks deploys. Parts are independent.
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [1440, 390]
+        part: [1, 2]
     container:
       image: mcr.microsoft.com/playwright:v1.56.1-noble
       options: --user 1001 --shm-size=1gb
@@ -54,18 +54,21 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright@1.56.1 axe-core@4.10.3
       - run: npm run build
       - run: timeout --signal=TERM --kill-after=15s 900s npm run test:browser
+        env:
+          BROWSER_WIDTH: ${{ matrix.width }}
+          BROWSER_PART: ${{ matrix.part }}/2
       - name: Keep screenshots and logs for 7 days (never committed)
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: browser-results
+          name: browser-results-${{ matrix.width }}-${{ matrix.part }}
           path: browser-results
           retention-days: 7
           if-no-files-found: ignore
 
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: [test]
+    needs: [test, browser]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

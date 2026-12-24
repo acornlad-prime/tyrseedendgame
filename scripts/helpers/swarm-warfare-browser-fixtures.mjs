@@ -1,4 +1,4 @@
-import {validateInterlockingCheckpointCompatibility} from './interlocking-checkpoint-compatibility.mjs';
+import {assertEarnedStatePreserved} from './earned-state-preserved.mjs';
 // Immutable authored UI checkpoints; no campaign construction during acceptance.
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync} from 'node:fs';
@@ -9,9 +9,9 @@ const stateHash=state=>createHash('sha256').update(JSON.stringify(state)).digest
 export function restoreSwarmWarfareBrowserFixture(original,id=original.id){
  assert.equal(stateHash(original.state),original.stateSha256, 'Original warfare fixture checksum');
  const state=restoreGame(structuredClone(original.state));
- const owners=validateInterlockingCheckpointCompatibility(original.state,state);
+ assertEarnedStatePreserved(original.state,state,id);
  assert.deepEqual(restoreGame(structuredClone(state)),state, id+': current native import must be exact');
- const f={...original,state,compatibility:{sourceStateSha256:original.stateSha256,restoredStateSha256:stateHash(state),additions:owners,method:'Explicit strict checkpoint compatibility; original fixture bytes unchanged'}};
+ const f={...original,state,compatibility:{sourceStateSha256:original.stateSha256,restoredStateSha256:stateHash(state),method:'Native restoreGame migration with earned state preserved; original fixture bytes unchanged'}};
  assert.equal(state.paused,true);assert.equal(state.event,null);assert.equal(state.lifeStory.pending,null);
  const quote=id==='clearance'?act(structuredClone(state),f.action,f.payload):(id==='before'?quoteSwarmRaid:quoteSwarmRaidProcessing)(state,f.payload);
  assert(quote.ok, id+': '+quote.reason);
