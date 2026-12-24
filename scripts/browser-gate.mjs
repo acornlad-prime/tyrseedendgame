@@ -18,6 +18,7 @@ import {publicCommandPayloadMatches} from './helpers/public-command-matching.mjs
 import {loadReleaseUiFixtures} from './helpers/release-ui-fixture-store.mjs';
 import {readEarnedStellarSource,readEarnedStellarOpening,readPublishedV22,verifyPublishedV22Migration} from './helpers/hunger-browser-fixtures.mjs';
 
+import {eatenGroundLife,firstHumanLife} from './helpers/opening-lives.mjs';
 const require=createRequire(import.meta.url),widths=[1440,390],output=process.env.BROWSER_OUTPUT||'browser-results';
 const selectedWidths=process.env.BROWSER_WIDTH?widths.filter(w=>w===Number(process.env.BROWSER_WIDTH)):widths;
 assert(selectedWidths.length,'BROWSER_WIDTH must be 1440 or 390');
@@ -54,7 +55,7 @@ const ready=async page=>{
 };
 const openTab=async(page,tab)=>{await page.locator(`nav.navigation [data-tab="${tab}"]`).click();await page.locator(`main[data-key="workspace-${tab}"]`).waitFor();await ready(page);};
 async function settings(page){await page.getByRole('button',{name:'Settings and saves',exact:true}).click();await page.getByRole('dialog',{name:'Settings',exact:true}).waitFor();}
-async function begin(page){await page.getByRole('button',{name:'Begin this life',exact:true}).click();await page.locator('[data-ui="tutorial-continue"]').click();}
+async function begin(page){await page.getByRole('button',{name:'Begin this life',exact:true}).click();await page.locator('.living-stage').waitFor();}
 async function importSave(page,state,{ending=false}={}){
  await settings(page);const chooser=page.waitForEvent('filechooser');
  await page.getByRole('button',{name:'Import memory',exact:true}).click();
@@ -134,26 +135,49 @@ async function visitScreens(page,state,name,width){
 
 // ---- the checks -------------------------------------------------------------
 const checks=[];const check=(label,work)=>checks.push({label,work});
+const choose=(page,label)=>page.locator('.living-choice:not([disabled])',{hasText:label}).click({timeout:60000});
+const painted=page=>page.locator('.living-scene canvas').evaluate(async canvas=>{await new Promise(done=>setTimeout(done,300));const {data}=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height);const seen=new Set();for(let i=0;i<data.length;i+=4096)seen.add(data[i]+','+data[i+1]+','+data[i+2]);return seen.size;});
 check('opening',async(page,width)=>{
- await page.getByRole('button',{name:'Begin this life',exact:true}).waitFor();await audit(page,'opening: birthplace',width);await noOverflow(page,'birthplace');
- await page.getByRole('button',{name:'Begin this life',exact:true}).click();
- const lesson=page.getByRole('dialog',{name:'How to play',exact:true});await lesson.waitFor();await audit(page,'opening: first lesson',width);
- assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('the-long-hunger:v1')).paused),true,'The first lesson pauses the world');
- await lesson.locator('[data-ui="tutorial-continue"]').click();await lesson.waitFor({state:'hidden'});
- const panel=page.getByRole('region',{name:'Your microscopic beginning',exact:true});await panel.waitFor();
+ await page.getByRole('button',{name:'Begin this life',exact:true}).waitFor();await audit(page,'opening: title',width);await noOverflow(page,'title');
+ await page.locator('.origin-elsewhere>summary').click();await page.locator('[data-origin="marsh"]').waitFor();await audit(page,'opening: other beginnings',width);await noOverflow(page,'other beginnings');
+ await page.getByRole('button',{name:'Begin this life',exact:true}).click();await page.locator('.living-stage').waitFor();
+ assert.equal(await page.getByRole('dialog').count(),0,'Nothing stands between beginning and playing');
+ assert(await painted(page)>8,'The creature is drawn');await audit(page,'opening: first cell',width);
+ const wake=page.locator('.living-choice',{hasText:'Wake'}),box=await wake.boundingBox();assert(box.y+box.height<=page.viewportSize().height,'The first choice is visible without scrolling');
  assert.deepEqual(await page.locator('nav.navigation [data-tab]').evaluateAll(nodes=>nodes.map(n=>n.dataset.tab)),['body','chronicle'],'A single cell has no empire screens');
  await page.getByRole('button',{name:'10×',exact:true}).click();
- await page.locator('button[data-action="life-microbe-start"][data-life-payload*="\\"thaw\\""]').first().click();
- await page.locator('.micro-stage-cell').waitFor();await audit(page,'opening: awakened cell',width);
- await page.locator('button[data-action="life-microbe-sense"]').first().click();
- await page.locator('button[data-action="life-microbe-access"][data-life-payload*="rich"]').first().waitFor({state:'attached'});
- await page.locator('button[data-action="life-microbe-start"][data-life-payload*="\\"colony-thaw\\""]').first().click();
+ await choose(page,'Wake');await choose(page,'Taste the water');await choose(page,'Hide in the ice');
+ await page.locator('.living-stage[data-moment="feeding"]').waitFor({timeout:60000});await audit(page,'opening: colony',width);
+ const food=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('the-long-hunger:v1')).microbialOrigin.nextSipAt);
+ const before=await food();await page.locator('.living-feed[aria-disabled="false"]').click({timeout:30000});assert(await food()>before,'Gulping feeds the creature');
  await page.getByRole('button',{name:'Pause',exact:true}).click();await page.getByRole('button',{name:'Resume',exact:true}).waitFor();
- await noOverflow(page,'opening');await page.screenshot({path:`${output}/opening-${width}.png`,fullPage:true});
+ await openEverything(page);await page.getByRole('region',{name:'Your microscopic beginning',exact:true}).waitFor();await audit(page,'opening: look closer',width);
+ await noOverflow(page,'opening');await page.screenshot({path:`${output}/opening-${width}.png`});
  const life=await exportSave(page),m=life.microbialOrigin;
  assert.equal(m.surveyed,true);assert.equal(m.jobs[0].status,'completed');assert(m.jobs.length>=2,'Growth was ordered');
  assert(life.stats.spent>=m.jobs[1].cost&&m.jobs[1].cost>0,'Growth is paid for with stored food');
- await reloadKeeps(page,life);assert.equal(await page.locator('[data-ui="tutorial-continue"]').count(),0,'The first lesson does not repeat');
+ await reloadKeeps(page,life);
+});
+check('first-human',async(page,width)=>{
+ const life=firstHumanLife();await begin(page);await settings(page);const chooser=page.waitForEvent('filechooser');
+ await page.getByRole('button',{name:'Import memory',exact:true}).click();await(await chooser).setFiles({name:'memory.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(life))});
+ const visit=page.getByRole('dialog',{name:'It is looking back.',exact:true});await visit.waitFor();
+ assert(!/NaN|undefined/.test(await page.locator('body').innerText()),'Every number on screen is real');await audit(page,'first human',width);await noOverflow(page,'first human');await page.screenshot({path:`${output}/first-human-${width}.png`});
+ assert.equal(await visit.locator('.choice:not([disabled])').count(),4,'Every answer to the first human is possible');
+ await visit.locator('[data-id="capture"]').click();await visit.waitFor({state:'hidden'});await page.locator('.living-stage[data-moment="held"]').waitFor();
+ await audit(page,'someone held',width);await noOverflow(page,'someone held');await page.screenshot({path:`${output}/held-${width}.png`});
+ await choose(page,'Digest it');await page.locator('.living-stage[data-moment="feast"]').waitFor();
+ const pause=page.getByRole('button',{name:'Pause',exact:true});if(await pause.count())await pause.click();await page.getByRole('button',{name:'Resume',exact:true}).waitFor();
+ const fed=await exportSave(page);assert.equal(fed.communityHunting.cases[0].outcome,'processed');assert(fed.localHabitat.gutKg>40,'The meal is in the gut');await reloadKeeps(page,fed);
+ // Every kind of button on the creature's own card must do what it says, not only the ones that build organs.
+ const gut=page.locator('.living-choice',{hasText:'Grow more gut'});await gut.click();
+ const growing=await exportSave(page);assert.equal(growing.localHabitat.job?.id,'digestion','Growing more gut starts real work');
+ assert(!/NaN|undefined/.test(await page.locator('body').innerText()),'Every number on screen is real');
+});
+check('eaten-ground',async(page,width)=>{
+ const life=eatenGroundLife();await begin(page);await importSave(page,life);await page.locator('.living-stage[data-moment="spent"]').waitFor();await audit(page,'eaten ground',width);await noOverflow(page,'eaten ground');
+ await page.locator('.living-choice:not([disabled])').first().click();const searching=await exportSave(page);
+ assert.equal(searching.localHabitat.job?.kind,'survey','Following a scent starts a real search');
 });
 check('keyboard',async page=>{
  await begin(page);await importSave(page,fixtures.feeding.state);

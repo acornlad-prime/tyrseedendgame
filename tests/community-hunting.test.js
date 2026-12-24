@@ -213,13 +213,22 @@ test('blind-play route preview exposes group anatomy and the full preparation be
  c.protections.escort=true;c.protections.trap=true;
  const protectedPlan=communityHuntPreparationPlan(s,c,'ambush',api(s));assert.equal(protectedPlan.requiredTendrils,3);assert.equal(protectedPlan.costKg,21);assert.equal(protectedPlan.totalSeconds,83);
 });
-test('blind-play unprepared contact disables restraint and processing, including imported choice metadata',()=>{
- const s=fixture(),c=offered(s);contact(s,c);
- for(const id of ['capture','attack'])assert.match(communityHuntingEncounterChoices(s,api(s)).find(x=>x.id===id).disabledReason,/Prepare/);
+test('blind-play unprepared contact disables restraint and processing of a group, including imported choice metadata',()=>{
+ const s=fixture(),c=offered(s);c.count=2;contact(s,c);assert.equal(c.method,null);
+ for(const id of ['capture','attack'])assert.ok(communityHuntingEncounterChoices(s,api(s)).find(x=>x.id===id).disabledReason);
  for(const choice of s.event.choices)delete choice.disabledReason;
  const before=structuredClone(s),choices=communityHuntingEncounterChoices(s,api(s));
- for(const id of ['capture','attack'])assert.match(choices.find(x=>x.id===id).disabledReason,/Prepare/);
- assert.equal(choices.find(x=>x.id==='withdraw').disabledReason,undefined);assert.deepEqual(s,before);
+ for(const id of ['capture','attack'])assert.ok(choices.find(x=>x.id===id).disabledReason);
+ assert.ok(!choices.find(x=>x.id==='withdraw').disabledReason);assert.deepEqual(s,before);
+ for(const id of ['capture','attack'])assert.equal(choose(s,id).ok,false);
+ assert.equal(c.outcome,null);assert.deepEqual(s,before,'A refused seizure spends and records nothing');
+});
+test('unprepared contact with one unguarded person offers the lunge from live state, not from saved choice metadata',()=>{
+ const s=fixture(),c=offered(s);contact(s,c);assert.equal(c.count,1);assert.equal(c.method,null);
+ for(const choice of s.event.choices)choice.disabledReason='forged';
+ for(const id of ['capture','attack'])assert.equal(communityHuntingEncounterChoices(s,api(s)).find(x=>x.id===id).disabledReason,'');
+ s.sites[0].organs.feeder=0;for(const choice of s.event.choices)choice.disabledReason='';
+ for(const id of ['capture','attack'])assert.ok(communityHuntingEncounterChoices(s,api(s)).find(x=>x.id===id).disabledReason);
  assert.equal(choose(s,'capture').ok,false);assert.equal(c.outcome,null);
 });
 test('blind-play captive processing warns of exact gut overflow without consuming or changing the capacity rule',()=>{

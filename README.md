@@ -16,7 +16,9 @@ Older cooperative, political and lineage routes are still in the game under **Le
 
 ## Play
 
-Choose a birthplace, then thaw. Food pays for growth; living tissue is your body, not spendable food. New screens appear as your body earns them.
+Press **Begin this life** and wake up. The creature on screen is you; the choices under it are what you can do right now, with what each one costs. Food pays for growth, and your body is not spendable food. New screens appear as your body earns them, and **Look closer** opens the full detail behind any moment.
+
+The first ten minutes or so take you from one cell to a body in the ground, and then somebody comes to look. What you leave behind afterwards can be followed.
 
 - **Organism**: grow and manage bodies
 - **Territory**: places, local conditions and movement

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createMicrobialOrigin, microbialOriginAction as action, microbialOriginRates as rates, microbialOriginTick as tick, microbialOriginView as view, restoreMicrobialOrigin as restore, microbialAdultEffects } from '../src/microbial-origin.js';
-import { createCellularEcology, cellularRates } from '../src/cellular-ecology.js';
+import { createCellularEcology, cellularRates, cellularCost } from '../src/cellular-ecology.js';
 const fresh = () => { const s = { elapsed: 0, totalGathered: 0, exposure: 0, stats: { gathered: 0, spent: 0 }, origins: { id: 'hollow' }, sites: [{ id: 'hollow', name: 'Ice', owned: true, health: 1, biomass: 12, feedstock: 2200, baseEnergy: 4, organs: {} }] }; s.microbialOrigin = createMicrobialOrigin(s); /* Explicit authored v3 boundary; v4 has separate earned tests. */ s.microbialOrigin.version=3; delete s.microbialOrigin.physiology; s.microbialOrigin.cellular=createCellularEcology(); return s; };
 const step = (s, seconds) => { for (let t=0;t<seconds;t+=.25) { const r=rates(s); s.elapsed+=.25; tick(s,{microbialRates:r},.25); } };
 const act = (s,kind,id) => { const result=action(s,`life-microbe-${kind}`,{id}); assert.ok(result.ok,result.message); };
@@ -48,4 +48,23 @@ test('short upkeep slows committed adaptation without shutting down feeding reco
 });
 test('access changes effort not location; invalid options never consume food',()=>{
  const s=colony();const patch=s.microbialOrigin.cellular.patch;act(s,'access','rich');assert.equal(s.microbialOrigin.cellular.patch,patch);const reserve=s.sites[0].biomass;assert.equal(action(s,'life-microbe-access',{id:'nonsense'}).ok,false);assert.equal(s.sites[0].biomass,reserve);
+});
+
+test('hunger never traps a body beside untouched food: leaving an eaten patch takes at most what is stored',()=>{
+ const s={elapsed:0,totalGathered:0,exposure:0,stats:{gathered:0,spent:0},origins:{id:'hollow'},sites:[{id:'hollow',name:'Ice',owned:true,health:1,biomass:12,feedstock:2200,baseEnergy:4,organs:{}}]};s.microbialOrigin=createMicrobialOrigin(s);
+ next(s,'thaw');act(s,'sense');step(s,8);const m=s.microbialOrigin,site=s.sites[0],normal=cellularCost(m,'move');
+ const patch=id=>view(s).cellular.patches.find(p=>p.id===id);
+ // A patch that still feeds keeps the full price, however little is stored.
+ {const poor=structuredClone(s);poor.sites[0].biomass=normal*.25;const quoted=view(poor).cellular.patches.find(p=>p.id==='surface');assert.equal(quoted.costKg,normal);assert.ok(quoted.reason);assert.equal(action(poor,'life-microbe-move',{id:'surface'}).ok,false);}
+ act(s,'allocation','growth');for(let i=0;view(s).foodSource.accessibleKg>0;i++){assert.ok(i<400,'the patch runs out');step(s,10);}
+ // Upkeep then eats the reserve, down to less than a crossing costs.
+ for(let i=0;site.biomass>=normal;i++){assert.ok(i<40000,'the reserve runs down');step(s,.25);}
+ assert.ok(patch('surface').accessibleKg>0);assert.equal(patch('surface').reason,'');
+ const before=total(s),spent=s.stats.spent,cost=site.biomass;assert.equal(patch('surface').costKg,cost);act(s,'move','surface');
+ assert.equal(site.biomass,0);assert.equal(s.stats.spent,spent+cost);assert.ok(Math.abs(total(s)-before)<1e-9);assert.equal(m.cellular.actions.at(-1).cost,cost);
+ const saved=structuredClone(m);assert.deepEqual(restore(structuredClone(saved),s),saved);
+ step(s,20);assert.ok(site.biomass>0,'it eats again');assert.deepEqual(restore(structuredClone(m),s),m);
+ // Rewrite only the price of that move, with every ledger it touches kept in agreement.
+ const priced=cost=>{const t=structuredClone(s),c=t.microbialOrigin.cellular,a=c.actions.at(-1),more=cost-a.cost;a.cost=cost;c.spentKg+=more;t.stats.spent+=more;return ()=>restore(t.microbialOrigin,t);};
+ assert.doesNotThrow(priced(normal));for(const cost of [normal*1.01,normal*2,-normal*.1,NaN])assert.throws(priced(cost),undefined,String(cost));
 });

@@ -1,14 +1,14 @@
 import { ECOLOGICAL_FORMS, restorePredation } from './cellular-predation.js';
 import { createCellularHabitat, isReactiveCellular, cellularHabitatConditions, cellularHabitatView, restoreCellularHabitat } from './cellular-habitat.js';
-export { cellularHabitatFeed, cellularHabitatWaste, tickCellularHabitat, digestCellularNeighbor, incorporateCellularNeighbor } from './cellular-habitat.js';
+export { cellularHabitatFeed, cellularHabitatWaste, cellularHabitatFreshWater, tickCellularHabitat, digestCellularNeighbor, incorporateCellularNeighbor } from './cellular-habitat.js';
 /** Aggregate patch ecology. All edible material is a bounded claim on the site's
  * existing feedstock, never a second inventory or a source of free biomass. */
 export const CELL_METABOLISMS = Object.freeze({
-  aerobic: { name: 'Oxygen-efficient surface', description: 'Fast oxygen-rich feeding; struggles in stagnant water.', yield: 1, upkeep: .01 },
-  ferment: { name: 'Low-oxygen digestion', description: 'Feeds in stagnant water; 28% of consumed material becomes waste.', yield: .72, upkeep: .012 },
-  photo: { name: 'Light-assisted metabolism', description: 'Light offsets energy demand, not food. Requires visible-film growth.', yield: .92, upkeep: .015 },
-  mixed: { name: 'Reserve fermentation pathway', description: 'Maintain both oxygen-fed and fermenting tissue. Automatically keeps feeding when oxygen falls; extra upkeep and lower peak intake pay for that resilience.', yield: .72, upkeep: .016 },
-  thermal: { name: 'Heat-producing tissue', description: 'Burn more food and energy to speed feeding and local water exchange. Only 64% of intake is retained; warm runoff leaves a stronger trail.', yield: .64, upkeep: .022 },
+  aerobic: { name: 'Oxygen-efficient surface', description: 'Fast oxygen-rich feeding; struggles in stagnant water.', yield: 1, upkeep: .005 },
+  ferment: { name: 'Low-oxygen digestion', description: 'Feeds in stagnant water; 28% of consumed material becomes waste.', yield: .72, upkeep: .006 },
+  photo: { name: 'Light-assisted metabolism', description: 'Light offsets energy demand, not food. Requires visible-film growth.', yield: .92, upkeep: .0075 },
+  mixed: { name: 'Reserve fermentation pathway', description: 'Maintain both oxygen-fed and fermenting tissue. Automatically keeps feeding when oxygen falls; extra upkeep and lower peak intake pay for that resilience.', yield: .72, upkeep: .008 },
+  thermal: { name: 'Heat-producing tissue', description: 'Burn more food and energy to speed feeding and local water exchange. Only 64% of intake is retained; warm runoff leaves a stronger trail.', yield: .64, upkeep: .011 },
 });
 export const CELL_GEOMETRIES = Object.freeze({
   film: { name: 'Thin film', description: 'Broad oxygen and light access, vulnerable to salty drying.', intake: 1.15, upkeep: 1 },
@@ -62,11 +62,13 @@ export function cellularRates(m, feedstock, referenceConditions = null) {
 export function cellularView(m, feedstock, reserve) {
   const c = m.cellular; if (!c) return null;
   const locked = m.stage === 'frozen' || m.stage === 'emerged';
+  // Leaving an exhausted patch takes whatever is stored: hunger must never trap a body beside untouched food.
+  const moveCost = !locked && cellularRates(m,feedstock).accessibleKg <= cellularCost(m,'move') * 1e-9 ? Math.min(cellularCost(m,'move'), Math.max(0,reserve)) : cellularCost(m,'move');
   const choices = (defs, kind) => Object.entries(defs).map(([id,d]) => ({ id, ...d, costKg: cellularCost(m,kind), preview: cellularRates({...m,cellular:{...c,[kind]:id}},feedstock), reason: kind === 'geometry' && m.jobs?.some(j => j.status === 'building') ? 'Finish the committed growth before reshaping its supporting tissue.' : locked ? 'These choices belong to the living opening.' : ['photo','thermal'].includes(id) && !['habitat','tissue'].includes(m.stage) ? 'Reach the richer living film first.' : id === 'mixed' && m.stage === 'cell' ? 'Form a connected colony to maintain two metabolic pathways.' : reserve < cellularCost(m,kind) ? 'Store more food first.' : '' }));
   const result = { ...structuredClone(c), ...cellularRates(m, feedstock), capabilities: cellularCapabilities(m), metabolismAccount: { name: CELL_METABOLISMS[c.metabolism].name, oxygenDependent: !['ferment','mixed'].includes(c.metabolism), retainedFraction: cellularRates(m,feedstock).yield, wasteFraction: 1-cellularRates(m,feedstock).yield, thermal: c.metabolism==='thermal', fallback: c.metabolism==='mixed' },
-    differentiatedMassKg: c.structuralMassKg + m.automaticGrowthKg * (c.geometry === 'cluster' ? .8 : c.geometry === 'branch' ? .5 : .6), differentiationRequiredKg: m.stage === 'habitat' ? .001 : 0,
+    differentiatedMassKg: c.structuralMassKg + m.automaticGrowthKg * (c.geometry === 'cluster' ? .8 : c.geometry === 'branch' ? .5 : .6), differentiationRequiredKg: m.stage === 'habitat' ? .0004 : 0,
     shiftText: c.shift >= 2 ? 'The exposed film is becoming saltier, reducing intake. Compact tissue resists it; sheltered water stays moist.' : c.shift === 1 ? 'Sheltered water has lost oxygen, slowing oxygen-dependent feeding. Change metabolism or feeding patch.' : 'Meltwater is fresh and oxygen still reaches the shelter.',
-    patches: CELL_PATCHES.map(p => ({ ...p, encounterStatus: c.encounters[p.id], ...Object.fromEntries(Object.entries(cellularRates({ ...m, cellular: { ...c, patch: p.id } }, feedstock)).filter(([key]) => ['oxygen','salt','light'].includes(key))), accessibleKg: Math.max(0, Math.min(Math.max(0,feedstock-c.feedstockDebtKg), caps[m.stage] * p.share - c.consumed[p.id])), costKg: cellularCost(m,'move'), reason: locked ? 'Movement belongs to the living opening.' : !m.surveyed ? 'Sense the nearby gradient first.' : reserve < cellularCost(m,'move') ? 'Store more food first.' : '' })),
+    patches: CELL_PATCHES.map(p => ({ ...p, encounterStatus: c.encounters[p.id], ...Object.fromEntries(Object.entries(cellularRates({ ...m, cellular: { ...c, patch: p.id } }, feedstock)).filter(([key]) => ['oxygen','salt','light'].includes(key))), accessibleKg: Math.max(0, Math.min(Math.max(0,feedstock-c.feedstockDebtKg), caps[m.stage] * p.share - c.consumed[p.id])), costKg: moveCost, reason: locked ? 'Movement belongs to the living opening.' : !m.surveyed ? 'Sense the nearby gradient first.' : reserve < moveCost ? 'Store more food first.' : '' })),
     metabolisms: choices(CELL_METABOLISMS,'metabolism'), geometries: choices(CELL_GEOMETRIES,'geometry'),
     encounters: ['digest','incorporate','leave'].map(id => ({ id, name: { digest:'Digest nearby cells', incorporate:'Incorporate a useful structure', leave:'Leave the cells feeding' }[id], replaces: id === 'incorporate' ? c.adaptation : null, adaptation: id === 'incorporate' ? CELL_PATCHES.find(p => p.id === c.patch).adaptation : null, description: id === 'digest' ? 'Consume up to 48% of this stage’s growth cost from the finite patch now; metabolic waste still applies.' : id === 'leave' ? 'Intact neighboring cells process remaining substrate: 10% faster food access, not new material.' : 'Pay 12% of this stage’s growth cost for a functional structure; later paid growth carries it forward. Only one structure can be retained; a new incorporation replaces its function without creating extra tissue. A sheltered membrane protects feeding against salt; a brine structure raises fermentation yield from 72% to 82%; a surface structure offsets 10% of external energy in full light. In adulthood, membrane tissue trades up to 2.25% more energy maintenance for up to 6% intake; fermenting tissue trades up to 4.5% for up to 9% intake; light-adapted tissue adds up to 3% intake and saves up to 3% energy maintenance. New anatomy dilutes all effects.', costKg: id === 'incorporate' ? cellularCost(m,'incorporate') : 0, reason: locked || !m.surveyed || m.stage === 'cell' ? 'Sense the gradient and form a colony first.' : c.encounters[c.patch] !== 'available' ? 'This encounter has already been resolved.' : id === 'incorporate' && reserve < cellularCost(m,'incorporate') ? 'Store more food first.' : '' })) };
   if (isReactiveCellular(m)) {
@@ -99,7 +101,8 @@ function restoreLegacyCellularEcology(raw, m, spent, elapsed = Infinity) {
     const reached = m.jobs?.filter(j => j.status === 'completed' && j.completedAt <= a.at).at(-1)?.to;
     if (reached !== a.stage) fail();
     previousTime = a.at; const kind = a.kind === 'encounter' ? a.id : a.kind;
-    if (a.cost !== cellularCost({stage:a.stage},kind)) fail();
+    // A move out of an exhausted patch may have taken only what was stored.
+    if (kind === 'move' ? !finite(a.cost) || a.cost > cellularCost({stage:a.stage},kind) : a.cost !== cellularCost({stage:a.stage},kind)) fail();
     paid += a.cost; if (a.kind !== 'move') structural += a.cost;
     if (a.kind === 'move') { if (!CELL_PATCHES.some(p => p.id === a.id) || !m.surveyed || replay.patch === a.id) fail(); replay.patch=a.id; }
     if (a.kind === 'geometry') { if (!CELL_GEOMETRIES[a.id] || replay.geometry === a.id) fail(); replay.geometry=a.id; }

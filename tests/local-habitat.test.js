@@ -68,7 +68,8 @@ test('regional integration stays out of first-feeder controls until relevant ana
 
 test('nearly full gut reports digestive backlog rather than recommending ineffective circulation',()=>{
  const s=fixture(),t=s.sites[0];t.feedstock=10000;s.localHabitat.initialStockKg=10000;
- harvest(s,300,2);const before=localHabitatQuote(s,t,2);
+ // Long enough for the gut to settle at its limit whatever the base digestion speed.
+ harvest(s,1600,2);const before=localHabitatQuote(s,t,2);
  assert.ok(before.heldKg<8&&before.heldKg>7.8,'Native digestion leaves a fractional headroom every tick');
  assert.ok(before.extractionKgPerSecond<before.transportKgPerSecond);
  assert.match(before.limitation,/gut is full or backing up/);

@@ -42,10 +42,14 @@ test('frozen and thaw screens give one actual work account without promising fee
  assert.equal((h.match(/data-key="micro-current-work"/g)||[]).length,1);
  assert.equal(microbialRoleFlow(v),'');
 });
-test('exhausted-reserve advice keeps survival action direct and detailed controls reachable',()=>{
- const {h}=render(fixture('recovery-reserve-exhausted'));
- assert.match(h,/Stop losing your reserve/);
+test('exhausted-reserve advice keeps survival action direct and detailed controls reachable',async()=>{
+ const {microbialNextDecision}=await import('../src/microbial-origin-ui.js');
+ const {v,h}=render(fixture('recovery-reserve-exhausted')),focus=h.slice(h.indexOf('data-key="micro-next-decision"'),h.indexOf('</aside>'));
+ assert.ok(v.storedFoodKg<1e-12,'Fixture must still hold an empty reserve');
+ assert.match(focus,/data-action="life-microbe-allocation"[^>]*>(?:<[^>]+>)*Rest and recover/);
  assert.ok(h.indexOf('Rest and recover')<h.indexOf('micro-feeding-controls'));
+ // Current upkeep no longer drains this earned body, so state the shortfall explicitly.
+ for(const rates of [{...v.rates,biomassRate:-1e-6},{...v.rates,upkeepSupport:.5}]){const advice=microbialNextDecision({...v,rates});assert.match(advice,/Stop losing your reserve/);assert.match(advice,/Rest and recover/);}
  for(const key of ['micro-patches','micro-metabolisms','micro-specialize','micro-flow-details'])assert.ok(h.includes(`data-key="${key}"`));
 });
 

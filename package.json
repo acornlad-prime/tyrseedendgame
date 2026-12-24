@@ -5,7 +5,7 @@
   "type": "module",
   "description": "A living incremental strategy game. Begin beneath the world.",
   "scripts": {
-    "dev": "node scripts/serve.mjs",
+    "dev": "node scripts/dev.mjs",
     "test": "node --test tests/*.test.js",
     "test:ci": "node scripts/run-ci-tests.mjs",
     "check:repo": "node scripts/check-repo-hygiene.mjs",

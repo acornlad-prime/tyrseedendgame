@@ -1,6 +1,6 @@
 import { predatorHuntQuote, startPredatorHunt, cancelPredatorHunt, tickPredatorHunt } from './cellular-predation.js';
 import { createCellularPhysiology, physiologyRates, physiologyView, startPhysiology, tickPhysiology, restoreCellularPhysiology, physiologyAdultEffects } from './cellular-physiology.js';
-import { createCellularEcology, cellularRates, cellularView, cellularCost, cellularCapabilities, restoreCellularEcology, cellularHabitatFeed, cellularHabitatWaste, tickCellularHabitat, digestCellularNeighbor, incorporateCellularNeighbor, CELL_PATCHES, CELL_METABOLISMS, CELL_GEOMETRIES } from './cellular-ecology.js';
+import { createCellularEcology, cellularRates, cellularView, cellularCost, cellularCapabilities, restoreCellularEcology, cellularHabitatFeed, cellularHabitatWaste, cellularHabitatFreshWater, tickCellularHabitat, digestCellularNeighbor, incorporateCellularNeighbor, CELL_PATCHES, CELL_METABOLISMS, CELL_GEOMETRIES } from './cellular-ecology.js';
 /** A paid, material-conserving microscopic opening. All material amounts are
  * kilograms, exactly as in the later campaign. The accelerated alien growth
  * clock is fiction, not a claim about real organisms or laboratory practice. */
@@ -13,6 +13,8 @@ const enough = (have, need) => finite(have) && (have >= need || close(have, need
 const name = (s, m) => at(s, m.siteId)?.name || 'the original sample';
 const sync = s => { s.biomass = (s.sites || []).filter(site => site.owned && site.owner !== 'sibling' && !(s.campaign?.daughters || []).some(d => ['entrusted','independent'].includes(d.status) && (d.holdings || [d.siteId]).includes(site.id))).reduce((n, site) => n + site.biomass, 0); };
 
+/** Transport tissue plus half the protective tissue needed before a film can thicken. */
+export const SUPPORT_REQUIRED_KG = .0004;
 export const MICROBIAL_STAGES = Object.freeze([
   { id: 'frozen', name: 'An ancient frozen cell', scale: 'Microscopic', span: 'A few micrometres', description: 'Ice has held this cell since long before the station was built. In the disturbed core, a little water gathers against its membrane. Its first movements are too small for an unaided eye.', growthCap: 0 },
   { id: 'cell', name: 'One awakened cell', scale: 'Microscopic', span: 'A microscopic droplet', description: 'Dissolved food touches your membrane more strongly on one side. You can follow that difference through the warm droplet and use what you absorb to grow.', growthCap: 1e-11 },
@@ -82,8 +84,8 @@ function startReason(s, d, api = {}, f) {
   if (m.cellular?.predation?.job) return 'Finish or cancel the hunt before committing this body to growth.';
   if (m.cellular && d.id === 'tissue') {
     const prepared = m.physiology?(livingMass(m)+m.cellular.structuralMassKg)*(m.physiology.shares[1]+m.physiology.shares[2]*.5):cellularView(m, site.feedstock, site.biomass).differentiatedMassKg;
-    if (!enough(prepared, .001) && m.physiology) return 'Build living tissue or allocate more transport and protection: 1 gram of supporting tissue is needed.';
-    if (!enough(prepared, .001)) return 'Build living tissue to prepare a differentiated body: 1 gram of supporting structure is needed. Compact clusters devote more growth to support; branching colonies devote less.';
+    if (!enough(prepared, SUPPORT_REQUIRED_KG) && m.physiology) return 'Grow more living tissue first. A thin film cannot hold itself up.';
+    if (!enough(prepared, SUPPORT_REQUIRED_KG)) return 'Build living tissue to prepare a differentiated body: 0.4 grams of supporting structure is needed. Compact clusters devote more growth to support; branching colonies devote less.';
   }
   if (d.id === 'habitat' && !m.surveyed) return 'Sense the nearby gradient before committing to a richer film.';
   if (!enough(site.biomass, d.cost)) return 'The local food reserve is still too small. Living cells continue gathering from finite nearby material; let them grow or draw a small pulse of food.';
@@ -119,12 +121,12 @@ function commitGrowth(s, amount) {
 }
 const ALLOCATIONS = Object.freeze({
   rest: { name: 'Rest and recover', intake: .5, growth: 0, speed: .1, conceal: .025 },
-  reserve: { name: 'Store food', intake: 1, growth: .1, speed: 1, conceal: 0 },
+  reserve: { name: 'Store food', intake: 1, growth: .25, speed: 1, conceal: 0 },
   growth: { name: 'Build living tissue', intake: 1, growth: .65, speed: 1, conceal: 0 },
   sense: { name: 'Trace the food gradient', intake: .65, growth: 0, speed: 1, conceal: 0 },
   conceal: { name: 'Keep beneath the surface', intake: .65, growth: .05, speed: 1, conceal: .025 },
 });
-const stageIntake = { frozen: 0, cell: 2e-13, colony: 2e-9, habitat: .00004, tissue: .12, emerged: .2 };
+const stageIntake = { frozen: 0, cell: 2e-13, colony: 2e-9, habitat: .00004, tissue: .12, emerged: .6 };
 const stagePocket = { frozen: 0, cell: 1e-10, colony: .000002, habitat: .05, tissue: 80, emerged: 80 };
 const economy = m => m.economy || { allocation: 'reserve', access: 'sheltered', grandfathered: true, sensedSeconds: 0, pocketUsedKg: 0 };
 export function microbialOriginRates(s, f = {}, api = {}) {
@@ -253,6 +255,7 @@ export function microbialOriginAction(s, action, p = {}, api = {}) {
   const d = definition(p.id), blocked = startReason(s, d, api); if (blocked) return no(blocked);
   const site = at(s, m.siteId); site.biomass = Math.max(0, site.biomass - d.cost); s.stats.spent += d.cost;
   if (d.routeId) m.routeId = d.routeId;
+  if (m.economy?.allocation === 'rest') m.economy.allocation = 'reserve'; // Growing wakes a resting body; asleep, it would take ten times as long.
   m.jobs.push({ id: d.id, from: d.from, to: d.to, cost: d.cost, duration: d.duration, energy: d.energy, progress: 0, status: 'building', startedAt: s.elapsed, completedAt: null });
   sync(s);
   return ok(`${d.name}. The committed material stays with this growth.`);
@@ -290,7 +293,7 @@ export function microbialOriginTick(s, f = {}, dt, api = {}) {
     job.progress = Math.min(job.duration, job.progress + dt * rates.powerFactor * (rates.adaptationSpeed ?? 1));
     if (enough(job.progress, job.duration)) {
       job.progress = job.duration; job.status = 'completed'; job.completedAt = s.elapsed;
-      m.investedLivingMassKg += job.cost; m.stage = job.to;
+      m.investedLivingMassKg += job.cost; m.stage = job.to; cellularHabitatFreshWater(m);
       if (m.cellular?.adaptation) m.cellular.adaptedMassKg += job.cost * .12;
       if (m.stage === 'emerged') { m.emergedAt = s.elapsed; if (m.economy && ['growth','sense'].includes(m.economy.allocation)) m.economy.allocation = 'reserve'; }
       const d = definition(job.id); record(s, d, job.cost);
@@ -303,7 +306,7 @@ function openingChoicePreview(s,f,api,kind,choice){
   const m=s.microbialOrigin,site=at(s,m.siteId),cost=choice.costKg||0;
   const next={...m,cellular:m.cellular?{...m.cellular}:null,physiology:m.physiology?{...m.physiology}:null};
   if(kind==='physiology')next.physiology={...next.physiology,plan:choice.id,shares:[...choice.shares]};
-  else {next.cellular[kind]=choice.id;next.cellular.structuralMassKg+=cost;}
+  else {next.cellular[kind]=choice.id;if(kind!=='patch')next.cellular.structuralMassKg+=cost;}
   const projected={...s,microbialOrigin:next,sites:s.sites.map(t=>t.id===m.siteId?{...t,biomass:Math.max(0,t.biomass-cost)}:t)};
   const r=microbialOriginRates(projected,f,api),c=next.cellular?cellularRates(next,site.feedstock):{},p=physiologyRates(next,c);
   return {sampledAt:s.elapsed,intakeKgPerSecond:r.intakeKgPerSecond,assimilatedKgPerSecond:r.foodFlow.assimilatedKgPerSecond,upkeepKgPerSecond:r.upkeepKgPerSecond||0,biomassRate:r.biomassRate,energyDemand:r.energyDemand,yield:r.yield,exposurePerSecond:r.exposurePerSecond,transportSupport:p.transportSupport??1,sensingMultiplier:p.sensingMultiplier,protectionExposureMultiplier:p.exposureMultiplier,digestiveMassKg:r.digestiveMassKg,referenceLabel:'After paid completion, with its cost removed from reserve and paid anatomy included; same current oxygen, salt, waste, source and energy supply. Future ecology, growth and maturation during the wait are not forecast.'};
@@ -316,11 +319,11 @@ export function microbialOriginView(s, f = {}, api = {}) {
   if(cellularProjection?.version===2){const c=m.cellular,p=c.habitat.patches[c.patch],protectedBody=c.patch==='shelter'||c.geometry==='cluster';cellularProjection.predationStatus={protected:protectedBody,protectionReason:c.patch==='shelter'?'Sheltered water prevents predator tissue loss.':c.geometry==='cluster'?'Compact geometry prevents predator tissue loss.':'Exposed geometry outside sheltered water.',exposedToCurrentThreat:!protectedBody&&p.threat>.45,threat:p.threat,threshold:.45,exposureMultiplier:physiologyRates(m,cellularRates(m,site?.feedstock||0)).exposureMultiplier,vulnerableGrowthKg:m.automaticGrowthKg,rateLabel:'Threat and predator populations change before each native damage step. Loss is capped by actual grown tissue and predators; this is a current risk condition, not a fixed damage rate.'};}
   if(physiologyProjection)Object.assign(physiologyProjection,physiologyRates(m,m.cellular?cellularRates(m,site?.feedstock||0):{}),{shares:[...m.physiology.shares]});
   if(!['frozen','emerged'].includes(m.stage)){
-    for(const [kind,list] of [['metabolism',cellularProjection?.metabolisms],['geometry',cellularProjection?.geometries],['physiology',physiologyProjection?.choices]])for(const choice of list||[])choice.fullPreview=openingChoicePreview(s,f,api,kind,choice);
+    for(const [kind,list] of [['patch',cellularProjection?.patches?.filter(p=>p.known!==false)],['metabolism',cellularProjection?.metabolisms],['geometry',cellularProjection?.geometries],['physiology',physiologyProjection?.choices]])for(const choice of list||[])choice.fullPreview=openingChoicePreview(s,f,api,kind,choice);
   }
   if(cellularProjection?.version===2)cellularProjection.predatorHunt={...predatorHuntQuote(m,site?.biomass||0,physiologyRates(m,m.cellular?cellularRates(m,site?.feedstock||0):{})),job:m.cellular.predation?.job?structuredClone(m.cellular.predation.job):null,lastOutcome:m.cellular.predation?.lastOutcome?structuredClone(m.cellular.predation.lastOutcome):null};
   if(cellularProjection?.predatorHunt){cellularProjection.predatorHunt.known=m.surveyed;if(!m.surveyed)for(const key of ['targetKg','resistanceKg','ratio','predictedCapturedKg','predictedLossKg','favorable'])cellularProjection.predatorHunt[key]=null;}
-  const options = definitions.filter(o => o.from === m.stage).map(o => ({ ...o, description: o.routeId ? route(o.routeId).description : '', reason: startReason(s, o, api, f) }));
+  const options = definitions.filter(o => o.from === m.stage).map(o => ({ ...o, description: o.routeId ? route(o.routeId).description : '', reason: startReason(s, o, api, f), support: o.id === 'tissue' && m.cellular && m.physiology ? { have: (livingMass(m)+m.cellular.structuralMassKg)*(m.physiology.shares[1]+m.physiology.shares[2]*.5), need: SUPPORT_REQUIRED_KG } : null }));
   return { ...m, jobs: m.jobs.map(j => ({ ...j })), history: m.history.map(h => ({ ...h })), active: !microbialOriginAdult(s), visible: ['tissue','emerged'].includes(m.stage), stageName: d.name, scale: d.scale, span: d.span, description: d.description,
     physiology: physiologyProjection,
     cellular: m.cellular ? { ...cellularProjection, ...(m.physiology?{differentiatedMassKg:(livingMass(m)+m.cellular.structuralMassKg)*(m.physiology.shares[1]+m.physiology.shares[2]*.5)}:{}), upkeepSupport: rates.upkeepSupport ?? 1 } : null, rates, foodSource: rates.sources[0] || null, allocation: economy(m).allocation, access: economy(m).access, allocations: Object.entries(ALLOCATIONS).filter(([id])=>id!=='rest'||m.version===4).map(([id, a]) => ({ id, name: a.name })),
