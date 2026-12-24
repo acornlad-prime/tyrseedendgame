@@ -1,7 +1,7 @@
 /** Bounded, deterministic patch simulation. Neighbors are aggregate material
  * pools, never agents or free food. The caller debits returned sourceKg once. */
 export const HABITAT_PATCHES = Object.freeze(['shelter', 'brine', 'surface']);
-const BASE = { shelter: { oxygen: .7, flow: .004, salt: .1, light: .15, share: 1 }, brine: { oxygen: .25, flow: .012, salt: .75, light: .3, share: .9 }, surface: { oxygen: 1, flow: .035, salt: .3, light: 1, share: 1.1 } };
+const BASE = { shelter: { oxygen: .7, flow: .009, salt: .1, light: .15, share: 1 }, brine: { oxygen: .25, flow: .012, salt: .75, light: .3, share: .9 }, surface: { oxygen: 1, flow: .035, salt: .3, light: 1, share: 1.1 } };
 const CAPS = { frozen: 0, cell: 1e-10, colony: .000002, habitat: .05, tissue: 80, emerged: 80 };
 const COSTS = { frozen: 0, cell: 4e-12, colony: 5e-8, habitat: .001, tissue: 1, emerged: 1 };
 const clamp = (n, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, n));
@@ -21,6 +21,11 @@ export function cellularHabitatConditions(m, id = m.cellular.patch) {
     accessibleKg: remaining(cap * base.share, p.directSourceKg + p.sourceUsedKg),
     transportMultiplier: c.geometry === 'branch' ? 1 + .2 * Math.max(0, h.patches[id === 'shelter' ? 'brine' : 'shelter'].oxygen - oxygen) : 1 };
 }
+/** A larger body reaches water it has not breathed yet. Food, waste and neighbors carry over. */
+export function cellularHabitatFreshWater(m) {
+  if (!isReactiveCellular(m)) return;
+  for (const id of HABITAT_PATCHES) { const p = m.cellular.habitat.patches[id]; p.oxygen = Math.max(p.oxygen, BASE[id].oxygen); p.pending.oxygen = 0; }
+}
 export function cellularHabitatWaste(m, amount) {
   if (!isReactiveCellular(m) || !(amount > 0)) return;
   const h = m.cellular.habitat; h.otherWasteKg += amount; h.patches[m.cellular.patch].wasteKg += amount; h.patches[m.cellular.patch].pending.wasteKg += amount;
@@ -31,7 +36,7 @@ export function cellularHabitatFeed(m, taken, yieldFactor) {
   h.directSourceKg += taken; p.directSourceKg += taken; p.pending.foodKg += taken;
   const beforeOxygen = p.oxygen, beforeTrace = p.trace;
   const waste = taken * (1 - yieldFactor); h.metabolicWasteKg += waste; p.wasteKg += waste; p.pending.wasteKg += waste;
-  p.oxygen = clamp(p.oxygen - taken / Math.max(cap, 1e-30) * (c.metabolism === 'ferment' ? .12 : c.metabolism === 'mixed' ? .12 + 7.88 * p.oxygen : 8));
+  p.oxygen = clamp(p.oxygen - taken / Math.max(cap, 1e-30) * (c.metabolism === 'ferment' ? .12 : c.metabolism === 'mixed' ? .12 + 13.88 * p.oxygen : 14));
   p.trace = clamp(p.trace + taken / Math.max(cap, 1e-30) * (c.geometry === 'branch' ? 42 : 28) * (c.metabolism === 'thermal' ? 1.8 : 1) * (['rest', 'conceal'].includes(m.economy?.allocation) ? .25 : 1));
   p.pending.oxygen += p.oxygen - beforeOxygen; p.pending.trace += p.trace - beforeTrace;
 }
@@ -64,7 +69,8 @@ export function tickCellularHabitat(m, dt, availableSourceKg, damageCapKg = m.au
   for (const id of HABITAT_PATCHES) {
     const p = h.patches[id], b = BASE[id];
     const contact = id === c.patch;
-    const flow = b.flow * (contact && c.metabolism === 'thermal' ? 2.2 : 1) * (contact ? c.geometry === 'cluster' ? .45 : c.geometry === 'branch' ? 1.3 : 1 : 1);
+    // A still body lets the water move past it, so resting clears a patch quickly.
+    const flow = b.flow * (contact && m.economy?.allocation === 'rest' ? 4 : 1) * (contact && c.metabolism === 'thermal' ? 2.2 : 1) * (contact ? c.geometry === 'cluster' ? .45 : c.geometry === 'branch' ? 1.3 : 1 : 1);
     p.oxygen += (b.oxygen - p.oxygen) * fraction(flow);
     const flushed = p.wasteKg * fraction(flow * .45); p.wasteKg -= flushed; h.exportedWasteKg += flushed;
     p.trace *= 1 - fraction(flow + (contact && m.economy?.allocation === 'sense' ? .04 * sensing : ['rest', 'conceal'].includes(m.economy?.allocation) && contact ? .04 : .003));

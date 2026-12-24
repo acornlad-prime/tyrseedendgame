@@ -24,7 +24,7 @@ before(()=>{
  assert.equal(s.event?.id,'community-hunt');exact(s);
  const beforeView=plain(s),preview=getView(s,{includePlanning:false});
  assert.equal(preview.currentEvent.id,'community-hunt');assert.equal(preview.currentEvent.choices.find(c=>c.id==='capture').disabledReason,'');
- assert.match(preview.currentEvent.choices.find(c=>c.id==='attack').description,/above capacity/);assert.deepEqual(plain(s),beforeView,'live action availability is a read-only view, never saved choice metadata');
+ {const meal=preview.currentEvent.choices.find(c=>c.id==='attack').description;assert.match(meal,/\b90 kg/);assert.match(meal,/gut holds \d+ kg/,'the overfull gut is announced before the choice');}assert.deepEqual(plain(s),beforeView,'live action availability is a read-only view, never saved choice metadata');
  command(s,'choice',{id:'capture'});exact(s);held=plain(s);
 });
 const fixture=()=>restoreGame(structuredClone(held));

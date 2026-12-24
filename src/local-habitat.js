@@ -53,7 +53,7 @@ function capacities(s,t,h,n,deliveredOxygen){
  const contamination=n.id==='waste'&&h.organs.insulation===0?.65:1;
  const detritus=['sediment','brine','shore'].includes(n.id)&&caps.has('detritus-digestion')?1.15:1;
  const waste=1/(1+n.wasteKg/Math.max(1,h.initialStockKg*d.share*.1));
- const digestion=(.15+shares[0]+h.organs.digestion*.55)*met.rate*oxygen*contamination*waste*detritus;
+ const digestion=(.45+shares[0]+h.organs.digestion*.55)*met.rate*oxygen*contamination*waste*detritus;
  const regional=regionalAnatomy(t,h);return {transport:transport*(caps.has('linked-pockets')?1.12:1)+regional.transport,digestion:digestion+regional.digestion,feeder,yield:met.yield,trace:d.trace*(h.metabolism==='thermal'?2:1)/(1+h.organs.insulation*.5),oxygen:supplied,wasteMultiplier:waste};
 }
 function feedingNodes(h){const explicit=h.nodes.some(n=>n.active!==undefined);return h.nodes.filter(n=>explicit?n.active:n.id===h.selectedId);}
@@ -98,7 +98,9 @@ export function localHabitatQuote(s,t,maxExtraction=0,dt=.25,power=1){
  }
  const extraction=sources.reduce((v,r)=>v+r.extractionKgPerSecond,0);
  for(const r of sources)r.traceRate=r.extractionKgPerSecond*capacities(s,t,h,nodeFor(h,r.id)||n).trace;
- const processing=Math.min(q.digestion*power*foodTreatmentWorkFactor(s,`gut:${h.siteId}`),(h.gutKg+extraction*dt)/dt),usable=processing*q.yield;
+ // A gut stretched far past its size works harder: a whole meal should feel like one.
+ const feast=h.gutKg>gutCapacity*1.2?1.8:1;
+ const processing=Math.min(q.digestion*feast*power*foodTreatmentWorkFactor(s,`gut:${h.siteId}`),(h.gutKg+extraction*dt)/dt),usable=processing*q.yield;
  // The native intake budget also includes gut headroom. A nearly full gut
  // oscillates just below capacity as it digests; do not call this a freight
  // shortage and send the player toward a circulation upgrade that cannot help.

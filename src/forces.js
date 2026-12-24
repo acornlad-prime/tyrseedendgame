@@ -727,6 +727,8 @@ function tickOperations(s, forecast, dt, api) {
     const planetaryGuard=o.actorId!=='player'&&target.owned?regionalPlanetaryGarrison(s,target):null;
     if(planetaryGuard?.eligible&&planetaryGuard.defenseKg>0)damagePlanetaryCombatTissue(s,planetaryGuard.reservationId,{defenseKg:Math.min(planetaryGuard.defenseKg,planetaryGuard.defenseKg*dt*.003*attack/Math.max(1,defense)/Math.max(1,planetaryGuard.armorFactor||1))});
     if (defense > 0 && target.owned) target.health = Math.max(.1, (target.health ?? 1) - dt * .0004 * attack / Math.max(1, defense));
+    // Soldiers sent to a first body cut it apart as they work. A braced body gives them nothing.
+    if(o.communityRoute&&target.owned&&(s.campaign?.act||1)===1&&attack/Math.max(1,defense)>=.4){const torn=Math.min(target.biomass,target.biomass*.012*workDt);target.biomass-=torn;s.stats.lost=(s.stats.lost||0)+torn;}
     if(o.status==='feeding'){const result=api.swarmRaidFieldTick?.(s,o,workDt,api);if(!result?.ok){conclude(s,o,'withdrawn',api,result?.message||'The mobile processor stopped.');continue;}if(result.done){o.status='returning';for(const g of gs)g.location={kind:'travel',from:o.targetId,to:o.sourceId,progress:0,duration:groupTravelDuration(g)};}continue;}
     const ratio = attack / Math.max(1, defense);
     if (ratio >= .4) o.progress = Math.min(o.duration, o.progress + workDt * combatProgressRate(attack,defense));

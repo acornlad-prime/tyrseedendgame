@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {getView} from '../src/engine.js';
 import {microbialOriginPanel,adultFilmChoices,adultFilmQuotes,adultFilmSummary} from '../src/microbial-origin-ui.js';
 import {compactSections} from '../src/compact-navigation-ui.js';
+import {formatMassRate} from '../src/physical-scale.js';
 const fixture=name=>JSON.parse(readFileSync(new URL(`./fixtures/cellular-opening/earned-v4-${name}-20261022.json`,import.meta.url),'utf8'));
 const source=name=>readFileSync(new URL(`../src/${name}`,import.meta.url),'utf8');
 // Inspect actual renderer output, tracking whether primary controls are placed
@@ -60,7 +61,7 @@ test('all five adult feeding choices retain simultaneous food, trace and energy 
 });
 test('short next-action account uses actual quote, organ costs and queued work',()=>{
  const s=fixture('early-emerged'),v=getView(s),before=JSON.stringify(s),h=adultFilmSummary(s,v);
- assert.match(h,/Film nets <strong>196 g\/s<\/strong>/);
+ const net=(v.microbialRates||v.microbialOrigin.rates).biomassRate;assert.ok(net>0);assert.ok(h.includes(`Film nets <strong>${formatMassRate(net)}</strong>`),h);
  assert.match(h,/feeding tendrils \(18 kg\), replacing film intake/);assert.match(h,/Listening tissue costs 35 kg/);
  assert.match(h,/data-scroll-target="opening-organ-choices"/);assert.match(h,/data-scroll-target="opening-feeding-strategy"/);
  assert.equal(JSON.stringify(s),before);

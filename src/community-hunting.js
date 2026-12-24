@@ -33,6 +33,8 @@ const preparations = {
   web: { label: 'Weave the observed route', costKg: 8, duration: 24, description: 'Commit barbed web tissue to this group. Requires buried web anatomy coiled for a hunt and prior observation. Lost if the prey escapes.' },
   lure: { label: 'Seed warm bait tissue', costKg: 14, duration: 18, description: 'Spend real bait tissue to draw this observed group into restraint. Requires a bait crown coiled for a hunt. Bait is spent even if nobody is captured.' },
   jaws: { label: 'Open the ground mouth', costKg: 16, duration: 18, description: 'Prepare a conspicuous crushing strike. Requires toothed ground coiled for a hunt. More residue than a concealed restraint.' },
+  // Only available from inside the encounter itself: loud, costly and never offered as preparation.
+  lunge: { label: 'Reach for them unprepared', costKg: 4, duration: 0, description: 'Seize one unguarded person without preparation. It tears tissue and leaves more residue than any prepared method.' },
   direct: { label: 'Brace a direct strike', costKg: 10, duration: 30, description: 'Prepare enough tendrils to stop the entire group. A direct strike leaves more residue.' },
   survey: { label: 'Probe the prepared traps', costKg: 4, duration: 20, description: 'Spend tissue and time finding a safe approach past the community’s funded traps.' },
   purge: { label: 'Bury this body’s residue', costKg: 3, duration: 0, description: 'Seal physical residue at this body. Missing people, witnesses and records remain.' },
@@ -201,7 +203,7 @@ function costFor(c, id) {
 }
 function anatomyReason(s, c, id, api = {}) {
   if (id === 'observe' || id === 'survey') return countOrgan(s, c, 'senses') < 1 ? 'Grow operating listening tissue at this body first.' : '';
-  if (['ambush', 'direct', 'web', 'lure', 'jaws'].includes(id)) {
+  if (['lunge', 'ambush', 'direct', 'web', 'lure', 'jaws'].includes(id)) {
     const anatomy=predatoryGrowthEffects(s,c.bodySiteId);
     if(['web','lure','jaws'].includes(id)&&(anatomy.form!==id||!anatomy.huntBonus))return 'Install the matching predatory form and coil its tissue for this hunt.';
     const need = (id === 'direct' ? 2 : 1) + c.count - 1 + (c.protections.escort ? 1 : 0);
@@ -211,17 +213,26 @@ function anatomyReason(s, c, id, api = {}) {
   }
   return '';
 }
+/** One lone, unguarded person can be taken without preparation. Everybody else needs a plan. */
+function lungeReason(s, c, api = {}) {
+  if (c.count > 1) return 'There are too many to hold without preparing the ground first.';
+  if (c.protections.escort || c.protections.trap) return 'They came ready for you. You would need to prepare.';
+  if (c.capitalState !== 'none') return 'The ground is not ready yet.';
+  if (countOrgan(s, c, 'feeder') < 1) return 'You have nothing long enough to hold them.';
+  const why = anatomyReason(s, c, 'lunge', api); if (why) return why;
+  return (at(s, c.bodySiteId).biomass || 0) + EPS < preparations.lunge.costKg ? `You are too weak to reach. It takes ${preparations.lunge.costKg} kg of stored food.` : '';
+}
 function attackReason(s, c, api = {}) {
   if (!c || c.status !== 'contact') return 'Wait for this group to reach the prepared route.';
   if (!liveBody(at(s, c.bodySiteId))) return 'The body that prepared this route no longer survives.';
-  if (!c.method) return 'Prepare a concealed restraint or direct strike before this group arrives.';
+  if (!c.method) return lungeReason(s, c, api);
   if (c.protections.trap && !c.surveyed) return 'Probe the funded route traps before trying to stop this group.';
   return anatomyReason(s, c, c.method, api);
 }
 export function communityHuntingActionReason(s, id, caseId, api = {}) { return actionReason(s, id, record(s, caseId), api); }
 function actionReason(s, id, c, api = {}) {
   const d = c && costFor(c, id), t = c && at(s, c.bodySiteId);
-  if (!c || !d) return 'Choose a current local case and an available action.';
+  if (!c || !d || id === 'lunge') return 'Choose a current local case and an available action.';
   if (c.external) return 'This historical case keeps its original encounter and custody controls.';
   if (id === 'release') return c.outcome === 'captured' ? (api.releaseReason?.(s, c.id) || '') : 'Only this case’s still-living held people can be released.';
   if (!liveBody(t)) return 'The body at this case’s route no longer survives. The people and case records remain.';
@@ -311,23 +322,56 @@ export function communityHuntingAction(s, action, p = {}, api = {}) {
   note(api, s, d.duration ? `${d.label}: ${d.costKg} kg committed at ${bodyName(s, c.bodySiteId)}; ${d.duration} seconds of work remain. Nobody has been captured or killed.` : p.id === 'purge' ? 'Local residue was buried. Other bodies, missing people and witness memories were not erased.' : 'This search follows a false branch for 60 extra seconds. Its original budget remains spent.');
   return yes(d.duration ? 'Preparation committed.' : 'Local evidence changed.');
 }
+const arrivals = [
+  ['Footsteps again.', 'This one keeps stopping to write things down. Between the words it hums.'],
+  ['It has brought a light.', 'The beam slides over you and does not understand what it touches.'],
+  ['Someone is sitting down.', 'It has taken off one glove. It lays the bare hand flat on the ground above you and leaves it there.'],
+  ['It is talking.', 'There is nobody with it. It sounds as though it is telling somebody about its day.'],
+  ['It smells of smoke and wool.', 'It has walked a long way to look at a patch of dark ground.'],
+];
+const groups = [
+  ['There are more of them now.', 'They stand close together. They have learned to do that.'],
+  ['They came as a group.', 'One of them says a name, over and over, toward the dark. Nobody answers it.'],
+  ['Several hearts, all of them quick.', 'They have tied themselves together with a rope.'],
+];
+function encounterScene(s, c, api) {
+  const resolved = s.communityHunting.cases.filter(r => r !== c && r.choiceAt !== null).length + s.communityHunting.archive.avoidedCases;
+  const guarded = `${c.protections.escort ? ' One of them is carrying something meant for you.' : ''}${c.protections.trap ? ' They have left things buried along the path.' : ''}`;
+  const ready = c.method ? 'The ground beneath them is ready.' : lungeReason(s, c, api) ? '' : `You prepared nothing. You could still reach. It would cost ${preparations.lunge.costKg} kg, and leave marks that are easy to follow.`;
+  if (!resolved && c.count === 1) return { eyebrow: 'Something beyond the wall', title: 'It is looking back.', body: `A small warm body kneels beside your exposed roots. It makes a sound. Then, carefully, it sets down a bottle of water.\n\nYou understand curiosity. You do not yet understand a person.\n\n${ready}`.trim() };
+  const pool = c.count === 1 ? arrivals : groups, [title, text] = pool[resolved % pool.length];
+  return { eyebrow: c.count === 1 ? 'Someone from ' + sourceName(s, c.communityId) : `${c.count} people from ${sourceName(s, c.communityId)}`, title, body: `${text}${guarded}\n\n${ready}`.trim() };
+}
+function encounterChoices(s, c, api = {}) {
+  const why = currentRouteReason(s, c, api) || attackReason(s, c, api), lone = c.count === 1, them = lone ? 'it' : 'them', raw = rawProcessingPreview(s, c);
+  const missed = `${sourceName(s, c.communityId)} will notice in ${Math.round(c.method ? c.checkInSeconds : Math.min(15, c.checkInSeconds))} seconds.`;
+  const meat = c.count * COMMUNITY_HUNT_RAW_KG_PER_PERSON, over = raw?.overflowKg > 0 ? ` Your gut holds ${Math.round(raw.capacityKg)} kg, so you will eat nothing else until this is digested.` : '';
+  return [
+    { id: 'capture', label: `Close around ${them} and hold`, description: why || `Alive, and yours to decide about later. ${missed}`, disabledReason: why },
+    { id: 'attack', label: lone ? 'Eat it' : 'Eat them', description: why || `${lone ? 'It dies' : 'They die'}. ${meat} kg of meat.${over} ${missed}`, disabledReason: why },
+    { id: 'withdraw', label: 'Go still. Let it pass.'.replace('it', them), description: `${lone ? 'It goes' : 'They go'} home${rows(community(s, c.communityId)?.knownBodySiteIds).includes(c.bodySiteId) ? '. Their people already know you are here.' : ` and never ${lone ? 'learns' : 'learn'} what was here.`}${c.method ? ' The ground you prepared closes again.' : ''}` },
+    { id: 'display', label: 'Unfold a little of yourself', description: `${lone ? 'It goes' : 'They go'} home alive, and ${lone ? 'tells' : 'tell'} everyone exactly where you are.` },
+  ];
+}
+/** Seconds until the slowest walker arrives, over every leg still ahead. */
+function marchSeconds(s, op) {
+  const path = op.communityRoute.siteIds;
+  return Math.max(0, ...rows(s.forces?.groups).filter(g => op.groupIds.includes(g.id)).map(({ location: l }) => l.kind !== 'travel' ? (path.length - 1 - path.indexOf(l.siteId)) * 30 : l.duration - l.progress + (path.length - 1 - path.indexOf(l.to)) * l.duration));
+}
+const besieged = (s, siteId) => rows(s.forces?.operations).some(o => o.communityRoute && o.targetId === siteId && ['moving', 'fighting'].includes(o.status));
 function issueContact(s, c, api) {
   if (s.event || !api.event) return;
   const reason = currentRouteReason(s, c, api);
   if (reason) { cancelOpportunity(s, c, reason, api); return; }
   c.status = 'contact'; c.remaining = 0;
-  const why = attackReason(s, c, api), name = sourceName(s, c.communityId);
-  api.event(s, 'community-hunt', 'A living community', c.count === 1 ? 'A person reaches your route.' : 'A small group reaches your route.', `${c.count} ${c.count === 1 ? 'person from' : 'people from'} ${name} ${c.count === 1 ? 'has' : 'have'} followed ${routes.find(r => r.id === c.routeId).name.toLowerCase()}. ${c.protections.escort ? 'An escort is part of this group. ' : ''}${c.protections.trap ? 'They prepared traps along this route. ' : ''}Their next check-in is due ${c.checkInSeconds} seconds after a missed return.\n\n${why || 'Your paid preparation can stop this entire group. Capture preserves life; processing records their deaths and enters actual digestion.'}`, [
-    { id: 'capture', label: 'Hold the group alive', description: why || 'Use the prepared restraint. The same people leave their community and enter custody; no death or food is credited.' },
-    { id: 'attack', label: 'Capture and process', description: `${why || 'Stop this group, then kill and process the same people through your local digestion. Their disappearance brings a funded response if the community can afford it.'}${rawProcessingPreview(s, c)?.warning ? ' ' + rawProcessingPreview(s, c).warning : ''}` },
-    { id: 'withdraw', label: 'Let them return safely', description: 'Nobody disappears. This one-use preparation is lost; another route and group can become available later.' },
-    { id: 'display', label: 'Reveal yourself and let them leave', description: 'They return alive carrying this body’s exact location. Hiding later cannot erase a witnessed place.' },
-  ], { caseId: c.id, bodySiteId: c.bodySiteId });
+  const scene = encounterScene(s, c, api);
+  // Why a choice is closed is worked out live; saves keep only the choice itself.
+  api.event(s, 'community-hunt', scene.eyebrow, scene.title, scene.body, encounterChoices(s, c, api).map(({ disabledReason, ...choice }) => choice), { caseId: c.id, bodySiteId: c.bodySiteId });
 }
 export function communityHuntingEncounterChoices(s, api = {}) {
   if (s.event?.id !== 'community-hunt') return null;
-  const c = record(s, s.event.caseId), why = (c && currentRouteReason(s, c, api)) || attackReason(s, c, api);
-  return rows(s.event.choices).map(choice => ['capture', 'attack'].includes(choice.id) ? { ...choice, disabledReason: why, ...(choice.id === 'attack' && rawProcessingPreview(s, c) ? {description: `${preparations.process.description} ${rawProcessingPreview(s, c).warning}`} : {}) } : { ...choice });
+  const c = record(s, s.event.caseId);
+  return c ? encounterChoices(s, c, api) : rows(s.event.choices).map(choice => ({ ...choice }));
 }
 export function communityHuntingEventChoice(s, id, api = {}) {
   if (s.event?.id !== 'community-hunt') return null;
@@ -340,22 +384,27 @@ export function communityHuntingEventChoice(s, id, api = {}) {
     if (!api.capture) return no('The authoritative capture owner is unavailable. Nobody has been taken.');
     const result = api.capture(s, { caseId: c.id, communityId: c.communityId, bodySiteId: c.bodySiteId, count: c.count });
     if (!result?.ok) return result || no('This group is no longer available.');
-    c.outcome = 'captured'; c.missing = c.count; addResidue(s, c, c.method === 'jaws' ? 14 : c.method === 'direct' ? 10 : c.method === 'lure' ? 7 : 4);
+    if (!c.method) {
+      const body = at(s, c.bodySiteId), costKg = preparations.lunge.costKg;
+      body.biomass = Math.max(0, body.biomass - costKg); s.stats.spent += costKg; s.communityHunting.spentKg += costKg; c.spentKg += costKg;
+      c.actions.push({ id: 'lunge', at: now(s), costKg }); c.method = 'lunge'; c.capitalKg = costKg; c.capitalState = 'ready';
+    }
+    c.outcome = 'captured'; c.missing = c.count; addResidue(s, c, c.method === 'jaws' ? 14 : c.method === 'lunge' ? 12 : c.method === 'direct' ? 10 : c.method === 'lure' ? 7 : 4);
   } else c.outcome = id === 'withdraw' ? 'avoided' : 'witness';
   closeCapital(s, c, ['capture', 'attack'].includes(id) ? 'consumed' : 'lost');
   c.choiceAt = now(s); c.remaining = 0; c.preparation = null;
   const q = community(s, c.communityId); q.nextAt = now(s) + 75 + (q.opportunities % 3) * 15;
   if (id === 'withdraw') c.status = 'closed';
-  else { c.status = 'report'; c.reportRemaining = id === 'display' ? 0 : c.checkInSeconds; }
+  else { c.status = 'report'; c.reportRemaining = id === 'display' ? 0 : c.method === 'lunge' ? Math.min(15, c.checkInSeconds) : c.checkInSeconds; }
   if (id === 'display') { c.evidence.witness = c.count; markLocated(s, c, api); }
   if (id === 'attack') {
     const result = finishCustody(s, c, 'process', api);
     if (!result?.ok) { note(api, s, `The group is held alive, but processing could not start: ${result?.message || 'the custody owner is unavailable'}.`, 'warning'); return yes('The group is held alive. Processing is blocked; use its custody controls.'); }
   }
-  if (id === 'capture') note(api, s, `${c.count} ${c.count === 1 ? 'person is' : 'people are'} held alive. ${sourceName(s, c.communityId)} will notice the missed check-in in ${c.checkInSeconds} seconds. No death or usable food has been recorded.`, 'warning');
+  if (id === 'capture') note(api, s, `${c.count} ${c.count === 1 ? 'person is' : 'people are'} held alive. ${sourceName(s, c.communityId)} will notice the missed check-in in ${Math.round(c.reportRemaining)} seconds. No death or usable food has been recorded.`, 'warning');
   if (id === 'withdraw') note(api, s, 'The group returns alive. The community and this route’s outcome remain; another local opportunity can develop.');
   if (id === 'display') note(api, s, `The group returns alive with a precise location for ${bodyName(s, c.bodySiteId)}. Their community still needs real resources to investigate or respond.`, 'warning');
-  return yes(id === 'withdraw' ? 'The group returned alive.' : 'This case now follows its community’s response.');
+  return yes({ attack: 'It is very quiet now.', capture: 'It is still moving.', withdraw: 'The footsteps go away.', display: 'It is running.' }[id]);
 }
 function processPreparation(s, c, dt, api) {
   const p = c.preparation; if (!p || !liveBody(at(s, c.bodySiteId)) || anatomyReason(s, c, p.id, api)) return;
@@ -470,6 +519,8 @@ export function tickCommunityHunting(s, dt, api = {}) {
       if (!context) continue;
       processPreparation(s, c, dt, api);
       // A concealed body can prepare without forcing another automatic dialog.
+      // Nobody wanders in while soldiers are on the way or at work.
+      if (besieged(s, c.bodySiteId)) continue;
       if (context.harvest > 0 && context.traceRate > 0) c.remaining = Math.max(0, c.remaining - dt * clamp(context.traceRate / .04, .1, 2));
       if (c.remaining === 0) issueContact(s, c, api);
     } else if (c.status === 'report') reportTick(s, c, dt, api, searchingCommunities);
@@ -557,7 +608,7 @@ export function communityHuntingView(s, api = {}) {
   const shown = m.cases.filter(c => selected.has(c.id));
   const caseById = new Map(m.cases.map(c => [c.id, c])), custodyById = new Map(rows(s.communityHuntLedger?.records).map(r => [r.caseId, r]));
   const operations = new Map(rows(s.forces?.operations).map(o => [o.id, o]));
-  const armedResponses = m.armedResponses.map(r => { const op = r.operationId && operations.get(r.operationId); return { ...r, communityId: caseById.get(r.caseId)?.communityId || null, bodyName: bodyName(s, r.bodySiteId), phase: op?.status || r.status, remaining: r.status === 'committed' ? op ? Math.max(0, (op.duration || 0) - (op.progress || 0)) : r.caseId === m.armedCaseId ? Math.max(0, s.actors?.directorate?.assault || 0) : 0 : 0 }; });
+  const armedResponses = m.armedResponses.map(r => { const op = r.operationId && operations.get(r.operationId); return { ...r, communityId: caseById.get(r.caseId)?.communityId || null, bodyName: bodyName(s, r.bodySiteId), phase: op?.status || r.status, remaining: r.status === 'committed' ? op ? op.status === 'moving' && op.communityRoute ? marchSeconds(s, op) : Math.max(0, (op.duration || 0) - (op.progress || 0)) : r.caseId === m.armedCaseId ? Math.max(0, s.actors?.directorate?.assault || 0) : 0 : 0 }; });
   const target = m.communities.map(q => at(s, q.siteId)).find(t => t?.discovered && human(s, t));
   const source = target && (rows(s.sites).find(t => t.id === s.selectedSite && liveBody(t) && !api.authorityReason?.(s, t)) || rows(s.sites).find(t => liveBody(t) && t.discovered && !api.authorityReason?.(s, t)));
   return { label: 'Communities remember', detail: 'Danger, known evidence and actual response resources are separate. Each disappearance remains tied to its community and physical body.', spentKg: m.spentKg,
@@ -636,7 +687,7 @@ export function restoreCommunityHunting(raw, s) {
     if (c.external) { externalCount++; if (c.id !== 'community-hunt-legacy-first' || !raw.legacyImported || c.count !== 1 || c.spentKg !== 0 || c.actions.length) fail(); }
     else { if (!/^community-hunt-[1-9]\d*$/.test(c.id) || c.createdAt < raw.startedAt) fail(); highest = Math.max(highest, Number(c.id.slice(15))); }
     for (const field of ['remaining', 'checkInSeconds', 'reportRemaining', 'searchRemaining', 'suppliesCommitted', 'spentKg', 'freshEvidence']) if (!finite(c[field])) fail();
-    if (c.remaining > 95 || c.checkInSeconds < 15 || c.checkInSeconds > 60 || c.reportRemaining > c.checkInSeconds || c.searchRemaining > COMMUNITY_HUNT_TERMS.searchSeconds + 60 || c.freshEvidence > 20 || !integer(c.reopenCount) || !integer(c.missing, c.count) || ![null, 'ambush', 'direct', 'web', 'lure', 'jaws'].includes(c.method) || c.choiceAt !== null && (!time(c.choiceAt) || c.choiceAt < c.createdAt) || c.coldAt !== null && (!time(c.coldAt) || c.coldAt < c.createdAt)) fail();
+    if (c.remaining > 95 || c.checkInSeconds < 15 || c.checkInSeconds > 60 || c.reportRemaining > c.checkInSeconds || c.searchRemaining > COMMUNITY_HUNT_TERMS.searchSeconds + 60 || c.freshEvidence > 20 || !integer(c.reopenCount) || !integer(c.missing, c.count) || ![null, 'lunge', 'ambush', 'direct', 'web', 'lure', 'jaws'].includes(c.method) || c.choiceAt !== null && (!time(c.choiceAt) || c.choiceAt < c.createdAt) || c.coldAt !== null && (!time(c.coldAt) || c.coldAt < c.createdAt)) fail();
     if (!keys(c.evidence, ['feeding', 'residue', 'witness']) || !finite(c.evidence.feeding, 20) || !finite(c.evidence.residue, 20) || !integer(c.evidence.witness, c.count)) fail();
     if (c.outcome === 'released' ? !((c.missing === 0 && c.evidence.witness === c.count) || (!c.external && c.missing === c.count && c.evidence.witness === 0)) : c.missing !== (['captured', 'processed', 'incorporated'].includes(c.outcome) ? c.count : 0) || c.evidence.witness !== (c.outcome === 'witness' ? c.count : 0)) fail();
     if (unfinished(c) !== (c.outcome === null) || (c.outcome === null) !== (c.choiceAt === null) || c.status === 'closed' && c.outcome !== 'avoided' || pendingReport(c) && c.status === 'closed') fail();
@@ -647,9 +698,9 @@ export function restoreCommunityHunting(raw, s) {
       if (!keys(a, ['id', 'at', 'costKg']) || !d || ['process', 'release'].includes(a.id) || !time(a.at) || a.at < previous || a.costKg !== d.costKg) fail();
       previous = a.at; actionPaid += a.costKg; counts[a.id] = (counts[a.id] || 0) + 1;
     }
-    if (Math.abs(actionPaid - c.spentKg) > EPS || (counts.observe || 0) > 1 || (counts.survey || 0) > 1 || ['direct','ambush','web','lure','jaws'].reduce((n,id)=>n+(counts[id]||0),0) > 1 || !c.external && (c.observed && !counts.observe || c.surveyed && !counts.survey || c.method && !counts[c.method] || ['ambush','web','lure'].includes(c.method) && !c.observed)) fail();
+    if (Math.abs(actionPaid - c.spentKg) > EPS || (counts.observe || 0) > 1 || (counts.survey || 0) > 1 || ['lunge','direct','ambush','web','lure','jaws'].reduce((n,id)=>n+(counts[id]||0),0) > 1 || !c.external && (c.observed && !counts.observe || c.surveyed && !counts.survey || c.method && !counts[c.method] || ['ambush','web','lure'].includes(c.method) && !c.observed)) fail();
     paid += actionPaid;
-    const capitalAction = c.actions.find(a => ['ambush', 'direct', 'web', 'lure', 'jaws'].includes(a.id));
+    const capitalAction = c.actions.find(a => ['lunge', 'ambush', 'direct', 'web', 'lure', 'jaws'].includes(a.id));
     if (c.capitalKg !== (capitalAction?.costKg || 0) || (c.capitalState === 'none') !== !capitalAction || ['preparing', 'ready'].includes(c.capitalState) && !unfinished(c) || (['consumed', 'lost'].includes(c.capitalState)) !== (c.capitalEndedAt !== null) || c.capitalState === 'ready' && !c.method || c.capitalState === 'preparing' && !['ambush', 'direct', 'web', 'lure', 'jaws'].includes(c.preparation?.id) || c.capitalState === 'consumed' && !['captured', 'processed', 'incorporated', 'released'].includes(c.outcome) || c.capitalState === 'lost' && c.outcome !== 'avoided' && c.outcome !== 'witness') fail();
     const p = c.preparation;
     if (p !== null) {
