@@ -1,5 +1,6 @@
-/** Versioned, synthetic UI inputs. Construction provenance is never overwritten by revalidation. */
+/** Versioned, synthetic UI inputs. Recorded bytes are never rewritten; loading migrates them in memory. */
 import assert from 'node:assert/strict';
+import {assertEarnedStatePreserved} from './earned-state-preserved.mjs';
 import {validateInterlockingCheckpointCompatibility,LIVING_ORGANISM_NEUTRAL_OWNERS,OPENING_NEUTRAL_OWNERS,PREDATORY_NEUTRAL_OWNERS} from './interlocking-checkpoint-compatibility.mjs';
 import {readFileSync,writeFileSync,readdirSync,mkdirSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
@@ -25,7 +26,7 @@ function files(directory){return readdirSync(directory,{withFileTypes:true}).sor
 // timestamps in compatibility: cherry-picks remain valid; changed source does not.
 export function sourceFingerprint(root=ROOT){
  const canonical=['docs/qa/fresh-cooperation/completed-checkpoint.json.gz.b64','docs/qa/fresh-cooperation/completed-report.json','tests/fixtures/published-v22-completed-life.json','tests/fixtures/earned-v23-stellar-opening.json.gz.b64'].map(path=>join(root,path)).filter(existsSync);
- const inputs=[...canonical,...files(join(root,'src')),...files(join(root,'scripts/helpers')),...files(join(root,'tests/helpers')),join(root,'scripts/hunger-browser-smoke.mjs')].sort();
+ const inputs=[...canonical,...files(join(root,'src')),...files(join(root,'scripts/helpers')),...files(join(root,'tests/helpers')),join(root,'scripts/browser-gate.mjs')].sort();
  return sha256(inputs.map(path=>[relative(root,path),sha256(readFileSync(path))]));
 }
 const releaseVersion=()=>JSON.parse(readFileSync(join(ROOT,'package.json'),'utf8')).version;
@@ -87,25 +88,28 @@ function readBundle(directory,{migration=false}={}){
  const bundle=JSON.parse(gunzipSync(Buffer.from(encoded,'base64')));
  return {manifest,bundle:validateEnvelope(manifest,bundle,migration?{saveVersion:manifest.saveVersion}:{})};
 }
-export function assertCompatibility(manifest,compatibility,{sourceSha256=sourceFingerprint(),release=releaseVersion()}={}){
- assert.equal(compatibility.bundleSha256,manifest.bundleSha256,'Compatibility belongs to a different fixture bundle');
- assert.equal(compatibility.saveVersion,SAVE_VERSION,'Compatibility save schema changed');
- assert.equal(compatibility.release,release,'Release changed: run npm run fixtures:ui:revalidate');
- assert.equal(compatibility.sourceSha256,sourceSha256,'UI fixture validation is stale: run npm run fixtures:ui:revalidate (no reconstruction), then commit compatibility.json');
-}
-export function loadReleaseUiFixtures({directory=FIXTURE_DIRECTORY}={}){
- const {manifest,bundle}=readBundle(directory);
- const compatibility=JSON.parse(readFileSync(join(directory,'compatibility.json'),'utf8'));
- assertCompatibility(manifest,compatibility);
- invariants(bundle);
- bundle.preflight={...bundle.preflight,release:releaseVersion(),fixtureBundle:{format:manifest.format,sha256:manifest.bundleSha256,construction:manifest.provenance,compatibility,loaded:true,constructed:false}};
+/** Bring recorded inputs to the current save schema in memory, using the same
+ * restoreGame a player's old save goes through. Recorded bytes never change. */
+function migrateInMemory(bundle){
+ for(const [id,f]of Object.entries(bundle.fixtures)){
+  const recorded=f.state;f.state=restoreGame(structuredClone(recorded));
+  assertEarnedStatePreserved(recorded,f.state,id);
+  if(f.checkpointSha256)f.checkpointSha256=sha256(f.state);
+ }
+ for(const [id,key]of [['cooperationSafeguard','safeguard'],['cooperationSeaInTransit','seaInTransit'],['cooperationSeaArrived','seaArrived']])bundle.preflight.humanCooperation.checkpoints[key].sha256=sha256(bundle.fixtures[id].state);
+ bundle.preflight.saveVersion=SAVE_VERSION;
  return bundle;
 }
-export function revalidateReleaseUiFixtures({directory=FIXTURE_DIRECTORY}={}){
- const {manifest,bundle}=readBundle(directory);invariants(bundle);
- const compatibility={bundleSha256:manifest.bundleSha256,saveVersion:SAVE_VERSION,release:releaseVersion(),sourceSha256:sourceFingerprint()};
- writeFileSync(join(directory,'compatibility.json'),JSON.stringify(compatibility,null,2)+'\n');
- return compatibility;
+/** Every load re-proves the fixtures against the current engine: checksums,
+ * migration, then the full invariants. Nothing is pinned to a release number or
+ * a source hash, so an ordinary source change cannot switch the gate off. */
+export function loadReleaseUiFixtures({directory=FIXTURE_DIRECTORY}={}){
+ const {manifest,bundle}=readBundle(directory,{migration:true});
+ assert(Number.isInteger(manifest.saveVersion)&&manifest.saveVersion<=SAVE_VERSION,'Cannot migrate a future or invalid fixture schema');
+ migrateInMemory(bundle);
+ invariants(bundle);
+ bundle.preflight={...bundle.preflight,release:releaseVersion(),fixtureBundle:{format:manifest.format,sha256:manifest.bundleSha256,construction:manifest.provenance,recordedSaveVersion:manifest.saveVersion,saveVersion:SAVE_VERSION,loaded:true,constructed:false}};
+ return bundle;
 }
 export function writeReleaseUiFixtures(bundle,{directory=FIXTURE_DIRECTORY,provenance={}}={}){
  invariants(bundle);mkdirSync(directory,{recursive:true});
@@ -113,7 +117,7 @@ export function writeReleaseUiFixtures(bundle,{directory=FIXTURE_DIRECTORY,prove
  const manifest={format:FIXTURE_FORMAT,kind:'prepared-native-ui',saveVersion:SAVE_VERSION,bundleSha256:sha256(bundle),archiveSha256:sha256(encoded),provenance:{release:releaseVersion(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:ROOT,encoding:'utf8'}).trim(),sourceSha256:sourceFingerprint(),construction:'Explicit native prerequisite builders; prepared test states, not fresh campaign evidence.',canonicalInputs:{regional:{path:'docs/qa/fresh-cooperation/completed-checkpoint.json.gz.b64',sha256:sha256(readFileSync(join(ROOT,'docs/qa/fresh-cooperation/completed-checkpoint.json.gz.b64'))),kind:'derived-from-existing-canonical-regression-checkpoint'}},fixtureOrigins:Object.fromEntries(Object.keys(bundle.fixtures).map(id=>[id,id==='regional'?'existing-canonical-regression-derived':'authored-native-prepared'])),...provenance},fixtures:Object.fromEntries(Object.entries(bundle.fixtures).map(([id,f])=>[id,sha256(f)]))};
  writeFileSync(join(directory,'snapshots.json.gz.b64'),encoded);
  writeFileSync(join(directory,'manifest.json'),JSON.stringify(manifest,null,2)+'\n');
- writeFileSync(join(directory,'compatibility.json'),JSON.stringify({bundleSha256:manifest.bundleSha256,saveVersion:SAVE_VERSION,release:releaseVersion(),sourceSha256:sourceFingerprint()},null,2)+'\n');return manifest;
+ return manifest;
 }
 export function compareReleaseUiConstruction(generated,{directory=FIXTURE_DIRECTORY}={}){
  const {bundle}=readBundle(directory);invariants(bundle);invariants(generated);
@@ -121,29 +125,4 @@ export function compareReleaseUiConstruction(generated,{directory=FIXTURE_DIRECT
  assert.deepEqual(JSON.parse(JSON.stringify(generated.fixtures)),bundle.fixtures,'Native prerequisite construction differs from the committed snapshots');
  assert.deepEqual(Object.fromEntries(Object.entries(generated.groups).map(([k,v])=>[k,[...v].sort()])),Object.fromEntries(Object.entries(bundle.groups).map(([k,v])=>[k,[...v].sort()])));
  return {passed:true,fixtures:Object.keys(generated.fixtures).length};
-}
-
-/** Explicit native migration, never a loader fallback or substitute for construction. */
-export function migrateReleaseUiFixtures({directory=FIXTURE_DIRECTORY}={}){
- const {manifest,bundle}=readBundle(directory,{migration:true});
- assert(Number.isInteger(manifest.saveVersion)&&manifest.saveVersion<=SAVE_VERSION,'Cannot migrate a future or invalid fixture schema');
- const changes={};
- for(const [id,f]of Object.entries(bundle.fixtures)){
-  const before=sha256(f.state);f.state=restoreGame(structuredClone(f.state));
-  const after=sha256(f.state);if(before!==after)changes[id]={before,after};
-  if(f.checkpointSha256)f.checkpointSha256=after;
- }
- for(const [id,key]of [['cooperationSafeguard','safeguard'],['cooperationSeaInTransit','seaInTransit'],['cooperationSeaArrived','seaArrived']])bundle.preflight.humanCooperation.checkpoints[key].sha256=sha256(bundle.fixtures[id].state);
- bundle.preflight.saveVersion=SAVE_VERSION;
- // Validate before writing anything. Keep exact original bytes alongside the
- // migration, so an explicit normalization never erases construction evidence.
- invariants(bundle);
- const original=join(directory,'origins',manifest.bundleSha256);mkdirSync(original,{recursive:true});
- for(const name of ['manifest.json','snapshots.json.gz.b64']){
-  const bytes=readFileSync(join(directory,name)),target=join(original,name);
-  if(existsSync(target))assert.deepEqual(readFileSync(target),bytes,'Original fixture provenance is immutable');
-  else writeFileSync(target,bytes);
- }
- const migration={fromBundleSha256:manifest.bundleSha256,fromSaveVersion:manifest.saveVersion,toSaveVersion:SAVE_VERSION,sourceSha256:sourceFingerprint(),method:'Native restoreGame normalization followed by full fixture invariants; no prerequisite construction',changes};
- return writeReleaseUiFixtures(bundle,{directory,provenance:{...manifest.provenance,migrations:[...(manifest.provenance.migrations||[]),migration]}});
 }

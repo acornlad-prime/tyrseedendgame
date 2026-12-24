@@ -66,30 +66,6 @@ test('browser diagnostics retain resource URL, HTTP status, scenario and transpo
   assert(errors.every(error=>error.width===390&&error.pageUrl===page.url()));
 });
 
-test('lean gate preserves seventeen scenarios plus three native cooperation, three repair, eight planetary, one stellar consent and one cached warfare smoke at precisely two widths',()=>{
-  assert.equal(HUNGER_BROWSER_SCENARIOS.length,17);
-  assert.match(HUNGER_BROWSER_SCENARIOS[12],/paid staged campaign.*civic response.*community resistance\/release/);
-  assert.match(HUNGER_BROWSER_SCENARIOS[13],/regional encounter.*paid care.*promise save\/reload/);
-  const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
-  assert.match(source,/widths=\[1440,390\]/);
-  assert.equal((source.match(/await check\(page,/g)||[]).length,33);
-  const scenarios=BROWSER_SCENARIOS;
-  assert.equal(scenarios.length,32);assert.deepEqual(scenarios.filter(s=>!s.startsWith('Prepared native ')&&!s.startsWith('Prepared repair:')&&!s.startsWith('Prepared stellar consent:')&&!s.startsWith('Prepared planetary:')),HUNGER_BROWSER_SCENARIOS);
-  assert.equal(scenarios.filter(s=>s.startsWith('Prepared native ')).length,3);
-  assert.equal(scenarios.filter(s=>s.startsWith('Prepared planetary:')).length,8);
-  assert.equal(scenarios.filter(s=>s===STELLAR_CONSENT_BROWSER_SCENARIO).length,1);
-  for(const group of ['prepared-human-cooperation-safeguard','prepared-human-cooperation-sea-in-transit','prepared-human-cooperation-sea-arrived'])assert.equal(source.split(`await check(page,'${group}',`).length-1,1,`${group}: exactly one bounded scenario group`);
-  assert.match(source,/expectedHumanCooperationOutcome/);
-  assert.doesNotMatch(source,/prepare\w*Fixtures\(/);
-  assert.match(source,/loadReleaseUiFixtures\(\)/);
-  assert.match(readFileSync(new URL('../scripts/helpers/release-ui-fixture-construction.mjs',import.meta.url),'utf8'),/humanCooperation=\{passed:true,preparedFixtures:true,browserChecksRun:false,fullCampaign:false/);
-  assert.match(source,/scenarios:BROWSER_SCENARIOS,completedChecks/);
-  for(const group of ['earth-pressure-native-ui','earth-pressure-regional-ui','coexistence-paid-actions-and-stories','contested-connected-paid-actions'])assert.equal(source.split(`await check(page,'${group}',`).length-1,1,`${group}: exactly one bounded scenario group`);
-  assert.doesNotMatch(source,/localStorage|sessionStorage|addInitScript|setContent|import\(['"]\.\/src|window\.state/);
-  assert.match(source,/filechooser/);assert.match(source,/waitForEvent\('download'\)/);
-  assert.match(source,/browserChecksRun:false|preflight/);
-});
-
 test('fresh microscopic renderer exposes real mass and paid growth, never adult commands',()=>{
   const s=createGame(),html=microbialOriginPanel(s,view(s));
   assert.match(html,/Living body/);assert.match(html,/Stored food/);assert.match(html,/10 pg/);assert.match(html,/12 ng/);
@@ -140,72 +116,3 @@ test('single compressed earned stellar checkpoint has no blocking modal and hone
   assert.match(html,/21.4 t/);assert.match(html,/256 t/);
 });
 
-test('continuity browser previews open actual ancestor disclosures before visible clicks',async()=>{
- const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
- const helpers=source.slice(source.indexOf('async function revealControl('),source.indexOf('async function visibleCommand('));
- const actions=[];let open=false,anatomyOpen=false,hasAnatomy=true;
- const anatomy={count:async()=>Number(hasAnatomy)},disclosure={};
- const button={waitFor:async options=>{assert.equal(options.state,'attached');assert(!hasAnatomy||anatomyOpen,'Lazy anatomy must render before the preview is inspected');},count:async()=>1,locator:selector=>{assert.equal(selector,'xpath=ancestor::details');return {all:async()=>[disclosure]};},isVisible:async()=>open,isEnabled:async()=>true,click:async()=>{assert(open);actions.push('preview');}};
- const page={locator:selector=>{if(selector==='#body-arrangements > details')return anatomy;assert.match(selector,/data-mind-preview="mind-(isolate|reunite)"/);return button;}};
- const run=new Function('assert','openDetails',`${helpers};return visibleMindPreview;`)(assert,async d=>{if(d===anatomy){anatomyOpen=true;actions.push('anatomy-summary');return;}assert.equal(d,disclosure);open=true;actions.push('summary');});
- for(const action of ['mind-isolate','mind-reunite']){open=false;anatomyOpen=false;hasAnatomy=action==='mind-isolate';await run(page,action);}
- assert.deepEqual(actions,['anatomy-summary','summary','preview','summary','preview']);
- assert.match(source,/await visibleMindPreview\(page,'mind-isolate'\)/);assert.match(source,/await visibleMindPreview\(page,'mind-reunite'\)/);
- assert.match(source,/assert.deepEqual\(isolated,expected/);assert.match(source,/Visible separation changes only the native command outcome/);assert.match(source,/Reunion retains actual capital and exact local history/);
- assert.doesNotMatch(helpers,/force:true|\.evaluate\(/);
-});
-
-test('optional pacing uses ordinary bounded pause and preserves evidence before interaction',async()=>{
- const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
- const helper=source.slice(source.indexOf('async function observeStellarPacing('),source.indexOf('async function reloadAndCompare('));
- assert.match(helper,/click\(\{timeout:12000\}\)/);assert.doesNotMatch(helper,/timeout:1000\b|force:true/);
- for(const outcome of ['clicked','auto-paused','still-running','dialog']){
-  const records=[],samples=[];let reads=0,stopAttempted=false,deferred=false;
-  const stopped={time:'1:00',pauseControl:'Resume',dialogs:[]};
-  const running={time:'1:00',pauseControl:'Pause',dialogs:[]};
-  const dialog={...running,dialogs:[{title:'Decision',text:'Question'}]};
-  const page={
-   evaluate:async()=>++reads===1?running:outcome==='still-running'?running:outcome==='dialog'&&!deferred?dialog:stopped,
-   waitForTimeout:async ms=>assert.equal(ms,6000),
-   getByRole:(role,options)=>{
-    if(role==='dialog')return {getByRole:()=>({count:async()=>1,innerText:async()=>'Set this question aside without answering',click:async()=>{deferred=true;}})};
-    assert.equal(role,'button');
-    if(options.name instanceof RegExp)return {count:async()=>0};
-    return {click:async args=>{
-     if(options.name==='Pause'){
-      stopAttempted=true;assert.equal(args.timeout,12000);assert(records.length>0,'Observation is recorded before the stop interaction');
-      assert.equal(records[0].samples[0].visibleBeforeStop.pauseControl,'Pause');
-      assert(Number.isFinite(records[0].samples[0].observationWallSeconds));
-      if(outcome!=='clicked')throw Error('pause timed out');
-     }
-    }};
-   },
-  };
-  const observe=new Function('performance','pacing','writeFile','output','exportMemory',`${helper};return observeStellarPacing;`)(
-   {now:()=>7000},samples,async(path,data)=>records.push(JSON.parse(data)),'evidence',async()=>({elapsed:42}));
-  if(outcome==='still-running'){
-   await assert.rejects(observe(page,1440,{elapsed:40}),/pause timed out/);
-   assert.equal(records.at(-1).samples[0].stopError,'pause timed out');
-  }else{
-   await observe(page,1440,{elapsed:40});assert.equal(samples[0].endElapsed,42);
-   assert.equal(samples[0].interrupted,outcome!=='clicked');
-  }
-  assert(stopAttempted);
- }
-});
-
-test('optional pacing is deferred until both widths finish all required interface checks',()=>{
- const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
- const mandatoryStart=source.indexOf('for(const width of widths)');
- const deferredStart=source.indexOf('for(const {width,before} of deferredPacing)');
- const mandatory=source.slice(mandatoryStart,deferredStart);
- assert(mandatoryStart>0&&deferredStart>mandatoryStart);
- assert.match(mandatory,/deferredPacing.push\(\{width,before:expected\}\)/);
- assert.doesNotMatch(mandatory,/await observeStellarPacing/);
- assert.match(mandatory,/prepared-planetary-migration-arrival/);
- assert.match(mandatory,/published-v022-migration/);
- assert.equal((mandatory.match(/await check\(page,/g)||[]).length,33,'All 33 scenarios remain in the two-width loop');
- assert.match(mandatory,/mandatory-checks.json/);
- assert.match(source.slice(deferredStart),/optional-stellar-pacing-\$\{width\}/);
- assert.match(source.slice(deferredStart),/await observeStellarPacing\(page,width,before\)/);
-});

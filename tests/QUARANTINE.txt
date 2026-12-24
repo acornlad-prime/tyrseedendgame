@@ -46,7 +46,6 @@ strategic-operations.test.js
 
 # --- opened files missing even on main (stale paths, undefined ids) (54)
 blind-guidance-clarity.test.js
-browser-tail-resume.test.js
 contact-release-evidence.test.js
 earned-mesh-segment-v053.test.js
 earned-regional-story.test.js
@@ -174,7 +173,6 @@ sibling-fusion-ui.test.js
 stellar-consent-browser-fixtures.test.js
 strategic-land-consent.test.js
 v031-cohesion-ui.test.js
-v031-repair-browser-fixtures.test.js
 
 # --- behavior/value assertion fails on v0.77.0 (248)
 access-payment-waiver.test.js
@@ -392,7 +390,6 @@ ready-response-profile.test.js
 recurring-opening-guidance.test.js
 regional-development.test.js
 regional-mobility.test.js
-release-ui-fixture-store.test.js
 revelation.test.js
 safe-playtest-benchmark.test.js
 scaled-civic-pledge-saves.test.js
@@ -412,7 +409,6 @@ swarm-browser-compatibility.test.js
 swarm-physical-view.test.js
 swarm-raids.test.js
 swarm-save-schema.test.js
-swarm-warfare-browser-fixtures.test.js
 swarm-warfare-engine.test.js
 ui-comprehension-amendment-v062.test.js
 v025-native-integration.test.js

@@ -16,7 +16,7 @@ const SHARED_SUITES = new Map([
   // app.js is shared by legacy source-slice/handbuilt fixtures. Use the current
   // composition contracts here; actual browser acceptance still runs for every app edit.
   ['src/app.js', ['human-coalitions-ui', 'contested-ui', 'coexistence-ui', 'compact-navigation-ui', 'hunger-browser-contract']],
-  ['scripts/hunger-browser-smoke.mjs', ['hunger-browser-contract', 'release-ui-fixture-store']],
+  ['scripts/browser-gate.mjs', ['hunger-browser-contract', 'release-ui-fixture-store']],
   ['scripts/engagement-browser-smoke.mjs', ['engagement-browser-fixture']],
   ['src/governance.js', ['governance', 'strategic-land-consent']],
   ['src/anatomy.js', ['anatomy', 'late-anatomy']],
@@ -39,10 +39,10 @@ const BUILD_CONFIG = new Set(['package.json', 'package-lock.json', 'scripts/buil
 const isTest = file => /^tests\/[^/]+\.test\.js$/.test(file);
 const isBrowser = file => BROWSER_SHARED.has(file) || /^src\/.*(?:-ui\.js|\.css)$/.test(file)
   || /^(?:assets|public)\//.test(file) || /^src\/.*\.(?:svg|png|webp|jpe?g|woff2?)$/.test(file)
-  || /^scripts\/(?:(?:(?:hunger|engagement)-)?browser-smoke\.mjs|helpers\/.*browser.*\.mjs)$/.test(file);
+  || /^scripts\/(?:browser-gate\.mjs|(?:engagement-)?browser-smoke\.mjs|helpers\/.*browser.*\.mjs)$/.test(file);
 const isArtifact = file => /^src\//.test(file) || /^(?:assets|public)\//.test(file)
   // A corrected browser gate must be able to release the preceding held build.
-  || ['index.html', 'favicon.svg', 'scripts/browser-smoke.mjs', 'scripts/hunger-browser-smoke.mjs', 'scripts/helpers/hunger-browser-fixtures.mjs'].includes(file) || BUILD_CONFIG.has(file);
+  || ['index.html', 'favicon.svg', 'scripts/browser-smoke.mjs', 'scripts/browser-gate.mjs', 'scripts/helpers/hunger-browser-fixtures.mjs'].includes(file) || BUILD_CONFIG.has(file);
 
 // Follow test/fixture helpers, but stop at production modules. Following engine's
 // production imports would turn almost every edit into the entire campaign suite.

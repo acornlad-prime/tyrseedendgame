@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import {readFileSync,mkdtempSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
+import {assertEarnedStatePreserved} from '../scripts/helpers/earned-state-preserved.mjs';
 import {SAVE_VERSION,createGame} from '../src/engine.js';
-import {restoreReleaseUiFixtureState,FIXTURE_FORMAT,validateEnvelope,assertCompatibility,sha256,sourceFingerprint} from '../scripts/helpers/release-ui-fixture-store.mjs';
+import {loadReleaseUiFixtures,restoreReleaseUiFixtureState,FIXTURE_FORMAT,validateEnvelope,sha256,sourceFingerprint} from '../scripts/helpers/release-ui-fixture-store.mjs';
 function example(){
  const bundle={fixtures:{sample:{state:{version:SAVE_VERSION,paused:true},action:'paid-action',payload:{id:'actual-target'}}}};
  const manifest={format:FIXTURE_FORMAT,kind:'prepared-native-ui',saveVersion:SAVE_VERSION,bundleSha256:sha256(bundle),fixtures:{sample:sha256(bundle.fixtures.sample)}};
@@ -25,29 +26,17 @@ test('obsolete schema, unsupported archive format and substituted campaign saves
   const {manifest,bundle}=example();manifest[key]=value;assert.throws(()=>validateEnvelope(manifest,bundle),message);
  }
 });
-test('source changes require explicit revalidation, never automatic regeneration',()=>{
- const {manifest}=example(),compatibility={bundleSha256:manifest.bundleSha256,saveVersion:SAVE_VERSION,release:'test',sourceSha256:'original'};
- assert.doesNotThrow(()=>assertCompatibility(manifest,compatibility,{sourceSha256:'original',release:'test'}));
- assert.throws(()=>assertCompatibility(manifest,compatibility,{sourceSha256:'changed',release:'test'}),/fixtures:ui:revalidate/);
- assert.throws(()=>assertCompatibility(manifest,compatibility,{sourceSha256:'original',release:'next'}),/Release changed/);
- assert.throws(()=>assertCompatibility({...manifest,bundleSha256:'another'},compatibility,{sourceSha256:'original',release:'test'}),/different fixture bundle/);
-});
+
 test('source fingerprints are deterministic and cover runtime, builders and harness',()=>{
  const dir=mkdtempSync(join(tmpdir(),'lh-fixture-hash-'));
  try{
   for(const sub of ['src','scripts/helpers','tests/helpers'])mkdirSync(join(dir,sub),{recursive:true});
-  for(const file of ['src/game.js','scripts/helpers/builder.mjs','tests/helpers/native.js','scripts/hunger-browser-smoke.mjs'])writeFileSync(join(dir,file),'original');
+  for(const file of ['src/game.js','scripts/helpers/builder.mjs','tests/helpers/native.js','scripts/browser-gate.mjs'])writeFileSync(join(dir,file),'original');
   const initial=sourceFingerprint(dir);assert.equal(sourceFingerprint(dir),initial);
-  for(const file of ['src/game.js','scripts/helpers/builder.mjs','tests/helpers/native.js','scripts/hunger-browser-smoke.mjs']){
+  for(const file of ['src/game.js','scripts/helpers/builder.mjs','tests/helpers/native.js','scripts/browser-gate.mjs']){
    writeFileSync(join(dir,file),'changed');assert.notEqual(sourceFingerprint(dir),initial);writeFileSync(join(dir,file),'original');
   }
  }finally{rmSync(dir,{recursive:true,force:true});}
-});
-test('normal UI gate never calls prerequisite builders or regenerates a missing bundle',()=>{
- const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
- assert.match(source,/loadReleaseUiFixtures\(\)/);assert.doesNotMatch(source,/prepare\w*Fixtures\(|constructReleaseUiFixtures\(|writeReleaseUiFixtures\(/);
- const cli=readFileSync(new URL('../scripts/release-ui-fixtures.mjs',import.meta.url),'utf8');
- assert.match(cli,/command==='verify-construction'/);assert.match(cli,/compareReleaseUiConstruction/);
 });
 
 test('explicit construction resume reuses verified stages and detects corrupt checkpoints',async()=>{
@@ -74,4 +63,19 @@ test('UI compatibility rejects unrelated drift, malformed present owners and old
  const unsupported=createGame();delete unsupported.migrationCampaign;assert.throws(()=>restoreReleaseUiFixtureState({state:unsupported}),/unsupported absent owner/);
 });
 
-test("schema32 UI bytes acquire only neutral custody in memory",()=>{const state=createGame(),old=structuredClone(state);old.version=32;delete old.swarmRaids;const before=JSON.stringify(old),hash=sha256(old),result=restoreReleaseUiFixtureState({state:old,checkpointSha256:hash});assert.equal(JSON.stringify(old),before);assert.deepEqual(result.state,state);assert.deepEqual(result.compatibility.owners,[]);assert.deepEqual(result.compatibility.schemaMigration,{from:32,to:33,neutralOwners:["swarmRaids"]});const {manifest,bundle}=example();manifest.saveVersion=32;assert.equal(validateEnvelope(manifest,bundle),bundle);manifest.saveVersion=31;assert.throws(()=>validateEnvelope(manifest,bundle),/save version is stale/);});
+test("schema32 UI bytes acquire only neutral custody in memory",()=>{const state=createGame(),old=structuredClone(state);old.version=32;delete old.swarmRaids;const before=JSON.stringify(old),hash=sha256(old),result=restoreReleaseUiFixtureState({state:old,checkpointSha256:hash});assert.equal(JSON.stringify(old),before);assert.deepEqual(result.state,state);assert.deepEqual(result.compatibility.owners,[]);assert.deepEqual(result.compatibility.schemaMigration,{from:32,to:SAVE_VERSION,neutralOwners:["swarmRaids"]});const {manifest,bundle}=example();manifest.saveVersion=32;assert.equal(validateEnvelope(manifest,bundle),bundle);manifest.saveVersion=31;assert.throws(()=>validateEnvelope(manifest,bundle),/save version is stale/);});
+
+test('recorded fixtures load in the current engine without any release or source pin',()=>{
+ const {fixtures,preflight}=loadReleaseUiFixtures();
+ assert.equal(Object.keys(fixtures).length,52);assert.equal(preflight.fixtureBundle.saveVersion,SAVE_VERSION);
+ assert(preflight.fixtureBundle.recordedSaveVersion<=SAVE_VERSION);
+ for(const [id,f]of Object.entries(fixtures))assert.equal(f.state.version,SAVE_VERSION,id);
+});
+
+test('migration may add systems but never change what was earned',()=>{
+ const before=createGame(),after=structuredClone(before);after.futureSystem={version:1};
+ assert.doesNotThrow(()=>assertEarnedStatePreserved(before,after));
+ for(const change of [s=>s.biomass++,s=>s.sites[0].biomass++,s=>s.sites.pop(),s=>s.log.push({})]){
+  const changed=structuredClone(before);change(changed);assert.throws(()=>assertEarnedStatePreserved(before,changed));
+ }
+});

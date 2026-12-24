@@ -2,6 +2,7 @@
 // Quarantined tests already failed on the imported v0.77.0 source; each needs a
 // decision (repair, rewrite or delete). The list should only ever shrink.
 import { spawnSync } from 'node:child_process';
+import { availableParallelism } from 'node:os';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 
 const quarantine = new Set(
@@ -17,5 +18,6 @@ if (stale.length) {
 }
 const run = all.filter(f => !quarantine.has(f)).map(f => `tests/${f}`);
 console.log(`Running ${run.length} test files (${quarantine.size} quarantined).`);
-const result = spawnSync(process.execPath, ['--test', '--test-concurrency=4', ...run], { stdio: 'inherit' });
+const cores = availableParallelism(); // leave one free on a developer machine
+const result = spawnSync(process.execPath, ['--test', `--test-concurrency=${cores > 4 ? cores - 1 : cores}`, ...run], { stdio: 'inherit' });
 process.exit(result.status ?? 1);

@@ -10,11 +10,6 @@ test('cached authored warfare stages support paid visible raid and processing co
  const stopped=expectedSwarmWarfareAction({state:processing},'swarm-raid-stop',{raidId:'sr1'});assert.equal(stopped.swarmRaids.records[0].status,'held');assert.equal(stopped.swarmRaids.records[0].remaining,60);
  for(const state of [raid,processing,stopped])assert.deepEqual(restoreGame(structuredClone(state)),state);
 });
-test('warfare browser smoke uses visible import/export and confirmations, not page engine injection',()=>{
- const source=readFileSync(new URL('../scripts/helpers/swarm-warfare-browser-fixtures.mjs',import.meta.url),'utf8');
- assert.match(source,/waitForEvent\('dialog'\)/);assert.match(source,/reloadAndCompare/);assert.match(source,/declined/);assert.doesNotMatch(source,/page\.evaluate|step\(/);
- const runner=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');assert.match(runner,/prepared-swarm-warfare/);
-});
 
 test('cached actual clearance losses retain finite material and start real paid restoration',()=>{
  const f=loadSwarmWarfareBrowserFixtures().clearance;

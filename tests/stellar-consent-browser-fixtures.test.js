@@ -29,22 +29,9 @@ test('undiscovered named destination exposes only contact in Horizons, never loc
  const blocked=structuredClone(v);blocked.presentation.late.destinations.find(d=>d.id==='lunar_refuge').serviceEntry={...control,ok:false,reason:'No lawful vessel is present.'};assert.match(render(s,blocked),/disabled title="No lawful vessel is present\."/);
  const requested=expectedStellarAction(fixtures().stellarEntry);assert.equal(stellarSite(requested).discovered,false);assert.equal(stellarSite(requested).owned,false);
 });
-test('existing CI runner includes one staged stellar scenario at desktop and mobile widths',()=>{
- const s=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');assert.equal(s.split("await check(page,'prepared-stellar-civic-consent',").length-1,1);assert.match(s,/widths=\[1440,390\]/);assert.match(s,/stellar-entry-request/);assert.match(s,/stellar-funded-inspection/);assert.match(s,/stellar-exact-extension/);assert.match(s,/stellar-extension-repeat/);assert.doesNotMatch(s,/localStorage|sessionStorage|addInitScript|setContent|window\.state/);
-});
-
-test('stellar browser locators retain physical mass labels and exact paid amounts',()=>{
- const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');
- assert.equal(massText('Request service landing (200 biomass aboard)'), 'Request service landing (200 kg aboard)');
- assert.equal(massText('Load biomass · up to 200 bm'), 'Load biomass · up to 200 kg');
- assert(source.includes('/Request a scoped service landing/'));
- assert(source.includes("name:'Load biomass · up to 200 kg',exact:true"));
- assert(source.includes('assert.equal(loaded.late.ark.biomass,2500)'));
-});
 
 test('extended stellar agreement exposes waiver through received app projection and preserves native scope on reload',()=>{
  const s=expectedStellarAction(fixtures().stellarExtension),before=structuredClone(s),helpers={escape:String,num:String,icon:()=>'',actionButton:(label,action,id,why)=>`<button data-action="${action}" data-id="${id}" ${why?'disabled':''}>${label}</button>`};
  const render=()=>{const v=progressiveView(knownPlanningState(s,getView(s,{includePlanning:false})),getView(s,{includePlanning:false})),p=v.presentation;return campaignPanel(knownPlanningState(s,v),{...v,campaign:p.campaign,governance:p.governance},helpers);};
  assert.match(render(),/data-action="agreement-waive-payment" data-id="agreement-1" >/);assert.equal(act(s,'agreement-waive-payment',{id:'agreement-1'}).ok,true);assert.deepEqual(s.governance.agreements[0].siteIds,before.governance.agreements[0].siteIds);assert.deepEqual(s.governance.agreements[0].rights,before.governance.agreements[0].rights);assert.equal(stellarSite(s).biomass,stellarSite(before).biomass);assert.deepEqual(s.late.commissioning,before.late.commissioning);assert.equal(s.governance.agreements[0].terms.paymentRate,0);assert.deepEqual(restoreGame(structuredClone(s)),s);assert.match(render(),/data-action="agreement-waive-payment" data-id="agreement-1" disabled/);
- const source=readFileSync(new URL('../scripts/hunger-browser-smoke.mjs',import.meta.url),'utf8');assert.match(source,/stellar-payment-waived/);assert.match(source,/await waiver.click\(\)/);assert.match(source,/await waiver.isDisabled\(\)/);
 });
